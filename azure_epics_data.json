@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:20:08.564Z",
+  "generated_at": "2026-11-30T22:00:12.513Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -497,22 +497,34 @@
           "fecha_inicio": "2026-11-24",
           "fecha_objetivo": "2027-01-29",
           "asignado": "José Celestino",
-          "total_hijos": 9,
+          "total_hijos": 10,
           "hijos_cerrados": 5,
-          "pct_progreso": 56,
+          "pct_progreso": 50,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12285"
         },
         {
           "id": 12548,
           "titulo": "SCISA_03390_RF-02 Interfaz WebService Dealtracker/Refinitiv",
-          "estado": "New",
-          "fecha_inicio": "2026-11-26",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-11-30",
           "fecha_objetivo": "2026-12-11",
-          "asignado": "Nayeli Hernandez",
+          "asignado": "Michael Albertini González González",
           "total_hijos": 1,
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12548"
+        },
+        {
+          "id": 12573,
+          "titulo": "SCISA_03372",
+          "estado": "New",
+          "fecha_inicio": "2026-11-30",
+          "fecha_objetivo": "2026-12-07",
+          "asignado": "Alejandro Martinez",
+          "total_hijos": 0,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12573"
         }
       ]
     },
@@ -773,7 +785,7 @@
         },
         {
           "id": 12553,
-          "titulo": "V.2.4.14: Integración y Resolución de Errores No Bloqueantes Postproducción",
+          "titulo": "V.2.4.13: Integración y Resolución de Errores No Bloqueantes Postproducción",
           "estado": "Done",
           "fecha_inicio": "2026-11-26",
           "fecha_objetivo": "2026-11-26",
@@ -1716,6 +1728,18 @@
           "hijos_cerrados": 1,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12495"
+        },
+        {
+          "id": 12577,
+          "titulo": "BUGS_DICIEMBRE",
+          "estado": "New",
+          "fecha_inicio": "2026-11-30",
+          "fecha_objetivo": "2026-11-30",
+          "asignado": "Hervey Moreno",
+          "total_hijos": 1,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
+          "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12577"
         }
       ]
     },
@@ -1922,8 +1946,8 @@
           "fecha_objetivo": "2026-12-10",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "total_hijos": 8,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "hijos_cerrados": 1,
+          "pct_progreso": 13,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12255"
         },
         {
@@ -1966,11 +1990,11 @@
           "id": 12440,
           "titulo": "V.1.1.7",
           "estado": "Done",
-          "fecha_inicio": "2026-11-18",
+          "fecha_inicio": "2026-11-30",
           "fecha_objetivo": "2026-11-20",
           "asignado": "Andy Roberto Mesta Gonzalez",
-          "total_hijos": 5,
-          "hijos_cerrados": 5,
+          "total_hijos": 6,
+          "hijos_cerrados": 6,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12440"
         },
