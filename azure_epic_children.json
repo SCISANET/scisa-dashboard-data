@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:20:08.634Z",
+  "generated_at": "2026-11-30T22:00:12.559Z",
   "epics": [
     {
       "epic_id": 170,
@@ -12673,10 +12673,10 @@
           "id": 12486,
           "titulo": "[RF-01] - Clasificación del Tipo de Persona para Beneficiarios Internacionales",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Committed",
           "fecha_inicio": "2026-11-27",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-11-30",
+          "fecha_fin": "2026-11-30",
+          "fecha_objetivo": "2026-11-27",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12486"
         },
@@ -12684,8 +12684,8 @@
           "id": 12487,
           "titulo": "[RF-02] - Validaciones Bancarias",
           "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-11-27",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-11-30",
           "fecha_fin": null,
           "fecha_objetivo": "2026-11-30",
           "asignado": "Andy Roberto Mesta Gonzalez",
@@ -12850,6 +12850,17 @@
           "fecha_objetivo": "2026-11-24",
           "asignado": "José Celestino",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12521"
+        },
+        {
+          "id": 12574,
+          "titulo": "[BUG] - Captura Rápida toma el precio del rango de $800,000 después de elegir Compra o Venta",
+          "tipo": "Bug",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-11-30",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-11-30",
+          "asignado": "José Celestino",
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12574"
         }
       ]
     },
@@ -14306,6 +14317,17 @@
           "fecha_objetivo": "2026-07-14",
           "asignado": "Angel Doria Moncada",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/11441"
+        },
+        {
+          "id": 12484,
+          "titulo": "Enviar ClientCode vacío a PLD cuando el cliente no tenga Id Cliente Akala",
+          "tipo": "Bug",
+          "estado": "Done",
+          "fecha_inicio": "2026-11-23",
+          "fecha_fin": "2026-11-24",
+          "fecha_objetivo": "2026-11-20",
+          "asignado": "Andy Roberto Mesta Gonzalez",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12484"
         }
       ]
     },
@@ -14981,7 +15003,7 @@
       "hijos": [
         {
           "id": 12554,
-          "titulo": "[BUG-BBFX-2.4.14] - BBFX - Inicio de sesión: se borra el corresponsal de las formas Cargo/Abono del cliente",
+          "titulo": "[BUG-BBFX-2.4.13] - BBFX - Inicio de sesión: se borra el corresponsal de las formas Cargo/Abono del cliente",
           "tipo": "Bug",
           "estado": "Done",
           "fecha_inicio": "2026-11-26",
@@ -15066,6 +15088,28 @@
           "fecha_objetivo": "2026-11-27",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12567"
+        }
+      ]
+    },
+    {
+      "epic_id": 12573,
+      "proyecto_azure": "AFIRME_GIT",
+      "hijos": []
+    },
+    {
+      "epic_id": 12577,
+      "proyecto_azure": "BANCREA_GIT",
+      "hijos": [
+        {
+          "id": 12532,
+          "titulo": "Múltiples clicks en guardar en sección de Siglo > Parámetros en pantalla de Clientes, hacen que se dupliquen los parámetros en CatParameterSiglo",
+          "tipo": "Bug",
+          "estado": "Committed",
+          "fecha_inicio": "2026-11-26",
+          "fecha_fin": "2026-11-30",
+          "fecha_objetivo": "2026-12-02",
+          "asignado": "Hervey Moreno",
+          "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12532"
         }
       ]
     }
