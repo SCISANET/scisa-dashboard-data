@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T01:00:08.550Z",
+  "generated_at": "2026-11-30T15:00:22.922Z",
   "epics": [
     {
       "epic_id": 170,
@@ -12676,7 +12676,7 @@
           "estado": "In Progress",
           "fecha_inicio": "2026-11-27",
           "fecha_fin": null,
-          "fecha_objetivo": "2026-11-27",
+          "fecha_objetivo": "2026-11-30",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12486"
         },
@@ -14328,9 +14328,9 @@
           "id": 12456,
           "titulo": "Error al ejecutar Job de envió de carta de confirmación",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-11-27",
-          "fecha_fin": null,
+          "fecha_fin": "2026-11-28",
           "fecha_objetivo": "2026-11-17",
           "asignado": "Antonio Pequeño",
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12456"
@@ -14383,9 +14383,9 @@
           "id": 12571,
           "titulo": "Liquidación de Operaciones: el filtro \"Mifel Receives\" muestra operaciones de otro portafolio tras cambiar de portafolio",
           "tipo": "Bug",
-          "estado": "New",
+          "estado": "Done",
           "fecha_inicio": "2026-11-24",
-          "fecha_fin": null,
+          "fecha_fin": "2026-11-28",
           "fecha_objetivo": "2026-11-26",
           "asignado": "Antonio Pequeño",
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12571"
@@ -14644,7 +14644,7 @@
           "id": 12466,
           "titulo": "[RF-02] - Creación del Proceso - Homologación automatizada y notificación del Catálogo de Transacciones / Productos",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-11-26",
           "fecha_fin": null,
           "fecha_objetivo": "2026-11-26",
@@ -14655,8 +14655,8 @@
           "id": 12467,
           "titulo": "[RF-03] - Creación del proceso - Homologación automatizada del Catálogo de Sucursales",
           "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-11-26",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-11-30",
           "fecha_fin": null,
           "fecha_objetivo": "2026-11-30",
           "asignado": "Jesury Garcia",
