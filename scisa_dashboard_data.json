@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:00:37.202Z",
+  "generated_at": "2026-12-01T18:10:13.191Z",
   "clickup_tasks": [
     {
       "id": "17tq1aefk7u",
@@ -3209,7 +3209,7 @@
       ],
       "due_date_ms": 1796896800000,
       "date_updated_ms": 1796032800000,
-      "dias_sin_actualizar": 0,
+      "dias_sin_actualizar": 1,
       "atrasada": false,
       "url": "https://app.clickup.com/t/17tq1ae78uj",
       "desarrollador_real": "Andy Roberto Mesta González"
@@ -6284,7 +6284,7 @@
       ],
       "due_date_ms": 1806487200000,
       "date_updated_ms": 1788170400000,
-      "dias_sin_actualizar": 10,
+      "dias_sin_actualizar": 11,
       "atrasada": false,
       "url": "https://app.clickup.com/t/86ak8mwmj",
       "desarrollador_real": null
@@ -28497,10 +28497,10 @@
     },
     {
       "empleado": "29",
-      "total_horas": 6726.62,
-      "num_registros": 5827,
+      "total_horas": 6733.95,
+      "num_registros": 5832,
       "promedio_horas_registro": 1.15,
-      "pct_descripciones_unicas": 72.39,
+      "pct_descripciones_unicas": 72.34,
       "top_descripciones_repetidas": [
         {
           "desc": "Analisis",
@@ -28531,7 +28531,7 @@
         "2025-07": 106.45,
         "2024-10": 96.12,
         "2023-05": 27.25,
-        "2026-11": 166.25,
+        "2026-11": 173.58,
         "2024-11": 177.2,
         "2026-06": 206,
         "2025-03": 90.33,
@@ -31692,10 +31692,10 @@
     },
     {
       "empleado": "E18",
-      "total_horas": 459,
-      "num_registros": 51,
+      "total_horas": 468,
+      "num_registros": 52,
       "promedio_horas_registro": 9,
-      "pct_descripciones_unicas": 19.61,
+      "pct_descripciones_unicas": 21.15,
       "top_descripciones_repetidas": [
         {
           "desc": "Automatización Deploy AzureDevOps",
@@ -31715,7 +31715,8 @@
         "2026-09": 198,
         "2026-11": 9,
         "2026-07": 54,
-        "2026-12": 9
+        "2026-12": 9,
+        "2026-10": 9
       }
     },
     {
@@ -35764,7 +35765,7 @@
     {
       "id_proyecto": "3250",
       "categoria": "DEV",
-      "horas": 10,
+      "horas": 19.5,
       "clickup_match": null
     },
     {
@@ -44668,7 +44669,7 @@
     {
       "id_proyecto": "3424",
       "categoria": "ANL",
-      "horas": 9.83,
+      "horas": 13.33,
       "clickup_match": null
     },
     {
@@ -56506,7 +56507,7 @@
     {
       "id_proyecto": "3426",
       "categoria": "ANL",
-      "horas": 6.75,
+      "horas": 9.25,
       "clickup_match": null
     },
     {
@@ -56774,12 +56775,6 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3250",
-      "categoria": "CCI",
-      "horas": 0.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3063",
       "categoria": "CCI",
       "horas": 17.5,
@@ -56818,7 +56813,7 @@
     {
       "id_proyecto": "2995",
       "categoria": "ANL",
-      "horas": 210.92,
+      "horas": 212.25,
       "clickup_match": null
     },
     {
@@ -60002,7 +59997,7 @@
     },
     {
       "cliente": "ACTINVER",
-      "total_horas": 33153.97,
+      "total_horas": 33162.97,
       "por_mes": {
         "2023-01": 214.88,
         "2023-02": 183.13,
@@ -60049,7 +60044,7 @@
         "2026-07": 792.78,
         "2026-08": 843.68,
         "2026-09": 782.33,
-        "2026-10": 773.72,
+        "2026-10": 782.72,
         "2026-11": 975.07,
         "2026-12": 2.83
       }
@@ -60696,7 +60691,7 @@
     },
     {
       "cliente": "BANSI",
-      "total_horas": 1076.58,
+      "total_horas": 1083.92,
       "por_mes": {
         "2023-01": 2,
         "2023-05": 30.25,
@@ -60732,7 +60727,7 @@
         "2026-08": 59.08,
         "2026-09": 89.08,
         "2026-10": 70.33,
-        "2026-11": 84.58
+        "2026-11": 91.92
       }
     },
     {
@@ -68894,7 +68889,7 @@
     },
     {
       "fecha": "2026-10-30",
-      "horas": 439.17
+      "horas": 448.17
     },
     {
       "fecha": "2026-10-31",
@@ -69010,7 +69005,7 @@
     },
     {
       "fecha": "2026-11-30",
-      "horas": 284.25
+      "horas": 291.58
     },
     {
       "fecha": "2026-12-01",
@@ -101010,7 +101005,7 @@
     {
       "empleado": "29",
       "semana": "2026-W49",
-      "horas": 1.75
+      "horas": 9.08
     },
     {
       "empleado": "114",
@@ -107056,6 +107051,11 @@
       "empleado": "P11",
       "semana": "2024-W25",
       "horas": 36.5
+    },
+    {
+      "empleado": "E18",
+      "semana": "2026-W44",
+      "horas": 9
     },
     {
       "empleado": "105",
@@ -129102,13 +129102,13 @@
       "nombre": "SCISA_02995_Migración a SIGLO/CD.NET",
       "cliente": "BANSI",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 347.83,
-      "desviacion": -347.83,
+      "horas_trabajadas": 349.17,
+      "desviacion": -349.17,
       "pct_desviacion": null,
       "categorias_horas": {
         "DOC": 2,
         "No aplica": 0.5,
-        "ANL": 210.92,
+        "ANL": 212.25,
         "SOP": 0.5,
         "IMP": 18.25,
         "ADV": 0.83,
@@ -129119,13 +129119,13 @@
       "categorias_pct": {
         "DOC": 0.57,
         "No aplica": 0.14,
-        "ANL": 60.64,
+        "ANL": 60.79,
         "SOP": 0.14,
-        "IMP": 5.25,
+        "IMP": 5.23,
         "ADV": 0.24,
         "PTC": 0.57,
-        "CCE": 2.87,
-        "ADM": 29.56
+        "CCE": 2.86,
+        "ADM": 29.45
       },
       "status_clickup": "pre análisis",
       "due_date_ms": 1809079200000,
@@ -134920,24 +134920,22 @@
       "nombre": "SCISA_03250_Cambios en Layout reporte TIF (Cambio de alcance)",
       "cliente": "ACTINVER",
       "horas_presupuestadas": 139,
-      "horas_trabajadas": 110.08,
-      "desviacion": 28.92,
-      "pct_desviacion": 20.81,
+      "horas_trabajadas": 119.08,
+      "desviacion": 19.92,
+      "pct_desviacion": 14.33,
       "categorias_horas": {
         "ANL": 79,
-        "CCI": 0.5,
         "ADM": 11.92,
         "TST": 6,
-        "DEV": 10,
+        "DEV": 19.5,
         "PTC": 2.67
       },
       "categorias_pct": {
-        "ANL": 71.77,
-        "CCI": 0.45,
-        "ADM": 10.83,
-        "TST": 5.45,
-        "DEV": 9.08,
-        "PTC": 2.43
+        "ANL": 66.34,
+        "ADM": 10.01,
+        "TST": 5.04,
+        "DEV": 16.38,
+        "PTC": 2.24
       },
       "status_clickup": "en desarrollo",
       "due_date_ms": 1795600800000,
@@ -138230,16 +138228,16 @@
       "nombre": "SCISA_03424_RE-18 Migración y conversión de 20 Store Procedures personalizados a métodos API SP1 (02995)",
       "cliente": "BANSI",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 11.08,
-      "desviacion": -11.08,
+      "horas_trabajadas": 14.58,
+      "desviacion": -14.58,
       "pct_desviacion": null,
       "categorias_horas": {
         "ADM": 1.25,
-        "ANL": 9.83
+        "ANL": 13.33
       },
       "categorias_pct": {
-        "ADM": 11.28,
-        "ANL": 88.72
+        "ADM": 8.57,
+        "ANL": 91.43
       },
       "status_clickup": null,
       "due_date_ms": 1790244000000,
@@ -138270,11 +138268,11 @@
       "nombre": "SCISA_03426_RE-20 M-14463: Modificación de bitácora para incluir importe y cuenta de cargo SP1 (02995)",
       "cliente": "BANSI",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 6.75,
-      "desviacion": -6.75,
+      "horas_trabajadas": 9.25,
+      "desviacion": -9.25,
       "pct_desviacion": null,
       "categorias_horas": {
-        "ANL": 6.75
+        "ANL": 9.25
       },
       "categorias_pct": {
         "ANL": 100
