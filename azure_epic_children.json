@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:00:13.358Z",
+  "generated_at": "2026-12-01T18:00:14.637Z",
   "epics": [
     {
       "epic_id": 170,
@@ -11953,7 +11953,7 @@
           "id": 11904,
           "titulo": "Versionamiento de BD",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "On Hold",
           "fecha_inicio": "2026-11-27",
           "fecha_fin": null,
           "fecha_objetivo": "2026-09-25",
@@ -12673,9 +12673,9 @@
           "id": 12486,
           "titulo": "[RF-01] - Clasificación del Tipo de Persona para Beneficiarios Internacionales",
           "tipo": "Feature",
-          "estado": "Done",
+          "estado": "Committed",
           "fecha_inicio": "2026-11-27",
-          "fecha_fin": "2026-11-30",
+          "fecha_fin": "2026-12-01",
           "fecha_objetivo": "2026-11-27",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12486"
@@ -12699,7 +12699,7 @@
           "fecha_inicio": "2026-11-30",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-02",
-          "asignado": "Andy Roberto Mesta Gonzalez",
+          "asignado": "Astrid Ovalle",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12488"
         },
         {
@@ -12833,7 +12833,7 @@
           "id": 12294,
           "titulo": "[OPT] - Operaciones - Búsqueda de clientes paginada en Captura Rápida y Completar Operación",
           "tipo": "Feature",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-10-29",
           "fecha_fin": "2026-11-27",
           "fecha_objetivo": "2026-11-07",
@@ -12855,12 +12855,23 @@
           "id": 12574,
           "titulo": "[BUG] - Captura Rápida toma el precio del rango de $800,000 después de elegir Compra o Venta",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Committed",
           "fecha_inicio": "2026-11-30",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-01",
           "fecha_objetivo": "2026-11-30",
           "asignado": "José Celestino",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12574"
+        },
+        {
+          "id": 12587,
+          "titulo": "[BUG] - La Captura Rápida sigue consultando el precio después de cerrarla",
+          "tipo": "Bug",
+          "estado": "Committed",
+          "fecha_inicio": "2026-12-01",
+          "fecha_fin": "2026-12-01",
+          "fecha_objetivo": "2026-12-01",
+          "asignado": "José Celestino",
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12587"
         }
       ]
     },
@@ -13252,9 +13263,9 @@
           "id": 12358,
           "titulo": "[BUG-SIGLONET-3.12.107] - Clientes - Destinatarios de pago: Permite iniciar el alta de una forma de liquidación Cargo/Abono sin que el beneficiario tenga un cliente asociado",
           "tipo": "Bug",
-          "estado": "New",
-          "fecha_inicio": "2026-11-06",
-          "fecha_fin": null,
+          "estado": "Done",
+          "fecha_inicio": "2026-12-01",
+          "fecha_fin": "2026-12-01",
           "fecha_objetivo": "2026-11-06",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12358"
@@ -13263,9 +13274,9 @@
           "id": 12359,
           "titulo": "[BUG-SIGLONET-3.12.107] - Clientes - Destinatarios de pago: El aviso de corresponsal no guardado se muestra en la barra de estado y aparece un mensaje de prueba al desmarcar el estatus",
           "tipo": "Bug",
-          "estado": "New",
-          "fecha_inicio": "2026-11-06",
-          "fecha_fin": null,
+          "estado": "Done",
+          "fecha_inicio": "2026-12-01",
+          "fecha_fin": "2026-12-01",
           "fecha_objetivo": "2026-11-06",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12359"
@@ -13274,9 +13285,9 @@
           "id": 12360,
           "titulo": "[BUG-SIGLONET-3.12.107] - Operaciones - Liquidaciones: La lista de búsqueda de beneficiarios es pequeña y no responde a la rueda del mouse",
           "tipo": "Bug",
-          "estado": "New",
-          "fecha_inicio": "2026-11-06",
-          "fecha_fin": null,
+          "estado": "Done",
+          "fecha_inicio": "2026-12-01",
+          "fecha_fin": "2026-12-01",
           "fecha_objetivo": "2026-11-06",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12360"
@@ -13285,9 +13296,9 @@
           "id": 12361,
           "titulo": "[BUG-SIGLONET-3.12.107] - Reportes - Resumen de Utilidad por Promotor: El reporte tarda demasiado al consultar un mes",
           "tipo": "Bug",
-          "estado": "New",
-          "fecha_inicio": "2026-11-06",
-          "fecha_fin": null,
+          "estado": "Done",
+          "fecha_inicio": "2026-12-01",
+          "fecha_fin": "2026-12-01",
           "fecha_objetivo": "2026-11-06",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12361"
@@ -14677,7 +14688,7 @@
           "id": 12467,
           "titulo": "[RF-03] - Creación del proceso - Homologación automatizada del Catálogo de Sucursales",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-11-30",
           "fecha_fin": null,
           "fecha_objetivo": "2026-11-30",
@@ -14688,8 +14699,8 @@
           "id": 12468,
           "titulo": "[RF-04] - Manejo de errores y bitácora de ejecución",
           "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-11-30",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-01",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-01",
           "asignado": "Jesury Garcia",
@@ -14974,7 +14985,7 @@
           "estado": "In Progress",
           "fecha_inicio": "2026-11-30",
           "fecha_fin": null,
-          "fecha_objetivo": "2026-11-30",
+          "fecha_objetivo": "2026-12-02",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12550"
         }
