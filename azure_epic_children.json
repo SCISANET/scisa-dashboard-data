@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:00:12.559Z",
+  "generated_at": "2026-12-01T14:53:40.099Z",
   "epics": [
     {
       "epic_id": 170,
@@ -12352,9 +12352,9 @@
           "id": 12386,
           "titulo": "[BUG] SIGLONET - Error de transición de estado al reintentar Guardar y Completar",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Committed",
           "fecha_inicio": "2026-11-23",
-          "fecha_fin": null,
+          "fecha_fin": "2026-11-30",
           "fecha_objetivo": "2026-11-13",
           "asignado": "Axel Miguel Arcos Guerrero",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12386"
@@ -12363,9 +12363,9 @@
           "id": 12387,
           "titulo": "[BUG] SIGLONET - Operacion con estatus Por Autorizar no se muestra en Autorizar Operaciones",
           "tipo": "Bug",
-          "estado": "New",
-          "fecha_inicio": "2026-11-09",
-          "fecha_fin": null,
+          "estado": "Committed",
+          "fecha_inicio": "2026-11-30",
+          "fecha_fin": "2026-11-30",
           "fecha_objetivo": "2026-11-13",
           "asignado": "Axel Miguel Arcos Guerrero",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12387"
@@ -12673,7 +12673,7 @@
           "id": 12486,
           "titulo": "[RF-01] - Clasificación del Tipo de Persona para Beneficiarios Internacionales",
           "tipo": "Feature",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-11-27",
           "fecha_fin": "2026-11-30",
           "fecha_objetivo": "2026-11-27",
@@ -14921,9 +14921,9 @@
           "id": 12499,
           "titulo": "CORPLD-12170 (No genera alerta al cumplir los parámetros - RF-05)",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-11-27",
-          "fecha_fin": null,
+          "fecha_fin": "2026-11-30",
           "fecha_objetivo": "2026-11-27",
           "asignado": "Orlando Ruben De la Rosa Garcia",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12499"
