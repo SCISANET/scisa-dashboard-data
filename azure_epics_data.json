@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:09:55.244Z",
+  "generated_at": "2026-12-01T22:00:15.833Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -806,6 +806,18 @@
           "hijos_cerrados": 4,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12563"
+        },
+        {
+          "id": 12589,
+          "titulo": "V.3.12.110 - Full - Integración y Resolución de Errores Críticos, Altos Postproducción",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-01",
+          "fecha_objetivo": "2026-12-01",
+          "asignado": "Isaid Arena",
+          "total_hijos": 1,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
+          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12589"
         }
       ]
     },
@@ -3350,7 +3362,7 @@
         {
           "id": 12248,
           "titulo": "SCISA_03250",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-11-02",
           "fecha_objetivo": "2026-11-24",
           "asignado": "Jairo Jahir Chavarria Maldonado",
