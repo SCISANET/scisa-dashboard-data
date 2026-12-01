@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:53:55.319Z",
+  "generated_at": "2026-12-01T15:00:31.905Z",
   "clickup_tasks": [
     {
       "id": "17tq1aefk7u",
@@ -28481,10 +28481,10 @@
     },
     {
       "empleado": "29",
-      "total_horas": 6724.87,
-      "num_registros": 5824,
+      "total_horas": 6725.87,
+      "num_registros": 5826,
       "promedio_horas_registro": 1.15,
-      "pct_descripciones_unicas": 72.41,
+      "pct_descripciones_unicas": 72.4,
       "top_descripciones_repetidas": [
         {
           "desc": "Analisis",
@@ -28515,7 +28515,7 @@
         "2025-07": 106.45,
         "2024-10": 96.12,
         "2023-05": 27.25,
-        "2026-11": 164.5,
+        "2026-11": 165.5,
         "2024-11": 177.2,
         "2026-06": 206,
         "2025-03": 90.33,
@@ -30357,10 +30357,10 @@
     },
     {
       "empleado": "110",
-      "total_horas": 6787,
-      "num_registros": 3291,
+      "total_horas": 6789.75,
+      "num_registros": 3294,
       "promedio_horas_registro": 2.06,
-      "pct_descripciones_unicas": 27.01,
+      "pct_descripciones_unicas": 27.02,
       "top_descripciones_repetidas": [
         {
           "desc": "Junta diaria",
@@ -30368,7 +30368,7 @@
         },
         {
           "desc": "P | 3332 | ADM | Daily meet",
-          "count": 79
+          "count": 80
         },
         {
           "desc": "194 - Monitoreo de aplicativos",
@@ -30409,7 +30409,7 @@
         "2026-09": 182,
         "2026-01": 177.5,
         "2025-02": 157.75,
-        "2026-12": 10,
+        "2026-12": 12.75,
         "2025-09": 182,
         "2026-10": 179.5,
         "2025-08": 168,
@@ -36006,7 +36006,7 @@
     {
       "id_proyecto": "3237",
       "categoria": "ADM",
-      "horas": 395.78,
+      "horas": 396.53,
       "clickup_match": null
     },
     {
@@ -43116,7 +43116,7 @@
     {
       "id_proyecto": "3300",
       "categoria": "ADM",
-      "horas": 1024.15,
+      "horas": 1024.4,
       "clickup_match": null
     },
     {
@@ -45354,7 +45354,7 @@
     {
       "id_proyecto": "3237",
       "categoria": "ANL",
-      "horas": 616.25,
+      "horas": 617.25,
       "clickup_match": null
     },
     {
@@ -55020,7 +55020,7 @@
     {
       "id_proyecto": "3332",
       "categoria": "ADM",
-      "horas": 599.75,
+      "horas": 600.75,
       "clickup_match": null
     },
     {
@@ -56478,7 +56478,7 @@
     {
       "id_proyecto": "3426",
       "categoria": "ANL",
-      "horas": 5.25,
+      "horas": 6,
       "clickup_match": null
     },
     {
@@ -60037,7 +60037,7 @@
     },
     {
       "cliente": "AFIRME",
-      "total_horas": 2262.53,
+      "total_horas": 2264.28,
       "por_mes": {
         "2026-06": 34.33,
         "2026-07": 127.25,
@@ -60045,7 +60045,7 @@
         "2026-09": 563.67,
         "2026-10": 638.33,
         "2026-11": 798.78,
-        "2026-12": 3.75
+        "2026-12": 5.5
       }
     },
     {
@@ -60668,7 +60668,7 @@
     },
     {
       "cliente": "BANSI",
-      "total_horas": 1075.08,
+      "total_horas": 1075.83,
       "por_mes": {
         "2023-01": 2,
         "2023-05": 30.25,
@@ -60704,7 +60704,7 @@
         "2026-08": 59.08,
         "2026-09": 89.08,
         "2026-10": 70.33,
-        "2026-11": 83.08
+        "2026-11": 83.83
       }
     },
     {
@@ -63183,7 +63183,7 @@
     },
     {
       "cliente": "SCISA",
-      "total_horas": 114197.08,
+      "total_horas": 114198.33,
       "por_mes": {
         "2023-01": 1920.97,
         "2023-02": 1508.77,
@@ -63231,8 +63231,8 @@
         "2026-08": 2399.4,
         "2026-09": 2717.07,
         "2026-10": 2214.43,
-        "2026-11": 3029.18,
-        "2026-12": 811.25
+        "2026-11": 3029.43,
+        "2026-12": 812.25
       }
     },
     {
@@ -68981,15 +68981,15 @@
     },
     {
       "fecha": "2026-11-30",
-      "horas": 240.75
+      "horas": 241.75
     },
     {
       "fecha": "2026-12-01",
-      "horas": 26.5
+      "horas": 28.25
     },
     {
       "fecha": "2026-12-02",
-      "horas": 15.5
+      "horas": 16.5
     },
     {
       "fecha": "2026-12-03",
@@ -69826,7 +69826,7 @@
     {
       "empleado": "110",
       "semana": "2026-W49",
-      "horas": 9
+      "horas": 11.75
     },
     {
       "empleado": "22",
@@ -100962,6 +100962,11 @@
       "empleado": "111",
       "semana": "2025-W50",
       "horas": 43.75
+    },
+    {
+      "empleado": "29",
+      "semana": "2026-W49",
+      "horas": 1
     },
     {
       "empleado": "114",
@@ -134474,27 +134479,27 @@
       "nombre": "SCISA_03237_Implementación SIGLO/CD.NET",
       "cliente": "AFIRME",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 1378.45,
-      "desviacion": -1378.45,
+      "horas_trabajadas": 1380.2,
+      "desviacion": -1380.2,
       "pct_desviacion": null,
       "categorias_horas": {
         "OTR": 257.17,
         "No aplica": 5.25,
         "PTC": 7.5,
-        "ANL": 616.25,
+        "ANL": 617.25,
         "IMP": 60,
-        "ADM": 395.78,
+        "ADM": 396.53,
         "CCE": 5,
         "SOP": 18.25,
         "DOC": 13.25
       },
       "categorias_pct": {
-        "OTR": 18.66,
+        "OTR": 18.63,
         "No aplica": 0.38,
         "PTC": 0.54,
-        "ANL": 44.71,
+        "ANL": 44.72,
         "IMP": 4.35,
-        "ADM": 28.71,
+        "ADM": 28.73,
         "CCE": 0.36,
         "SOP": 1.32,
         "DOC": 0.96
@@ -135849,11 +135854,11 @@
       "nombre": "SCISA_03300_Operaciones - Sesiones Seguimiento - DevHub",
       "cliente": "SCISA",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 1142.15,
-      "desviacion": -1142.15,
+      "horas_trabajadas": 1142.4,
+      "desviacion": -1142.4,
       "pct_desviacion": null,
       "categorias_horas": {
-        "ADM": 1024.15,
+        "ADM": 1024.4,
         "CCI": 59,
         "OTR": 23.75,
         "PTC": 0.75,
@@ -135864,7 +135869,7 @@
       },
       "categorias_pct": {
         "ADM": 89.67,
-        "CCI": 5.17,
+        "CCI": 5.16,
         "OTR": 2.08,
         "PTC": 0.07,
         "ANL": 0.33,
@@ -136574,14 +136579,14 @@
       "nombre": "SCISA_03332_Gestion de Innovacion",
       "cliente": "SCISA",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 707.75,
-      "desviacion": -707.75,
+      "horas_trabajadas": 708.75,
+      "desviacion": -708.75,
       "pct_desviacion": null,
       "categorias_horas": {
         "PTC": 11.5,
         "DOC": 8,
         "OTR": 0.75,
-        "ADM": 599.75,
+        "ADM": 600.75,
         "No aplica": 10.25,
         "ANL": 52.5,
         "CCI": 21,
@@ -136592,10 +136597,10 @@
         "PTC": 1.62,
         "DOC": 1.13,
         "OTR": 0.11,
-        "ADM": 84.74,
+        "ADM": 84.76,
         "No aplica": 1.45,
-        "ANL": 7.42,
-        "CCI": 2.97,
+        "ANL": 7.41,
+        "CCI": 2.96,
         "IMP": 0.42,
         "OFI": 0.14
       },
@@ -138217,11 +138222,11 @@
       "nombre": "SCISA_03426_RE-20 M-14463: Modificación de bitácora para incluir importe y cuenta de cargo SP1 (02995)",
       "cliente": "BANSI",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 5.25,
-      "desviacion": -5.25,
+      "horas_trabajadas": 6,
+      "desviacion": -6,
       "pct_desviacion": null,
       "categorias_horas": {
-        "ANL": 5.25
+        "ANL": 6
       },
       "categorias_pct": {
         "ANL": 100
@@ -143825,9 +143830,9 @@
     {
       "proj_code": "SCISA_03300",
       "nombre": "SCISA_03300_Operaciones - Sesiones Seguimiento - DevHub",
-      "horas_trabajadas": 1142.15,
+      "horas_trabajadas": 1142.4,
       "categorias_horas": {
-        "ADM": 1024.14,
+        "ADM": 1024.39,
         "OTR": 23.75,
         "CCI": 59,
         "No aplica": 1.5,
@@ -143839,7 +143844,7 @@
       "categorias_pct": {
         "ADM": 89.67,
         "OTR": 2.08,
-        "CCI": 5.17,
+        "CCI": 5.16,
         "No aplica": 0.13,
         "DOC": 0.02,
         "ANL": 0.33,
@@ -144047,12 +144052,12 @@
         },
         {
           "empleado": "Rosa de Lima López Sifuentes",
-          "horas": 32.06,
+          "horas": 32.31,
           "por_mes": {
             "2026-09": 6.08,
             "2026-06": 0.75,
             "2026-08": 9.48,
-            "2026-11": 2.75,
+            "2026-11": 3,
             "2026-10": 5.67,
             "2026-07": 7.33
           }
