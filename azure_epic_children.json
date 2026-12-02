@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:00:16.070Z",
+  "generated_at": "2026-12-02T15:00:25.834Z",
   "epics": [
     {
       "epic_id": 170,
@@ -11039,6 +11039,28 @@
           "fecha_objetivo": "2026-11-10",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12366"
+        },
+        {
+          "id": 12582,
+          "titulo": "[BUG] SIGLONET - Parámetros de integración contable permiten guardar una URL de servicio contable con formato inválido",
+          "tipo": "Bug",
+          "estado": "Done",
+          "fecha_inicio": "2026-12-01",
+          "fecha_fin": "2026-12-01",
+          "fecha_objetivo": "2026-12-02",
+          "asignado": "Michelle Ramirez",
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12582"
+        },
+        {
+          "id": 12583,
+          "titulo": "[BUG] SIGLONET - Parámetros de CyberArk permiten guardar una URL con formato inválido",
+          "tipo": "Bug",
+          "estado": "Done",
+          "fecha_inicio": "2026-12-01",
+          "fecha_fin": "2026-12-01",
+          "fecha_objetivo": "2026-12-02",
+          "asignado": "Michelle Ramirez",
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12583"
         }
       ]
     },
@@ -12684,7 +12706,7 @@
           "id": 12487,
           "titulo": "[RF-02] - Validaciones Bancarias",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "On Hold",
           "fecha_inicio": "2026-11-30",
           "fecha_fin": null,
           "fecha_objetivo": "2026-11-30",
@@ -12745,6 +12767,17 @@
           "fecha_objetivo": "2026-12-09",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12492"
+        },
+        {
+          "id": 12593,
+          "titulo": "[RE-01] - Parametrización en Base de Datos del Catálogo \"Motivo de Transferencia\"",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-04",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-04",
+          "asignado": "Astrid Ovalle",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12593"
         }
       ]
     },
@@ -15132,7 +15165,7 @@
           "id": 12590,
           "titulo": "[BUG-SIGLONET-3.12.110] - Clientes - El combo Sector Contable sale vacío al dar de alta un cliente nuevo",
           "tipo": "Bug",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-01",
           "fecha_fin": "2026-12-01",
           "fecha_objetivo": "2026-12-01",
