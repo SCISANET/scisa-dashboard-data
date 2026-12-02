@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:00:25.834Z",
+  "generated_at": "2026-12-02T18:00:12.150Z",
   "epics": [
     {
       "epic_id": 170,
@@ -12330,9 +12330,9 @@
           "id": 12282,
           "titulo": "[Incidencia] Captura Rápida - Visualización de montos de Compra y Venta a dos decimales - SIGLO Web",
           "tipo": "Bug",
-          "estado": "Pending Review",
+          "estado": "Done",
           "fecha_inicio": "2026-10-29",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-02",
           "fecha_objetivo": "2026-11-13",
           "asignado": "Ibrahim Esparza",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12282"
@@ -12352,9 +12352,9 @@
           "id": 12334,
           "titulo": "[BUG] SIGLO Web – Ocultar opción Captura de Orden",
           "tipo": "Bug",
-          "estado": "Pending Review",
+          "estado": "Done",
           "fecha_inicio": "2026-11-09",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-02",
           "fecha_objetivo": "2026-11-21",
           "asignado": "Ibrahim Esparza",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12334"
@@ -12407,9 +12407,9 @@
           "id": 12389,
           "titulo": "[BUG] Siglo Web - Captura Rápida muestra tipos de cambio distintos a SIGLONET",
           "tipo": "Bug",
-          "estado": "Pending Review",
+          "estado": "Done",
           "fecha_inicio": "2026-11-09",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-02",
           "fecha_objetivo": "2026-11-13",
           "asignado": "Ibrahim Esparza",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12389"
@@ -12429,9 +12429,9 @@
           "id": 12461,
           "titulo": "[BUG] Siglo Web - Consulta de Operaciones no muestra los mismos promotores que SIGLONET",
           "tipo": "Bug",
-          "estado": "Pending Review",
+          "estado": "Done",
           "fecha_inicio": "2026-11-19",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-02",
           "fecha_objetivo": "2026-11-20",
           "asignado": "Ibrahim Esparza",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12461"
@@ -12473,9 +12473,9 @@
           "id": 12542,
           "titulo": "[BUG] SIGLONET - FML Banco en el Extranjero no captura Motivo de pago ni Ref. Motivo de pago como Siglo Web",
           "tipo": "Bug",
-          "estado": "Pending Review",
+          "estado": "Done",
           "fecha_inicio": "2026-11-26",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-02",
           "fecha_objetivo": "2026-11-27",
           "asignado": "Ibrahim Esparza",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12542"
@@ -12695,7 +12695,7 @@
           "id": 12486,
           "titulo": "[RF-01] - Clasificación del Tipo de Persona para Beneficiarios Internacionales",
           "tipo": "Feature",
-          "estado": "Committed",
+          "estado": "On Hold",
           "fecha_inicio": "2026-11-27",
           "fecha_fin": "2026-12-01",
           "fecha_objetivo": "2026-11-27",
@@ -14732,7 +14732,7 @@
           "id": 12468,
           "titulo": "[RF-04] - Manejo de errores y bitácora de ejecución",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-01",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-01",
@@ -14743,8 +14743,8 @@
           "id": 12469,
           "titulo": "[RF-05] - Generación de formato de Correo - Alta correcta",
           "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-12-01",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-02",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-02",
           "asignado": "Jesury Garcia",
@@ -15035,7 +15035,7 @@
           "estado": "In Progress",
           "fecha_inicio": "2026-11-30",
           "fecha_fin": null,
-          "fecha_objetivo": "2026-11-27",
+          "fecha_objetivo": "2026-12-02",
           "asignado": "Diego Lara",
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12552"
         }
@@ -15171,6 +15171,23 @@
           "fecha_objetivo": "2026-12-01",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12590"
+        }
+      ]
+    },
+    {
+      "epic_id": 12594,
+      "proyecto_azure": "Efact_GIT",
+      "hijos": [
+        {
+          "id": 12529,
+          "titulo": "Agregar Complemento \"Vales de Despensa\" en SDK",
+          "tipo": "Bug",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-11-26",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-02",
+          "asignado": "Michael Albertini González González",
+          "url": "https://dev.azure.com/scisa/Efact_GIT/_workitems/edit/12529"
         }
       ]
     }
