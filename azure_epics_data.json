@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:00:15.833Z",
+  "generated_at": "2026-12-02T15:00:25.795Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -461,8 +461,8 @@
           "fecha_inicio": "2026-09-22",
           "fecha_objetivo": "2026-11-06",
           "asignado": "Michelle Ramirez",
-          "total_hijos": 9,
-          "hijos_cerrados": 9,
+          "total_hijos": 11,
+          "hijos_cerrados": 11,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/11968"
         },
@@ -810,7 +810,7 @@
         {
           "id": 12589,
           "titulo": "V.3.12.110 - Full - Integración y Resolución de Errores Críticos, Altos Postproducción",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-01",
           "fecha_objetivo": "2026-12-01",
           "asignado": "Isaid Arena",
@@ -1957,9 +1957,9 @@
           "fecha_inicio": "2026-12-01",
           "fecha_objetivo": "2026-12-10",
           "asignado": "Andy Roberto Mesta Gonzalez",
-          "total_hijos": 8,
+          "total_hijos": 9,
           "hijos_cerrados": 1,
-          "pct_progreso": 13,
+          "pct_progreso": 11,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12255"
         },
         {
