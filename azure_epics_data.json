@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:00:25.795Z",
+  "generated_at": "2026-12-02T18:00:11.984Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -406,7 +406,7 @@
           "titulo": "V.1.12.2",
           "estado": "New",
           "fecha_inicio": "2026-11-26",
-          "fecha_objetivo": "2026-11-27",
+          "fecha_objetivo": "2026-12-02",
           "asignado": "Jesus Martínez",
           "total_hijos": 1,
           "hijos_cerrados": 0,
@@ -486,8 +486,8 @@
           "fecha_objetivo": "2026-12-04",
           "asignado": "Michelle Ramirez",
           "total_hijos": 24,
-          "hijos_cerrados": 17,
-          "pct_progreso": 71,
+          "hijos_cerrados": 22,
+          "pct_progreso": 92,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12224"
         },
         {
@@ -495,7 +495,7 @@
           "titulo": "SCISA_03510_Mejoras",
           "estado": "In Progress",
           "fecha_inicio": "2026-11-24",
-          "fecha_objetivo": "2027-01-29",
+          "fecha_objetivo": "2026-12-11",
           "asignado": "José Celestino",
           "total_hijos": 11,
           "hijos_cerrados": 7,
@@ -1958,8 +1958,8 @@
           "fecha_objetivo": "2026-12-10",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "total_hijos": 9,
-          "hijos_cerrados": 1,
-          "pct_progreso": 11,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12255"
         },
         {
@@ -3086,8 +3086,8 @@
           "fecha_objetivo": "2026-12-11",
           "asignado": "Jesury Garcia",
           "total_hijos": 8,
-          "hijos_cerrados": 3,
-          "pct_progreso": 38,
+          "hijos_cerrados": 4,
+          "pct_progreso": 50,
           "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12464"
         },
         {
@@ -5593,6 +5593,23 @@
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/eFact%20Desarrollo/_workitems/edit/2133"
+        }
+      ]
+    },
+    {
+      "proyecto_azure": "Efact_GIT",
+      "epics": [
+        {
+          "id": 12594,
+          "titulo": "V.1.0.1",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-02",
+          "fecha_objetivo": "2026-12-02",
+          "asignado": "Michael Albertini González González",
+          "total_hijos": 1,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/Efact_GIT/_workitems/edit/12594"
         }
       ]
     }
