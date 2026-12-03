@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:00:17.150Z",
+  "generated_at": "2026-12-03T22:00:15.119Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -409,8 +409,8 @@
           "fecha_objetivo": "2026-12-02",
           "asignado": "Jesus Martínez",
           "total_hijos": 1,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12551"
         },
         {
@@ -1255,6 +1255,18 @@
           "hijos_cerrados": 1,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12561"
+        },
+        {
+          "id": 12620,
+          "titulo": "[DIC] - 20261203",
+          "estado": "New",
+          "fecha_inicio": "2026-12-03",
+          "fecha_objetivo": "2026-12-03",
+          "asignado": null,
+          "total_hijos": 0,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12620"
         }
       ]
     },
@@ -1941,8 +1953,8 @@
         {
           "id": 11997,
           "titulo": "SCISA_03456",
-          "estado": "Done",
-          "fecha_inicio": "2026-11-19",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-03",
           "fecha_objetivo": "2026-11-25",
           "asignado": "Astrid Ovalle",
           "total_hijos": 13,
@@ -1970,8 +1982,8 @@
           "fecha_objetivo": "2026-12-10",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "total_hijos": 9,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "hijos_cerrados": 1,
+          "pct_progreso": 11,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12255"
         },
         {
@@ -2074,8 +2086,8 @@
         {
           "id": 12536,
           "titulo": "V.1.1.8",
-          "estado": "New",
-          "fecha_inicio": "2026-11-25",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-03",
           "fecha_objetivo": "2026-12-04",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "total_hijos": 3,
@@ -2106,6 +2118,18 @@
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12558"
+        },
+        {
+          "id": 12606,
+          "titulo": "SCISA_POC",
+          "estado": "New",
+          "fecha_inicio": "2026-12-03",
+          "fecha_objetivo": "2026-12-18",
+          "asignado": "Astrid Ovalle",
+          "total_hijos": 11,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12606"
         }
       ]
     },
