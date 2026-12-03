@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:00:17.886Z",
+  "generated_at": "2026-12-03T22:00:15.173Z",
   "epics": [
     {
       "epic_id": 170,
@@ -12695,7 +12695,7 @@
           "id": 12486,
           "titulo": "[RF-01] - Clasificación del Tipo de Persona para Beneficiarios Internacionales",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-03",
           "fecha_fin": "2026-12-01",
           "fecha_objetivo": "2026-11-27",
@@ -15054,7 +15054,7 @@
           "id": 12552,
           "titulo": "Riesgo de duplicidad de afectación a SAP en liquidación automática multidivisa (Pomelo) tras fix de 12080",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-11-30",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-02",
@@ -15229,6 +15229,138 @@
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12597"
         }
       ]
+    },
+    {
+      "epic_id": 12606,
+      "proyecto_azure": "BANKAOOL_GIT",
+      "hijos": [
+        {
+          "id": 12608,
+          "titulo": "[RF-01] - Configuración del Nombre del Banco de Origen",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-10-19",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-10-20",
+          "asignado": "Brandon Ruiz",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12608"
+        },
+        {
+          "id": 12609,
+          "titulo": "[RF-02] - Ajustar campo de cuenta para BIC / ABA / SWIFT",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-10-21",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-10-22",
+          "asignado": "Brandon Ruiz",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12609"
+        },
+        {
+          "id": 12610,
+          "titulo": "[RE-03] - Generación Automática de Identificación Institucional Trasfit",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-10-23",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-10-26",
+          "asignado": "Brandon Ruiz",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12610"
+        },
+        {
+          "id": 12611,
+          "titulo": "[RE-04] - Consolidación de Datos del Ordenante",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-10-27",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-10-28",
+          "asignado": "Brandon Ruiz",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12611"
+        },
+        {
+          "id": 12612,
+          "titulo": "[RE-05] - Generación Automática del País del Ordenante/Beneficiario en base a la cuenta",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-10-29",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-10-30",
+          "asignado": "Brandon Ruiz",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12612"
+        },
+        {
+          "id": 12613,
+          "titulo": "[RE-06] - Lógica de Países Involucrados para TIF",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-11-02",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-11-03",
+          "asignado": "Brandon Ruiz",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12613"
+        },
+        {
+          "id": 12614,
+          "titulo": "[RE-07] - Gestión de Banco Intermediario",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-11-04",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-11-05",
+          "asignado": "Brandon Ruiz",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12614"
+        },
+        {
+          "id": 12615,
+          "titulo": "[RF-08] - Captura del Sexo en la pantalla de Cliente",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-11-06",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-11-06",
+          "asignado": "Brandon Ruiz",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12615"
+        },
+        {
+          "id": 12616,
+          "titulo": "[IC-01] - Ajuste de columnas trasfit",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-11-09",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-11-10",
+          "asignado": "Brandon Ruiz",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12616"
+        },
+        {
+          "id": 12617,
+          "titulo": "[IC-02] - Ajuste de columnas TIF",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-11-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-11-12",
+          "asignado": "Brandon Ruiz",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12617"
+        },
+        {
+          "id": 12619,
+          "titulo": "[RF-00] - Documentación",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-03",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-11-13",
+          "asignado": "Brandon Ruiz",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12619"
+        }
+      ]
+    },
+    {
+      "epic_id": 12620,
+      "proyecto_azure": "BancoBase_GIT",
+      "hijos": []
     }
   ],
   "notas": [
