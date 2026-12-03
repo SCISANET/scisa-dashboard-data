@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:01:11",
+  "generated_at": "2026-12-03T22:01:02",
   "fuente": "https://scisa.visualstudio.com/SCISA_Common_IA/_git/SCISA_Metricas?path=/auditorias",
   "catalogo_errores": [
     {
@@ -119,10 +119,10 @@
     }
   ],
   "resumen": {
-    "total_hallazgos": 62,
-    "total_prs_analizados": 28,
+    "total_hallazgos": 66,
+    "total_prs_analizados": 29,
     "total_autores": 14,
-    "calificacion_promedio_global": 97.1,
+    "calificacion_promedio_global": 96.8,
     "autores_necesitan_atencion": 4,
     "resueltos_sin_corregir": 0
   },
@@ -131,19 +131,20 @@
     "bug_logico": 11,
     "concurrencia": 2,
     "sin_categoria": 1,
-    "magic_values": 3,
+    "magic_values": 4,
     "excepciones": 3,
     "estandar": 3,
     "otro": 13,
     "async": 1,
     "no_changelog_summary": 8,
-    "changelog_sin_ticket": 5,
+    "changelog_sin_ticket": 6,
     "changelog_version": 2,
     "null_sin_validar": 3,
-    "sql_sin_parametrizar": 1
+    "sql_sin_parametrizar": 1,
+    "limites": 2
   },
   "por_repo": {
-    "AFIRME_GIT": 11,
+    "AFIRME_GIT": 15,
     "SIGLONET_Development": 1,
     "Scisa.Identity.Server": 0,
     "BANCREA_GIT": 8,
@@ -455,6 +456,73 @@
       "percentil_peor_equipo": 29
     },
     {
+      "autor": "Ibrahim Esparza",
+      "email": "ibrahim.esparza@scisa.com.mx",
+      "hallazgos": 5,
+      "bugs": 0,
+      "posibles_bugs": 2,
+      "estandar": 1,
+      "sugerencias": 2,
+      "prs_revisados": 2,
+      "promedio_hallazgos_por_pr": 2.5,
+      "promedio_iteraciones_por_pr": 1,
+      "resueltos_sin_corregir": 0,
+      "ultima_fecha_pr": "2026-12-03",
+      "calificacion": 96,
+      "creditos_mes_actual": 94,
+      "propenso": false,
+      "categorias_propensas_mes_actual": [],
+      "calificacion_bot_promedio": 88,
+      "complejidad_predominante": "Baja",
+      "lineas_agregadas": 570,
+      "lineas_eliminadas": 12,
+      "archivos_tocados": 13,
+      "categoria_mas_frecuente": "changelog_sin_ticket",
+      "categoria_racha_meses": 1,
+      "categorias": {
+        "changelog_sin_ticket": 2,
+        "limites": 2,
+        "magic_values": 1
+      },
+      "repos": [
+        "AFIRME_GIT"
+      ],
+      "atencion": "ok",
+      "tendencia": "estable",
+      "riesgo_score": 2,
+      "riesgo_nivel": "bajo",
+      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
+      "serie_mensual": [
+        {
+          "mes": "2026-12",
+          "hallazgos": 5,
+          "prs": 2,
+          "calificacion_mes": 96,
+          "categoria_top": "changelog_sin_ticket",
+          "creditos_mes": 94,
+          "propenso_mes": false,
+          "categorias_propensas_mes": []
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-12-02",
+          "hallazgos": 1,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "changelog_sin_ticket"
+        },
+        {
+          "fecha": "2026-12-03",
+          "hallazgos": 4,
+          "prs": 1,
+          "calificacion_dia": 92,
+          "categoria_top": "limites"
+        }
+      ],
+      "percentil_peor_equipo": 36
+    },
+    {
       "autor": "Jonathan Gael Mendoza Martinez",
       "email": "gael.mendoza@scisa.com.mx",
       "hallazgos": 3,
@@ -518,7 +586,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 36
+      "percentil_peor_equipo": 43
     },
     {
       "autor": "Gerardo Rendon",
@@ -577,7 +645,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 43
+      "percentil_peor_equipo": 50
     },
     {
       "autor": "Michelle Ramirez",
@@ -635,7 +703,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 50
+      "percentil_peor_equipo": 57
     },
     {
       "autor": "Antonio Pequeño",
@@ -693,7 +761,7 @@
           "categoria_top": "sin_categoria"
         }
       ],
-      "percentil_peor_equipo": 57
+      "percentil_peor_equipo": 64
     },
     {
       "autor": "Samuel Galindo",
@@ -749,7 +817,7 @@
           "categoria_top": null
         }
       ],
-      "percentil_peor_equipo": 64
+      "percentil_peor_equipo": 71
     },
     {
       "autor": "Axel Miguel Arcos Guerrero",
@@ -807,7 +875,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 71
+      "percentil_peor_equipo": 79
     },
     {
       "autor": "Orlando Ruben De la Rosa Garcia",
@@ -863,64 +931,6 @@
           "prs": 1,
           "calificacion_dia": 100,
           "categoria_top": "bug_logico"
-        }
-      ],
-      "percentil_peor_equipo": 79
-    },
-    {
-      "autor": "Ibrahim Esparza",
-      "email": "ibrahim.esparza@scisa.com.mx",
-      "hallazgos": 1,
-      "bugs": 0,
-      "posibles_bugs": 0,
-      "estandar": 0,
-      "sugerencias": 1,
-      "prs_revisados": 1,
-      "promedio_hallazgos_por_pr": 1,
-      "promedio_iteraciones_por_pr": 1,
-      "resueltos_sin_corregir": 0,
-      "ultima_fecha_pr": "2026-12-02",
-      "calificacion": 100,
-      "creditos_mes_actual": 100,
-      "propenso": false,
-      "categorias_propensas_mes_actual": [],
-      "calificacion_bot_promedio": 90,
-      "complejidad_predominante": "Baja",
-      "lineas_agregadas": 11,
-      "lineas_eliminadas": 7,
-      "archivos_tocados": 3,
-      "categoria_mas_frecuente": "changelog_sin_ticket",
-      "categoria_racha_meses": 1,
-      "categorias": {
-        "changelog_sin_ticket": 1
-      },
-      "repos": [
-        "AFIRME_GIT"
-      ],
-      "atencion": "ok",
-      "tendencia": "estable",
-      "riesgo_score": 0,
-      "riesgo_nivel": "bajo",
-      "recomendacion": "Sin necesidad de capacitación específica por ahora.",
-      "serie_mensual": [
-        {
-          "mes": "2026-12",
-          "hallazgos": 1,
-          "prs": 1,
-          "calificacion_mes": 100,
-          "categoria_top": "changelog_sin_ticket",
-          "creditos_mes": 100,
-          "propenso_mes": false,
-          "categorias_propensas_mes": []
-        }
-      ],
-      "serie_diaria": [
-        {
-          "fecha": "2026-12-02",
-          "hallazgos": 1,
-          "prs": 1,
-          "calificacion_dia": 100,
-          "categoria_top": "changelog_sin_ticket"
         }
       ],
       "percentil_peor_equipo": 86
@@ -1631,6 +1641,27 @@
       "epic_ok": null,
       "concordancia": "N/A",
       "modelo": "gemini-4-hydrogen"
+    },
+    {
+      "repo": "AFIRME_GIT",
+      "pr": "8035",
+      "mes": "2026-12",
+      "fecha": "2026-12-03 15:46",
+      "autor": "Ibrahim Esparza",
+      "autor_email": "ibrahim.esparza@scisa.com.mx",
+      "iteracion": 1,
+      "calificacion_bot": 86,
+      "complejidad": "Alta",
+      "bugs": 0,
+      "posibles_bugs": 1,
+      "estandares": 1,
+      "archivos": 10,
+      "lineas_agregadas": 559,
+      "lineas_eliminadas": 5,
+      "tickets": "12618",
+      "epic_ok": "no",
+      "concordancia": "Parcial",
+      "modelo": "claude-haiku-5-5"
     }
   ],
   "hallazgos": [
@@ -2045,7 +2076,7 @@
       "archivo": "SmartTradeFixEngine/Acceptor/SmartTradeFixEngine.cs",
       "linea": "90",
       "mensaje": "Delegas el envío de órdenes a FixClient.SendOrderRequest, que tiene comentada la validación de precio (PriceAboveLimit) y no envía los campos de pierna, TimeInForce 3 ni CFICode por plazo que SmartTrade enviaba. Corrección: Conserva la validación de precio y los campos de SmartTrade o confirma con el ticket que la eliminación es intencional.",
-      "estado_comentario": "active",
+      "estado_comentario": "wontFix",
       "resuelto_sin_corregir": false
     },
     {
@@ -2081,7 +2112,7 @@
       "archivo": "FixEngine/FixEngine/FixClient.cs",
       "linea": "162",
       "mensaje": "En la sobrecarga de SmartTrade pones Symbol en el cuerpo sin el grupo NoRelatedSym (146), ya sin depender de la opción CelerTestSymbolInBody. Corrección: Usa el grupo NoRelatedSym y deja el símbolo en el cuerpo solo detrás de la opción de Celer.",
-      "estado_comentario": "active",
+      "estado_comentario": "fixed",
       "resuelto_sin_corregir": false
     },
     {
@@ -2657,7 +2688,7 @@
       "archivo": "WS/PLDNET/Business/Scisa.Siglo.PLDNET.Business.Components/SearchPersonComponent.cs",
       "linea": "1453",
       "mensaje": "Agregaste comentarios en línea con // en el código nuevo tanto en SearchPersonComponent como en PLDComplianceV2ResponseMapper. Corrección: Elimina los comentarios // agregados en SearchPersonComponent y PLDComplianceV2ResponseMapper, y traslada lo relevante a los /// <summary> o a la descripción del PR.",
-      "estado_comentario": "active",
+      "estado_comentario": "fixed",
       "resuelto_sin_corregir": false
     },
     {
@@ -2747,6 +2778,78 @@
       "archivo": "CHANGELOG",
       "linea": "",
       "mensaje": "Error de CHANGELOG: no_changelog_summary",
+      "estado_comentario": null,
+      "resuelto_sin_corregir": null
+    },
+    {
+      "fecha": "2026-12-03 15:46",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8035",
+      "iteracion": "1",
+      "autor": "Ibrahim Esparza",
+      "tipo": "posible_bug",
+      "categoria": "limites",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Services/SIGLONET/Business/Scisa.Focys.Business.Components/CustomerQueryComponent.cs",
+      "linea": "81",
+      "mensaje": "Para Empleado se pagina con Skip/Take sobre FindEmployee, pero FindEmployee recibe el mismo filtro con init y same ya calculados, por lo que el orden de la paginación depende de que FindEmployee regrese siempre en el mismo orden. Corrección: Ordena el resultado de FindEmployee por un identificador estable antes del Skip/Take, o confirma en el código de EmployeeComponent que el orden es fijo.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-03 15:46",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8035",
+      "iteracion": "1",
+      "autor": "Ibrahim Esparza",
+      "tipo": "estandar",
+      "categoria": "magic_values",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Tests/Scisa.Focys.IntegrationTests/Fixtures/Api/CustomerFindDbHelper.cs",
+      "linea": "58",
+      "mensaje": "El tamaño de página 20 está escrito como literal dentro del SQL en lugar de usar la constante del componente. Corrección: Pasa el tamaño de página como parámetro SQL o referencia la misma constante en el helper.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-03 15:46",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8035",
+      "iteracion": "1",
+      "autor": "Ibrahim Esparza",
+      "tipo": "posible_bug",
+      "categoria": "limites",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Services/SIGLONET/Services/SIGLONET.CoreWcfHost/Controllers/CustomerController.cs",
+      "linea": "68",
+      "mensaje": "No se valida un tope superior para page ni se impide un valor negativo muy grande en (page - 1) * PAGE_SIZE, que puede desbordar int. Corrección: Valida un máximo razonable para page o calcula el offset con long/checked y responde 400 si excede el rango.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-03 15:46",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8035",
+      "iteracion": "1",
+      "autor": "Ibrahim Esparza",
+      "tipo": "changelog",
+      "categoria": "changelog_sin_ticket",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "CHANGELOG.md",
+      "linea": "",
+      "mensaje": "Error de CHANGELOG: changelog_sin_ticket",
       "estado_comentario": null,
       "resuelto_sin_corregir": null
     }
