@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:00:09.708Z",
+  "generated_at": "2026-12-03T18:00:17.886Z",
   "epics": [
     {
       "epic_id": 170,
@@ -7421,23 +7421,12 @@
           "id": 11007,
           "titulo": "Backend",
           "tipo": "Feature",
-          "estado": "New",
+          "estado": "In Progress",
           "fecha_inicio": null,
           "fecha_fin": null,
           "fecha_objetivo": null,
-          "asignado": null,
+          "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/11007"
-        },
-        {
-          "id": 11008,
-          "titulo": "OTR",
-          "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": null,
-          "fecha_fin": null,
-          "fecha_objetivo": null,
-          "asignado": null,
-          "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/11008"
         }
       ]
     },
@@ -8254,6 +8243,17 @@
           "fecha_objetivo": "2026-07-20",
           "asignado": "Uriel Peralta Lopez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11473"
+        },
+        {
+          "id": 12603,
+          "titulo": "revers",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-03",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-03",
+          "asignado": "Antonio Pequeño",
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12603"
         }
       ]
     },
@@ -11267,7 +11267,7 @@
           "id": 12100,
           "titulo": "[RE-03] - Generación Automática de Identificación Institucional Trasfit",
           "tipo": "Feature",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-10-20",
           "fecha_fin": "2026-10-21",
           "fecha_objetivo": "2026-10-22",
@@ -11311,7 +11311,7 @@
           "id": 12105,
           "titulo": "[RE-07] - Gestión de Banco Intermediario",
           "tipo": "Feature",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-11-02",
           "fecha_fin": "2026-11-10",
           "fecha_objetivo": "2026-11-03",
@@ -11333,7 +11333,7 @@
           "id": 12107,
           "titulo": "[IC-01] - Ajuste de columnas trasfit",
           "tipo": "Feature",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-11-05",
           "fecha_fin": "2026-11-19",
           "fecha_objetivo": "2026-11-09",
@@ -11344,7 +11344,7 @@
           "id": 12108,
           "titulo": "[IC-02] - Ajuste de columnas TIF",
           "tipo": "Feature",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-11-10",
           "fecha_fin": "2026-11-19",
           "fecha_objetivo": "2026-11-11",
@@ -12695,8 +12695,8 @@
           "id": 12486,
           "titulo": "[RF-01] - Clasificación del Tipo de Persona para Beneficiarios Internacionales",
           "tipo": "Feature",
-          "estado": "On Hold",
-          "fecha_inicio": "2026-11-27",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-03",
           "fecha_fin": "2026-12-01",
           "fecha_objetivo": "2026-11-27",
           "asignado": "Andy Roberto Mesta Gonzalez",
@@ -12800,9 +12800,9 @@
           "id": 12287,
           "titulo": "[OPT] Optimizar la búsqueda del Monitor de Operaciones por Vencer",
           "tipo": "Feature",
-          "estado": "New",
+          "estado": "Done",
           "fecha_inicio": "2026-10-29",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-02",
           "fecha_objetivo": "2026-11-07",
           "asignado": "José Celestino",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12287"
@@ -13945,6 +13945,17 @@
           "fecha_objetivo": "2026-11-11",
           "asignado": "Mauricio Gonzalez",
           "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12397"
+        },
+        {
+          "id": 12601,
+          "titulo": "Agregar y ejecutar pipelines Bancrea - Envíos Excel",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-03",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-04",
+          "asignado": "Mauricio Gonzalez",
+          "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12601"
         }
       ]
     },
@@ -14383,7 +14394,7 @@
           "id": 12451,
           "titulo": "Evitar duplicidad de instrucciones cuando un usuario guarda y otro usuario completa una misma operación",
           "tipo": "Bug",
-          "estado": "Pending Review",
+          "estado": "Removed",
           "fecha_inicio": "2026-11-20",
           "fecha_fin": null,
           "fecha_objetivo": "2026-11-25",
@@ -14472,6 +14483,17 @@
           "fecha_objetivo": "2026-11-20",
           "asignado": "Mauricio Gonzalez",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12443"
+        },
+        {
+          "id": 12595,
+          "titulo": "Agregar y ejecutar pipelines Actinver - Envíos Excel",
+          "tipo": "Feature",
+          "estado": "Done",
+          "fecha_inicio": "2026-12-02",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-04",
+          "asignado": "Mauricio Gonzalez",
+          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12595"
         }
       ]
     },
@@ -14743,7 +14765,7 @@
           "id": 12469,
           "titulo": "[RF-05] - Generación de formato de Correo - Alta correcta",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-02",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-02",
@@ -14754,8 +14776,8 @@
           "id": 12471,
           "titulo": "[RF-06] - Generación de formato de Correos - Notificación de Error",
           "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-12-02",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-03",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-03",
           "asignado": "Jesury Garcia",
@@ -14926,9 +14948,9 @@
           "id": 12517,
           "titulo": "Bloquear completar y liquidar operaciones de clientes con localidad desactivada (Bug SC-956)",
           "tipo": "Bug",
-          "estado": "New",
+          "estado": "Committed",
           "fecha_inicio": "2026-11-23",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-03",
           "fecha_objetivo": "2026-11-27",
           "asignado": "Astrid Ovalle",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12517"
@@ -14998,9 +15020,9 @@
           "id": 12559,
           "titulo": "CORPLD-11349 (No se genera la alarma Entrada y Salida Rápida de Recursos SPID - RF-07)",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-11-27",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-03",
           "fecha_objetivo": "2026-11-30",
           "asignado": "Jairo Jahir Chavarria Maldonado",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12559"
@@ -15188,6 +15210,23 @@
           "fecha_objetivo": "2026-12-02",
           "asignado": "Michael Albertini González González",
           "url": "https://dev.azure.com/scisa/Efact_GIT/_workitems/edit/12529"
+        }
+      ]
+    },
+    {
+      "epic_id": 12596,
+      "proyecto_azure": "ACTINVER_GIT",
+      "hijos": [
+        {
+          "id": 12597,
+          "titulo": "Agregar y ejecutar pipelines Actinver - Envíos Excel",
+          "tipo": "Feature",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-02",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-04",
+          "asignado": "Mauricio Gonzalez",
+          "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12597"
         }
       ]
     }
