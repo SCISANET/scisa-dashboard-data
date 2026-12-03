@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:00:09.648Z",
+  "generated_at": "2026-12-03T18:00:17.150Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -412,6 +412,18 @@
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12551"
+        },
+        {
+          "id": 12596,
+          "titulo": "SCISA_03313_Creación de Pipelines",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-02",
+          "fecha_objetivo": "2026-12-04",
+          "asignado": "Mauricio Gonzalez",
+          "total_hijos": 1,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12596"
         }
       ]
     },
@@ -498,8 +510,8 @@
           "fecha_objetivo": "2026-12-11",
           "asignado": "José Celestino",
           "total_hijos": 11,
-          "hijos_cerrados": 7,
-          "pct_progreso": 64,
+          "hijos_cerrados": 8,
+          "pct_progreso": 73,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12285"
         },
         {
@@ -2067,8 +2079,8 @@
           "fecha_objetivo": "2026-12-04",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "total_hijos": 3,
-          "hijos_cerrados": 2,
-          "pct_progreso": 67,
+          "hijos_cerrados": 3,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12536"
         },
         {
@@ -3069,11 +3081,11 @@
         {
           "id": 12396,
           "titulo": "SCISA_03313_Creación de Pipelines",
-          "estado": "On Hold",
-          "fecha_inicio": "2026-11-10",
-          "fecha_objetivo": "2026-11-13",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-03",
+          "fecha_objetivo": "2026-12-04",
           "asignado": "Mauricio Gonzalez",
-          "total_hijos": 1,
+          "total_hijos": 2,
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12396"
@@ -3086,8 +3098,8 @@
           "fecha_objetivo": "2026-12-11",
           "asignado": "Jesury Garcia",
           "total_hijos": 8,
-          "hijos_cerrados": 4,
-          "pct_progreso": 50,
+          "hijos_cerrados": 5,
+          "pct_progreso": 63,
           "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12464"
         },
         {
@@ -3386,13 +3398,13 @@
         {
           "id": 12442,
           "titulo": "SCISA_03313_Creación de Pipelines",
-          "estado": "On Hold",
-          "fecha_inicio": "2026-11-18",
-          "fecha_objetivo": "2026-11-27",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-02",
+          "fecha_objetivo": "2026-12-04",
           "asignado": "Mauricio Gonzalez",
-          "total_hijos": 1,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 2,
+          "hijos_cerrados": 1,
+          "pct_progreso": 50,
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12442"
         },
         {
@@ -3403,8 +3415,8 @@
           "fecha_objetivo": "2026-11-27",
           "asignado": "Jairo Jahir Chavarria Maldonado",
           "total_hijos": 5,
-          "hijos_cerrados": 3,
-          "pct_progreso": 60,
+          "hijos_cerrados": 4,
+          "pct_progreso": 80,
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12537"
         }
       ]
@@ -3568,9 +3580,9 @@
           "fecha_inicio": "2026-07-02",
           "fecha_objetivo": "2026-08-20",
           "asignado": "Uriel Peralta Lopez",
-          "total_hijos": 7,
+          "total_hijos": 8,
           "hijos_cerrados": 7,
-          "pct_progreso": 100,
+          "pct_progreso": 88,
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11318"
         },
         {
@@ -5401,7 +5413,7 @@
           "fecha_inicio": null,
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
-          "total_hijos": 3,
+          "total_hijos": 2,
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/11005"
