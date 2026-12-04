@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:00:20.300Z",
+  "generated_at": "2026-12-04T18:00:12.120Z",
   "epics": [
     {
       "epic_id": 170,
@@ -12309,7 +12309,7 @@
           "titulo": "[RF-00] - SIGLO Web - Documentación",
           "tipo": "Feature",
           "estado": "New",
-          "fecha_inicio": "2026-11-13",
+          "fecha_inicio": "2026-12-09",
           "fecha_fin": null,
           "fecha_objetivo": "2026-11-12",
           "asignado": "Ibrahim Esparza",
@@ -12443,7 +12443,7 @@
           "estado": "To Do",
           "fecha_inicio": "2026-11-20",
           "fecha_fin": null,
-          "fecha_objetivo": "2026-11-24",
+          "fecha_objetivo": "2026-12-08",
           "asignado": "Ibrahim Esparza",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12482"
         },
@@ -12800,6 +12800,17 @@
           "fecha_objetivo": "2026-12-04",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12607"
+        },
+        {
+          "id": 12630,
+          "titulo": "UPDATE del estatus generado",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-04",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-09",
+          "asignado": "Andy Roberto Mesta Gonzalez",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12630"
         }
       ]
     },
@@ -15237,9 +15248,9 @@
           "id": 12529,
           "titulo": "Agregar Complemento \"Vales de Despensa\" en SDK",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-11-26",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-04",
           "fecha_objetivo": "2026-12-02",
           "asignado": "Michael Albertini González González",
           "url": "https://dev.azure.com/scisa/Efact_GIT/_workitems/edit/12529"
@@ -15420,6 +15431,149 @@
           "fecha_objetivo": "2026-12-04",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12626"
+        }
+      ]
+    },
+    {
+      "epic_id": 12629,
+      "proyecto_azure": "PLDNET_Actinver",
+      "hijos": []
+    },
+    {
+      "epic_id": 12632,
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "hijos": [
+        {
+          "id": 12633,
+          "titulo": "[RF-00] - Documentación",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-04",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-01-08",
+          "asignado": "Michael Albertini González González",
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12633"
+        },
+        {
+          "id": 12634,
+          "titulo": "[RF-01] - Diseño del modelo de datos del catálogo de mensajes",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-04",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-07",
+          "asignado": "Michael Albertini González González",
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12634"
+        },
+        {
+          "id": 12635,
+          "titulo": "[RF-02] - Desarrollo del componente clasificador de mensajes",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-08",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-09",
+          "asignado": "Michael Albertini González González",
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12635"
+        },
+        {
+          "id": 12636,
+          "titulo": "[RF-03] - Registro del componente en la aplicación",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-10",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-11",
+          "asignado": "Michael Albertini González González",
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12636"
+        },
+        {
+          "id": 12637,
+          "titulo": "[RF-04] - Gobierno interno de mensajes funcionales",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-14",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-15",
+          "asignado": "Michael Albertini González González",
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12637"
+        },
+        {
+          "id": 12638,
+          "titulo": "[RF-05] - Gobierno interno de mensajes técnicos",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-16",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-17",
+          "asignado": "Michael Albertini González González",
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12638"
+        },
+        {
+          "id": 12639,
+          "titulo": "[RF-06] - Mensaje funcional homologado al usuario",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-18",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-18",
+          "asignado": "Michael Albertini González González",
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12639"
+        },
+        {
+          "id": 12640,
+          "titulo": "[RE-01] - Mensaje técnico homologado al usuario",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-24",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-25",
+          "asignado": "Michael Albertini González González",
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12640"
+        },
+        {
+          "id": 12641,
+          "titulo": "[RE-02] - Mensaje genérico ante error no homologado",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-28",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-29",
+          "asignado": "Michael Albertini González González",
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12641"
+        },
+        {
+          "id": 12642,
+          "titulo": "[RE-03] - Actualización automática del catálogo sin detener el sistema",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-30",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-31",
+          "asignado": "Michael Albertini González González",
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12642"
+        },
+        {
+          "id": 12643,
+          "titulo": "[RE-04] - Pruebas de aceptación por ambiente",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2027-01-04",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-01-05",
+          "asignado": "Michael Albertini González González",
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12643"
+        },
+        {
+          "id": 12644,
+          "titulo": "[RE-05] - Seguimiento de mensajes pendientes de homologar",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2027-01-06",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-01-07",
+          "asignado": "Michael Albertini González González",
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12644"
         }
       ]
     }
