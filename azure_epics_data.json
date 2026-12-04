@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:00:15.119Z",
+  "generated_at": "2026-12-04T15:00:20.241Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -509,9 +509,9 @@
           "fecha_inicio": "2026-11-24",
           "fecha_objetivo": "2026-12-11",
           "asignado": "José Celestino",
-          "total_hijos": 11,
-          "hijos_cerrados": 8,
-          "pct_progreso": 73,
+          "total_hijos": 12,
+          "hijos_cerrados": 9,
+          "pct_progreso": 75,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12285"
         },
         {
@@ -830,6 +830,18 @@
           "hijos_cerrados": 1,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12589"
+        },
+        {
+          "id": 12622,
+          "titulo": "V.3.12.111 - Full - Integración y Resolución de Errores Críticos, Altos Postproducción",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-04",
+          "fecha_objetivo": "2026-12-04",
+          "asignado": "Isaid Arena",
+          "total_hijos": 2,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12622"
         }
       ]
     },
@@ -1981,9 +1993,9 @@
           "fecha_inicio": "2026-12-01",
           "fecha_objetivo": "2026-12-10",
           "asignado": "Andy Roberto Mesta Gonzalez",
-          "total_hijos": 9,
+          "total_hijos": 11,
           "hijos_cerrados": 1,
-          "pct_progreso": 11,
+          "pct_progreso": 9,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12255"
         },
         {
@@ -3605,8 +3617,8 @@
           "fecha_objetivo": "2026-08-20",
           "asignado": "Uriel Peralta Lopez",
           "total_hijos": 8,
-          "hijos_cerrados": 7,
-          "pct_progreso": 88,
+          "hijos_cerrados": 8,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11318"
         },
         {
