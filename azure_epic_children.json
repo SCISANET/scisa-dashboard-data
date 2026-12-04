@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:00:12.120Z",
+  "generated_at": "2026-12-04T22:00:13.868Z",
   "epics": [
     {
       "epic_id": 170,
@@ -11975,8 +11975,8 @@
           "id": 11904,
           "titulo": "Versionamiento de BD",
           "tipo": "Feature",
-          "estado": "On Hold",
-          "fecha_inicio": "2026-11-27",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-04",
           "fecha_fin": null,
           "fecha_objetivo": "2026-09-25",
           "asignado": "Emilio Graterol",
@@ -15414,8 +15414,8 @@
           "id": 12623,
           "titulo": "[BUG-SIGLONET-3.12.110] - Facturación - El CFDI usa la Razón Social en lugar de la Razón Social Fiscal en el nombre del receptor",
           "tipo": "Bug",
-          "estado": "New",
-          "fecha_inicio": "2026-12-03",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-04",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-04",
           "asignado": "Isaid Arena",
@@ -15437,7 +15437,30 @@
     {
       "epic_id": 12629,
       "proyecto_azure": "PLDNET_Actinver",
-      "hijos": []
+      "hijos": [
+        {
+          "id": 12647,
+          "titulo": "CORPLD-12052 (Reincidencia: no genera alarma Oper. Fuera de su Patrón Transaccional Declarado - RF-02)",
+          "tipo": "Bug",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-04",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-09",
+          "asignado": "Jairo Jahir Chavarria Maldonado",
+          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12647"
+        },
+        {
+          "id": 12648,
+          "titulo": "CORPLD-11349 (Reincidencia: no se genera la alarma Entrada y Salida Rápida de Recursos SPID - RF-07)",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-04",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-09",
+          "asignado": "Jairo Jahir Chavarria Maldonado",
+          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12648"
+        }
+      ]
     },
     {
       "epic_id": 12632,
