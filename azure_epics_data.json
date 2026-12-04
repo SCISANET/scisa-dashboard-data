@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:00:20.241Z",
+  "generated_at": "2026-12-04T18:00:12.033Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -1993,9 +1993,9 @@
           "fecha_inicio": "2026-12-01",
           "fecha_objetivo": "2026-12-10",
           "asignado": "Andy Roberto Mesta Gonzalez",
-          "total_hijos": 11,
+          "total_hijos": 12,
           "hijos_cerrados": 1,
-          "pct_progreso": 9,
+          "pct_progreso": 8,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12255"
         },
         {
@@ -3454,6 +3454,18 @@
           "hijos_cerrados": 4,
           "pct_progreso": 80,
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12537"
+        },
+        {
+          "id": 12629,
+          "titulo": "v2.13.5",
+          "estado": "New",
+          "fecha_inicio": "2026-12-04",
+          "fecha_objetivo": "2026-12-08",
+          "asignado": "Jairo Jahir Chavarria Maldonado",
+          "total_hijos": 0,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12629"
         }
       ]
     },
@@ -3578,7 +3590,7 @@
           "titulo": "LTS v.3.21.Z",
           "estado": "In Progress",
           "fecha_inicio": "2026-04-30",
-          "fecha_objetivo": null,
+          "fecha_objetivo": "2026-12-31",
           "asignado": "Raul Gonzalez",
           "total_hijos": 15,
           "hijos_cerrados": 15,
@@ -3764,6 +3776,18 @@
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12508"
+        },
+        {
+          "id": 12632,
+          "titulo": "SCISA_03541",
+          "estado": "New",
+          "fecha_inicio": "2026-12-04",
+          "fecha_objetivo": "2027-01-08",
+          "asignado": "Michael Albertini González González",
+          "total_hijos": 12,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12632"
         }
       ]
     },
@@ -5655,8 +5679,8 @@
           "fecha_objetivo": "2026-12-02",
           "asignado": "Michael Albertini González González",
           "total_hijos": 1,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/Efact_GIT/_workitems/edit/12594"
         }
       ]
