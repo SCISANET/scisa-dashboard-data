@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:00:15.173Z",
+  "generated_at": "2026-12-04T15:00:20.300Z",
   "epics": [
     {
       "epic_id": 170,
@@ -8246,11 +8246,11 @@
         },
         {
           "id": 12603,
-          "titulo": "revers",
+          "titulo": "revertir el proyecto SCISA_03245 (Layout Personas Bloqueadas) en una rama nueva de lts/LTS.development",
           "tipo": "Feature",
-          "estado": "New",
+          "estado": "Committed",
           "fecha_inicio": "2026-12-03",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-03",
           "fecha_objetivo": "2026-12-03",
           "asignado": "Antonio Pequeño",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12603"
@@ -12778,6 +12778,28 @@
           "fecha_objetivo": "2026-12-04",
           "asignado": "Astrid Ovalle",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12593"
+        },
+        {
+          "id": 12604,
+          "titulo": "[Corpay] Corrección de observaciones de auditoría en Batch Corpay (PR 7968 / T9948)",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-04",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-08",
+          "asignado": "Andy Roberto Mesta Gonzalez",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12604"
+        },
+        {
+          "id": 12607,
+          "titulo": "Unificación del enum LayoutBankTypeEnum: se eliminan los valores duplicados Swift (10) y Bofa (11)",
+          "tipo": "Bug",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-03",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-04",
+          "asignado": "Andy Roberto Mesta Gonzalez",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12607"
         }
       ]
     },
@@ -12905,6 +12927,17 @@
           "fecha_objetivo": "2026-12-01",
           "asignado": "José Celestino",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12587"
+        },
+        {
+          "id": 12621,
+          "titulo": "[BUG] - Neteo de operaciones interbancarias: el neteo no se puede guardar",
+          "tipo": "Bug",
+          "estado": "Committed",
+          "fecha_inicio": "2026-12-03",
+          "fecha_fin": "2026-12-04",
+          "fecha_objetivo": "2026-12-03",
+          "asignado": "José Celestino",
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12621"
         }
       ]
     },
@@ -15361,6 +15394,34 @@
       "epic_id": 12620,
       "proyecto_azure": "BancoBase_GIT",
       "hijos": []
+    },
+    {
+      "epic_id": 12622,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "hijos": [
+        {
+          "id": 12623,
+          "titulo": "[BUG-SIGLONET-3.12.110] - Facturación - El CFDI usa la Razón Social en lugar de la Razón Social Fiscal en el nombre del receptor",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-03",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-04",
+          "asignado": "Isaid Arena",
+          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12623"
+        },
+        {
+          "id": 12626,
+          "titulo": "[BUG-SIGLONET-3.12.110] - Facturación - El CFDI usa el Código Postal del domicilio en lugar del Código Postal Fiscal del receptor",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-03",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-04",
+          "asignado": "Isaid Arena",
+          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12626"
+        }
+      ]
     }
   ],
   "notas": [
