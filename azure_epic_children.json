@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:00:13.868Z",
+  "generated_at": "2026-12-07T15:00:11.922Z",
   "epics": [
     {
       "epic_id": 170,
@@ -11061,6 +11061,72 @@
           "fecha_objetivo": "2026-12-02",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12583"
+        },
+        {
+          "id": 12652,
+          "titulo": "[BUG] SIGLONET - Reporte del último proceso contable: Debe/Haber invertidos, portafolio fijo y agrupación por operación",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-07",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-08",
+          "asignado": "Michelle Ramirez",
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12652"
+        },
+        {
+          "id": 12653,
+          "titulo": "[BUG] SIGLONET - Integración contable: la consulta de credenciales a CyberArk está simulada",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-07",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-08",
+          "asignado": "Michelle Ramirez",
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12653"
+        },
+        {
+          "id": 12654,
+          "titulo": "[BUG] SIGLONET - Scripts de implementación base: CatStatusReason no coincide con el enum ForexTransactionAuthReason",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-07",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-08",
+          "asignado": "Monica Barajas",
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12654"
+        },
+        {
+          "id": 12655,
+          "titulo": "[BUG] SIGLONET - Reportes de Contabilidad: logotipo, razón social y No. Lote incorrectos (Resumen del Proceso Contable y Reporte del último proceso contable)",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-07",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-08",
+          "asignado": "Michelle Ramirez",
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12655"
+        },
+        {
+          "id": 12656,
+          "titulo": "[BUG] SIGLONET - Fin de Día: muestra «terminado exitosamente» antes de ejecutar el cierre y el envío contable",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-07",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-08",
+          "asignado": "Michelle Ramirez",
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12656"
+        },
+        {
+          "id": 12658,
+          "titulo": "[BUG] SIGLONET - Completar Operación: al elegir el Corresponsal se borran los datos del banco del beneficiario (forma Banco en el Extranjero)",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-07",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-08",
+          "asignado": "Michelle Ramirez",
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12658"
         }
       ]
     },
@@ -15414,9 +15480,9 @@
           "id": 12623,
           "titulo": "[BUG-SIGLONET-3.12.110] - Facturación - El CFDI usa la Razón Social en lugar de la Razón Social Fiscal en el nombre del receptor",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-04",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-05",
           "fecha_objetivo": "2026-12-04",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12623"
