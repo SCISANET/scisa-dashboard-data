@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:01:09",
+  "generated_at": "2026-12-07T22:01:07",
   "fuente": "https://scisa.visualstudio.com/SCISA_Common_IA/_git/SCISA_Metricas?path=/auditorias",
   "catalogo_errores": [
     {
@@ -119,47 +119,49 @@
     }
   ],
   "resumen": {
-    "total_hallazgos": 164,
-    "total_prs_analizados": 43,
-    "total_autores": 18,
+    "total_hallazgos": 182,
+    "total_prs_analizados": 49,
+    "total_autores": 19,
     "calificacion_promedio_global": 95.1,
-    "autores_necesitan_atencion": 10,
-    "resueltos_sin_corregir": 16
+    "autores_necesitan_atencion": 12,
+    "resueltos_sin_corregir": 27
   },
   "por_categoria": {
     "sql": 16,
-    "bug_logico": 36,
+    "bug_logico": 40,
     "concurrencia": 2,
     "sin_categoria": 1,
     "magic_values": 8,
     "excepciones": 3,
     "estandar": 3,
-    "otro": 44,
+    "otro": 54,
     "async": 1,
-    "no_changelog_summary": 10,
-    "changelog_sin_ticket": 16,
+    "no_changelog_summary": 11,
+    "changelog_sin_ticket": 17,
     "changelog_version": 4,
     "null_sin_validar": 4,
     "sql_sin_parametrizar": 1,
-    "limites": 4,
+    "limites": 5,
     "posible_null_object": 2,
     "mala_gramatica": 1,
     "transaccion_incompleta": 4,
     "credenciales_hardcoded": 1,
     "changelog_ticket_ajeno": 1,
-    "try_catch_faltante": 2
+    "try_catch_faltante": 3
   },
   "por_repo": {
-    "AFIRME_GIT": 38,
+    "AFIRME_GIT": 39,
     "SIGLONET_Development": 1,
-    "Scisa.Identity.Server": 0,
+    "Scisa.Identity.Server": 4,
     "BANCREA_GIT": 14,
     "PLDNET_Actinver": 2,
     "SIGLONET_Bankaool": 57,
     "FIX_Engine_BaseLine": 4,
     "SCISA_SIGLO_PLDNet": 26,
-    "SIA_FRONT": 15,
-    "SIGLONET": 7
+    "SIA_FRONT": 17,
+    "SIGLONET": 7,
+    "SIGLO_BANK_WS": 4,
+    "PLDNet_Bancrea": 7
   },
   "autores": [
     {
@@ -230,7 +232,7 @@
           "categoria_top": "sql"
         }
       ],
-      "percentil_peor_equipo": 6
+      "percentil_peor_equipo": 5
     },
     {
       "autor": "Astrid Ovalle",
@@ -386,7 +388,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 17
+      "percentil_peor_equipo": 16
     },
     {
       "autor": "Isaid Arena",
@@ -450,67 +452,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 22
-    },
-    {
-      "autor": "Diego Lara",
-      "email": "diego.lara@scisa.com.mx",
-      "hallazgos": 4,
-      "bugs": 0,
-      "posibles_bugs": 3,
-      "estandar": 1,
-      "sugerencias": 0,
-      "prs_revisados": 1,
-      "promedio_hallazgos_por_pr": 4,
-      "promedio_iteraciones_por_pr": 4,
-      "resueltos_sin_corregir": 0,
-      "ultima_fecha_pr": "2026-12-01",
-      "calificacion": 92,
-      "creditos_mes_actual": 94,
-      "propenso": false,
-      "categorias_propensas_mes_actual": [],
-      "calificacion_bot_promedio": 85,
-      "complejidad_predominante": "Alta",
-      "lineas_agregadas": 0,
-      "lineas_eliminadas": 0,
-      "archivos_tocados": 60,
-      "categoria_mas_frecuente": "otro",
-      "categoria_racha_meses": 1,
-      "categorias": {
-        "bug_logico": 1,
-        "magic_values": 1,
-        "otro": 2
-      },
-      "repos": [
-        "FIX_Engine_BaseLine"
-      ],
-      "atencion": "ok",
-      "tendencia": "estable",
-      "riesgo_score": 34,
-      "riesgo_nivel": "medio",
-      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
-      "serie_mensual": [
-        {
-          "mes": "2026-12",
-          "hallazgos": 4,
-          "prs": 1,
-          "calificacion_mes": 92,
-          "categoria_top": "otro",
-          "creditos_mes": 94,
-          "propenso_mes": false,
-          "categorias_propensas_mes": []
-        }
-      ],
-      "serie_diaria": [
-        {
-          "fecha": "2026-12-01",
-          "hallazgos": 4,
-          "prs": 1,
-          "calificacion_dia": 92,
-          "categoria_top": "otro"
-        }
-      ],
-      "percentil_peor_equipo": 28
+      "percentil_peor_equipo": 21
     },
     {
       "autor": "Ibrahim Esparza",
@@ -592,7 +534,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 33
+      "percentil_peor_equipo": 26
     },
     {
       "autor": "Andy Roberto Mesta Gonzalez",
@@ -690,39 +632,178 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 39
+      "percentil_peor_equipo": 32
+    },
+    {
+      "autor": "Diego Lara",
+      "email": "diego.lara@scisa.com.mx",
+      "hallazgos": 8,
+      "bugs": 0,
+      "posibles_bugs": 4,
+      "estandar": 3,
+      "sugerencias": 1,
+      "prs_revisados": 2,
+      "promedio_hallazgos_por_pr": 4,
+      "promedio_iteraciones_por_pr": 3.5,
+      "resueltos_sin_corregir": 0,
+      "ultima_fecha_pr": "2026-12-07",
+      "calificacion": 93,
+      "creditos_mes_actual": 91,
+      "propenso": false,
+      "categorias_propensas_mes_actual": [],
+      "calificacion_bot_promedio": 85,
+      "complejidad_predominante": "Alta",
+      "lineas_agregadas": 18,
+      "lineas_eliminadas": 16,
+      "archivos_tocados": 76,
+      "categoria_mas_frecuente": "otro",
+      "categoria_racha_meses": 1,
+      "categorias": {
+        "bug_logico": 2,
+        "magic_values": 1,
+        "otro": 4,
+        "changelog_sin_ticket": 1
+      },
+      "repos": [
+        "FIX_Engine_BaseLine",
+        "SIGLO_BANK_WS"
+      ],
+      "atencion": "ok",
+      "tendencia": "estable",
+      "riesgo_score": 34,
+      "riesgo_nivel": "medio",
+      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
+      "serie_mensual": [
+        {
+          "mes": "2026-12",
+          "hallazgos": 8,
+          "prs": 2,
+          "calificacion_mes": 93,
+          "categoria_top": "otro",
+          "creditos_mes": 91,
+          "propenso_mes": false,
+          "categorias_propensas_mes": []
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-12-01",
+          "hallazgos": 4,
+          "prs": 1,
+          "calificacion_dia": 92,
+          "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-07",
+          "hallazgos": 4,
+          "prs": 1,
+          "calificacion_dia": 94,
+          "categoria_top": "otro"
+        }
+      ],
+      "percentil_peor_equipo": 37
+    },
+    {
+      "autor": "Gerardo Rendon",
+      "email": "gerardo.rendon@scisa.com.mx",
+      "hallazgos": 9,
+      "bugs": 2,
+      "posibles_bugs": 3,
+      "estandar": 3,
+      "sugerencias": 1,
+      "prs_revisados": 2,
+      "promedio_hallazgos_por_pr": 4.5,
+      "promedio_iteraciones_por_pr": 1.5,
+      "resueltos_sin_corregir": 4,
+      "ultima_fecha_pr": "2026-12-07",
+      "calificacion": 93,
+      "creditos_mes_actual": 94,
+      "propenso": false,
+      "categorias_propensas_mes_actual": [],
+      "calificacion_bot_promedio": 98.5,
+      "complejidad_predominante": "Media",
+      "lineas_agregadas": 22777,
+      "lineas_eliminadas": 11868,
+      "archivos_tocados": 191,
+      "categoria_mas_frecuente": "otro",
+      "categoria_racha_meses": 1,
+      "categorias": {
+        "otro": 5,
+        "no_changelog_summary": 1,
+        "bug_logico": 1,
+        "try_catch_faltante": 1,
+        "limites": 1
+      },
+      "repos": [
+        "SCISA_SIGLO_PLDNet",
+        "Scisa.Identity.Server"
+      ],
+      "atencion": "critico",
+      "tendencia": "estable",
+      "riesgo_score": 51,
+      "riesgo_nivel": "medio",
+      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
+      "serie_mensual": [
+        {
+          "mes": "2026-12",
+          "hallazgos": 9,
+          "prs": 2,
+          "calificacion_mes": 93,
+          "categoria_top": "otro",
+          "creditos_mes": 94,
+          "propenso_mes": false,
+          "categorias_propensas_mes": []
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-12-02",
+          "hallazgos": 5,
+          "prs": 1,
+          "calificacion_dia": 97,
+          "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-07",
+          "hallazgos": 4,
+          "prs": 1,
+          "calificacion_dia": 89,
+          "categoria_top": "bug_logico"
+        }
+      ],
+      "percentil_peor_equipo": 42
     },
     {
       "autor": "Ariadna Carreon",
       "email": "ariadna.carreon@scisa.com.mx",
-      "hallazgos": 15,
+      "hallazgos": 17,
       "bugs": 3,
-      "posibles_bugs": 7,
+      "posibles_bugs": 9,
       "estandar": 2,
       "sugerencias": 3,
-      "prs_revisados": 3,
-      "promedio_hallazgos_por_pr": 5,
+      "prs_revisados": 4,
+      "promedio_hallazgos_por_pr": 4.3,
       "promedio_iteraciones_por_pr": 1.3,
       "resueltos_sin_corregir": 4,
-      "ultima_fecha_pr": "2026-12-04",
+      "ultima_fecha_pr": "2026-12-07",
       "calificacion": 94,
-      "creditos_mes_actual": 91,
+      "creditos_mes_actual": 86,
       "propenso": false,
       "categorias_propensas_mes_actual": [],
       "calificacion_bot_promedio": 99.3,
       "complejidad_predominante": "Alta",
-      "lineas_agregadas": 4375,
-      "lineas_eliminadas": 4897,
-      "archivos_tocados": 122,
+      "lineas_agregadas": 7249,
+      "lineas_eliminadas": 5037,
+      "archivos_tocados": 172,
       "categoria_mas_frecuente": "bug_logico",
       "categoria_racha_meses": 1,
       "categorias": {
         "no_changelog_summary": 3,
         "null_sin_validar": 1,
-        "bug_logico": 4,
+        "bug_logico": 5,
         "limites": 1,
         "try_catch_faltante": 2,
-        "otro": 2,
+        "otro": 3,
         "transaccion_incompleta": 1,
         "posible_null_object": 1
       },
@@ -737,11 +818,11 @@
       "serie_mensual": [
         {
           "mes": "2026-12",
-          "hallazgos": 15,
-          "prs": 3,
+          "hallazgos": 17,
+          "prs": 4,
           "calificacion_mes": 94,
           "categoria_top": "bug_logico",
-          "creditos_mes": 91,
+          "creditos_mes": 86,
           "propenso_mes": false,
           "categorias_propensas_mes": []
         }
@@ -760,37 +841,44 @@
           "prs": 1,
           "calificacion_dia": 81,
           "categoria_top": "bug_logico"
+        },
+        {
+          "fecha": "2026-12-07",
+          "hallazgos": 2,
+          "prs": 1,
+          "calificacion_dia": 95,
+          "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 44
+      "percentil_peor_equipo": 47
     },
     {
       "autor": "José Celestino",
       "email": "jose.celestino@scisa.com.mx",
-      "hallazgos": 13,
-      "bugs": 2,
+      "hallazgos": 14,
+      "bugs": 3,
       "posibles_bugs": 8,
       "estandar": 3,
       "sugerencias": 0,
-      "prs_revisados": 4,
-      "promedio_hallazgos_por_pr": 3.3,
-      "promedio_iteraciones_por_pr": 2,
+      "prs_revisados": 5,
+      "promedio_hallazgos_por_pr": 2.8,
+      "promedio_iteraciones_por_pr": 1.8,
       "resueltos_sin_corregir": 4,
       "ultima_fecha_pr": "2026-12-07",
-      "calificacion": 95,
+      "calificacion": 96,
       "creditos_mes_actual": 100,
       "propenso": false,
       "categorias_propensas_mes_actual": [],
-      "calificacion_bot_promedio": 94.3,
-      "complejidad_predominante": "Alta",
-      "lineas_agregadas": 1233,
-      "lineas_eliminadas": 234,
-      "archivos_tocados": 29,
+      "calificacion_bot_promedio": 93.8,
+      "complejidad_predominante": "Media",
+      "lineas_agregadas": 1272,
+      "lineas_eliminadas": 268,
+      "archivos_tocados": 34,
       "categoria_mas_frecuente": "sql",
       "categoria_racha_meses": 2,
       "categorias": {
         "sql": 6,
-        "bug_logico": 2,
+        "bug_logico": 3,
         "concurrencia": 1,
         "magic_values": 1,
         "sql_sin_parametrizar": 1,
@@ -802,8 +890,8 @@
       ],
       "atencion": "critico",
       "tendencia": "mejorando",
-      "riesgo_score": 58,
-      "riesgo_nivel": "alto",
+      "riesgo_score": 54,
+      "riesgo_nivel": "medio",
       "recomendacion": "Taller de consultas parametrizadas y prevención de inyección SQL.",
       "serie_mensual": [
         {
@@ -818,8 +906,8 @@
         },
         {
           "mes": "2026-12",
-          "hallazgos": 6,
-          "prs": 3,
+          "hallazgos": 7,
+          "prs": 4,
           "calificacion_mes": 100,
           "categoria_top": "sql",
           "creditos_mes": 100,
@@ -858,13 +946,13 @@
         },
         {
           "fecha": "2026-12-07",
-          "hallazgos": 2,
-          "prs": 1,
+          "hallazgos": 3,
+          "prs": 2,
           "calificacion_dia": 100,
           "categoria_top": "sql"
         }
       ],
-      "percentil_peor_equipo": 50
+      "percentil_peor_equipo": 53
     },
     {
       "autor": "Samuel Galindo",
@@ -877,7 +965,7 @@
       "prs_revisados": 2,
       "promedio_hallazgos_por_pr": 2.5,
       "promedio_iteraciones_por_pr": 6,
-      "resueltos_sin_corregir": 3,
+      "resueltos_sin_corregir": 4,
       "ultima_fecha_pr": "2026-12-04",
       "calificacion": 96,
       "creditos_mes_actual": 94,
@@ -943,52 +1031,53 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 56
+      "percentil_peor_equipo": 58
     },
     {
-      "autor": "Gerardo Rendon",
-      "email": "gerardo.rendon@scisa.com.mx",
-      "hallazgos": 5,
+      "autor": "Mauricio Gonzalez",
+      "email": "mauricio.gonzalez@scisa.com.mx",
+      "hallazgos": 8,
       "bugs": 0,
-      "posibles_bugs": 2,
+      "posibles_bugs": 4,
       "estandar": 2,
-      "sugerencias": 1,
-      "prs_revisados": 1,
-      "promedio_hallazgos_por_pr": 5,
+      "sugerencias": 2,
+      "prs_revisados": 2,
+      "promedio_hallazgos_por_pr": 4,
       "promedio_iteraciones_por_pr": 1,
-      "resueltos_sin_corregir": 0,
-      "ultima_fecha_pr": "2026-12-02",
-      "calificacion": 97,
-      "creditos_mes_actual": 99,
+      "resueltos_sin_corregir": 6,
+      "ultima_fecha_pr": "2026-12-07",
+      "calificacion": 96,
+      "creditos_mes_actual": 97,
       "propenso": false,
       "categorias_propensas_mes_actual": [],
-      "calificacion_bot_promedio": 97,
-      "complejidad_predominante": "Media",
-      "lineas_agregadas": 203,
-      "lineas_eliminadas": 206,
-      "archivos_tocados": 23,
+      "calificacion_bot_promedio": 82.5,
+      "complejidad_predominante": "Baja",
+      "lineas_agregadas": 134,
+      "lineas_eliminadas": 39,
+      "archivos_tocados": 24,
       "categoria_mas_frecuente": "otro",
       "categoria_racha_meses": 1,
       "categorias": {
-        "otro": 4,
-        "no_changelog_summary": 1
+        "no_changelog_summary": 2,
+        "otro": 6
       },
       "repos": [
-        "SCISA_SIGLO_PLDNet"
+        "PLDNET_Actinver",
+        "PLDNet_Bancrea"
       ],
-      "atencion": "ok",
+      "atencion": "critico",
       "tendencia": "estable",
-      "riesgo_score": 2,
-      "riesgo_nivel": "bajo",
+      "riesgo_score": 42,
+      "riesgo_nivel": "medio",
       "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
       "serie_mensual": [
         {
           "mes": "2026-12",
-          "hallazgos": 5,
-          "prs": 1,
-          "calificacion_mes": 97,
+          "hallazgos": 8,
+          "prs": 2,
+          "calificacion_mes": 96,
           "categoria_top": "otro",
-          "creditos_mes": 99,
+          "creditos_mes": 97,
           "propenso_mes": false,
           "categorias_propensas_mes": []
         }
@@ -996,13 +1085,20 @@
       "serie_diaria": [
         {
           "fecha": "2026-12-02",
-          "hallazgos": 5,
+          "hallazgos": 1,
           "prs": 1,
-          "calificacion_dia": 97,
+          "calificacion_dia": 100,
+          "categoria_top": "no_changelog_summary"
+        },
+        {
+          "fecha": "2026-12-07",
+          "hallazgos": 7,
+          "prs": 1,
+          "calificacion_dia": 92,
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 61
+      "percentil_peor_equipo": 63
     },
     {
       "autor": "Jonathan Gael Mendoza Martinez",
@@ -1076,7 +1172,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 67
+      "percentil_peor_equipo": 68
     },
     {
       "autor": "Michelle Ramirez",
@@ -1134,7 +1230,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 72
+      "percentil_peor_equipo": 74
     },
     {
       "autor": "Antonio Pequeño",
@@ -1192,7 +1288,7 @@
           "categoria_top": "sin_categoria"
         }
       ],
-      "percentil_peor_equipo": 78
+      "percentil_peor_equipo": 79
     },
     {
       "autor": "Axel Miguel Arcos Guerrero",
@@ -1250,7 +1346,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 83
+      "percentil_peor_equipo": 84
     },
     {
       "autor": "Orlando Ruben De la Rosa Garcia",
@@ -1311,64 +1407,6 @@
       "percentil_peor_equipo": 89
     },
     {
-      "autor": "Mauricio Gonzalez",
-      "email": "mauricio.gonzalez@scisa.com.mx",
-      "hallazgos": 1,
-      "bugs": 0,
-      "posibles_bugs": 0,
-      "estandar": 0,
-      "sugerencias": 1,
-      "prs_revisados": 1,
-      "promedio_hallazgos_por_pr": 1,
-      "promedio_iteraciones_por_pr": 1,
-      "resueltos_sin_corregir": 0,
-      "ultima_fecha_pr": "2026-12-02",
-      "calificacion": 100,
-      "creditos_mes_actual": 100,
-      "propenso": false,
-      "categorias_propensas_mes_actual": [],
-      "calificacion_bot_promedio": 90,
-      "complejidad_predominante": "Baja",
-      "lineas_agregadas": 38,
-      "lineas_eliminadas": 0,
-      "archivos_tocados": 1,
-      "categoria_mas_frecuente": "no_changelog_summary",
-      "categoria_racha_meses": 1,
-      "categorias": {
-        "no_changelog_summary": 1
-      },
-      "repos": [
-        "PLDNET_Actinver"
-      ],
-      "atencion": "ok",
-      "tendencia": "estable",
-      "riesgo_score": 0,
-      "riesgo_nivel": "bajo",
-      "recomendacion": "Sin necesidad de capacitación específica por ahora.",
-      "serie_mensual": [
-        {
-          "mes": "2026-12",
-          "hallazgos": 1,
-          "prs": 1,
-          "calificacion_mes": 100,
-          "categoria_top": "no_changelog_summary",
-          "creditos_mes": 100,
-          "propenso_mes": false,
-          "categorias_propensas_mes": []
-        }
-      ],
-      "serie_diaria": [
-        {
-          "fecha": "2026-12-02",
-          "hallazgos": 1,
-          "prs": 1,
-          "calificacion_dia": 100,
-          "categoria_top": "no_changelog_summary"
-        }
-      ],
-      "percentil_peor_equipo": 94
-    },
-    {
       "autor": "Carlos Arturo Saldivar Morales",
       "email": "carlos.saldivar@scisa.com.mx",
       "hallazgos": 1,
@@ -1422,6 +1460,62 @@
           "prs": 1,
           "calificacion_dia": 100,
           "categoria_top": "bug_logico"
+        }
+      ],
+      "percentil_peor_equipo": 95
+    },
+    {
+      "autor": "Andrés Alejandro Parra",
+      "email": "alejandro.parra@scisa.com.mx",
+      "hallazgos": 0,
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandar": 0,
+      "sugerencias": 0,
+      "prs_revisados": 1,
+      "promedio_hallazgos_por_pr": 0,
+      "promedio_iteraciones_por_pr": 1,
+      "resueltos_sin_corregir": 0,
+      "ultima_fecha_pr": "2026-12-07",
+      "calificacion": 100,
+      "creditos_mes_actual": 100,
+      "propenso": false,
+      "categorias_propensas_mes_actual": [],
+      "calificacion_bot_promedio": 90,
+      "complejidad_predominante": "Media",
+      "lineas_agregadas": 55,
+      "lineas_eliminadas": 5,
+      "archivos_tocados": 5,
+      "categoria_mas_frecuente": null,
+      "categoria_racha_meses": 0,
+      "categorias": {},
+      "repos": [
+        "Scisa.Identity.Server"
+      ],
+      "atencion": "ok",
+      "tendencia": "estable",
+      "riesgo_score": 0,
+      "riesgo_nivel": "bajo",
+      "recomendacion": "Sin necesidad de capacitación específica por ahora.",
+      "serie_mensual": [
+        {
+          "mes": "2026-12",
+          "hallazgos": 0,
+          "prs": 1,
+          "calificacion_mes": 100,
+          "categoria_top": null,
+          "creditos_mes": 100,
+          "propenso_mes": false,
+          "categorias_propensas_mes": []
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-12-07",
+          "hallazgos": 0,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": null
         }
       ],
       "percentil_peor_equipo": 100
@@ -2326,6 +2420,132 @@
       "archivos": 14,
       "lineas_agregadas": 129,
       "lineas_eliminadas": 14,
+      "tickets": null,
+      "epic_ok": null,
+      "concordancia": "N/A",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "Scisa.Identity.Server",
+      "pr": "8091",
+      "mes": "2026-12",
+      "fecha": "2026-12-07 12:46",
+      "autor": "Andrés Alejandro Parra",
+      "autor_email": "alejandro.parra@scisa.com.mx",
+      "iteracion": 1,
+      "calificacion_bot": 90,
+      "complejidad": "Media",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 0,
+      "archivos": 5,
+      "lineas_agregadas": 55,
+      "lineas_eliminadas": 5,
+      "tickets": null,
+      "epic_ok": null,
+      "concordancia": "N/A",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "Scisa.Identity.Server",
+      "pr": "8092",
+      "mes": "2026-12",
+      "fecha": "2026-12-07 12:49",
+      "autor": "Gerardo Rendon",
+      "autor_email": "gerardo.rendon@scisa.com.mx",
+      "iteracion": 2,
+      "calificacion_bot": 100,
+      "complejidad": "Alta",
+      "bugs": 1,
+      "posibles_bugs": 0,
+      "estandares": 1,
+      "archivos": 168,
+      "lineas_agregadas": 22574,
+      "lineas_eliminadas": 11662,
+      "tickets": null,
+      "epic_ok": null,
+      "concordancia": "N/A",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "AFIRME_GIT",
+      "pr": "8096",
+      "mes": "2026-12",
+      "fecha": "2026-12-07 13:26",
+      "autor": "José Celestino",
+      "autor_email": "jose.celestino@scisa.com.mx",
+      "iteracion": 1,
+      "calificacion_bot": 92,
+      "complejidad": "Media",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 0,
+      "archivos": 5,
+      "lineas_agregadas": 39,
+      "lineas_eliminadas": 34,
+      "tickets": "12288",
+      "epic_ok": "si",
+      "concordancia": "Parcial",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SIGLO_BANK_WS",
+      "pr": "8088",
+      "mes": "2026-12",
+      "fecha": "2026-12-07 14:42",
+      "autor": "Diego Lara",
+      "autor_email": "diego.lara@scisa.com.mx",
+      "iteracion": 3,
+      "calificacion_bot": 85,
+      "complejidad": "Media",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 2,
+      "archivos": 16,
+      "lineas_agregadas": 18,
+      "lineas_eliminadas": 16,
+      "tickets": "12552",
+      "epic_ok": "si",
+      "concordancia": "Parcial",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "PLDNet_Bancrea",
+      "pr": "8099",
+      "mes": "2026-12",
+      "fecha": "2026-12-07 15:43",
+      "autor": "Mauricio Gonzalez",
+      "autor_email": "mauricio.gonzalez@scisa.com.mx",
+      "iteracion": 1,
+      "calificacion_bot": 75,
+      "complejidad": "Alta",
+      "bugs": 0,
+      "posibles_bugs": 1,
+      "estandares": 1,
+      "archivos": 23,
+      "lineas_agregadas": 96,
+      "lineas_eliminadas": 39,
+      "tickets": "12665",
+      "epic_ok": "si",
+      "concordancia": "Parcial",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SIA_FRONT",
+      "pr": "8101",
+      "mes": "2026-12",
+      "fecha": "2026-12-07 15:48",
+      "autor": "Ariadna Carreon",
+      "autor_email": "ariadna.carreon@scisa.com.mx",
+      "iteracion": 1,
+      "calificacion_bot": 99,
+      "complejidad": "Alta",
+      "bugs": 0,
+      "posibles_bugs": 1,
+      "estandares": 0,
+      "archivos": 50,
+      "lineas_agregadas": 2874,
+      "lineas_eliminadas": 140,
       "tickets": null,
       "epic_ok": null,
       "concordancia": "N/A",
@@ -4148,8 +4368,8 @@
       "archivo": "Front/Scisa.Focys.Presentation.WPF/Identity/IdentitySession.cs",
       "linea": "46",
       "mensaje": "Se agregan comentarios de línea (//) y bloques de documentación en código nuevo y en código modificado, lo que incumple la regla de comentarios del proyecto. Corrección: Eliminar los comentarios en línea del código nuevo y dejar la documentación solo en el /// summary de los métodos nuevos, moviendo la explicación a la descripción del PR.",
-      "estado_comentario": "active",
-      "resuelto_sin_corregir": false
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
     },
     {
       "fecha": "2026-12-04 09:52",
@@ -5282,6 +5502,330 @@
       "archivo": "Test/CustomAlerts/CustomTest.csproj",
       "linea": "159",
       "mensaje": "El csproj incluye MassiveSearchStopTest.cs, pero ese archivo no aparece en el diff del PR. Corrección: Confirma que MassiveSearchStopTest.cs existe y está en el mismo commit o PR. Si no está, agrégalo al PR o quita la línea del csproj.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-07 12:49",
+      "mes": "2026-12",
+      "repo": "Scisa.Identity.Server",
+      "pr": "8092",
+      "iteracion": "2",
+      "autor": "Gerardo Rendon",
+      "tipo": "bug",
+      "categoria": "bug_logico",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "src/Components/LicenseComponent.cs",
+      "linea": "86",
+      "mensaje": "Cambiaste la comparación de '>' a '>=' en ValidateNamedLicense, lo que bloquea un usuario antes de llegar al límite. Corrección: Verifica si el conteo incluye al usuario que se va a agregar. Si AppUsers se cuenta antes de agregar, el límite correcto es '>=' solo si se compara con (límite) y el alta aún no ocurrió; documenta y prueba el caso exacto del usuario 20 y 21.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-07 12:49",
+      "mes": "2026-12",
+      "repo": "Scisa.Identity.Server",
+      "pr": "8092",
+      "iteracion": "2",
+      "autor": "Gerardo Rendon",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "src/Controllers/v1/ApplicationSettingsController.cs",
+      "linea": "77",
+      "mensaje": "El endpoint PUT nuevo no declara ruta ni tipo de respuesta, y devuelve el DTO directamente sin ActionResult, sin ProducesResponseType para los 404 de Update. Corrección: Agrega [ProducesResponseType] para 200 y 404 y considera devolver ActionResult<ApplicationSettingReadDto>.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-07 12:49",
+      "mes": "2026-12",
+      "repo": "Scisa.Identity.Server",
+      "pr": "8092",
+      "iteracion": "2",
+      "autor": "Gerardo Rendon",
+      "tipo": "bug",
+      "categoria": "try_catch_faltante",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "src/Controllers/v1/ScisaApplicationController.cs",
+      "linea": "72",
+      "mensaje": "El catch genérico construye el mensaje de error con ex.InnerException y ex.Message y lo devuelve al cliente en el cuerpo de la respuesta 500. Corrección: Registra la excepción completa con ILogger y devuelve un mensaje genérico i18n al cliente.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-07 12:49",
+      "mes": "2026-12",
+      "repo": "Scisa.Identity.Server",
+      "pr": "8092",
+      "iteracion": "2",
+      "autor": "Gerardo Rendon",
+      "tipo": "posible_bug",
+      "categoria": "limites",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "src/Controllers/v1/ScisaPermissionsController.cs",
+      "linea": "127",
+      "mensaje": "DeletePermission no valida applicationId vacío (Guid.Empty) antes de borrar, a diferencia de AddPermission y UpdatePermission. Corrección: Valida applicationId == Guid.Empty con ValidationProblem igual que en AddPermission.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-07 13:26",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8096",
+      "iteracion": "1",
+      "autor": "José Celestino",
+      "tipo": "bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "si",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Focys.Presentation.WPF/ViewModels/ForeingBankViewModel.cs",
+      "linea": "50",
+      "mensaje": "Al eliminar la línea CountryIntermidiaryList = GetCountries(); dejas CountryIntermidiaryList sin asignar en el constructor, aunque es una propiedad distinta de CountryBeneficiaryList y no solo un duplicado. Corrección: No elimines la asignación: cópiala desde la lista ya cargada, igual que hiciste con AccountyTypesList3, para no volver a llamar GetCountries. Verifica en el XAML de la ventana que el combo de país intermediario sigue enlazado a esa propiedad y que se llena.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-07 14:42",
+      "mes": "2026-12",
+      "repo": "SIGLO_BANK_WS",
+      "pr": "8088",
+      "iteracion": "3",
+      "autor": "Diego Lara",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "CHANGELOG.md",
+      "linea": "19",
+      "mensaje": "La entrada del CHANGELOG describe un fix (salida de SAP de la transacción y marca de envío por instrucción) que no aparece en el código fuente del diff. Corrección: Ajusta la entrada para reflejar solo lo que realmente cambió en este PR, o incluye los cambios de LiquidacionAutomaticaPomeloservicio/LiquidacionMultidivisa en el mismo PR y verifica que los DLL reflejen ese código.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-07 14:42",
+      "mes": "2026-12",
+      "repo": "SIGLO_BANK_WS",
+      "pr": "8088",
+      "iteracion": "3",
+      "autor": "Diego Lara",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Scisa.SigloBankWebServices.Data/LiquidacionAutomaticaRepository.cs",
+      "linea": "182",
+      "mensaje": "La llave de apertura quedó en la misma línea de la firma y se eliminó la línea en blanco entre métodos, mientras el resto del archivo usa el formato anterior con llave en línea nueva. Corrección: Restaura el formato original de la firma y de las llaves, y separa los cambios de formato del cambio de lógica.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-07 14:42",
+      "mes": "2026-12",
+      "repo": "SIGLO_BANK_WS",
+      "pr": "8088",
+      "iteracion": "3",
+      "autor": "Diego Lara",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Scisa.SigloBankWebServices.Data/LiquidacionAutomaticaRepository.cs",
+      "linea": "197",
+      "mensaje": "Al reemplazar el catch, eliminaste la rama que distinguía el caso de referencia nula (\"No se ha encontrado información de la orden.\"); ahora cualquier excepción de Select() se convierte en el mismo mensaje genérico. Corrección: Conserva la distinción original dentro del catch y mantén la excepción interna. Si el mensaje cambió a propósito, indícalo en la descripción del PR.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-07 14:42",
+      "mes": "2026-12",
+      "repo": "SIGLO_BANK_WS",
+      "pr": "8088",
+      "iteracion": "3",
+      "autor": "Diego Lara",
+      "tipo": "changelog",
+      "categoria": "changelog_sin_ticket",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "CHANGELOG.md",
+      "linea": "",
+      "mensaje": "Error de CHANGELOG: changelog_sin_ticket",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-07 15:43",
+      "mes": "2026-12",
+      "repo": "PLDNet_Bancrea",
+      "pr": "8099",
+      "iteracion": "1",
+      "autor": "Mauricio Gonzalez",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC.csproj",
+      "linea": "142",
+      "mensaje": "Subes Scisa.Framework.2013.Presentation a 1.1.2.1 en este proyecto mientras Core, Data, I18n y Reports siguen en 1.1.2, lo que mezcla versiones del mismo framework. Corrección: Quita el cambio de versión de los paquetes FWK de este PR, o justifícalo en el ticket y actualiza todos los paquetes FWK del proyecto de forma consistente. Revierte también los cambios equivalentes en los demás csproj y packages.config.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-07 15:43",
+      "mes": "2026-12",
+      "repo": "PLDNet_Bancrea",
+      "pr": "8099",
+      "iteracion": "1",
+      "autor": "Mauricio Gonzalez",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "azure-pipeline.yml",
+      "linea": "20",
+      "mensaje": "El valor por defecto de `emailTo` no tiene parte local (solo `@scisa.com.mx`), por lo que no es una dirección válida. Corrección: Usa una dirección completa o un grupo de distribución válido como default, o déjalo vacío y hazlo obligatorio al ejecutar.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-07 15:43",
+      "mes": "2026-12",
+      "repo": "PLDNet_Bancrea",
+      "pr": "8099",
+      "iteracion": "1",
+      "autor": "Mauricio Gonzalez",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Business/Scisa.Siglo.PLDNET.Business.Components/Scisa.Siglo.PLDNET.Business.Components.csproj",
+      "linea": "72",
+      "mensaje": "Reemplazas la referencia compilada `Scisa.Focys.Business.Components.dll` de `_Dependencies` por un ProjectReference a otro proyecto de la solución SIGLONET. Corrección: Deja la referencia original a la DLL de `_Dependencies` salvo que el ticket pida el cambio. Si el cambio es necesario, documéntalo en el ticket y confirma que el ProjectReference compila y produce el mismo ensamblado que se enviaba antes.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-07 15:43",
+      "mes": "2026-12",
+      "repo": "PLDNet_Bancrea",
+      "pr": "8099",
+      "iteracion": "1",
+      "autor": "Mauricio Gonzalez",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/ImportServices/ImportServices.csproj",
+      "linea": "16",
+      "mensaje": "Cambias el target de ImportServices de v4.0 a v4.8, lo que no está en el ticket. Corrección: Revierte TargetFrameworkVersion a v4.0 en este PR. Si se necesita subirlo, hazlo en un ticket aparte con su prueba de regresión del servicio.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-07 15:43",
+      "mes": "2026-12",
+      "repo": "PLDNet_Bancrea",
+      "pr": "8099",
+      "iteracion": "1",
+      "autor": "Mauricio Gonzalez",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "azure-pipeline.yml",
+      "linea": "38",
+      "mensaje": "El pipeline publica en el feed `PLD_BANCREA_PROD` y en una carpeta de despliegue remoto, aunque el ticket solo pide generar el paquete para ejecutarlo con el pipe v2. Corrección: Confirma en el ticket si el pipe debe publicar al feed de producción y copiar a remoteFolder. Si solo se requiere el paquete, usa `modoPrueba: true` o quita la publicación y el destino remoto para esta ejecución.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-07 15:43",
+      "mes": "2026-12",
+      "repo": "PLDNet_Bancrea",
+      "pr": "8099",
+      "iteracion": "1",
+      "autor": "Mauricio Gonzalez",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "azure-pipeline.yml",
+      "linea": "9",
+      "mensaje": "El template del pipeline se referencia desde una rama con nombre personal (`jcm`) y no desde una rama compartida o un tag fijo. Corrección: Confirma con el equipo de SCISA_Packages la rama o tag estable que debe usarse para el template v2 y referencia ese valor.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-07 15:43",
+      "mes": "2026-12",
+      "repo": "PLDNet_Bancrea",
+      "pr": "8099",
+      "iteracion": "1",
+      "autor": "Mauricio Gonzalez",
+      "tipo": "changelog",
+      "categoria": "no_changelog_summary",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "CHANGELOG",
+      "linea": "",
+      "mensaje": "Error de CHANGELOG: no_changelog_summary",
+      "estado_comentario": null,
+      "resuelto_sin_corregir": null
+    },
+    {
+      "fecha": "2026-12-07 15:48",
+      "mes": "2026-12",
+      "repo": "SIA_FRONT",
+      "pr": "8101",
+      "iteracion": "1",
+      "autor": "Ariadna Carreon",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "app/vue/metrics/src/components/projects/billing/InvoiceDetailDialog.vue",
+      "linea": "147",
+      "mensaje": "Cargas la factura solo por su id, sin comprobar que pertenezca al proyecto de la URL (el componente no recibe projectId). Corrección: Pasa el projectId al componente y, después de getInvoice, compara la pertenencia de la factura al proyecto. Si no coincide, muestra un error y no habilites acciones. Si el API no regresa project_id, pide al API que filtre por proyecto.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-07 15:48",
+      "mes": "2026-12",
+      "repo": "SIA_FRONT",
+      "pr": "8101",
+      "iteracion": "1",
+      "autor": "Ariadna Carreon",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "app/scripts/app.js",
+      "linea": "32",
+      "mensaje": "La liga antigua a 'nueva solicitud de factura' se redirige a la pestaña Facturación, pero no abre el diálogo de solicitud, así que se pierde la intención del usuario. Corrección: Si el comportamiento intencional es abrir el formulario, redirige a una dirección que lo abra (por ejemplo con un parámetro de consulta que ProjectBilling lea en su montaje). Si es intencional que solo lleve a la pestaña, documéntalo en el CHANGELOG o en la descripción del PR.",
       "estado_comentario": "active",
       "resuelto_sin_corregir": false
     }
