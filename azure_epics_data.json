@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:00:13.831Z",
+  "generated_at": "2026-12-07T15:00:11.841Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -473,9 +473,9 @@
           "fecha_inicio": "2026-09-22",
           "fecha_objetivo": "2026-11-06",
           "asignado": "Michelle Ramirez",
-          "total_hijos": 11,
+          "total_hijos": 17,
           "hijos_cerrados": 11,
-          "pct_progreso": 100,
+          "pct_progreso": 65,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/11968"
         },
         {
@@ -834,13 +834,13 @@
         {
           "id": 12622,
           "titulo": "V.3.12.111 - Full - Integración y Resolución de Errores Críticos, Altos Postproducción",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-04",
           "fecha_objetivo": "2026-12-04",
           "asignado": "Isaid Arena",
           "total_hijos": 2,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "hijos_cerrados": 1,
+          "pct_progreso": 50,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12622"
         }
       ]
@@ -1965,7 +1965,7 @@
         {
           "id": 11997,
           "titulo": "SCISA_03456",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-03",
           "fecha_objetivo": "2026-11-25",
           "asignado": "Astrid Ovalle",
@@ -4207,7 +4207,7 @@
         {
           "id": 12448,
           "titulo": "v.1.0.1",
-          "estado": "New",
+          "estado": "Done",
           "fecha_inicio": "2026-11-18",
           "fecha_objetivo": "2026-11-18",
           "asignado": "Andy Roberto Mesta Gonzalez",
@@ -5411,8 +5411,8 @@
         {
           "id": 12446,
           "titulo": "v.1.0.5",
-          "estado": "New",
-          "fecha_inicio": "2026-11-18",
+          "estado": "Done",
+          "fecha_inicio": "2026-12-05",
           "fecha_objetivo": "2026-11-18",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "total_hijos": 2,
