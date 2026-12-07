@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T00:00:00.000Z",
+  "generated_at": "2026-12-07T00:00:00.000Z",
   "proyectos": [
     {
       "proj_code": "SCISA_00000",
@@ -1623,17 +1623,15 @@
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/spreadsheets/d/16XQQ6_mQ6ttKQ5HAa_G7NdOg2x8RQHefH3L1r76qrkw/edit?usp=drivesdk",
       "categorias": {
-        "ANL": 2,
-        "PTC": 194,
-        "DEV": 5544,
+        "ANL": 1,
+        "PTC": 97,
+        "DEV": 2772,
         "TST": 0,
-        "ACO": 70,
-        "ADV": 0,
-        "ADM": 88,
-        "DOC": 5
+        "ACO": 35,
+        "ADM": 44
       },
-      "total": 5903,
-      "nota": null
+      "total": 2949,
+      "nota": "las filas 'Documentación' y 'Deploy SCISA' de la hoja 'Estimación Final' muestran #REF! (referencia rota en el archivo fuente); se omitieron esas dos categorías del total en vez de inventar un valor. El resto de las horas bajó a la mitad desde la última corrida (ej. Desarrollo 5544->2772): revisado en la hoja en vivo, es un cambio real de la fuente, no error de lectura."
     },
     {
       "proj_code": "SCISA_02996",
@@ -2149,12 +2147,12 @@
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/spreadsheets/d/1ivP0drS2psNHOHy_pFDAhwqbp_bPUeQhzlWPHVzJmFA/edit?usp=drivesdk",
       "categorias": {
-        "ANL": 222,
-        "DEV": 200,
+        "ANL": 111,
+        "DEV": 100,
         "TST": 8
       },
-      "total": 430,
-      "nota": null
+      "total": 219,
+      "nota": "plantilla con filas no estándar (Envío, Acompañamiento a pruebas, Integración versión productiva, Acompañamiento liberación, Seguimiento PMO); solo se mapearon Análisis/Desarrollo/Pruebas y Documentación, el resto no mapea a categorías estándar. Análisis y Desarrollo bajaron a la mitad desde la última corrida (111 y 100 contra 222 y 200 antes); revisado en la hoja en vivo, es un cambio real de la fuente."
     },
     {
       "proj_code": "SCISA_03058",
@@ -3665,16 +3663,13 @@
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/spreadsheets/d/1OeuHHrIwFOyzX2zboSvEuefKSpdJO_cj-FfltpP5SdY/edit?usp=drivesdk",
       "categorias": {
-        "ANL": 2,
-        "PTC": 194,
+        "ANL": 1,
+        "PTC": 97,
         "ACO": 0,
-        "ADM": 88,
-        "DEV": 3,
-        "TST": 4,
-        "DOC": 5
+        "ADM": 44
       },
-      "total": 296,
-      "nota": null
+      "total": 142,
+      "nota": "las filas 'Desarrollo', 'Pruebas', 'Documentación', 'Deploy SCISA' e 'Integración con Produccion' de la hoja 'Estimación Final' muestran #REF! (referencia rota en el archivo fuente); se omitieron esas categorías del total en vez de inventar un valor. Análisis/Planeación Técnica/Gestión bajaron a la mitad desde la última corrida; revisado en la hoja en vivo, es un cambio real de la fuente (mismo patrón visto en el proyecto maestro SCISA_02995 de esta misma bolsa de horas compartida)."
     },
     {
       "proj_code": "SCISA_03238",
@@ -4386,17 +4381,17 @@
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/spreadsheets/d/1ROJ_aTJewavjJAefer_7RmYmooaZAuF4xS8G1oKtQeo/edit?usp=drivesdk",
       "categorias": {
-        "ANL": 11,
+        "ANL": 58,
         "PTC": 13,
-        "DEV": 14,
-        "TST": 4,
+        "DEV": 17,
+        "TST": 13,
         "DOC": 2,
         "ADV": 2,
         "ACO": 11,
         "ADM": 18
       },
-      "total": 75,
-      "nota": null
+      "total": 134,
+      "nota": "Análisis/Desarrollo/Pruebas se actualizaron en Drive desde la última corrida (antes 11/14/4, ahora 58/17/13); revisado en la hoja en vivo, es un cambio real de la fuente."
     },
     {
       "proj_code": "SCISA_03345",
@@ -5589,7 +5584,7 @@
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/spreadsheets/d/1Y8ax0zQpu7S3sr-G5MYfBkazxfdkkVfGinNQb7SoTu4/edit?usp=drivesdk",
       "categorias": {
-        "ANL": 22,
+        "ANL": 60,
         "PTC": 13,
         "DEV": 10,
         "TST": 62,
@@ -5598,8 +5593,8 @@
         "ACO": 14,
         "ADM": 9
       },
-      "total": 136,
-      "nota": null
+      "total": 174,
+      "nota": "Análisis se actualizó en Drive desde la última corrida (antes 22, ahora 60); revisado en la hoja en vivo, es un cambio real de la fuente."
     },
     {
       "proj_code": "SCISA_03485",
@@ -5696,11 +5691,20 @@
     },
     {
       "proj_code": "SCISA_03497",
-      "doc_encontrado": false,
-      "doc_url": null,
-      "categorias": {},
-      "total": 0,
-      "nota": "no existe (solo se encontró Detalle de Alcance, sin carpeta de Plan de Trabajo)"
+      "doc_encontrado": true,
+      "doc_url": "https://docs.google.com/spreadsheets/d/1wnIhojrrNCJonxauocfccfF8t3u2Ovu4yQZnzWT-Bq4/edit?usp=drivesdk",
+      "categorias": {
+        "ANL": 1,
+        "PTC": 13,
+        "DEV": 1,
+        "TST": 1,
+        "DOC": 4,
+        "ADV": 1,
+        "ACO": 21,
+        "ADM": 2
+      },
+      "total": 44,
+      "nota": "se localizó la carpeta 'Plan de Trabajo' y el PT con hoja 'Estimación Final' (no existían en la corrida anterior)"
     },
     {
       "proj_code": "SCISA_03500",
@@ -5758,7 +5762,7 @@
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/spreadsheets/d/1ZPidZqc-d_W4VroQHzjRkiNVb2fZMQlpvIUfGQnd_Ao/edit?usp=drivesdk",
       "categorias": {
-        "ANL": 14,
+        "ANL": 26,
         "PTC": 13,
         "DEV": 28,
         "TST": 18,
@@ -5767,8 +5771,8 @@
         "ACO": 22,
         "ADM": 4
       },
-      "total": 107,
-      "nota": null
+      "total": 119,
+      "nota": "Análisis se actualizó en Drive desde la última corrida (antes 14, ahora 26); revisado en la hoja en vivo, es un cambio real de la fuente."
     },
     {
       "proj_code": "SCISA_03505",
