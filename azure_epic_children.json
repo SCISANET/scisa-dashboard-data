@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:00:11.922Z",
+  "generated_at": "2026-12-07T18:00:13.701Z",
   "epics": [
     {
       "epic_id": 170,
@@ -8254,6 +8254,17 @@
           "fecha_objetivo": "2026-12-03",
           "asignado": "Antonio Pequeño",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12603"
+        },
+        {
+          "id": 12651,
+          "titulo": "Carga de personas bloqueadas PLD",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-07",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-09",
+          "asignado": "Carlos Arturo Saldivar Morales",
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12651"
         }
       ]
     },
@@ -11099,7 +11110,7 @@
           "id": 12655,
           "titulo": "[BUG] SIGLONET - Reportes de Contabilidad: logotipo, razón social y No. Lote incorrectos (Resumen del Proceso Contable y Reporte del último proceso contable)",
           "tipo": "Bug",
-          "estado": "New",
+          "estado": "In Progress",
           "fecha_inicio": "2026-12-07",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-08",
@@ -12783,10 +12794,10 @@
           "id": 12488,
           "titulo": "[RF-03] - Homologación y Mapeo Configurable de Catálogo \"Propósito de Pago\"",
           "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-11-30",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-07",
           "fecha_fin": null,
-          "fecha_objetivo": "2026-12-02",
+          "fecha_objetivo": "2026-12-08",
           "asignado": "Astrid Ovalle",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12488"
         },
@@ -12850,7 +12861,7 @@
           "titulo": "[Corpay] Corrección de observaciones de auditoría en Batch Corpay (PR 7968 / T9948)",
           "tipo": "Bug",
           "estado": "New",
-          "fecha_inicio": "2026-12-04",
+          "fecha_inicio": "2026-12-08",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-08",
           "asignado": "Andy Roberto Mesta Gonzalez",
@@ -12860,9 +12871,9 @@
           "id": 12607,
           "titulo": "Unificación del enum LayoutBankTypeEnum: se eliminan los valores duplicados Swift (10) y Bofa (11)",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Committed",
           "fecha_inicio": "2026-12-03",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-07",
           "fecha_objetivo": "2026-12-04",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12607"
@@ -12871,8 +12882,8 @@
           "id": 12630,
           "titulo": "UPDATE del estatus generado",
           "tipo": "Bug",
-          "estado": "New",
-          "fecha_inicio": "2026-12-04",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-07",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-09",
           "asignado": "Andy Roberto Mesta Gonzalez",
@@ -14060,8 +14071,8 @@
           "id": 12601,
           "titulo": "Agregar y ejecutar pipelines Bancrea - Envíos Excel",
           "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-12-03",
+          "estado": "Done",
+          "fecha_inicio": "2026-12-07",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-04",
           "asignado": "Mauricio Gonzalez",
@@ -14886,7 +14897,7 @@
           "id": 12471,
           "titulo": "[RF-06] - Generación de formato de Correos - Notificación de Error",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-03",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-03",
@@ -14897,8 +14908,8 @@
           "id": 12472,
           "titulo": "[RF-07] - Nueva Tarea - Ejecución de procesos “Centralización de Catálogos”",
           "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-12-03",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-07",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-07",
           "asignado": "Jesury Garcia",
@@ -15044,6 +15055,17 @@
       "proyecto_azure": "BANKAOOL_GIT",
       "hijos": [
         {
+          "id": 11997,
+          "titulo": "SCISA_03456",
+          "tipo": "Epic",
+          "estado": "Done",
+          "fecha_inicio": "2026-12-03",
+          "fecha_fin": "2026-12-05",
+          "fecha_objetivo": "2026-11-25",
+          "asignado": "Astrid Ovalle",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/11997"
+        },
+        {
           "id": 12416,
           "titulo": "Manejo de países, ciudades y estados desactivados en direcciones",
           "tipo": "Bug",
@@ -15086,9 +15108,9 @@
           "id": 12498,
           "titulo": "CORPLD-12052 (No genera alarma al cumplir los parámetros - RF-02)",
           "tipo": "Bug",
-          "estado": "On Hold",
+          "estado": "Done",
           "fecha_inicio": "2026-11-23",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-07",
           "fecha_objetivo": "2026-11-27",
           "asignado": "Jairo Jahir Chavarria Maldonado",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12498"
@@ -15491,9 +15513,9 @@
           "id": 12626,
           "titulo": "[BUG-SIGLONET-3.12.110] - Facturación - El CFDI usa el Código Postal del domicilio en lugar del Código Postal Fiscal del receptor",
           "tipo": "Bug",
-          "estado": "New",
-          "fecha_inicio": "2026-12-03",
-          "fecha_fin": null,
+          "estado": "Committed",
+          "fecha_inicio": "2026-12-07",
+          "fecha_fin": "2026-12-07",
           "fecha_objetivo": "2026-12-04",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12626"
@@ -15519,11 +15541,11 @@
           "id": 12648,
           "titulo": "CORPLD-11349 (Reincidencia: no se genera la alarma Entrada y Salida Rápida de Recursos SPID - RF-07)",
           "tipo": "Bug",
-          "estado": "New",
-          "fecha_inicio": "2026-12-04",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-07",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-09",
-          "asignado": "Jairo Jahir Chavarria Maldonado",
+          "asignado": "Orlando Ruben De la Rosa Garcia",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12648"
         }
       ]
