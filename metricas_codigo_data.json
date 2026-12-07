@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:01:04",
+  "generated_at": "2026-12-07T15:01:15",
   "fuente": "https://scisa.visualstudio.com/SCISA_Common_IA/_git/SCISA_Metricas?path=/auditorias",
   "catalogo_errores": [
     {
@@ -119,25 +119,25 @@
     }
   ],
   "resumen": {
-    "total_hallazgos": 147,
-    "total_prs_analizados": 39,
-    "total_autores": 17,
-    "calificacion_promedio_global": 95.2,
-    "autores_necesitan_atencion": 9,
-    "resueltos_sin_corregir": 7
+    "total_hallazgos": 160,
+    "total_prs_analizados": 41,
+    "total_autores": 18,
+    "calificacion_promedio_global": 95.1,
+    "autores_necesitan_atencion": 10,
+    "resueltos_sin_corregir": 16
   },
   "por_categoria": {
-    "sql": 14,
-    "bug_logico": 30,
+    "sql": 16,
+    "bug_logico": 34,
     "concurrencia": 2,
     "sin_categoria": 1,
     "magic_values": 8,
     "excepciones": 3,
     "estandar": 3,
-    "otro": 38,
+    "otro": 42,
     "async": 1,
     "no_changelog_summary": 10,
-    "changelog_sin_ticket": 13,
+    "changelog_sin_ticket": 16,
     "changelog_version": 4,
     "null_sin_validar": 4,
     "sql_sin_parametrizar": 1,
@@ -150,15 +150,16 @@
     "try_catch_faltante": 2
   },
   "por_repo": {
-    "AFIRME_GIT": 36,
+    "AFIRME_GIT": 38,
     "SIGLONET_Development": 1,
     "Scisa.Identity.Server": 0,
     "BANCREA_GIT": 14,
     "PLDNET_Actinver": 2,
-    "SIGLONET_Bankaool": 52,
+    "SIGLONET_Bankaool": 56,
     "FIX_Engine_BaseLine": 4,
     "SCISA_SIGLO_PLDNet": 23,
-    "SIA_FRONT": 15
+    "SIA_FRONT": 15,
+    "SIGLONET": 7
   },
   "autores": [
     {
@@ -234,53 +235,54 @@
     {
       "autor": "Astrid Ovalle",
       "email": "astrid.ovalle@scisa.com.mx",
-      "hallazgos": 27,
-      "bugs": 2,
-      "posibles_bugs": 7,
+      "hallazgos": 31,
+      "bugs": 3,
+      "posibles_bugs": 9,
       "estandar": 12,
-      "sugerencias": 6,
-      "prs_revisados": 3,
-      "promedio_hallazgos_por_pr": 9,
-      "promedio_iteraciones_por_pr": 2,
-      "resueltos_sin_corregir": 0,
+      "sugerencias": 7,
+      "prs_revisados": 4,
+      "promedio_hallazgos_por_pr": 7.8,
+      "promedio_iteraciones_por_pr": 1.8,
+      "resueltos_sin_corregir": 3,
       "ultima_fecha_pr": "2026-12-04",
-      "calificacion": 88,
-      "creditos_mes_actual": 65,
+      "calificacion": 89,
+      "creditos_mes_actual": 62,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "otro"
       ],
-      "calificacion_bot_promedio": 84.7,
+      "calificacion_bot_promedio": 78,
       "complejidad_predominante": "Alta",
-      "lineas_agregadas": 268,
-      "lineas_eliminadas": 273,
-      "archivos_tocados": 16,
-      "categoria_mas_frecuente": "otro",
+      "lineas_agregadas": 274,
+      "lineas_eliminadas": 276,
+      "archivos_tocados": 19,
+      "categoria_mas_frecuente": "bug_logico",
       "categoria_racha_meses": 1,
       "categorias": {
-        "bug_logico": 7,
+        "bug_logico": 9,
         "otro": 9,
         "magic_values": 4,
         "posible_null_object": 1,
         "changelog_version": 1,
-        "changelog_sin_ticket": 5
+        "changelog_sin_ticket": 6,
+        "sql": 1
       },
       "repos": [
         "SIGLONET_Bankaool"
       ],
-      "atencion": "seguimiento",
+      "atencion": "critico",
       "tendencia": "estable",
-      "riesgo_score": 21,
-      "riesgo_nivel": "bajo",
-      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
+      "riesgo_score": 58,
+      "riesgo_nivel": "alto",
+      "recomendacion": "Repaso de lógica de negocio: validar condicionales y flujos completos antes de integrar.",
       "serie_mensual": [
         {
           "mes": "2026-12",
-          "hallazgos": 27,
-          "prs": 3,
-          "calificacion_mes": 88,
-          "categoria_top": "otro",
-          "creditos_mes": 65,
+          "hallazgos": 31,
+          "prs": 4,
+          "calificacion_mes": 89,
+          "categoria_top": "bug_logico",
+          "creditos_mes": 62,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "otro"
@@ -297,13 +299,13 @@
         },
         {
           "fecha": "2026-12-04",
-          "hallazgos": 17,
-          "prs": 2,
-          "calificacion_dia": 94,
-          "categoria_top": "otro"
+          "hallazgos": 21,
+          "prs": 3,
+          "calificacion_dia": 93,
+          "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 12
+      "percentil_peor_equipo": 11
     },
     {
       "autor": "Hervey Moreno",
@@ -384,7 +386,71 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 18
+      "percentil_peor_equipo": 17
+    },
+    {
+      "autor": "Isaid Arena",
+      "email": "isaid.arena@scisa.com.mx",
+      "hallazgos": 7,
+      "bugs": 0,
+      "posibles_bugs": 2,
+      "estandar": 3,
+      "sugerencias": 2,
+      "prs_revisados": 1,
+      "promedio_hallazgos_por_pr": 7,
+      "promedio_iteraciones_por_pr": 2,
+      "resueltos_sin_corregir": 2,
+      "ultima_fecha_pr": "2026-12-04",
+      "calificacion": 91,
+      "creditos_mes_actual": 94,
+      "propenso": true,
+      "categorias_propensas_mes_actual": [
+        "otro"
+      ],
+      "calificacion_bot_promedio": 89,
+      "complejidad_predominante": "Media",
+      "lineas_agregadas": 27,
+      "lineas_eliminadas": 7,
+      "archivos_tocados": 5,
+      "categoria_mas_frecuente": "otro",
+      "categoria_racha_meses": 1,
+      "categorias": {
+        "otro": 3,
+        "changelog_sin_ticket": 2,
+        "bug_logico": 2
+      },
+      "repos": [
+        "SIGLONET"
+      ],
+      "atencion": "critico",
+      "tendencia": "estable",
+      "riesgo_score": 60,
+      "riesgo_nivel": "alto",
+      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
+      "serie_mensual": [
+        {
+          "mes": "2026-12",
+          "hallazgos": 7,
+          "prs": 1,
+          "calificacion_mes": 91,
+          "categoria_top": "otro",
+          "creditos_mes": 94,
+          "propenso_mes": true,
+          "categorias_propensas_mes": [
+            "otro"
+          ]
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-12-04",
+          "hallazgos": 7,
+          "prs": 1,
+          "calificacion_dia": 91,
+          "categoria_top": "otro"
+        }
+      ],
+      "percentil_peor_equipo": 22
     },
     {
       "autor": "Diego Lara",
@@ -444,7 +510,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 24
+      "percentil_peor_equipo": 28
     },
     {
       "autor": "Ibrahim Esparza",
@@ -526,7 +592,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 29
+      "percentil_peor_equipo": 33
     },
     {
       "autor": "Andy Roberto Mesta Gonzalez",
@@ -617,7 +683,7 @@
           "categoria_top": "no_changelog_summary"
         }
       ],
-      "percentil_peor_equipo": 35
+      "percentil_peor_equipo": 39
     },
     {
       "autor": "Ariadna Carreon",
@@ -689,21 +755,21 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 41
+      "percentil_peor_equipo": 44
     },
     {
       "autor": "José Celestino",
       "email": "jose.celestino@scisa.com.mx",
-      "hallazgos": 11,
+      "hallazgos": 13,
       "bugs": 2,
-      "posibles_bugs": 7,
-      "estandar": 2,
+      "posibles_bugs": 8,
+      "estandar": 3,
       "sugerencias": 0,
       "prs_revisados": 4,
-      "promedio_hallazgos_por_pr": 2.8,
-      "promedio_iteraciones_por_pr": 1.8,
-      "resueltos_sin_corregir": 0,
-      "ultima_fecha_pr": "2026-12-03",
+      "promedio_hallazgos_por_pr": 3.3,
+      "promedio_iteraciones_por_pr": 2,
+      "resueltos_sin_corregir": 4,
+      "ultima_fecha_pr": "2026-12-07",
       "calificacion": 95,
       "creditos_mes_actual": 100,
       "propenso": false,
@@ -716,20 +782,21 @@
       "categoria_mas_frecuente": "sql",
       "categoria_racha_meses": 2,
       "categorias": {
-        "sql": 5,
+        "sql": 6,
         "bug_logico": 2,
         "concurrencia": 1,
         "magic_values": 1,
         "sql_sin_parametrizar": 1,
-        "transaccion_incompleta": 1
+        "transaccion_incompleta": 1,
+        "otro": 1
       },
       "repos": [
         "AFIRME_GIT"
       ],
-      "atencion": "seguimiento",
+      "atencion": "critico",
       "tendencia": "mejorando",
-      "riesgo_score": 15,
-      "riesgo_nivel": "bajo",
+      "riesgo_score": 58,
+      "riesgo_nivel": "alto",
       "recomendacion": "Taller de consultas parametrizadas y prevención de inyección SQL.",
       "serie_mensual": [
         {
@@ -744,7 +811,7 @@
         },
         {
           "mes": "2026-12",
-          "hallazgos": 4,
+          "hallazgos": 6,
           "prs": 3,
           "calificacion_mes": 100,
           "categoria_top": "sql",
@@ -781,9 +848,16 @@
           "prs": 1,
           "calificacion_dia": 100,
           "categoria_top": "sql"
+        },
+        {
+          "fecha": "2026-12-07",
+          "hallazgos": 2,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "sql"
         }
       ],
-      "percentil_peor_equipo": 47
+      "percentil_peor_equipo": 50
     },
     {
       "autor": "Samuel Galindo",
@@ -862,7 +936,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 53
+      "percentil_peor_equipo": 56
     },
     {
       "autor": "Jonathan Gael Mendoza Martinez",
@@ -928,7 +1002,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 59
+      "percentil_peor_equipo": 61
     },
     {
       "autor": "Gerardo Rendon",
@@ -987,7 +1061,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 65
+      "percentil_peor_equipo": 67
     },
     {
       "autor": "Michelle Ramirez",
@@ -1045,7 +1119,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 71
+      "percentil_peor_equipo": 72
     },
     {
       "autor": "Antonio Pequeño",
@@ -1103,7 +1177,7 @@
           "categoria_top": "sin_categoria"
         }
       ],
-      "percentil_peor_equipo": 76
+      "percentil_peor_equipo": 78
     },
     {
       "autor": "Axel Miguel Arcos Guerrero",
@@ -1161,7 +1235,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 82
+      "percentil_peor_equipo": 83
     },
     {
       "autor": "Orlando Ruben De la Rosa Garcia",
@@ -1219,7 +1293,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 88
+      "percentil_peor_equipo": 89
     },
     {
       "autor": "Mauricio Gonzalez",
@@ -1994,10 +2068,10 @@
       "repo": "AFIRME_GIT",
       "pr": "8052",
       "mes": "2026-12",
-      "fecha": "2026-12-03 19:15",
+      "fecha": "2026-12-07 08:52",
       "autor": "José Celestino",
       "autor_email": "jose.celestino@scisa.com.mx",
-      "iteracion": 1,
+      "iteracion": 2,
       "calificacion_bot": 100,
       "complejidad": "Alta",
       "bugs": 0,
@@ -2156,6 +2230,48 @@
       "tickets": null,
       "epic_ok": null,
       "concordancia": "N/A",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SIGLONET",
+      "pr": "8073",
+      "mes": "2026-12",
+      "fecha": "2026-12-04 18:42",
+      "autor": "Isaid Arena",
+      "autor_email": "isaid.arena@scisa.com.mx",
+      "iteracion": 2,
+      "calificacion_bot": 89,
+      "complejidad": "Media",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 1,
+      "archivos": 5,
+      "lineas_agregadas": 27,
+      "lineas_eliminadas": 7,
+      "tickets": "12623",
+      "epic_ok": "si",
+      "concordancia": "Parcial",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8074",
+      "mes": "2026-12",
+      "fecha": "2026-12-04 19:13",
+      "autor": "Astrid Ovalle",
+      "autor_email": "astrid.ovalle@scisa.com.mx",
+      "iteracion": 1,
+      "calificacion_bot": 58,
+      "complejidad": "Alta",
+      "bugs": 1,
+      "posibles_bugs": 0,
+      "estandares": 0,
+      "archivos": 3,
+      "lineas_agregadas": 6,
+      "lineas_eliminadas": 3,
+      "tickets": "11997",
+      "epic_ok": "si",
+      "concordancia": "Parcial",
       "modelo": "claude-haiku-5-5"
     }
   ],
@@ -3687,8 +3803,8 @@
       "archivo": "docs/sql/SCISA_03510_12621_Netting_DropForeignKeys.sql",
       "linea": "22",
       "mensaje": "Quitas la FK de TraForexTransLog a TraForexTrans para toda la bitácora, no solo para los registros de neteo. Corrección: Confirma con el líder si se puede acotar la excepción (por ejemplo, validar en código que el ForexTransID de la bitácora sea una operación válida o un neto) en lugar de quitar la FK. Si se mantiene la eliminación, documenta el riesgo en el PR y revisa huérfanos después de correr el script.",
-      "estado_comentario": null,
-      "resuelto_sin_corregir": null
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
     },
     {
       "fecha": "2026-12-03 19:15",
@@ -3705,8 +3821,8 @@
       "archivo": "docs/sql/SCISA_03510_12621_Netting_DropForeignKeys_Rollback.sql",
       "linea": "12",
       "mensaje": "Recreas la FK con nombres de columna (PayeeID, PayeeSettlementTypeID, NettingOperationID, ForexTransID) que no aparecen verificados en el código ni en un resultado de BD, y usas WITH NOCHECK. Corrección: Obtén la definición real de cada FK con sys.foreign_keys y sys.foreign_key_columns antes de escribir el rollback, y recréala con WITH CHECK si los datos lo permiten. Prueba el rollback en un ambiente de pruebas y verifica is_not_trusted.",
-      "estado_comentario": null,
-      "resuelto_sin_corregir": null
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
     },
     {
       "fecha": "2026-12-03 19:15",
@@ -4803,6 +4919,240 @@
       "archivo": "app/vue/metrics/src/views/projects/ProjectDetailView.vue",
       "linea": "132",
       "mensaje": "La función showAngularNotice se declara después de usar useToast pero su llamada de inicio (showAngularNotice()) se hace en el setup antes de que el resto de composables estén listos, mezclando lógica de inicialización con declaraciones. Corrección: Mueve la llamada showAngularNotice() a onMounted para que el aviso se muestre después de montar el componente.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-04 18:32",
+      "mes": "2026-12",
+      "repo": "SIGLONET",
+      "pr": "8073",
+      "iteracion": "1",
+      "autor": "Isaid Arena",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Services/SIGLONET/Business/Scisa.Focys.Business.Components/eFact/ComponenteFacturacionBajio.cs",
+      "linea": "957",
+      "mensaje": "Agregaste el comentario en línea `//12626 CP Fiscal` en una línea que modificas, y el estándar del equipo prohíbe comentarios en línea en código nuevo o modificado. Corrección: Quita `//12626 CP Fiscal` de la línea y deja el resto igual. Conserva `//SCISA_03115 CFDI 4.0`, porque ese comentario ya existía. La trazabilidad del 12626 queda en el CHANGELOG y en el mensaje de commit.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-04 18:32",
+      "mes": "2026-12",
+      "repo": "SIGLONET",
+      "pr": "8073",
+      "iteracion": "1",
+      "autor": "Isaid Arena",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Services/SIGLONET/Data/Scisa.Focys.Data/efact/ClienteRepository_Customized.cs",
+      "linea": "25",
+      "mensaje": "Pusiste el comentario SQL `--12623 Razon Social Fiscal, como Siglo` dentro de la consulta, en la línea del CASE que agregas. El estándar prohíbe comentarios en línea en código nuevo o modificado, y lo mismo aplica al `--12626 CP Fiscal...` que agregaste en la línea 57. Corrección: Quita `--12623 ...` de la línea 25 y `--12626 ...` de la línea 57; deja las líneas SQL sin esos comentarios. Conserva los comentarios que ya existían, como `--CASE WHEN ISNULL(esvalido_rfc_sat...` y `-----> Direccion Fiscal`. La referencia a los tickets queda en el CHANGELOG.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-04 18:32",
+      "mes": "2026-12",
+      "repo": "SIGLONET",
+      "pr": "8073",
+      "iteracion": "1",
+      "autor": "Isaid Arena",
+      "tipo": "changelog",
+      "categoria": "changelog_sin_ticket",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "CHANGELOG.md",
+      "linea": "",
+      "mensaje": "Error de CHANGELOG: changelog_sin_ticket",
+      "estado_comentario": null,
+      "resuelto_sin_corregir": null
+    },
+    {
+      "fecha": "2026-12-04 18:42",
+      "mes": "2026-12",
+      "repo": "SIGLONET",
+      "pr": "8073",
+      "iteracion": "2",
+      "autor": "Isaid Arena",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "_Common/_GlobalAssemblyInfo.cs",
+      "linea": "33",
+      "mensaje": "El cambio de versión a 3.12.111 cambia AssemblyInformationalVersion de '3.12.110-full-r2' a '3.12.111-full', y el CHANGELOG usa '3.12.111-full' sin revisar si la versión debe ser la siguiente en secuencia. Corrección: Confirma con el equipo en cuál versión va el cambio, como indica el AGENTS.md, antes de mergear.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-04 18:42",
+      "mes": "2026-12",
+      "repo": "SIGLONET",
+      "pr": "8073",
+      "iteracion": "2",
+      "autor": "Isaid Arena",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Services/SIGLONET/Data/Scisa.Focys.Data/efact/ClienteRepository_Customized.cs",
+      "linea": "25",
+      "mensaje": "Agregas un JOIN a CatLegalPerson con la condición pe.IsLegalPerson = 1 dentro del LEFT JOIN, pero el CASE de ClientName usa lp.FiscalBusinessName también para personas físicas, donde lp será NULL y el resultado cae al nombre con apellidos, lo cual es correcto; sin embargo, la condición de persona moral solo se cumple si IsLegalPerson = 1, y no se valida que la razón social fiscal corresponda a la persona moral del cliente en el mismo contrato. Corrección: Confirma con la BD (SELECT sobre CatLegalPerson y CatPerson para los clientes persona moral) que cada persona moral tiene su registro en CatLegalPerson con FiscalBusinessName, y que IsLegalPerson se mantiene sincronizado. Si no es así, documenta la excepción antes de dar por cerrado el ticket.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-04 18:42",
+      "mes": "2026-12",
+      "repo": "SIGLONET",
+      "pr": "8073",
+      "iteracion": "2",
+      "autor": "Isaid Arena",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Services/SIGLONET/Data/Scisa.Focys.Data/efact/ClienteRepository_Customized.cs",
+      "linea": "58",
+      "mensaje": "El CASE usa ca.ZipCode como fallback cuando TaxPostalCode está vacío o es '00000', pero el resto de la consulta ya deja pasar filas de CatAddress mediante LEFT JOIN sin validar que la dirección sea la fiscal; si el contrato tiene varias direcciones, ca puede ser una dirección distinta a la que determina ZipCode. Corrección: Verifica con SELECT que TraContractAddress tiene una sola fila por contrato para este caso, o filtra la dirección por el tipo de dirección usado en el resto de la consulta antes de tomar ZipCode.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-04 18:42",
+      "mes": "2026-12",
+      "repo": "SIGLONET",
+      "pr": "8073",
+      "iteracion": "2",
+      "autor": "Isaid Arena",
+      "tipo": "changelog",
+      "categoria": "changelog_sin_ticket",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "CHANGELOG.md",
+      "linea": "",
+      "mensaje": "Error de CHANGELOG: changelog_sin_ticket",
+      "estado_comentario": null,
+      "resuelto_sin_corregir": null
+    },
+    {
+      "fecha": "2026-12-04 19:13",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8074",
+      "iteracion": "1",
+      "autor": "Astrid Ovalle",
+      "tipo": "bug",
+      "categoria": "sql",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Services/SIGLONET/Data/Scisa.Focys.Data/Reports/SigloTransfersReportRepository.cs",
+      "linea": "472",
+      "mensaje": "Esta columna antes leía tfbpi.BeneficiaryAccount y ahora lee tfbpi.BeneficiaryBankAccount; combinado con la línea 399, las dos columnas intercambian sus orígenes y además no hay evidencia en el diff de que tfbpi tenga la columna BeneficiaryBankAccount. Corrección: Revisa el esquema de tfbpi y la intención del ticket. Si BeneficiaryAccountNumber debe seguir mostrando la cuenta del beneficiario, restaura tfbpi.BeneficiaryAccount en esta línea; si no, documenta el cambio y valida que la columna exista.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-04 19:13",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8074",
+      "iteracion": "1",
+      "autor": "Astrid Ovalle",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Services/SIGLONET/Data/Scisa.Focys.Data/Reports/SigloTransfersReportRepository.cs",
+      "linea": "399",
+      "mensaje": "La subconsulta original tomaba Account de CatBankAccountSettlementType a través de BeneficiaryBankID (cuenta del banco de liquidación); el nuevo código toma tfbpi.BeneficiaryAccount, que es otro dato (cuenta del beneficiario). Corrección: Confirma con el analista si el ticket pide la cuenta del banco de liquidación (comportamiento anterior) o la cuenta del beneficiario. Si es la del banco, restaura la lógica de CatBankAccountSettlementType; si es la del beneficiario, documéntalo en el ticket.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-04 19:13",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8074",
+      "iteracion": "1",
+      "autor": "Astrid Ovalle",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "si",
+      "cuenta": "no",
+      "archivo": "Services/SIGLONET/Business/Scisa.Focys.Business.Components/Report/SigloTransfersReportComponent.cs",
+      "linea": "153",
+      "mensaje": "Ahora PayeeType solo se asigna cuando TransactionType es 1; para cualquier otro valor se queda con el valor por defecto del DTO, que no se ve en el diff. Corrección: Define explícitamente el valor de PayeeType para la rama de venta (o para cualquier TransactionType distinto de 1) según lo que pide el ticket, en lugar de dejarlo al valor por defecto. Confirma la regla con el analista antes de fijar el valor.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-04 19:13",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8074",
+      "iteracion": "1",
+      "autor": "Astrid Ovalle",
+      "tipo": "changelog",
+      "categoria": "changelog_sin_ticket",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Solution Items/CHANGELOG.md",
+      "linea": "",
+      "mensaje": "Error de CHANGELOG: changelog_sin_ticket",
+      "estado_comentario": null,
+      "resuelto_sin_corregir": null
+    },
+    {
+      "fecha": "2026-12-07 08:52",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8052",
+      "iteracion": "2",
+      "autor": "José Celestino",
+      "tipo": "posible_bug",
+      "categoria": "sql",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "docs/sql/SCISA_03510_12621_Netting_DropForeignKeys_Rollback.sql",
+      "linea": "12",
+      "mensaje": "Estás recreando las FK con WITH NOCHECK, así que quedan marcadas como no confiables y el rollback no restaura el estado original de integridad. Corrección: Antes de correr el rollback cuenta los huérfanos con un SELECT. Si no hay, usa WITH CHECK. Si los hay, documenta la limpieza necesaria. Verifica después con is_not_trusted, y confirma las columnas contra el DDL original porque el diff no las muestra.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-07 08:52",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8052",
+      "iteracion": "2",
+      "autor": "José Celestino",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "docs/sql/SCISA_03510_12621_Netting_DropForeignKeys.sql",
+      "linea": "22",
+      "mensaje": "Estás quitando la FK de TraForexTransLog para que la bitácora acepte el id del neto, pero esa columna se llama ForexTransID y debería referenciar operaciones forex; según el ticket, ahora guarda otro tipo de id. Corrección: Documenta en el ticket que la bitácora queda sin integridad referencial y por qué, y pide aprobación del líder antes de correr el script en AFIRME. Lo más sano es corregir la causa: que la liquidación del neto escriba en una columna que no referencie operaciones, o que tenga su propia referencia.",
       "estado_comentario": "fixed",
       "resuelto_sin_corregir": true
     }
