@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:00:13.701Z",
+  "generated_at": "2026-12-07T22:00:10.801Z",
   "epics": [
     {
       "epic_id": 170,
@@ -11077,10 +11077,10 @@
           "id": 12652,
           "titulo": "[BUG] SIGLONET - Reporte del último proceso contable: Debe/Haber invertidos, portafolio fijo y agrupación por operación",
           "tipo": "Bug",
-          "estado": "New",
+          "estado": "In Progress",
           "fecha_inicio": "2026-12-07",
           "fecha_fin": null,
-          "fecha_objetivo": "2026-12-08",
+          "fecha_objetivo": "2026-12-10",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12652"
         },
@@ -11091,7 +11091,7 @@
           "estado": "New",
           "fecha_inicio": "2026-12-07",
           "fecha_fin": null,
-          "fecha_objetivo": "2026-12-08",
+          "fecha_objetivo": "2026-12-10",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12653"
         },
@@ -11113,7 +11113,7 @@
           "estado": "In Progress",
           "fecha_inicio": "2026-12-07",
           "fecha_fin": null,
-          "fecha_objetivo": "2026-12-08",
+          "fecha_objetivo": "2026-12-10",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12655"
         },
@@ -11124,7 +11124,7 @@
           "estado": "New",
           "fecha_inicio": "2026-12-07",
           "fecha_fin": null,
-          "fecha_objetivo": "2026-12-08",
+          "fecha_objetivo": "2026-12-10",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12656"
         },
@@ -11135,7 +11135,7 @@
           "estado": "New",
           "fecha_inicio": "2026-12-07",
           "fecha_fin": null,
-          "fecha_objetivo": "2026-12-08",
+          "fecha_objetivo": "2026-12-10",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12658"
         }
@@ -12921,9 +12921,9 @@
           "id": 12288,
           "titulo": "[OPT] Optimizar tiempos de respuesta en Tesorería > Ejecutar Pagos (Encontrar, selección e instrucción de liquidación)",
           "tipo": "Feature",
-          "estado": "On Hold",
+          "estado": "Committed",
           "fecha_inicio": "2026-10-29",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-07",
           "fecha_objetivo": "2026-11-07",
           "asignado": "José Celestino",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12288"
@@ -13020,7 +13020,7 @@
           "id": 12621,
           "titulo": "[BUG] - Neteo de operaciones interbancarias: el neteo no se puede guardar",
           "tipo": "Bug",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-03",
           "fecha_fin": "2026-12-04",
           "fecha_objetivo": "2026-12-03",
@@ -14069,14 +14069,58 @@
         },
         {
           "id": 12601,
-          "titulo": "Agregar y ejecutar pipelines Bancrea - Envíos Excel",
+          "titulo": "Agregar y ejecutar pipelines Bancrea - Envíos Excel - v4.11.5",
           "tipo": "Feature",
           "estado": "Done",
           "fecha_inicio": "2026-12-07",
           "fecha_fin": null,
-          "fecha_objetivo": "2026-12-04",
+          "fecha_objetivo": "2026-12-07",
           "asignado": "Mauricio Gonzalez",
           "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12601"
+        },
+        {
+          "id": 12663,
+          "titulo": "Agregar y ejecutar pipelines Bancrea - Envíos Excel - v4.11.4",
+          "tipo": "Feature",
+          "estado": "Done",
+          "fecha_inicio": "2026-12-07",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-11",
+          "asignado": "Mauricio Gonzalez",
+          "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12663"
+        },
+        {
+          "id": 12664,
+          "titulo": "Agregar y ejecutar pipelines Bancrea - Envíos Excel - v4.11.7",
+          "tipo": "Feature",
+          "estado": "Done",
+          "fecha_inicio": "2026-12-07",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-11",
+          "asignado": "Mauricio Gonzalez",
+          "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12664"
+        },
+        {
+          "id": 12665,
+          "titulo": "Agregar y ejecutar pipelines Bancrea - Envíos Excel - v4.11.8",
+          "tipo": "Feature",
+          "estado": "Done",
+          "fecha_inicio": "2026-12-07",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-11",
+          "asignado": "Mauricio Gonzalez",
+          "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12665"
+        },
+        {
+          "id": 12666,
+          "titulo": "Agregar y ejecutar pipelines Bancrea - Envíos Excel - v4.11.8.1",
+          "tipo": "Feature",
+          "estado": "Done",
+          "fecha_inicio": "2026-12-07",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-11",
+          "asignado": "Mauricio Gonzalez",
+          "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12666"
         }
       ]
     },
@@ -15547,6 +15591,17 @@
           "fecha_objetivo": "2026-12-09",
           "asignado": "Orlando Ruben De la Rosa Garcia",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12648"
+        },
+        {
+          "id": 12667,
+          "titulo": "CORPLD-11349 (Script de configuración RF-07 incorrecto: elimina valores y parámetros y deja bloqueada la alarma SPID en DEV)",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-07",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-09",
+          "asignado": "Jairo Jahir Chavarria Maldonado",
+          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12667"
         }
       ]
     },
@@ -15687,6 +15742,11 @@
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12644"
         }
       ]
+    },
+    {
+      "epic_id": 12669,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "hijos": []
     }
   ],
   "notas": [
