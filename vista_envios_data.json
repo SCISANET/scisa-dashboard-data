@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:00:25.250Z",
+  "generated_at": "2026-12-07T22:00:20.742Z",
   "envios": [
     {
       "cliente": "PLD SCISA",
@@ -185,6 +185,26 @@
       "cliente": "BANCREA",
       "ambiente_cliente": "Desarrollo",
       "version": "4.11.5-202612071732",
+      "fecha_envio": "2026-12-07",
+      "producto": null,
+      "ruta_artifact": "Versión",
+      "backlog": null,
+      "pipe": "true"
+    },
+    {
+      "cliente": "BANCREA",
+      "ambiente_cliente": "Desarrollo",
+      "version": "4.14.4-202612071907",
+      "fecha_envio": "2026-12-07",
+      "producto": null,
+      "ruta_artifact": "Versión",
+      "backlog": null,
+      "pipe": "true"
+    },
+    {
+      "cliente": "BANCREA",
+      "ambiente_cliente": "Produccion",
+      "version": "4.11.8-202612072155",
       "fecha_envio": "2026-12-07",
       "producto": null,
       "ruta_artifact": "Versión",
