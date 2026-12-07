@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:00:13.657Z",
+  "generated_at": "2026-12-07T22:00:10.761Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -404,8 +404,8 @@
         {
           "id": 12551,
           "titulo": "V.1.12.2",
-          "estado": "New",
-          "fecha_inicio": "2026-11-26",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-07",
           "fecha_objetivo": "2026-12-02",
           "asignado": "Jesus Martínez",
           "total_hijos": 1,
@@ -510,8 +510,8 @@
           "fecha_objetivo": "2026-12-11",
           "asignado": "José Celestino",
           "total_hijos": 12,
-          "hijos_cerrados": 9,
-          "pct_progreso": 75,
+          "hijos_cerrados": 10,
+          "pct_progreso": 83,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12285"
         },
         {
@@ -842,6 +842,18 @@
           "hijos_cerrados": 2,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12622"
+        },
+        {
+          "id": 12669,
+          "titulo": "Epic 12622: V.3.12.111 - Full - Integración y Resolución de Errores Críticos, Altos Postproducción",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-07",
+          "fecha_objetivo": "2026-12-11",
+          "asignado": "Isaid Arena",
+          "total_hijos": 0,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12669"
         }
       ]
     },
@@ -3121,9 +3133,9 @@
           "fecha_inicio": "2026-12-03",
           "fecha_objetivo": "2026-12-11",
           "asignado": "Mauricio Gonzalez",
-          "total_hijos": 2,
-          "hijos_cerrados": 1,
-          "pct_progreso": 50,
+          "total_hijos": 6,
+          "hijos_cerrados": 5,
+          "pct_progreso": 83,
           "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12396"
         },
         {
@@ -3462,7 +3474,7 @@
           "fecha_inicio": "2026-12-07",
           "fecha_objetivo": "2026-12-09",
           "asignado": "Jairo Jahir Chavarria Maldonado",
-          "total_hijos": 2,
+          "total_hijos": 3,
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12629"
@@ -3624,10 +3636,10 @@
         {
           "id": 11318,
           "titulo": "SCISA_03245",
-          "estado": "Done",
-          "fecha_inicio": "2026-07-02",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-07",
           "fecha_objetivo": "2026-08-20",
-          "asignado": "Uriel Peralta Lopez",
+          "asignado": "Carlos Arturo Saldivar Morales",
           "total_hijos": 9,
           "hijos_cerrados": 8,
           "pct_progreso": 89,
