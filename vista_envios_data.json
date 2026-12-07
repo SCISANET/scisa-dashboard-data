@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:00:23.173Z",
+  "generated_at": "2026-12-07T18:00:25.250Z",
   "envios": [
     {
       "cliente": "PLD SCISA",
@@ -180,6 +180,16 @@
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/11624/",
       "backlog": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/11624/",
       "pipe": "false"
+    },
+    {
+      "cliente": "BANCREA",
+      "ambiente_cliente": "Desarrollo",
+      "version": "4.11.5-202612071732",
+      "fecha_envio": "2026-12-07",
+      "producto": null,
+      "ruta_artifact": "Versión",
+      "backlog": null,
+      "pipe": "true"
     },
     {
       "cliente": "BANCREA",
@@ -660,6 +670,16 @@
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/10826/",
       "backlog": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/10826/",
       "pipe": null
+    },
+    {
+      "cliente": "ACTINVER",
+      "ambiente_cliente": "QA",
+      "version": "2.14.0-202612071648",
+      "fecha_envio": "2026-12-07",
+      "producto": null,
+      "ruta_artifact": "Versión",
+      "backlog": null,
+      "pipe": "true"
     },
     {
       "cliente": "ACTINVER",
@@ -2729,6 +2749,16 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12557",
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12557",
+      "pipe": "false"
+    },
+    {
+      "cliente": "Bankaool",
+      "ambiente_cliente": "Desarrollo",
+      "version": "1.1.8",
+      "fecha_envio": "2026-12-05",
+      "producto": null,
+      "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12536/",
+      "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12536/",
       "pipe": "false"
     },
     {
