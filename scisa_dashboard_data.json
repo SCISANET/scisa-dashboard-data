@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:00:34.983Z",
+  "generated_at": "2026-12-08T22:00:35.206Z",
   "clickup_tasks": [
     {
       "id": "17tq1aefk7u",
@@ -3211,7 +3211,7 @@
       ],
       "due_date_ms": 1796896800000,
       "date_updated_ms": 1796032800000,
-      "dias_sin_actualizar": 0,
+      "dias_sin_actualizar": 1,
       "atrasada": false,
       "url": "https://app.clickup.com/t/17tq1ae78uj",
       "desarrollador_real": "Astrid Ovalle"
@@ -17620,7 +17620,7 @@
       ],
       "due_date_ms": null,
       "date_updated_ms": 1783332000000,
-      "dias_sin_actualizar": 81,
+      "dias_sin_actualizar": 82,
       "atrasada": false,
       "url": "https://app.clickup.com/t/86ajf471b",
       "desarrollador_real": null
@@ -17636,7 +17636,7 @@
       ],
       "due_date_ms": null,
       "date_updated_ms": 1789670204648,
-      "dias_sin_actualizar": 81,
+      "dias_sin_actualizar": 82,
       "atrasada": false,
       "url": "https://app.clickup.com/t/86aj8ww3q",
       "desarrollador_real": null
@@ -17652,7 +17652,7 @@
       ],
       "due_date_ms": null,
       "date_updated_ms": 1789670204648,
-      "dias_sin_actualizar": 81,
+      "dias_sin_actualizar": 82,
       "atrasada": false,
       "url": "https://app.clickup.com/t/86aj61jf2",
       "desarrollador_real": null
@@ -17668,7 +17668,7 @@
       ],
       "due_date_ms": null,
       "date_updated_ms": 1767348000000,
-      "dias_sin_actualizar": 81,
+      "dias_sin_actualizar": 82,
       "atrasada": false,
       "url": "https://app.clickup.com/t/86aeakrdq",
       "desarrollador_real": null
@@ -17812,7 +17812,7 @@
       ],
       "due_date_ms": 1796983200000,
       "date_updated_ms": 1796378400000,
-      "dias_sin_actualizar": 3,
+      "dias_sin_actualizar": 4,
       "atrasada": false,
       "url": "https://app.clickup.com/t/17tq1af1acf",
       "desarrollador_real": null
@@ -28100,10 +28100,10 @@
     },
     {
       "empleado": "14",
-      "total_horas": 2996.48,
-      "num_registros": 5756,
+      "total_horas": 3007.81,
+      "num_registros": 5786,
       "promedio_horas_registro": 0.52,
-      "pct_descripciones_unicas": 89.8,
+      "pct_descripciones_unicas": 89.84,
       "top_descripciones_repetidas": [
         {
           "desc": "Generar licencia y registrar - Asesoft",
@@ -28127,7 +28127,7 @@
         "2025-06": 75.75,
         "2026-01": 61.75,
         "2026-11": 77.38,
-        "2026-12": 13,
+        "2026-12": 24.33,
         "2024-06": 39.1,
         "2023-06": 67,
         "2026-03": 75.25,
@@ -28411,8 +28411,8 @@
     },
     {
       "empleado": "23",
-      "total_horas": 10323,
-      "num_registros": 5193,
+      "total_horas": 10323.25,
+      "num_registros": 5194,
       "promedio_horas_registro": 1.99,
       "pct_descripciones_unicas": 33.56,
       "top_descripciones_repetidas": [
@@ -28422,7 +28422,7 @@
         },
         {
           "desc": "VoBo a Documento de Analisis",
-          "count": 208
+          "count": 209
         },
         {
           "desc": "Revisando funcionamiento sistema SIGLO",
@@ -28474,7 +28474,7 @@
         "2025-08": 212,
         "2025-07": 232,
         "2026-06": 212.75,
-        "2026-12": 62.25,
+        "2026-12": 62.5,
         "2023-04": 203.5,
         "2026-01": 219.75,
         "2026-05": 212
@@ -30488,10 +30488,10 @@
     },
     {
       "empleado": "110",
-      "total_horas": 6828,
-      "num_registros": 3315,
+      "total_horas": 6831,
+      "num_registros": 3316,
       "promedio_horas_registro": 2.06,
-      "pct_descripciones_unicas": 27.15,
+      "pct_descripciones_unicas": 27.14,
       "top_descripciones_repetidas": [
         {
           "desc": "Junta diaria",
@@ -30540,7 +30540,7 @@
         "2026-09": 182,
         "2026-01": 177.5,
         "2025-02": 157.75,
-        "2026-12": 51,
+        "2026-12": 54,
         "2025-09": 182,
         "2026-10": 179.5,
         "2025-08": 168,
@@ -31959,10 +31959,10 @@
     },
     {
       "empleado": "E25",
-      "total_horas": 297.25,
-      "num_registros": 120,
-      "promedio_horas_registro": 2.48,
-      "pct_descripciones_unicas": 49.17,
+      "total_horas": 300.25,
+      "num_registros": 122,
+      "promedio_horas_registro": 2.46,
+      "pct_descripciones_unicas": 50,
       "top_descripciones_repetidas": [
         {
           "desc": "Daily meet",
@@ -31978,7 +31978,7 @@
         }
       ],
       "por_mes": {
-        "2026-12": 59,
+        "2026-12": 62,
         "2026-11": 190,
         "2026-10": 48.25
       }
@@ -32371,10 +32371,10 @@
     },
     {
       "empleado": "P31",
-      "total_horas": 1408.14,
-      "num_registros": 932,
+      "total_horas": 1409.64,
+      "num_registros": 933,
       "promedio_horas_registro": 1.51,
-      "pct_descripciones_unicas": 66.31,
+      "pct_descripciones_unicas": 66.35,
       "top_descripciones_repetidas": [
         {
           "desc": "Pendientes DevHub",
@@ -32391,7 +32391,7 @@
       ],
       "por_mes": {
         "2026-10": 81.92,
-        "2026-12": 41.92,
+        "2026-12": 43.42,
         "2026-02": 93.23,
         "2025-11": 127.33,
         "2025-12": 144.83,
@@ -37206,7 +37206,7 @@
     {
       "id_proyecto": "No aplica",
       "categoria": "No aplica",
-      "horas": 42023.85,
+      "horas": 42024.35,
       "clickup_match": null
     },
     {
@@ -38172,7 +38172,7 @@
     {
       "id_proyecto": "3553",
       "categoria": "ANL",
-      "horas": 1.25,
+      "horas": 1.5,
       "clickup_match": null
     },
     {
@@ -41772,7 +41772,7 @@
     {
       "id_proyecto": "3454",
       "categoria": "ANL",
-      "horas": 58.5,
+      "horas": 61.5,
       "clickup_match": null
     },
     {
@@ -45594,7 +45594,7 @@
     {
       "id_proyecto": "3237",
       "categoria": "ANL",
-      "horas": 660.75,
+      "horas": 663.75,
       "clickup_match": null
     },
     {
@@ -49392,7 +49392,7 @@
     {
       "id_proyecto": "No aplica",
       "categoria": "DEV",
-      "horas": 19384.2,
+      "horas": 19385.7,
       "clickup_match": null
     },
     {
@@ -58554,7 +58554,7 @@
     {
       "id_proyecto": "3321",
       "categoria": "ADM",
-      "horas": 93,
+      "horas": 94.25,
       "clickup_match": null
     },
     {
@@ -59640,7 +59640,7 @@
     {
       "id_proyecto": "No aplica",
       "categoria": "SOP",
-      "horas": 48069.47,
+      "horas": 48079.05,
       "clickup_match": null
     },
     {
@@ -60367,7 +60367,7 @@
     },
     {
       "cliente": "AFIRME",
-      "total_horas": 2427.53,
+      "total_horas": 2430.53,
       "por_mes": {
         "2026-06": 34.33,
         "2026-07": 127.25,
@@ -60375,7 +60375,7 @@
         "2026-09": 563.67,
         "2026-10": 638.33,
         "2026-11": 808.03,
-        "2026-12": 159.5
+        "2026-12": 162.5
       }
     },
     {
@@ -60657,7 +60657,7 @@
     },
     {
       "cliente": "BANCO ACTINVER",
-      "total_horas": 28630.95,
+      "total_horas": 28631.2,
       "por_mes": {
         "2023-01": 1071.2,
         "2023-02": 802.72,
@@ -60706,7 +60706,7 @@
         "2026-09": 123.83,
         "2026-10": 203.5,
         "2026-11": 43.5,
-        "2026-12": 27.25
+        "2026-12": 27.5
       }
     },
     {
@@ -61095,7 +61095,7 @@
     },
     {
       "cliente": "Bursametrica Casa de Bolsa",
-      "total_horas": 2376.7,
+      "total_horas": 2378.2,
       "por_mes": {
         "2023-01": 17.25,
         "2023-02": 24.75,
@@ -61144,7 +61144,7 @@
         "2026-09": 10.5,
         "2026-10": 0.25,
         "2026-11": 23,
-        "2026-12": 7.42
+        "2026-12": 8.92
       }
     },
     {
@@ -62663,7 +62663,7 @@
     },
     {
       "cliente": "KEYENCE MEXICO",
-      "total_horas": 398.23,
+      "total_horas": 404.4,
       "por_mes": {
         "2023-01": 22.33,
         "2023-02": 20.83,
@@ -62711,7 +62711,8 @@
         "2026-08": 2.6,
         "2026-09": 1.08,
         "2026-10": 2.42,
-        "2026-11": 9.33
+        "2026-11": 9.33,
+        "2026-12": 6.17
       }
     },
     {
@@ -62964,7 +62965,7 @@
     },
     {
       "cliente": "MECALUX MEXICO",
-      "total_horas": 186.35,
+      "total_horas": 186.85,
       "por_mes": {
         "2023-01": 1,
         "2023-02": 6.5,
@@ -63004,7 +63005,8 @@
         "2026-07": 3.25,
         "2026-08": 0.25,
         "2026-09": 1,
-        "2026-10": 1
+        "2026-10": 1,
+        "2026-12": 0.5
       }
     },
     {
@@ -63323,7 +63325,7 @@
     },
     {
       "cliente": "PRODUCTOS Y SOLUCIONES DEL NORTE",
-      "total_horas": 10.83,
+      "total_horas": 11.17,
       "por_mes": {
         "2023-01": 0.25,
         "2023-05": 0.67,
@@ -63338,7 +63340,7 @@
         "2025-05": 3,
         "2025-09": 0.5,
         "2026-02": 0.5,
-        "2026-12": 0.33
+        "2026-12": 0.67
       }
     },
     {
@@ -63425,7 +63427,7 @@
     },
     {
       "cliente": "QUIMICA Y FARMACIA",
-      "total_horas": 138.8,
+      "total_horas": 139.05,
       "por_mes": {
         "2023-01": 2.75,
         "2023-02": 0.5,
@@ -63468,7 +63470,7 @@
         "2026-09": 3.08,
         "2026-10": 3.17,
         "2026-11": 0.75,
-        "2026-12": 0.42
+        "2026-12": 0.67
       }
     },
     {
@@ -63510,7 +63512,7 @@
     },
     {
       "cliente": "ROTO CRISTALES Y PARTES",
-      "total_horas": 221.33,
+      "total_horas": 222.33,
       "por_mes": {
         "2023-01": 6,
         "2023-02": 1.92,
@@ -63546,12 +63548,12 @@
         "2026-09": 1.25,
         "2026-10": 0.5,
         "2026-11": 19.67,
-        "2026-12": 17
+        "2026-12": 18
       }
     },
     {
       "cliente": "SCISA",
-      "total_horas": 114864.92,
+      "total_horas": 114869.67,
       "por_mes": {
         "2023-01": 1920.97,
         "2023-02": 1508.77,
@@ -63600,7 +63602,7 @@
         "2026-09": 2717.07,
         "2026-10": 2214.43,
         "2026-11": 3146.77,
-        "2026-12": 1361.5
+        "2026-12": 1366.25
       }
     },
     {
@@ -63629,7 +63631,7 @@
     },
     {
       "cliente": "SIGMA ALDRICH QUIMICA",
-      "total_horas": 57.17,
+      "total_horas": 57.42,
       "por_mes": {
         "2023-01": 7.25,
         "2023-02": 1.25,
@@ -63665,7 +63667,8 @@
         "2026-06": 0.25,
         "2026-07": 0.67,
         "2026-09": 1.33,
-        "2026-10": 0.75
+        "2026-10": 0.75,
+        "2026-12": 0.25
       }
     },
     {
@@ -63858,7 +63861,7 @@
     },
     {
       "cliente": "SUPER TRANSPORTE INTERNACIONAL",
-      "total_horas": 156.93,
+      "total_horas": 158.02,
       "por_mes": {
         "2023-01": 7.08,
         "2023-02": 8.58,
@@ -63902,7 +63905,8 @@
         "2026-08": 2,
         "2026-09": 1.58,
         "2026-10": 2.17,
-        "2026-11": 7.17
+        "2026-11": 7.17,
+        "2026-12": 1.08
       }
     },
     {
@@ -69357,19 +69361,19 @@
     },
     {
       "fecha": "2026-12-01",
-      "horas": 421.42
+      "horas": 422.33
     },
     {
       "fecha": "2026-12-02",
-      "horas": 418.32
+      "horas": 420.32
     },
     {
       "fecha": "2026-12-03",
-      "horas": 418.67
+      "horas": 424.33
     },
     {
       "fecha": "2026-12-04",
-      "horas": 407.68
+      "horas": 409.93
     },
     {
       "fecha": "2026-12-05",
@@ -69381,11 +69385,11 @@
     },
     {
       "fecha": "2026-12-07",
-      "horas": 65.67
+      "horas": 66.17
     },
     {
       "fecha": "2026-12-08",
-      "horas": 17.5
+      "horas": 25.25
     },
     {
       "fecha": "2026-12-09",
@@ -70467,7 +70471,7 @@
     {
       "empleado": "110",
       "semana": "2026-W50",
-      "horas": 10
+      "horas": 13
     },
     {
       "empleado": "108",
@@ -84582,7 +84586,7 @@
     {
       "empleado": "14",
       "semana": "2026-W49",
-      "horas": 6.25
+      "horas": 17.08
     },
     {
       "empleado": "19",
@@ -89392,7 +89396,7 @@
     {
       "empleado": "23",
       "semana": "2026-W50",
-      "horas": 13.25
+      "horas": 13.5
     },
     {
       "empleado": "94",
@@ -92182,7 +92186,7 @@
     {
       "empleado": "E25",
       "semana": "2026-W50",
-      "horas": 14
+      "horas": 17
     },
     {
       "empleado": "36",
@@ -95738,6 +95742,11 @@
       "empleado": "57",
       "semana": "2026-W27",
       "horas": 2.5
+    },
+    {
+      "empleado": "14",
+      "semana": "2026-W50",
+      "horas": 0.5
     },
     {
       "empleado": "36",
@@ -107617,7 +107626,7 @@
     {
       "empleado": "P31",
       "semana": "2026-W50",
-      "horas": 10.42
+      "horas": 11.92
     },
     {
       "empleado": "126",
@@ -135060,14 +135069,14 @@
       "nombre": "SCISA_03237_Implementación SIGLO/CD.NET",
       "cliente": "AFIRME",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 1454.2,
-      "desviacion": -1454.2,
+      "horas_trabajadas": 1457.2,
+      "desviacion": -1457.2,
       "pct_desviacion": null,
       "categorias_horas": {
         "OTR": 257.17,
         "No aplica": 5.25,
         "PTC": 7.5,
-        "ANL": 660.75,
+        "ANL": 663.75,
         "IMP": 66.5,
         "ADM": 420.53,
         "CCE": 5,
@@ -135075,12 +135084,12 @@
         "DOC": 13.25
       },
       "categorias_pct": {
-        "OTR": 17.68,
+        "OTR": 17.65,
         "No aplica": 0.36,
-        "PTC": 0.52,
-        "ANL": 45.44,
-        "IMP": 4.57,
-        "ADM": 28.92,
+        "PTC": 0.51,
+        "ANL": 45.55,
+        "IMP": 4.56,
+        "ADM": 28.86,
         "CCE": 0.34,
         "SOP": 1.25,
         "DOC": 0.91
@@ -136909,18 +136918,18 @@
       "nombre": "SCISA_03321_Actividades Administrativas eFact",
       "cliente": "SCISA",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 93.75,
-      "desviacion": -93.75,
+      "horas_trabajadas": 95,
+      "desviacion": -95,
       "pct_desviacion": null,
       "categorias_horas": {
         "OTR": 0.5,
         "ANL": 0.25,
-        "ADM": 93
+        "ADM": 94.25
       },
       "categorias_pct": {
         "OTR": 0.53,
-        "ANL": 0.27,
-        "ADM": 99.2
+        "ANL": 0.26,
+        "ADM": 99.21
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -138905,22 +138914,22 @@
       "nombre": "SCISA_03454_SCISA Tenant Hub Manager",
       "cliente": "SCISA",
       "horas_presupuestadas": 100,
-      "horas_trabajadas": 120.75,
-      "desviacion": -20.75,
-      "pct_desviacion": -20.75,
+      "horas_trabajadas": 123.75,
+      "desviacion": -23.75,
+      "pct_desviacion": -23.75,
       "categorias_horas": {
         "CCI": 0.25,
         "ADM": 1,
         "IMP": 13.75,
         "No aplica": 47.25,
-        "ANL": 58.5
+        "ANL": 61.5
       },
       "categorias_pct": {
-        "CCI": 0.21,
-        "ADM": 0.83,
-        "IMP": 11.39,
-        "No aplica": 39.13,
-        "ANL": 48.45
+        "CCI": 0.2,
+        "ADM": 0.81,
+        "IMP": 11.11,
+        "No aplica": 38.18,
+        "ANL": 49.7
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -140724,11 +140733,11 @@
       "nombre": "SCISA_03553_Estatus de Cancelación de Facturas XSA",
       "cliente": "BANCO ACTINVER",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 1.25,
-      "desviacion": -1.25,
+      "horas_trabajadas": 1.5,
+      "desviacion": -1.5,
       "pct_desviacion": null,
       "categorias_horas": {
-        "ANL": 1.25
+        "ANL": 1.5
       },
       "categorias_pct": {
         "ANL": 100
@@ -141501,15 +141510,15 @@
       "nombre": null,
       "cliente": "Bursametrica Casa de Bolsa",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 2069.73,
-      "desviacion": -2069.73,
+      "horas_trabajadas": 2071.23,
+      "desviacion": -2071.23,
       "pct_desviacion": null,
       "categorias_horas": {
         "ADM": 33,
         "ADV": 21.75,
         "ANL": 371.83,
         "CCI": 7,
-        "DEV": 297.58,
+        "DEV": 299.08,
         "DOC": 7,
         "IMP": 18.5,
         "No aplica": 20.25,
@@ -141520,15 +141529,15 @@
       "categorias_pct": {
         "ADM": 1.59,
         "ADV": 1.05,
-        "ANL": 17.97,
+        "ANL": 17.95,
         "CCI": 0.34,
-        "DEV": 14.38,
+        "DEV": 14.44,
         "DOC": 0.34,
         "IMP": 0.89,
         "No aplica": 0.98,
         "OTR": 0.14,
-        "SOP": 55.3,
-        "TST": 7.02
+        "SOP": 55.26,
+        "TST": 7.01
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -142993,8 +143002,8 @@
       "nombre": null,
       "cliente": "KEYENCE MEXICO",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 344.65,
-      "desviacion": -344.65,
+      "horas_trabajadas": 350.82,
+      "desviacion": -350.82,
       "pct_desviacion": null,
       "categorias_horas": {
         "ADM": 1,
@@ -143005,20 +143014,20 @@
         "IMP": 3.5,
         "No aplica": 20.3,
         "OTR": 12.5,
-        "SOP": 232.18,
+        "SOP": 238.35,
         "TST": 30.25
       },
       "categorias_pct": {
         "ADM": 0.29,
         "ADV": 0.29,
-        "ANL": 2.61,
-        "DEV": 8.17,
-        "DOC": 1.96,
-        "IMP": 1.02,
-        "No aplica": 5.89,
-        "OTR": 3.63,
-        "SOP": 67.37,
-        "TST": 8.78
+        "ANL": 2.57,
+        "DEV": 8.03,
+        "DOC": 1.92,
+        "IMP": 1,
+        "No aplica": 5.79,
+        "OTR": 3.56,
+        "SOP": 67.94,
+        "TST": 8.62
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -143297,8 +143306,8 @@
       "nombre": null,
       "cliente": "MECALUX MEXICO",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 155.68,
-      "desviacion": -155.68,
+      "horas_trabajadas": 156.18,
+      "desviacion": -156.18,
       "pct_desviacion": null,
       "categorias_horas": {
         "ADV": 0.5,
@@ -143307,18 +143316,18 @@
         "DOC": 0.25,
         "No aplica": 9.5,
         "OTR": 6.5,
-        "SOP": 123.02,
+        "SOP": 123.52,
         "TST": 9.5
       },
       "categorias_pct": {
         "ADV": 0.32,
-        "ANL": 3.64,
+        "ANL": 3.63,
         "DEV": 0.48,
         "DOC": 0.16,
-        "No aplica": 6.1,
-        "OTR": 4.18,
-        "SOP": 79.02,
-        "TST": 6.1
+        "No aplica": 6.08,
+        "OTR": 4.16,
+        "SOP": 79.09,
+        "TST": 6.08
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -143710,18 +143719,18 @@
       "nombre": null,
       "cliente": "PRODUCTOS Y SOLUCIONES DEL NORTE",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 10.83,
-      "desviacion": -10.83,
+      "horas_trabajadas": 11.17,
+      "desviacion": -11.17,
       "pct_desviacion": null,
       "categorias_horas": {
         "No aplica": 0.75,
         "OTR": 3,
-        "SOP": 7.08
+        "SOP": 7.42
       },
       "categorias_pct": {
-        "No aplica": 6.93,
-        "OTR": 27.7,
-        "SOP": 65.37
+        "No aplica": 6.71,
+        "OTR": 26.86,
+        "SOP": 66.43
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -143792,20 +143801,20 @@
       "nombre": null,
       "cliente": "QUIMICA Y FARMACIA",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 122.13,
-      "desviacion": -122.13,
+      "horas_trabajadas": 122.38,
+      "desviacion": -122.38,
       "pct_desviacion": null,
       "categorias_horas": {
         "DOC": 0.5,
         "No aplica": 9.25,
         "OTR": 6.92,
-        "SOP": 105.47
+        "SOP": 105.72
       },
       "categorias_pct": {
         "DOC": 0.41,
-        "No aplica": 7.57,
-        "OTR": 5.67,
-        "SOP": 86.36
+        "No aplica": 7.56,
+        "OTR": 5.65,
+        "SOP": 86.39
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -143852,8 +143861,8 @@
       "nombre": null,
       "cliente": "ROTO CRISTALES Y PARTES",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 203.75,
-      "desviacion": -203.75,
+      "horas_trabajadas": 204.75,
+      "desviacion": -204.75,
       "pct_desviacion": null,
       "categorias_horas": {
         "ANL": 1.75,
@@ -143862,18 +143871,18 @@
         "IMP": 1.33,
         "No aplica": 22.25,
         "OTR": 4.5,
-        "SOP": 147.33,
+        "SOP": 148.33,
         "TST": 5.25
       },
       "categorias_pct": {
-        "ANL": 0.86,
-        "CCI": 4.29,
-        "DEV": 6.17,
+        "ANL": 0.85,
+        "CCI": 4.27,
+        "DEV": 6.14,
         "IMP": 0.65,
-        "No aplica": 10.92,
-        "OTR": 2.21,
-        "SOP": 72.31,
-        "TST": 2.58
+        "No aplica": 10.87,
+        "OTR": 2.2,
+        "SOP": 72.44,
+        "TST": 2.56
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -143885,8 +143894,8 @@
       "nombre": null,
       "cliente": "SCISA",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 82689.13,
-      "desviacion": -82689.13,
+      "horas_trabajadas": 82689.63,
+      "desviacion": -82689.63,
       "pct_desviacion": null,
       "categorias_horas": {
         "ACO": 9.75,
@@ -143898,7 +143907,7 @@
         "DEV": 5184.9,
         "DOC": 1054.22,
         "IMP": 218.68,
-        "No aplica": 40173.18,
+        "No aplica": 40173.68,
         "OFI": 2428.22,
         "OTR": 9431.18,
         "PTC": 29.5,
@@ -143974,20 +143983,20 @@
       "nombre": null,
       "cliente": "SIGMA ALDRICH QUIMICA",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 55.67,
-      "desviacion": -55.67,
+      "horas_trabajadas": 55.92,
+      "desviacion": -55.92,
       "pct_desviacion": null,
       "categorias_horas": {
         "ANL": 1,
         "No aplica": 4.5,
         "OTR": 0.5,
-        "SOP": 49.67
+        "SOP": 49.92
       },
       "categorias_pct": {
-        "ANL": 1.8,
-        "No aplica": 8.08,
-        "OTR": 0.9,
-        "SOP": 89.22
+        "ANL": 1.79,
+        "No aplica": 8.05,
+        "OTR": 0.89,
+        "SOP": 89.27
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -144211,20 +144220,20 @@
       "nombre": null,
       "cliente": "SUPER TRANSPORTE INTERNACIONAL",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 105.35,
-      "desviacion": -105.35,
+      "horas_trabajadas": 106.43,
+      "desviacion": -106.43,
       "pct_desviacion": null,
       "categorias_horas": {
         "No aplica": 8.92,
         "OTR": 2.17,
-        "SOP": 92.27,
+        "SOP": 93.35,
         "TST": 2
       },
       "categorias_pct": {
-        "No aplica": 8.47,
-        "OTR": 2.06,
-        "SOP": 87.58,
-        "TST": 1.9
+        "No aplica": 8.38,
+        "OTR": 2.04,
+        "SOP": 87.71,
+        "TST": 1.88
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -147742,25 +147751,25 @@
     {
       "proj_code": "SCISA_03321",
       "nombre": "SCISA_03321_Actividades Administrativas eFact",
-      "horas_trabajadas": 93.75,
+      "horas_trabajadas": 95,
       "categorias_horas": {
         "OTR": 0.5,
-        "ADM": 93,
+        "ADM": 94.25,
         "ANL": 0.25
       },
       "categorias_pct": {
         "OTR": 0.53,
-        "ADM": 99.2,
-        "ANL": 0.27
+        "ADM": 99.21,
+        "ANL": 0.26
       },
       "por_empleado": [
         {
           "empleado": "Jessica Bernarda Rodríguez López",
-          "horas": 93.75,
+          "horas": 95,
           "por_mes": {
             "2026-11": 27.58,
             "2026-10": 22.42,
-            "2026-12": 1,
+            "2026-12": 2.25,
             "2026-07": 14.25,
             "2026-08": 12.83,
             "2026-09": 15.67
