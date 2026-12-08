@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:01:08",
+  "generated_at": "2026-12-08T18:01:13",
   "fuente": "https://scisa.visualstudio.com/SCISA_Common_IA/_git/SCISA_Metricas?path=/auditorias",
   "catalogo_errores": [
     {
@@ -119,31 +119,31 @@
     }
   ],
   "resumen": {
-    "total_hallazgos": 243,
-    "total_prs_analizados": 55,
+    "total_hallazgos": 256,
+    "total_prs_analizados": 56,
     "total_autores": 20,
-    "calificacion_promedio_global": 92.7,
+    "calificacion_promedio_global": 92.4,
     "autores_necesitan_atencion": 16,
-    "resueltos_sin_corregir": 52
+    "resueltos_sin_corregir": 53
   },
   "por_categoria": {
     "sql": 16,
-    "bug_logico": 60,
+    "bug_logico": 61,
     "concurrencia": 2,
     "sin_categoria": 1,
     "magic_values": 10,
     "excepciones": 3,
     "estandar": 3,
-    "otro": 75,
+    "otro": 81,
     "async": 1,
-    "no_changelog_summary": 13,
+    "no_changelog_summary": 14,
     "changelog_sin_ticket": 18,
-    "changelog_version": 4,
+    "changelog_version": 6,
     "null_sin_validar": 6,
     "sql_sin_parametrizar": 1,
-    "limites": 6,
+    "limites": 8,
     "posible_null_object": 5,
-    "mala_gramatica": 1,
+    "mala_gramatica": 2,
     "transaccion_incompleta": 4,
     "credenciales_hardcoded": 4,
     "changelog_ticket_ajeno": 1,
@@ -155,7 +155,7 @@
     "AFIRME_GIT": 55,
     "SIGLONET_Development": 1,
     "Scisa.Identity.Server": 11,
-    "BANCREA_GIT": 14,
+    "BANCREA_GIT": 19,
     "PLDNET_Actinver": 2,
     "SIGLONET_Bankaool": 57,
     "FIX_Engine_BaseLine": 4,
@@ -164,7 +164,7 @@
     "SIGLONET": 7,
     "SIGLO_BANK_WS": 4,
     "PLDNet_Bancrea": 7,
-    "SIA_API": 4
+    "SIA_API": 12
   },
   "autores": [
     {
@@ -231,6 +231,101 @@
         }
       ],
       "percentil_peor_equipo": 5
+    },
+    {
+      "autor": "Ariadna Carreon",
+      "email": "ariadna.carreon@scisa.com.mx",
+      "hallazgos": 34,
+      "bugs": 6,
+      "posibles_bugs": 14,
+      "estandar": 8,
+      "sugerencias": 6,
+      "prs_revisados": 5,
+      "promedio_hallazgos_por_pr": 6.8,
+      "promedio_iteraciones_por_pr": 2,
+      "resueltos_sin_corregir": 5,
+      "ultima_fecha_pr": "2026-12-08",
+      "calificacion": 85,
+      "creditos_mes_actual": 5,
+      "propenso": true,
+      "categorias_propensas_mes_actual": [
+        "bug_logico",
+        "otro"
+      ],
+      "calificacion_bot_promedio": 96.4,
+      "complejidad_predominante": "Alta",
+      "lineas_agregadas": 7403,
+      "lineas_eliminadas": 5119,
+      "archivos_tocados": 183,
+      "categoria_mas_frecuente": "bug_logico",
+      "categoria_racha_meses": 1,
+      "categorias": {
+        "no_changelog_summary": 4,
+        "null_sin_validar": 1,
+        "bug_logico": 10,
+        "limites": 3,
+        "try_catch_faltante": 2,
+        "otro": 9,
+        "transaccion_incompleta": 1,
+        "posible_null_object": 1,
+        "changelog_version": 2,
+        "mala_gramatica": 1
+      },
+      "repos": [
+        "SIA_FRONT",
+        "SIA_API"
+      ],
+      "atencion": "critico",
+      "tendencia": "estable",
+      "riesgo_score": 63,
+      "riesgo_nivel": "alto",
+      "recomendacion": "Repaso de lógica de negocio: validar condicionales y flujos completos antes de integrar.",
+      "serie_mensual": [
+        {
+          "mes": "2026-12",
+          "hallazgos": 34,
+          "prs": 5,
+          "calificacion_mes": 85,
+          "categoria_top": "bug_logico",
+          "creditos_mes": 5,
+          "propenso_mes": true,
+          "categorias_propensas_mes": [
+            "bug_logico",
+            "otro"
+          ]
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-12-03",
+          "hallazgos": 3,
+          "prs": 2,
+          "calificacion_dia": 100,
+          "categoria_top": "no_changelog_summary"
+        },
+        {
+          "fecha": "2026-12-04",
+          "hallazgos": 12,
+          "prs": 1,
+          "calificacion_dia": 81,
+          "categoria_top": "bug_logico"
+        },
+        {
+          "fecha": "2026-12-07",
+          "hallazgos": 11,
+          "prs": 2,
+          "calificacion_dia": 84,
+          "categoria_top": "bug_logico"
+        },
+        {
+          "fecha": "2026-12-08",
+          "hallazgos": 8,
+          "prs": 1,
+          "calificacion_dia": 78,
+          "categoria_top": "otro"
+        }
+      ],
+      "percentil_peor_equipo": 10
     },
     {
       "autor": "Jose Contreras",
@@ -300,7 +395,7 @@
           "categoria_top": "sql"
         }
       ],
-      "percentil_peor_equipo": 10
+      "percentil_peor_equipo": 15
     },
     {
       "autor": "Axel Miguel Arcos Guerrero",
@@ -386,7 +481,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 15
+      "percentil_peor_equipo": 20
     },
     {
       "autor": "Astrid Ovalle",
@@ -461,7 +556,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 20
+      "percentil_peor_equipo": 25
     },
     {
       "autor": "Hervey Moreno",
@@ -540,92 +635,6 @@
           "prs": 1,
           "calificacion_dia": 94,
           "categoria_top": "otro"
-        }
-      ],
-      "percentil_peor_equipo": 25
-    },
-    {
-      "autor": "Ariadna Carreon",
-      "email": "ariadna.carreon@scisa.com.mx",
-      "hallazgos": 26,
-      "bugs": 5,
-      "posibles_bugs": 12,
-      "estandar": 5,
-      "sugerencias": 4,
-      "prs_revisados": 5,
-      "promedio_hallazgos_por_pr": 5.2,
-      "promedio_iteraciones_por_pr": 1.6,
-      "resueltos_sin_corregir": 8,
-      "ultima_fecha_pr": "2026-12-07",
-      "calificacion": 90,
-      "creditos_mes_actual": 55,
-      "propenso": true,
-      "categorias_propensas_mes_actual": [
-        "bug_logico",
-        "otro"
-      ],
-      "calificacion_bot_promedio": 91,
-      "complejidad_predominante": "Alta",
-      "lineas_agregadas": 7318,
-      "lineas_eliminadas": 5042,
-      "archivos_tocados": 181,
-      "categoria_mas_frecuente": "bug_logico",
-      "categoria_racha_meses": 1,
-      "categorias": {
-        "no_changelog_summary": 4,
-        "null_sin_validar": 1,
-        "bug_logico": 9,
-        "limites": 1,
-        "try_catch_faltante": 2,
-        "otro": 7,
-        "transaccion_incompleta": 1,
-        "posible_null_object": 1
-      },
-      "repos": [
-        "SIA_FRONT",
-        "SIA_API"
-      ],
-      "atencion": "critico",
-      "tendencia": "estable",
-      "riesgo_score": 54,
-      "riesgo_nivel": "medio",
-      "recomendacion": "Repaso de lógica de negocio: validar condicionales y flujos completos antes de integrar.",
-      "serie_mensual": [
-        {
-          "mes": "2026-12",
-          "hallazgos": 26,
-          "prs": 5,
-          "calificacion_mes": 90,
-          "categoria_top": "bug_logico",
-          "creditos_mes": 55,
-          "propenso_mes": true,
-          "categorias_propensas_mes": [
-            "bug_logico",
-            "otro"
-          ]
-        }
-      ],
-      "serie_diaria": [
-        {
-          "fecha": "2026-12-03",
-          "hallazgos": 3,
-          "prs": 2,
-          "calificacion_dia": 100,
-          "categoria_top": "no_changelog_summary"
-        },
-        {
-          "fecha": "2026-12-04",
-          "hallazgos": 12,
-          "prs": 1,
-          "calificacion_dia": 81,
-          "categoria_top": "bug_logico"
-        },
-        {
-          "fecha": "2026-12-07",
-          "hallazgos": 11,
-          "prs": 2,
-          "calificacion_dia": 84,
-          "categoria_top": "bug_logico"
         }
       ],
       "percentil_peor_equipo": 30
@@ -1087,6 +1096,85 @@
       "percentil_peor_equipo": 60
     },
     {
+      "autor": "Mauricio Gonzalez",
+      "email": "mauricio.gonzalez@scisa.com.mx",
+      "hallazgos": 13,
+      "bugs": 0,
+      "posibles_bugs": 6,
+      "estandar": 4,
+      "sugerencias": 3,
+      "prs_revisados": 3,
+      "promedio_hallazgos_por_pr": 4.3,
+      "promedio_iteraciones_por_pr": 1,
+      "resueltos_sin_corregir": 10,
+      "ultima_fecha_pr": "2026-12-08",
+      "calificacion": 95,
+      "creditos_mes_actual": 89,
+      "propenso": true,
+      "categorias_propensas_mes_actual": [
+        "otro"
+      ],
+      "calificacion_bot_promedio": 78.3,
+      "complejidad_predominante": "Baja",
+      "lineas_agregadas": 171,
+      "lineas_eliminadas": 39,
+      "archivos_tocados": 26,
+      "categoria_mas_frecuente": "otro",
+      "categoria_racha_meses": 1,
+      "categorias": {
+        "no_changelog_summary": 3,
+        "otro": 10
+      },
+      "repos": [
+        "PLDNET_Actinver",
+        "PLDNet_Bancrea",
+        "BANCREA_GIT"
+      ],
+      "atencion": "critico",
+      "tendencia": "estable",
+      "riesgo_score": 43,
+      "riesgo_nivel": "medio",
+      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
+      "serie_mensual": [
+        {
+          "mes": "2026-12",
+          "hallazgos": 13,
+          "prs": 3,
+          "calificacion_mes": 95,
+          "categoria_top": "otro",
+          "creditos_mes": 89,
+          "propenso_mes": true,
+          "categorias_propensas_mes": [
+            "otro"
+          ]
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-12-02",
+          "hallazgos": 1,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "no_changelog_summary"
+        },
+        {
+          "fecha": "2026-12-07",
+          "hallazgos": 7,
+          "prs": 1,
+          "calificacion_dia": 92,
+          "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-08",
+          "hallazgos": 5,
+          "prs": 1,
+          "calificacion_dia": 92,
+          "categoria_top": "otro"
+        }
+      ],
+      "percentil_peor_equipo": 65
+    },
+    {
       "autor": "José Celestino",
       "email": "jose.celestino@scisa.com.mx",
       "hallazgos": 14,
@@ -1186,7 +1274,7 @@
           "categoria_top": "sql"
         }
       ],
-      "percentil_peor_equipo": 65
+      "percentil_peor_equipo": 70
     },
     {
       "autor": "Samuel Galindo",
@@ -1265,7 +1353,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 70
+      "percentil_peor_equipo": 75
     },
     {
       "autor": "Michelle Ramirez",
@@ -1330,73 +1418,6 @@
           "prs": 1,
           "calificacion_dia": 92,
           "categoria_top": "bug_logico"
-        }
-      ],
-      "percentil_peor_equipo": 75
-    },
-    {
-      "autor": "Mauricio Gonzalez",
-      "email": "mauricio.gonzalez@scisa.com.mx",
-      "hallazgos": 8,
-      "bugs": 0,
-      "posibles_bugs": 4,
-      "estandar": 2,
-      "sugerencias": 2,
-      "prs_revisados": 2,
-      "promedio_hallazgos_por_pr": 4,
-      "promedio_iteraciones_por_pr": 1,
-      "resueltos_sin_corregir": 6,
-      "ultima_fecha_pr": "2026-12-07",
-      "calificacion": 96,
-      "creditos_mes_actual": 97,
-      "propenso": false,
-      "categorias_propensas_mes_actual": [],
-      "calificacion_bot_promedio": 82.5,
-      "complejidad_predominante": "Baja",
-      "lineas_agregadas": 134,
-      "lineas_eliminadas": 39,
-      "archivos_tocados": 24,
-      "categoria_mas_frecuente": "otro",
-      "categoria_racha_meses": 1,
-      "categorias": {
-        "no_changelog_summary": 2,
-        "otro": 6
-      },
-      "repos": [
-        "PLDNET_Actinver",
-        "PLDNet_Bancrea"
-      ],
-      "atencion": "critico",
-      "tendencia": "estable",
-      "riesgo_score": 42,
-      "riesgo_nivel": "medio",
-      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
-      "serie_mensual": [
-        {
-          "mes": "2026-12",
-          "hallazgos": 8,
-          "prs": 2,
-          "calificacion_mes": 96,
-          "categoria_top": "otro",
-          "creditos_mes": 97,
-          "propenso_mes": false,
-          "categorias_propensas_mes": []
-        }
-      ],
-      "serie_diaria": [
-        {
-          "fecha": "2026-12-02",
-          "hallazgos": 1,
-          "prs": 1,
-          "calificacion_dia": 100,
-          "categoria_top": "no_changelog_summary"
-        },
-        {
-          "fecha": "2026-12-07",
-          "hallazgos": 7,
-          "prs": 1,
-          "calificacion_dia": 92,
-          "categoria_top": "otro"
         }
       ],
       "percentil_peor_equipo": 80
@@ -2768,18 +2789,18 @@
       "repo": "SIA_API",
       "pr": "8110",
       "mes": "2026-12",
-      "fecha": "2026-12-07 18:59",
+      "fecha": "2026-12-08 09:18",
       "autor": "Ariadna Carreon",
       "autor_email": "ariadna.carreon@scisa.com.mx",
-      "iteracion": 1,
-      "calificacion_bot": 57,
-      "complejidad": "Media",
-      "bugs": 1,
-      "posibles_bugs": 0,
-      "estandares": 1,
-      "archivos": 9,
-      "lineas_agregadas": 50,
-      "lineas_eliminadas": 5,
+      "iteracion": 3,
+      "calificacion_bot": 84,
+      "complejidad": "Alta",
+      "bugs": 0,
+      "posibles_bugs": 1,
+      "estandares": 2,
+      "archivos": 11,
+      "lineas_agregadas": 135,
+      "lineas_eliminadas": 82,
       "tickets": null,
       "epic_ok": null,
       "concordancia": "N/A",
@@ -2802,6 +2823,27 @@
       "lineas_agregadas": 91,
       "lineas_eliminadas": 9,
       "tickets": "12560",
+      "epic_ok": "si",
+      "concordancia": "Parcial",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "BANCREA_GIT",
+      "pr": "8115",
+      "mes": "2026-12",
+      "fecha": "2026-12-08 10:43",
+      "autor": "Mauricio Gonzalez",
+      "autor_email": "mauricio.gonzalez@scisa.com.mx",
+      "iteracion": 1,
+      "calificacion_bot": 70,
+      "complejidad": "Media",
+      "bugs": 0,
+      "posibles_bugs": 1,
+      "estandares": 1,
+      "archivos": 2,
+      "lineas_agregadas": 37,
+      "lineas_eliminadas": 0,
+      "tickets": "12675",
       "epic_ok": "si",
       "concordancia": "Parcial",
       "modelo": "claude-haiku-5-5"
@@ -6928,7 +6970,7 @@
       "linea": "93",
       "mensaje": "Un valor nil (Sin definir) cae en la rama falsa y se traduce como \"No\" en la bitácora. Corrección: Distingue explícitamente nil antes de evaluar el booleano. Mantén el mismo texto que usa el modelo para el estado indefinido.",
       "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 18:59",
@@ -6946,7 +6988,7 @@
       "linea": "51",
       "mensaje": "El cambio de fixture_path a fixture_paths no tiene relación con el requerimiento de OC y se incluye en el mismo PR. Corrección: Sácalo de este PR y llévalo en uno aparte, o explica en la descripción por qué es necesario para que corran las nuevas specs.",
       "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 18:59",
@@ -6964,7 +7006,7 @@
       "linea": "15",
       "mensaje": "La validación obligatoria al crear se aplica a todos los tipos facturables sin que el diff muestre que los clientes de la API envían el nuevo campo. Corrección: Confirma con el frontend y los consumidores de la API que envían el campo antes de desplegar. Si no es así, considera un valor por defecto explícito o aplicar la validación solo cuando el campo llegue en la petición.",
       "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 18:59",
@@ -7181,6 +7223,240 @@
       "mensaje": "Conviertes una respuesta null de QEQDetect en un error de conexión, pero en el bloque visible del diff esa rama solo arma request.Comments y no llama a NotificationBlacklistProviderFail; el aviso de desconexión solo se dispara en otros bloques. Corrección: Separa este cambio del fix del spam: si el null es un problema real, corrígelo en su propio PR. Si se queda, confirma que esta rama también llama a NotificationBlacklistProviderFail(request.EntityId, (int)BlackListServicesProvider.Provider.QEQDetect) y agrega la prueba de null del punto 5.",
       "estado_comentario": "active",
       "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-08 09:08",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8110",
+      "iteracion": "2",
+      "autor": "Ariadna Carreon",
+      "tipo": "bug",
+      "categoria": "bug_logico",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "app/models/concerns/auditable.rb",
+      "linea": "93",
+      "mensaje": "Con value nil (Sin definir) la condición cae en la rama 'No', así que el historial registra 'No' en vez de 'Sin definir'. Corrección: Distingue nil antes del booleano para que 'Sin definir' se muestre como su propio valor. Agrega un caso de spec que cubra el cambio a nil.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-08 09:08",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8110",
+      "iteracion": "2",
+      "autor": "Ariadna Carreon",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "spec/rails_helper.rb",
+      "linea": "51",
+      "mensaje": "El cambio de fixture_path a fixture_paths no tiene relación con el ticket ni con la funcionalidad de orden de compra. Corrección: Sácalo de este PR y llévalo en uno aparte, con su propia justificación de versión de rspec-rails.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-08 09:08",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8110",
+      "iteracion": "2",
+      "autor": "Ariadna Carreon",
+      "tipo": "posible_bug",
+      "categoria": "limites",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "app/controllers/api/v1/projects_controller.rb",
+      "linea": "188",
+      "mensaje": "Al excluir requires_purchase_order del delete_if, un null o una cadena vacía se conservan y llegan a update. La validación solo corre en create, así que una actualización puede devolver la decisión a nil. Corrección: Conserva false, pero descarta nil y vacío para requires_purchase_order, igual que el resto de campos. Así la creación sigue exigiendo el valor y una actualización sin el campo no cambia nada.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-08 09:08",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8110",
+      "iteracion": "2",
+      "autor": "Ariadna Carreon",
+      "tipo": "changelog",
+      "categoria": "changelog_version",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "CHANGELOG.md",
+      "linea": "",
+      "mensaje": "Error de CHANGELOG: changelog_version",
+      "estado_comentario": null,
+      "resuelto_sin_corregir": null
+    },
+    {
+      "fecha": "2026-12-08 09:18",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8110",
+      "iteracion": "3",
+      "autor": "Ariadna Carreon",
+      "tipo": "posible_bug",
+      "categoria": "limites",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "app/models/project.rb",
+      "linea": "15",
+      "mensaje": "La validación usa on: :create, pero el spec 'no se pide en proyectos ya creados' prueba un update de un proyecto padre cuyo tipo pasa a facturable; el if solo depende de project_parent_id y scope_change_request_id, así que al crear un proyecto nuevo sin OC pero con tipo facturable la validación se dispara, mientras que los proyectos existentes con nil quedan sin validar en updates aunque cambien de tipo. Corrección: Define explícitamente si la regla aplica también a cambios de tipo. Si no aplica, documenta la excepción en el changelog y en el spec; si aplica, quita el on: :create y valida con el mismo if.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-08 09:18",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8110",
+      "iteracion": "3",
+      "autor": "Ariadna Carreon",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "app/models/project.rb",
+      "linea": "425",
+      "mensaje": "La lista de tipos facturables está hardcodeada en el modelo y ya existe lógica similar en el método invoiceable con literales de nombre de catálogo. Corrección: Centraliza los nombres de tipo en una constante compartida usada por ambos métodos, o documenta la duplicación.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-08 09:18",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8110",
+      "iteracion": "3",
+      "autor": "Ariadna Carreon",
+      "tipo": "estandar",
+      "categoria": "mala_gramatica",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "config/locales/es.yml",
+      "linea": "195",
+      "mensaje": "El mensaje de error describe el campo en lugar de indicar qué debe hacer el usuario. Corrección: Usa un mensaje accionable, por ejemplo: 'Indica si el proyecto requiere orden de compra (Sí o No)'. Ajusta el spec que lo compara.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-08 09:18",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8110",
+      "iteracion": "3",
+      "autor": "Ariadna Carreon",
+      "tipo": "changelog",
+      "categoria": "changelog_version",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "CHANGELOG.md",
+      "linea": "",
+      "mensaje": "Error de CHANGELOG: changelog_version",
+      "estado_comentario": null,
+      "resuelto_sin_corregir": null
+    },
+    {
+      "fecha": "2026-12-08 10:43",
+      "mes": "2026-12",
+      "repo": "BANCREA_GIT",
+      "pr": "8115",
+      "iteracion": "1",
+      "autor": "Mauricio Gonzalez",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "azure-pipeline.yml",
+      "linea": "14",
+      "mensaje": "Con el default en false, cualquier ejecución del pipeline sin cambiar parámetros publica en el feed de producción, sube al SFTP, envía correo y registra en el Excel. Corrección: Cambia el default de modoPrueba a true para que la ejecución segura sea la predeterminada. La corrida real debe requerir marcar modoPrueba=false de forma explícita.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-08 10:43",
+      "mes": "2026-12",
+      "repo": "BANCREA_GIT",
+      "pr": "8115",
+      "iteracion": "1",
+      "autor": "Mauricio Gonzalez",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "azure-pipeline.yml",
+      "linea": "9",
+      "mensaje": "El template de publicación se referencia por una rama, que puede cambiar sin revisión, en vez de un tag fijo. Corrección: Fija el template a un tag existente del repo SCISA_Packages antes de integrar el PR. Si el tag todavía no existe, documenta la excepción en el ticket.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-08 10:43",
+      "mes": "2026-12",
+      "repo": "BANCREA_GIT",
+      "pr": "8115",
+      "iteracion": "1",
+      "autor": "Mauricio Gonzalez",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "azure-pipeline.yml",
+      "linea": "20",
+      "mensaje": "El default de emailTo no es una dirección válida; solo tiene el dominio, así que no es un destinatario utilizable. Corrección: Deja el default vacío o un destinatario real del equipo, y valida en el pipeline que emailTo tenga formato de correo cuando modoPrueba sea false.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-08 10:43",
+      "mes": "2026-12",
+      "repo": "BANCREA_GIT",
+      "pr": "8115",
+      "iteracion": "1",
+      "autor": "Mauricio Gonzalez",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "FRONT/Scisa.Focys.Presentation.WPF/packages.config",
+      "linea": "5",
+      "mensaje": "Se agrega un paquete NuGet que el ticket no nombra y cuyo uso no aparece en el diff. En un csproj de estilo antiguo, packages.config por sí solo no basta para referenciar la DLL. Corrección: Confirma con el ticket o el desarrollador si el paquete es necesario para compilar. Si lo es, incluye su referencia en el .csproj y el código que lo usa; si no, quítalo del PR.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-08 10:43",
+      "mes": "2026-12",
+      "repo": "BANCREA_GIT",
+      "pr": "8115",
+      "iteracion": "1",
+      "autor": "Mauricio Gonzalez",
+      "tipo": "changelog",
+      "categoria": "no_changelog_summary",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "CHANGELOG",
+      "linea": "",
+      "mensaje": "Error de CHANGELOG: no_changelog_summary",
+      "estado_comentario": null,
+      "resuelto_sin_corregir": null
     }
   ]
 }
