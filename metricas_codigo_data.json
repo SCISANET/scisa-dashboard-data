@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:01:13",
+  "generated_at": "2026-12-08T22:01:06",
   "fuente": "https://scisa.visualstudio.com/SCISA_Common_IA/_git/SCISA_Metricas?path=/auditorias",
   "catalogo_errores": [
     {
@@ -119,12 +119,12 @@
     }
   ],
   "resumen": {
-    "total_hallazgos": 256,
-    "total_prs_analizados": 56,
+    "total_hallazgos": 260,
+    "total_prs_analizados": 57,
     "total_autores": 20,
-    "calificacion_promedio_global": 92.4,
+    "calificacion_promedio_global": 92.6,
     "autores_necesitan_atencion": 16,
-    "resueltos_sin_corregir": 53
+    "resueltos_sin_corregir": 54
   },
   "por_categoria": {
     "sql": 16,
@@ -134,7 +134,7 @@
     "magic_values": 10,
     "excepciones": 3,
     "estandar": 3,
-    "otro": 81,
+    "otro": 82,
     "async": 1,
     "no_changelog_summary": 14,
     "changelog_sin_ticket": 18,
@@ -142,19 +142,19 @@
     "null_sin_validar": 6,
     "sql_sin_parametrizar": 1,
     "limites": 8,
-    "posible_null_object": 5,
+    "posible_null_object": 6,
     "mala_gramatica": 2,
-    "transaccion_incompleta": 4,
+    "transaccion_incompleta": 5,
     "credenciales_hardcoded": 4,
     "changelog_ticket_ajeno": 1,
     "try_catch_faltante": 5,
     "dry": 2,
-    "no_lock": 2
+    "no_lock": 3
   },
   "por_repo": {
     "AFIRME_GIT": 55,
     "SIGLONET_Development": 1,
-    "Scisa.Identity.Server": 11,
+    "Scisa.Identity.Server": 15,
     "BANCREA_GIT": 19,
     "PLDNET_Actinver": 2,
     "SIGLONET_Bankaool": 57,
@@ -640,71 +640,6 @@
       "percentil_peor_equipo": 30
     },
     {
-      "autor": "Andrés Alejandro Parra",
-      "email": "alejandro.parra@scisa.com.mx",
-      "hallazgos": 7,
-      "bugs": 3,
-      "posibles_bugs": 1,
-      "estandar": 2,
-      "sugerencias": 1,
-      "prs_revisados": 3,
-      "promedio_hallazgos_por_pr": 2.3,
-      "promedio_iteraciones_por_pr": 1,
-      "resueltos_sin_corregir": 0,
-      "ultima_fecha_pr": "2026-12-07",
-      "calificacion": 90,
-      "creditos_mes_actual": 71,
-      "propenso": true,
-      "categorias_propensas_mes_actual": [
-        "credenciales_hardcoded"
-      ],
-      "calificacion_bot_promedio": 68,
-      "complejidad_predominante": "Media",
-      "lineas_agregadas": 109,
-      "lineas_eliminadas": 16,
-      "archivos_tocados": 12,
-      "categoria_mas_frecuente": "credenciales_hardcoded",
-      "categoria_racha_meses": 1,
-      "categorias": {
-        "credenciales_hardcoded": 3,
-        "otro": 2,
-        "try_catch_faltante": 1,
-        "no_changelog_summary": 1
-      },
-      "repos": [
-        "Scisa.Identity.Server"
-      ],
-      "atencion": "critico",
-      "tendencia": "estable",
-      "riesgo_score": 5,
-      "riesgo_nivel": "bajo",
-      "recomendacion": "Reforzar pruebas antes de subir el PR: cubrir casos borde y validar excepciones no controladas.",
-      "serie_mensual": [
-        {
-          "mes": "2026-12",
-          "hallazgos": 7,
-          "prs": 3,
-          "calificacion_mes": 90,
-          "categoria_top": "credenciales_hardcoded",
-          "creditos_mes": 71,
-          "propenso_mes": true,
-          "categorias_propensas_mes": [
-            "credenciales_hardcoded"
-          ]
-        }
-      ],
-      "serie_diaria": [
-        {
-          "fecha": "2026-12-07",
-          "hallazgos": 7,
-          "prs": 3,
-          "calificacion_dia": 90,
-          "categoria_top": "credenciales_hardcoded"
-        }
-      ],
-      "percentil_peor_equipo": 35
-    },
-    {
       "autor": "Ibrahim Esparza",
       "email": "ibrahim.esparza@scisa.com.mx",
       "hallazgos": 26,
@@ -792,7 +727,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 40
+      "percentil_peor_equipo": 35
     },
     {
       "autor": "Isaid Arena",
@@ -856,7 +791,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 45
+      "percentil_peor_equipo": 40
     },
     {
       "autor": "Andy Roberto Mesta Gonzalez",
@@ -869,7 +804,7 @@
       "prs_revisados": 10,
       "promedio_hallazgos_por_pr": 2.6,
       "promedio_iteraciones_por_pr": 2.2,
-      "resueltos_sin_corregir": 0,
+      "resueltos_sin_corregir": 1,
       "ultima_fecha_pr": "2026-12-07",
       "calificacion": 93,
       "creditos_mes_actual": 77,
@@ -899,8 +834,8 @@
       ],
       "atencion": "critico",
       "tendencia": "mejorando",
-      "riesgo_score": 22,
-      "riesgo_nivel": "bajo",
+      "riesgo_score": 42,
+      "riesgo_nivel": "medio",
       "recomendacion": "Repaso de lógica de negocio: validar condicionales y flujos completos antes de integrar.",
       "serie_mensual": [
         {
@@ -954,7 +889,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 50
+      "percentil_peor_equipo": 45
     },
     {
       "autor": "Diego Lara",
@@ -1023,7 +958,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 55
+      "percentil_peor_equipo": 50
     },
     {
       "autor": "Gerardo Rendon",
@@ -1091,6 +1026,81 @@
           "prs": 1,
           "calificacion_dia": 89,
           "categoria_top": "bug_logico"
+        }
+      ],
+      "percentil_peor_equipo": 55
+    },
+    {
+      "autor": "Andrés Alejandro Parra",
+      "email": "alejandro.parra@scisa.com.mx",
+      "hallazgos": 11,
+      "bugs": 3,
+      "posibles_bugs": 4,
+      "estandar": 3,
+      "sugerencias": 1,
+      "prs_revisados": 4,
+      "promedio_hallazgos_por_pr": 2.8,
+      "promedio_iteraciones_por_pr": 1.5,
+      "resueltos_sin_corregir": 0,
+      "ultima_fecha_pr": "2026-12-08",
+      "calificacion": 93,
+      "creditos_mes_actual": 71,
+      "propenso": true,
+      "categorias_propensas_mes_actual": [
+        "credenciales_hardcoded"
+      ],
+      "calificacion_bot_promedio": 73.5,
+      "complejidad_predominante": "Media",
+      "lineas_agregadas": 151,
+      "lineas_eliminadas": 19,
+      "archivos_tocados": 16,
+      "categoria_mas_frecuente": "credenciales_hardcoded",
+      "categoria_racha_meses": 1,
+      "categorias": {
+        "credenciales_hardcoded": 3,
+        "otro": 3,
+        "try_catch_faltante": 1,
+        "no_changelog_summary": 1,
+        "no_lock": 1,
+        "transaccion_incompleta": 1,
+        "posible_null_object": 1
+      },
+      "repos": [
+        "Scisa.Identity.Server"
+      ],
+      "atencion": "critico",
+      "tendencia": "estable",
+      "riesgo_score": 11,
+      "riesgo_nivel": "bajo",
+      "recomendacion": "Reforzar pruebas antes de subir el PR: cubrir casos borde y validar excepciones no controladas.",
+      "serie_mensual": [
+        {
+          "mes": "2026-12",
+          "hallazgos": 11,
+          "prs": 4,
+          "calificacion_mes": 93,
+          "categoria_top": "credenciales_hardcoded",
+          "creditos_mes": 71,
+          "propenso_mes": true,
+          "categorias_propensas_mes": [
+            "credenciales_hardcoded"
+          ]
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-12-07",
+          "hallazgos": 7,
+          "prs": 3,
+          "calificacion_dia": 90,
+          "categoria_top": "credenciales_hardcoded"
+        },
+        {
+          "fecha": "2026-12-08",
+          "hallazgos": 4,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "no_lock"
         }
       ],
       "percentil_peor_equipo": 60
@@ -2846,6 +2856,27 @@
       "tickets": "12675",
       "epic_ok": "si",
       "concordancia": "Parcial",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "Scisa.Identity.Server",
+      "pr": "8123",
+      "mes": "2026-12",
+      "fecha": "2026-12-08 15:40",
+      "autor": "Andrés Alejandro Parra",
+      "autor_email": "alejandro.parra@scisa.com.mx",
+      "iteracion": 3,
+      "calificacion_bot": 90,
+      "complejidad": "Alta",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 0,
+      "archivos": 4,
+      "lineas_agregadas": 42,
+      "lineas_eliminadas": 3,
+      "tickets": null,
+      "epic_ok": null,
+      "concordancia": "N/A",
       "modelo": "claude-haiku-5-5"
     }
   ],
@@ -5745,8 +5776,8 @@
       "archivo": "Services/SIGLONET/Business/Scisa.Focys.Entities/TreasuryAccount.cs",
       "linea": "587",
       "mensaje": "Al cambiar IsSwift() a SWIFT (5), una cuenta que tenga guardado LayoutBankCode = 10 dejará de reconocerse como SWIFT sin ningún error ni aviso. Corrección: Antes de mergear, consulta en la BD cuántas cuentas de tesorería tienen LayoutBankCode 10 u 11. Si hay alguna, define y aplica un script de migración de esos datos a 5 o 3 con respaldo previo y aprobación explícita. Si no hay ninguna, deja constancia en el PR de la consulta y su resultado.",
-      "estado_comentario": "active",
-      "resuelto_sin_corregir": false
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": true
     },
     {
       "fecha": "2026-12-07 11:27",
@@ -7457,6 +7488,78 @@
       "mensaje": "Error de CHANGELOG: no_changelog_summary",
       "estado_comentario": null,
       "resuelto_sin_corregir": null
+    },
+    {
+      "fecha": "2026-12-08 14:18",
+      "mes": "2026-12",
+      "repo": "Scisa.Identity.Server",
+      "pr": "8123",
+      "iteracion": "1",
+      "autor": "Andrés Alejandro Parra",
+      "tipo": "posible_bug",
+      "categoria": "no_lock",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "src/Controllers/v1/ApplicationController.cs",
+      "linea": "132",
+      "mensaje": "La comprobación FindByClientIdAsync y la escritura en Secret Manager no son atómicas: dos altas concurrentes con el mismo ClientId pueden pasar ambas la comprobación, y la que pierde la carrera en CreateAsync deja en Secret Manager un secreto distinto al del cliente que sí quedó creado. Corrección: Serializa el alta por ClientId con un candado (por ejemplo bandera en BD o lock del proceso) que cubra la comprobación, la escritura y CreateAsync. Alternativa: crear primero el cliente en Identity y guardar el secreto después, con compensación (eliminar el cliente) si el guardado falla. Confirma con el equipo cuál de las dos cuadra con la garantía de orden que describe el PR.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-08 15:40",
+      "mes": "2026-12",
+      "repo": "Scisa.Identity.Server",
+      "pr": "8123",
+      "iteracion": "3",
+      "autor": "Andrés Alejandro Parra",
+      "tipo": "posible_bug",
+      "categoria": "transaccion_incompleta",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "src/Controllers/v1/ApplicationController.cs",
+      "linea": "133",
+      "mensaje": "Si el guardado del secret falla y después DeleteAsync también lanza excepción, la excepción de borrado reemplaza la del guardado y el cliente queda creado sin secret en Secret Manager. Corrección: Envuelve DeleteAsync en su propio try/catch, registra el fallo de borrado con el logger que use esta clase y re-lanza siempre la excepción original del guardado con `throw;`, para que el error que ve quien llama sea la causa real.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-08 15:40",
+      "mes": "2026-12",
+      "repo": "Scisa.Identity.Server",
+      "pr": "8123",
+      "iteracion": "3",
+      "autor": "Andrés Alejandro Parra",
+      "tipo": "posible_bug",
+      "categoria": "posible_null_object",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "src/Controllers/v1/ApplicationController.cs",
+      "linea": "129",
+      "mensaje": "El operador `!` suprime la advertencia de nulo sobre ClientId, y la validación previa (IsValidSecretId) interpola ClientId sin verificar nulos, así que un ClientId nulo podría pasar la validación y generar un nombre de secreto incorrecto. Corrección: Valida explícitamente que ClientId no sea nulo ni vacío antes de la validación de Secret Manager, dentro de IsValidSecretId o justo antes de llamarla, y elimina el `!` una vez que el nulo esté descartado.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-08 15:40",
+      "mes": "2026-12",
+      "repo": "Scisa.Identity.Server",
+      "pr": "8123",
+      "iteracion": "3",
+      "autor": "Andrés Alejandro Parra",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "src/Controllers/v1/ApplicationController.cs",
+      "linea": "100",
+      "mensaje": "El mensaje dice que el ClientId tiene un formato inválido, pero la condición también es falsa si el tenant está vacío o el nombre completo supera el límite de Secret Manager, y en esos casos el mensaje culpa al ClientId. Corrección: Separa las causas: si el tenant es inválido, devuelve un mensaje específico de tenant; si el ClientId o la longitud no cumplen, usa el mensaje actual. Revisa también que el texto del recurso describa las reglas reales del patrón de Secret Manager.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
     }
   ]
 }
