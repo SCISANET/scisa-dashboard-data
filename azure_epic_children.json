@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:00:10.801Z",
+  "generated_at": "2026-12-08T15:00:07.433Z",
   "epics": [
     {
       "epic_id": 170,
@@ -11086,9 +11086,9 @@
         },
         {
           "id": 12653,
-          "titulo": "[BUG] SIGLONET - Integración contable: la consulta de credenciales a CyberArk está simulada",
-          "tipo": "Bug",
-          "estado": "New",
+          "titulo": "SIGLONET - Integración contable: la consulta de credenciales a CyberArk está simulada",
+          "tipo": "Task",
+          "estado": "To Do",
           "fecha_inicio": "2026-12-07",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-10",
@@ -11110,9 +11110,9 @@
           "id": 12655,
           "titulo": "[BUG] SIGLONET - Reportes de Contabilidad: logotipo, razón social y No. Lote incorrectos (Resumen del Proceso Contable y Reporte del último proceso contable)",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-07",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-07",
           "fecha_objetivo": "2026-12-10",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12655"
@@ -11136,7 +11136,7 @@
           "fecha_inicio": "2026-12-07",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-10",
-          "asignado": "Michelle Ramirez",
+          "asignado": "José Celestino",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12658"
         }
       ]
@@ -11493,89 +11493,6 @@
           "fecha_objetivo": "2026-10-09",
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12018"
-        }
-      ]
-    },
-    {
-      "epic_id": 12030,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "hijos": [
-        {
-          "id": 12031,
-          "titulo": "SIGLONET - Versión 3.12.100: Integración y Resolución de Errores No Bloqueantes Postproducción",
-          "tipo": "Feature",
-          "estado": "Done",
-          "fecha_inicio": "2026-10-06",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-10-13",
-          "asignado": "Isaid Arena",
-          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12031"
-        },
-        {
-          "id": 12302,
-          "titulo": "SIGLONET - Versión 3.12.107: Integración y Resolución de Errores Críticos, Altos Postproducción",
-          "tipo": "Feature",
-          "estado": "Done",
-          "fecha_inicio": "2026-10-31",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-11-06",
-          "asignado": "Isaid Arena",
-          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12302"
-        },
-        {
-          "id": 12341,
-          "titulo": "ME - Versión 2.4.12: Integración y Resolución de Errores No Bloqueantes Postproducción",
-          "tipo": "Feature",
-          "estado": "Done",
-          "fecha_inicio": "2026-11-04",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-11-18",
-          "asignado": "Gael Flores",
-          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12341"
-        },
-        {
-          "id": 12391,
-          "titulo": "SIGLONET - Versión 3.12.108: Integración y Resolución de Errores Críticos, Altos Postproducción",
-          "tipo": "Feature",
-          "estado": "Done",
-          "fecha_inicio": "2026-11-09",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-11-12",
-          "asignado": "Isaid Arena",
-          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12391"
-        },
-        {
-          "id": 12425,
-          "titulo": "SIGLONET - Versión 3.12.109: Integración y Resolución de Errores Críticos, Altos Postproducción",
-          "tipo": "Feature",
-          "estado": "In Progress",
-          "fecha_inicio": "2026-11-17",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-11-19",
-          "asignado": "Isaid Arena",
-          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12425"
-        },
-        {
-          "id": 12522,
-          "titulo": "SIGLONET - Versión 3.12.108-fix: Integración y Resolución de Errores Críticos, Altos Postproducción",
-          "tipo": "Feature",
-          "estado": "In Progress",
-          "fecha_inicio": "2026-11-24",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-11-24",
-          "asignado": "Isaid Arena",
-          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12522"
-        },
-        {
-          "id": 12553,
-          "titulo": "BBFX - Versión 2.4.14: Integración y Resolución de Errores No Bloqueantes Postproducción",
-          "tipo": "Feature",
-          "estado": "In Progress",
-          "fecha_inicio": "2026-11-26",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-11-26",
-          "asignado": "Isaid Arena",
-          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12553"
         }
       ]
     },
@@ -12921,7 +12838,7 @@
           "id": 12288,
           "titulo": "[OPT] Optimizar tiempos de respuesta en Tesorería > Ejecutar Pagos (Encontrar, selección e instrucción de liquidación)",
           "tipo": "Feature",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-10-29",
           "fecha_fin": "2026-12-07",
           "fecha_objetivo": "2026-11-07",
@@ -13909,34 +13826,6 @@
       ]
     },
     {
-      "epic_id": 12376,
-      "proyecto_azure": "BANCREA_GIT",
-      "hijos": [
-        {
-          "id": 12377,
-          "titulo": "Pipeline SIGLONET - Development",
-          "tipo": "Feature",
-          "estado": "On Hold",
-          "fecha_inicio": "2026-11-09",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-11-09",
-          "asignado": "Mauricio Gonzalez",
-          "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12377"
-        },
-        {
-          "id": 12378,
-          "titulo": "Pipeline SIGLONET - Master",
-          "tipo": "Feature",
-          "estado": "On Hold",
-          "fecha_inicio": "2026-11-10",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-11-10",
-          "asignado": "Mauricio Gonzalez",
-          "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12378"
-        }
-      ]
-    },
-    {
       "epic_id": 12391,
       "proyecto_azure": "BANBAJIO_GIT",
       "hijos": [
@@ -14475,11 +14364,6 @@
       ]
     },
     {
-      "epic_id": 12437,
-      "proyecto_azure": "BANCREA_GIT",
-      "hijos": []
-    },
-    {
       "epic_id": 12440,
       "proyecto_azure": "BANKAOOL_GIT",
       "hijos": [
@@ -14661,11 +14545,6 @@
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12595"
         }
       ]
-    },
-    {
-      "epic_id": 12445,
-      "proyecto_azure": "BANKAOOL_GIT",
-      "hijos": []
     },
     {
       "epic_id": 12446,
@@ -14874,11 +14753,6 @@
       ]
     },
     {
-      "epic_id": 12462,
-      "proyecto_azure": "BANCREA_GIT",
-      "hijos": []
-    },
-    {
       "epic_id": 12464,
       "proyecto_azure": "PLDNet Bancrea",
       "hijos": [
@@ -14952,7 +14826,7 @@
           "id": 12472,
           "titulo": "[RF-07] - Nueva Tarea - Ejecución de procesos “Centralización de Catálogos”",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-07",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-07",
@@ -15022,11 +14896,6 @@
           "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12503"
         }
       ]
-    },
-    {
-      "epic_id": 12508,
-      "proyecto_azure": "SCISA SIGLO PLDNet",
-      "hijos": []
     },
     {
       "epic_id": 12518,
@@ -15407,133 +15276,6 @@
       ]
     },
     {
-      "epic_id": 12606,
-      "proyecto_azure": "BANKAOOL_GIT",
-      "hijos": [
-        {
-          "id": 12608,
-          "titulo": "[RF-01] - Configuración del Nombre del Banco de Origen",
-          "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-10-19",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-10-20",
-          "asignado": "Brandon Ruiz",
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12608"
-        },
-        {
-          "id": 12609,
-          "titulo": "[RF-02] - Ajustar campo de cuenta para BIC / ABA / SWIFT",
-          "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-10-21",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-10-22",
-          "asignado": "Brandon Ruiz",
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12609"
-        },
-        {
-          "id": 12610,
-          "titulo": "[RE-03] - Generación Automática de Identificación Institucional Trasfit",
-          "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-10-23",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-10-26",
-          "asignado": "Brandon Ruiz",
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12610"
-        },
-        {
-          "id": 12611,
-          "titulo": "[RE-04] - Consolidación de Datos del Ordenante",
-          "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-10-27",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-10-28",
-          "asignado": "Brandon Ruiz",
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12611"
-        },
-        {
-          "id": 12612,
-          "titulo": "[RE-05] - Generación Automática del País del Ordenante/Beneficiario en base a la cuenta",
-          "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-10-29",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-10-30",
-          "asignado": "Brandon Ruiz",
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12612"
-        },
-        {
-          "id": 12613,
-          "titulo": "[RE-06] - Lógica de Países Involucrados para TIF",
-          "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-11-02",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-11-03",
-          "asignado": "Brandon Ruiz",
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12613"
-        },
-        {
-          "id": 12614,
-          "titulo": "[RE-07] - Gestión de Banco Intermediario",
-          "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-11-04",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-11-05",
-          "asignado": "Brandon Ruiz",
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12614"
-        },
-        {
-          "id": 12615,
-          "titulo": "[RF-08] - Captura del Sexo en la pantalla de Cliente",
-          "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-11-06",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-11-06",
-          "asignado": "Brandon Ruiz",
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12615"
-        },
-        {
-          "id": 12616,
-          "titulo": "[IC-01] - Ajuste de columnas trasfit",
-          "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-11-09",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-11-10",
-          "asignado": "Brandon Ruiz",
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12616"
-        },
-        {
-          "id": 12617,
-          "titulo": "[IC-02] - Ajuste de columnas TIF",
-          "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-11-11",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-11-12",
-          "asignado": "Brandon Ruiz",
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12617"
-        },
-        {
-          "id": 12619,
-          "titulo": "[RF-00] - Documentación",
-          "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-12-03",
-          "fecha_fin": null,
-          "fecha_objetivo": "2026-11-13",
-          "asignado": "Brandon Ruiz",
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12619"
-        }
-      ]
-    },
-    {
       "epic_id": 12620,
       "proyecto_azure": "BancoBase_GIT",
       "hijos": []
@@ -15596,8 +15338,8 @@
           "id": 12667,
           "titulo": "CORPLD-11349 (Script de configuración RF-07 incorrecto: elimina valores y parámetros y deja bloqueada la alarma SPID en DEV)",
           "tipo": "Bug",
-          "estado": "New",
-          "fecha_inicio": "2026-12-07",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-08",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-09",
           "asignado": "Jairo Jahir Chavarria Maldonado",
@@ -15744,12 +15486,61 @@
       ]
     },
     {
-      "epic_id": 12669,
+      "epic_id": 12670,
+      "proyecto_azure": "BANCREA_GIT",
+      "hijos": [
+        {
+          "id": 12377,
+          "titulo": "Pipeline SIGLONET - Development",
+          "tipo": "Feature",
+          "estado": "On Hold",
+          "fecha_inicio": "2026-11-09",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-11-09",
+          "asignado": "Mauricio Gonzalez",
+          "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12377"
+        },
+        {
+          "id": 12378,
+          "titulo": "Pipeline SIGLONET - Master",
+          "tipo": "Feature",
+          "estado": "On Hold",
+          "fecha_inicio": "2026-11-10",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-11-10",
+          "asignado": "Mauricio Gonzalez",
+          "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12378"
+        },
+        {
+          "id": 12675,
+          "titulo": "Agregar y ejecutar pipelines Bancrea - Envíos Excel - v4.11.5",
+          "tipo": "Feature",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-08",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-11",
+          "asignado": "Mauricio Gonzalez",
+          "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12675"
+        }
+      ]
+    },
+    {
+      "epic_id": 12673,
       "proyecto_azure": "BANBAJIO_GIT",
-      "hijos": []
+      "hijos": [
+        {
+          "id": 12674,
+          "titulo": "[BUG-BBFX-SIGLONET] - Órdenes - El Módulo de Órdenes calcula mal los tipos de cambio con spread del cliente y está oculto en BBFX",
+          "tipo": "Bug",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-08",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-11",
+          "asignado": "Isaid Arena",
+          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12674"
+        }
+      ]
     }
   ],
-  "notas": [
-    "fecha_inicio = StartDate (fallback CreatedDate); fecha_fin = FinishDate (fallback ClosedDate); fecha_objetivo = TargetDate del propio hijo."
-  ]
+  "notas": "Hijos directos de cada Epic. tiene_reincidencia se conserva del archivo anterior, no se recalcula aquí (ver refresh_carga_azure.js)."
 }
