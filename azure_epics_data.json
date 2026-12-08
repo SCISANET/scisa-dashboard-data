@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:00:10.761Z",
+  "generated_at": "2026-12-08T15:00:07.403Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -121,8 +121,8 @@
           "fecha_objetivo": null,
           "asignado": "Claudia Loya",
           "total_hijos": 3,
-          "hijos_cerrados": 3,
-          "pct_progreso": 100,
+          "hijos_cerrados": 2,
+          "pct_progreso": 67,
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/9781"
         },
         {
@@ -133,8 +133,8 @@
           "fecha_objetivo": null,
           "asignado": null,
           "total_hijos": 11,
-          "hijos_cerrados": 11,
-          "pct_progreso": 100,
+          "hijos_cerrados": 10,
+          "pct_progreso": 91,
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/9859"
         },
         {
@@ -169,8 +169,8 @@
           "fecha_objetivo": "2026-03-25",
           "asignado": "Jesus Martínez",
           "total_hijos": 2,
-          "hijos_cerrados": 2,
-          "pct_progreso": 100,
+          "hijos_cerrados": 1,
+          "pct_progreso": 50,
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/10245"
         },
         {
@@ -193,8 +193,8 @@
           "fecha_objetivo": null,
           "asignado": "Jesus Martínez",
           "total_hijos": 12,
-          "hijos_cerrados": 10,
-          "pct_progreso": 83,
+          "hijos_cerrados": 2,
+          "pct_progreso": 17,
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/10514"
         },
         {
@@ -241,8 +241,8 @@
           "fecha_objetivo": null,
           "asignado": "Jesus Martínez",
           "total_hijos": 6,
-          "hijos_cerrados": 6,
-          "pct_progreso": 100,
+          "hijos_cerrados": 1,
+          "pct_progreso": 17,
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/10671"
         },
         {
@@ -265,8 +265,8 @@
           "fecha_objetivo": "2026-06-12",
           "asignado": "Jesus Martínez",
           "total_hijos": 3,
-          "hijos_cerrados": 3,
-          "pct_progreso": 100,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/11098"
         },
         {
@@ -373,8 +373,8 @@
           "fecha_objetivo": "2026-10-19",
           "asignado": "Alejandro Martinez",
           "total_hijos": 8,
-          "hijos_cerrados": 8,
-          "pct_progreso": 100,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/11859"
         },
         {
@@ -474,8 +474,8 @@
           "fecha_objetivo": "2026-11-06",
           "asignado": "Michelle Ramirez",
           "total_hijos": 17,
-          "hijos_cerrados": 11,
-          "pct_progreso": 65,
+          "hijos_cerrados": 12,
+          "pct_progreso": 71,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/11968"
         },
         {
@@ -688,18 +688,6 @@
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11990"
         },
         {
-          "id": 12030,
-          "titulo": "SCISA_03477_Estabilización versión_Estabilización Post-Lanzamiento: Resolución de Incidencias No Bloqueantes (QA y Usuarios)",
-          "estado": "In Progress",
-          "fecha_inicio": "2026-10-06",
-          "fecha_objetivo": "2026-12-01",
-          "asignado": "Gael Flores",
-          "total_hijos": 7,
-          "hijos_cerrados": 4,
-          "pct_progreso": 57,
-          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12030"
-        },
-        {
           "id": 12031,
           "titulo": "V.3.12.100: Integración y Resolución de Errores No Bloqueantes Postproducción",
           "estado": "Done",
@@ -839,21 +827,21 @@
           "fecha_objetivo": "2026-12-04",
           "asignado": "Isaid Arena",
           "total_hijos": 2,
-          "hijos_cerrados": 2,
-          "pct_progreso": 100,
+          "hijos_cerrados": 1,
+          "pct_progreso": 50,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12622"
         },
         {
-          "id": 12669,
-          "titulo": "Epic 12622: V.3.12.111 - Full - Integración y Resolución de Errores Críticos, Altos Postproducción",
+          "id": 12673,
+          "titulo": "SCISA_03512 - BBFX - Órdenes",
           "estado": "In Progress",
-          "fecha_inicio": "2026-12-07",
+          "fecha_inicio": "2026-12-08",
           "fecha_objetivo": "2026-12-11",
           "asignado": "Isaid Arena",
-          "total_hijos": 0,
+          "total_hijos": 1,
           "hijos_cerrados": 0,
           "pct_progreso": 0,
-          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12669"
+          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12673"
         }
       ]
     },
@@ -868,8 +856,8 @@
           "fecha_objetivo": "2026-05-10",
           "asignado": "Mauricio Gonzalez",
           "total_hijos": 9,
-          "hijos_cerrados": 9,
-          "pct_progreso": 100,
+          "hijos_cerrados": 8,
+          "pct_progreso": 89,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/9626"
         },
         {
@@ -1024,8 +1012,8 @@
           "fecha_objetivo": null,
           "asignado": "Jose Carlos Valdez",
           "total_hijos": 1,
-          "hijos_cerrados": 1,
-          "pct_progreso": 100,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/10922"
         },
         {
@@ -1036,8 +1024,8 @@
           "fecha_objetivo": null,
           "asignado": "Jose Carlos Valdez",
           "total_hijos": 1,
-          "hijos_cerrados": 1,
-          "pct_progreso": 100,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/10923"
         },
         {
@@ -1219,18 +1207,6 @@
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12056"
-        },
-        {
-          "id": 12157,
-          "titulo": "Manejo de variables en memoria eFact - tareas monitor WS: Tareas cicladas sin funcionar",
-          "estado": "Done",
-          "fecha_inicio": "2026-10-17",
-          "fecha_objetivo": "2026-10-23",
-          "asignado": "Mauricio Gonzalez",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 100,
-          "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12157"
         },
         {
           "id": 12370,
@@ -1658,18 +1634,6 @@
           "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12163"
         },
         {
-          "id": 12376,
-          "titulo": "SCISA_03313_Creación de Pipelines",
-          "estado": "On Hold",
-          "fecha_inicio": "2026-11-10",
-          "fecha_objetivo": "2026-11-13",
-          "asignado": "Mauricio Gonzalez",
-          "total_hijos": 2,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
-          "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12376"
-        },
-        {
           "id": 12417,
           "titulo": "SCISA_03009",
           "estado": "Done",
@@ -1725,8 +1689,8 @@
           "fecha_objetivo": "2026-11-17",
           "asignado": "Hervey Moreno",
           "total_hijos": 6,
-          "hijos_cerrados": 6,
-          "pct_progreso": 100,
+          "hijos_cerrados": 3,
+          "pct_progreso": 50,
           "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12433"
         },
         {
@@ -1740,30 +1704,6 @@
           "hijos_cerrados": 1,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12435"
-        },
-        {
-          "id": 12437,
-          "titulo": "V42",
-          "estado": "New",
-          "fecha_inicio": "2026-11-17",
-          "fecha_objetivo": "2026-11-17",
-          "asignado": null,
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
-          "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12437"
-        },
-        {
-          "id": 12462,
-          "titulo": "SCISA_03483",
-          "estado": "New",
-          "fecha_inicio": "2026-11-24",
-          "fecha_objetivo": "2026-12-11",
-          "asignado": "Jesury Garcia",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
-          "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12462"
         },
         {
           "id": 12476,
@@ -1797,9 +1737,21 @@
           "fecha_objetivo": "2026-11-30",
           "asignado": "Hervey Moreno",
           "total_hijos": 1,
-          "hijos_cerrados": 1,
-          "pct_progreso": 100,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12577"
+        },
+        {
+          "id": 12670,
+          "titulo": "SCISA_03313_Creación de Pipelines",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-07",
+          "fecha_objetivo": "2026-12-11",
+          "asignado": "Mauricio Gonzalez",
+          "total_hijos": 3,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12670"
         }
       ]
     },
@@ -1958,8 +1910,8 @@
           "fecha_objetivo": "2026-10-16",
           "asignado": "Astrid Ovalle",
           "total_hijos": 8,
-          "hijos_cerrados": 6,
-          "pct_progreso": 75,
+          "hijos_cerrados": 1,
+          "pct_progreso": 13,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/11795"
         },
         {
@@ -1970,8 +1922,8 @@
           "fecha_objetivo": "2026-10-05",
           "asignado": "Astrid Ovalle",
           "total_hijos": 5,
-          "hijos_cerrados": 4,
-          "pct_progreso": 80,
+          "hijos_cerrados": 3,
+          "pct_progreso": 60,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/11989"
         },
         {
@@ -2006,8 +1958,8 @@
           "fecha_objetivo": "2026-12-10",
           "asignado": "Astrid Ovalle",
           "total_hijos": 12,
-          "hijos_cerrados": 2,
-          "pct_progreso": 17,
+          "hijos_cerrados": 1,
+          "pct_progreso": 8,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12255"
         },
         {
@@ -2020,8 +1972,8 @@
           "total_hijos": 8,
           "hijos_cerrados": 8,
           "pct_progreso": 100,
-          "tiene_reincidencia": true,
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12337"
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12337",
+          "tiene_reincidencia": true
         },
         {
           "id": 12343,
@@ -2060,18 +2012,6 @@
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12440"
         },
         {
-          "id": 12445,
-          "titulo": "V.1.1.3",
-          "estado": "New",
-          "fecha_inicio": "2026-11-18",
-          "fecha_objetivo": "2026-11-18",
-          "asignado": "Andy Roberto Mesta Gonzalez",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12445"
-        },
-        {
           "id": 12447,
           "titulo": "v.1.1.2",
           "estado": "Done",
@@ -2103,8 +2043,8 @@
           "fecha_objetivo": "2026-11-18",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "total_hijos": 5,
-          "hijos_cerrados": 5,
-          "pct_progreso": 100,
+          "hijos_cerrados": 4,
+          "pct_progreso": 80,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12450"
         },
         {
@@ -2115,8 +2055,8 @@
           "fecha_objetivo": "2026-12-04",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "total_hijos": 4,
-          "hijos_cerrados": 4,
-          "pct_progreso": 100,
+          "hijos_cerrados": 3,
+          "pct_progreso": 75,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12536"
         },
         {
@@ -2142,18 +2082,6 @@
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12558"
-        },
-        {
-          "id": 12606,
-          "titulo": "SCISA_POC",
-          "estado": "New",
-          "fecha_inicio": "2026-12-03",
-          "fecha_objetivo": "2026-12-18",
-          "asignado": "Astrid Ovalle",
-          "total_hijos": 11,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12606"
         }
       ]
     },
@@ -2914,8 +2842,8 @@
           "total_hijos": 21,
           "hijos_cerrados": 21,
           "pct_progreso": 100,
-          "tiene_reincidencia": true,
-          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12301"
+          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12301",
+          "tiene_reincidencia": true
         },
         {
           "id": 12441,
@@ -3129,7 +3057,7 @@
         {
           "id": 12396,
           "titulo": "SCISA_03313_Creación de Pipelines",
-          "estado": "In Progress",
+          "estado": "On Hold",
           "fecha_inicio": "2026-12-03",
           "fecha_objetivo": "2026-12-11",
           "asignado": "Mauricio Gonzalez",
@@ -3146,8 +3074,8 @@
           "fecha_objetivo": "2026-12-11",
           "asignado": "Jesury Garcia",
           "total_hijos": 8,
-          "hijos_cerrados": 6,
-          "pct_progreso": 75,
+          "hijos_cerrados": 7,
+          "pct_progreso": 88,
           "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12464"
         },
         {
@@ -3432,18 +3360,6 @@
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12248"
         },
         {
-          "id": 12436,
-          "titulo": "v2.12.8",
-          "estado": "Done",
-          "fecha_inicio": "2026-08-10",
-          "fecha_objetivo": "2026-08-14",
-          "asignado": "Orlando Ruben De la Rosa Garcia",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 100,
-          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12436"
-        },
-        {
           "id": 12442,
           "titulo": "SCISA_03313_Creación de Pipelines",
           "estado": "In Progress",
@@ -3641,8 +3557,8 @@
           "fecha_objetivo": "2026-08-20",
           "asignado": "Carlos Arturo Saldivar Morales",
           "total_hijos": 9,
-          "hijos_cerrados": 8,
-          "pct_progreso": 89,
+          "hijos_cerrados": 7,
+          "pct_progreso": 78,
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11318"
         },
         {
@@ -3713,8 +3629,8 @@
           "fecha_objetivo": "2026-10-09",
           "asignado": "Gael Flores",
           "total_hijos": 5,
-          "hijos_cerrados": 5,
-          "pct_progreso": 100,
+          "hijos_cerrados": 2,
+          "pct_progreso": 40,
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11861"
         },
         {
@@ -3776,18 +3692,6 @@
           "hijos_cerrados": 9,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12236"
-        },
-        {
-          "id": 12508,
-          "titulo": "LTS v.4.0.Z",
-          "estado": "New",
-          "fecha_inicio": "2026-11-23",
-          "fecha_objetivo": "2026-11-27",
-          "asignado": null,
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
-          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12508"
         },
         {
           "id": 12632,
@@ -5699,14 +5603,8 @@
     }
   ],
   "resumen_global": {
-    "total_proyectos": 18,
-    "total_proyectos_sin_epics": 1,
-    "total_epics": 277,
-    "epics_sin_avance": 69,
-    "epics_completados": 190,
-    "proyectos_sin_epics": [
-      "BRIDGECAPITAL_GIT"
-    ]
+    "total_proyectos": 42,
+    "total_epics": 449
   },
   "notas": [
     "Generado por script (REST API de Azure DevOps), sin LLM.",
