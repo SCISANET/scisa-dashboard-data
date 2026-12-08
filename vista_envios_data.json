@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:00:18.809Z",
+  "generated_at": "2026-12-08T18:00:19.425Z",
   "envios": [
     {
       "cliente": "PLD SCISA",
@@ -59,6 +59,16 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12275",
       "backlog": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12275",
+      "pipe": "true"
+    },
+    {
+      "cliente": "PLD SCISA",
+      "ambiente_cliente": "LTS",
+      "version": "4.0.6",
+      "fecha_envio": "2026-12-03",
+      "producto": null,
+      "ruta_artifact": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_backlogs/backlog/SCISA%20SIGLO%20PLDNet%20Team/Epics?workitem=11318",
+      "backlog": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_backlogs/backlog/SCISA%20SIGLO%20PLDNet%20Team/Epics?workitem=11318",
       "pipe": "true"
     },
     {
@@ -410,6 +420,16 @@
       "ruta_artifact": "📝",
       "backlog": "📝",
       "pipe": null
+    },
+    {
+      "cliente": "BANCREA",
+      "ambiente_cliente": "Desarrollo",
+      "version": "1.0.51-202612081746",
+      "fecha_envio": "2026-12-08",
+      "producto": null,
+      "ruta_artifact": "Versión",
+      "backlog": null,
+      "pipe": "true"
     },
     {
       "cliente": "ACTINVER",
