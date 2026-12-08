@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:30:00.000Z",
+  "generated_at": "2026-12-08T14:56:26.188Z",
   "tickets_estancados": [
     {
       "id": 6499,
@@ -1564,10 +1564,10 @@
       "asignado": null,
       "fecha_creacion": "2021-03-17",
       "fecha_ultimo_cambio": "2021-03-18",
-      "dias_sin_actividad": 2089,
+      "dias_sin_actividad": 2090,
       "fecha_inicio": null,
       "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/GestorCFDI%20-%20GIT/_workitems/edit/2378"
+      "url": "https://dev.azure.com/scisa/GestorCFDI%20-%20GIT/_workitems/edit/2378"
     },
     {
       "id": 2383,
@@ -1578,10 +1578,10 @@
       "asignado": null,
       "fecha_creacion": "2021-03-17",
       "fecha_ultimo_cambio": "2021-03-18",
-      "dias_sin_actividad": 2089,
+      "dias_sin_actividad": 2090,
       "fecha_inicio": null,
       "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/GestorCFDI%20-%20GIT/_workitems/edit/2383"
+      "url": "https://dev.azure.com/scisa/GestorCFDI%20-%20GIT/_workitems/edit/2383"
     },
     {
       "id": 2386,
@@ -1592,10 +1592,10 @@
       "asignado": null,
       "fecha_creacion": "2021-03-17",
       "fecha_ultimo_cambio": "2021-03-18",
-      "dias_sin_actividad": 2089,
+      "dias_sin_actividad": 2090,
       "fecha_inicio": null,
       "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/GestorCFDI%20-%20GIT/_workitems/edit/2386"
+      "url": "https://dev.azure.com/scisa/GestorCFDI%20-%20GIT/_workitems/edit/2386"
     },
     {
       "id": 2391,
@@ -1606,10 +1606,10 @@
       "asignado": null,
       "fecha_creacion": "2021-03-17",
       "fecha_ultimo_cambio": "2021-03-18",
-      "dias_sin_actividad": 2089,
+      "dias_sin_actividad": 2090,
       "fecha_inicio": null,
       "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/GestorCFDI%20-%20GIT/_workitems/edit/2391"
+      "url": "https://dev.azure.com/scisa/GestorCFDI%20-%20GIT/_workitems/edit/2391"
     },
     {
       "id": 2414,
@@ -1623,7 +1623,7 @@
       "dias_sin_actividad": 2051,
       "fecha_inicio": null,
       "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/GestorCFDI%20-%20GIT/_workitems/edit/2414"
+      "url": "https://dev.azure.com/scisa/GestorCFDI%20-%20GIT/_workitems/edit/2414"
     },
     {
       "id": 2635,
@@ -1634,10 +1634,10 @@
       "asignado": null,
       "fecha_creacion": "2021-08-06",
       "fecha_ultimo_cambio": "2021-08-06",
-      "dias_sin_actividad": 1948,
+      "dias_sin_actividad": 1949,
       "fecha_inicio": null,
       "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/GestorCFDI%20-%20GIT/_workitems/edit/2635"
+      "url": "https://dev.azure.com/scisa/GestorCFDI%20-%20GIT/_workitems/edit/2635"
     },
     {
       "id": 3933,
@@ -1651,7 +1651,7 @@
       "dias_sin_actividad": 1510,
       "fecha_inicio": null,
       "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/DescargaSAT%20-%20GIT/_workitems/edit/3933"
+      "url": "https://dev.azure.com/scisa/DescargaSAT%20-%20GIT/_workitems/edit/3933"
     },
     {
       "id": 3934,
@@ -1665,119 +1665,7 @@
       "dias_sin_actividad": 1510,
       "fecha_inicio": null,
       "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/DescargaSAT%20-%20GIT/_workitems/edit/3934"
-    },
-    {
-      "id": 6463,
-      "titulo": "Revisar tema de errores y archivos",
-      "tipo": "Feature",
-      "estado": "New",
-      "proyecto_azure": "SUMMA",
-      "asignado": "Jorge Arce <jorge.arce@scisa.com.mx>",
-      "fecha_creacion": "2024-03-07",
-      "fecha_ultimo_cambio": "2024-03-07",
-      "dias_sin_actividad": 1005,
-      "fecha_inicio": null,
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/6463"
-    },
-    {
-      "id": 6499,
-      "titulo": " Resolver el tema de las lentitudes cuando se consulta volumen considerable usando el \"SqlArbitraryDAO\"",
-      "tipo": "Bug",
-      "estado": "New",
-      "proyecto_azure": "SCISA_FRAMEWORK_2013_GIT",
-      "asignado": "Jose Contreras <jose.contreras@scisa.com.mx>",
-      "fecha_creacion": "2024-03-11",
-      "fecha_ultimo_cambio": "2024-03-11",
-      "dias_sin_actividad": 1000,
-      "fecha_inicio": null,
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SCISA_FRAMEWORK_2013_GIT/_workitems/edit/6499"
-    },
-    {
-      "id": 6525,
-      "titulo": "El usuario puede crear usuarios",
-      "tipo": "Feature",
-      "estado": "New",
-      "proyecto_azure": "SUMMA",
-      "asignado": "Jorge Arce <jorge.arce@scisa.com.mx>",
-      "fecha_creacion": "2024-03-12",
-      "fecha_ultimo_cambio": "2026-12-01",
-      "dias_sin_actividad": 5,
-      "fecha_inicio": null,
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/6525"
-    },
-    {
-      "id": 6639,
-      "titulo": "Agregar escenarios de prueba para policy scopes",
-      "tipo": "Feature",
-      "estado": "New",
-      "proyecto_azure": "SUMMA",
-      "asignado": "Gerardo Rendon <gerardo.rendon@scisa.com.mx>",
-      "fecha_creacion": "2024-04-12",
-      "fecha_ultimo_cambio": "2024-04-12",
-      "dias_sin_actividad": 968,
-      "fecha_inicio": null,
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/6639"
-    },
-    {
-      "id": 6690,
-      "titulo": "Widgets Resizables ",
-      "tipo": "Feature",
-      "estado": "New",
-      "proyecto_azure": "SUMMA",
-      "asignado": "Carlos Torres <carlos.torres@scisa.com.mx>",
-      "fecha_creacion": "2024-04-22",
-      "fecha_ultimo_cambio": "2024-04-22",
-      "dias_sin_actividad": 958,
-      "fecha_inicio": null,
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/6690"
-    },
-    {
-      "id": 6803,
-      "titulo": "Refactorizar T6788 11. El usuario puede consultar lo que se intenta importar del requestPayload",
-      "tipo": "Bug",
-      "estado": "New",
-      "proyecto_azure": "Scisa.Siglo.PLD.Importer",
-      "asignado": "Jose Contreras <jose.contreras@scisa.com.mx>",
-      "fecha_creacion": "2024-05-21",
-      "fecha_ultimo_cambio": "2024-05-21",
-      "dias_sin_actividad": 929,
-      "fecha_inicio": null,
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/Scisa.Siglo.PLD.Importer/_workitems/edit/6803"
-    },
-    {
-      "id": 6813,
-      "titulo": "Refactor en la estructura entera de Componentes de Scisa Componentes y LiteTable",
-      "tipo": "Feature",
-      "estado": "New",
-      "proyecto_azure": "SUMMA",
-      "asignado": "Carlos Torres <carlos.torres@scisa.com.mx>",
-      "fecha_creacion": "2024-05-23",
-      "fecha_ultimo_cambio": "2024-05-23",
-      "dias_sin_actividad": 927,
-      "fecha_inicio": null,
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/6813"
-    },
-    {
-      "id": 6815,
-      "titulo": "Documentación de vue-mega-blocks",
-      "tipo": "Feature",
-      "estado": "New",
-      "proyecto_azure": "SUMMA",
-      "asignado": "Carlos Torres <carlos.torres@scisa.com.mx>",
-      "fecha_creacion": "2024-05-23",
-      "fecha_ultimo_cambio": "2024-05-23",
-      "dias_sin_actividad": 927,
-      "fecha_inicio": null,
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/6815"
+      "url": "https://dev.azure.com/scisa/DescargaSAT%20-%20GIT/_workitems/edit/3934"
     },
     {
       "id": 6821,
@@ -1791,35 +1679,7 @@
       "dias_sin_actividad": 924,
       "fecha_inicio": null,
       "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/6821"
-    },
-    {
-      "id": 6822,
-      "titulo": "Notificar a los usuarios del banco cuando hay una solicitud pendiente de validar",
-      "tipo": "Feature",
-      "estado": "New",
-      "proyecto_azure": "SUMMA",
-      "asignado": "Alejandro Martinez <alexandro.martinez@scisa.com.mx>",
-      "fecha_creacion": "2024-05-27",
-      "fecha_ultimo_cambio": "2024-05-27",
-      "dias_sin_actividad": 924,
-      "fecha_inicio": null,
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/6822"
-    },
-    {
-      "id": 6911,
-      "titulo": "Validar con Identity que no exista un usuario con el correo que se ha registrado",
-      "tipo": "Feature",
-      "estado": "New",
-      "proyecto_azure": "SUMMA",
-      "asignado": "Gerardo Rendon <gerardo.rendon@scisa.com.mx>",
-      "fecha_creacion": "2024-06-17",
-      "fecha_ultimo_cambio": "2024-06-17",
-      "dias_sin_actividad": 902,
-      "fecha_inicio": null,
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/6911"
+      "url": "https://dev.azure.com/scisa/SUMMA/_workitems/edit/6821"
     },
     {
       "id": 6939,
@@ -1830,10 +1690,10 @@
       "asignado": "Gerardo Rendon <gerardo.rendon@scisa.com.mx>",
       "fecha_creacion": "2024-06-21",
       "fecha_ultimo_cambio": "2024-06-21",
-      "dias_sin_actividad": 898,
+      "dias_sin_actividad": 899,
       "fecha_inicio": null,
       "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/6939"
+      "url": "https://dev.azure.com/scisa/SUMMA/_workitems/edit/6939"
     },
     {
       "id": 7000,
@@ -1844,38 +1704,10 @@
       "asignado": null,
       "fecha_creacion": "2024-07-02",
       "fecha_ultimo_cambio": "2024-07-02",
-      "dias_sin_actividad": 887,
+      "dias_sin_actividad": 888,
       "fecha_inicio": null,
       "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/7000"
-    },
-    {
-      "id": 7020,
-      "titulo": "Version Mobile para widgets en el dashboard ",
-      "tipo": "Feature",
-      "estado": "New",
-      "proyecto_azure": "SUMMA",
-      "asignado": "Carlos Torres <carlos.torres@scisa.com.mx>",
-      "fecha_creacion": "2024-07-03",
-      "fecha_ultimo_cambio": "2024-07-03",
-      "dias_sin_actividad": 886,
-      "fecha_inicio": null,
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/7020"
-    },
-    {
-      "id": 7029,
-      "titulo": "Guia Frontend",
-      "tipo": "Feature",
-      "estado": "New",
-      "proyecto_azure": "Scisa.Siglo.PLD.Importer",
-      "asignado": "Noel Alejandro <noel.gonzalez@scisa.com.mx>",
-      "fecha_creacion": "2024-07-05",
-      "fecha_ultimo_cambio": "2024-08-01",
-      "dias_sin_actividad": 857,
-      "fecha_inicio": null,
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/Scisa.Siglo.PLD.Importer/_workitems/edit/7029"
+      "url": "https://dev.azure.com/scisa/SUMMA/_workitems/edit/7000"
     },
     {
       "id": 7116,
@@ -1889,119 +1721,21 @@
       "dias_sin_actividad": 872,
       "fecha_inicio": null,
       "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/7116"
+      "url": "https://dev.azure.com/scisa/SUMMA/_workitems/edit/7116"
     },
     {
-      "id": 7164,
-      "titulo": "Enum para banderas, y funcion para codigo ISO",
-      "tipo": "Feature",
+      "id": 6499,
+      "titulo": " Resolver el tema de las lentitudes cuando se consulta volumen considerable usando el \"SqlArbitraryDAO\"",
+      "tipo": "Bug",
       "estado": "New",
-      "proyecto_azure": "SUMMA",
-      "asignado": "Carlos Torres <carlos.torres@scisa.com.mx>",
-      "fecha_creacion": "2024-07-31",
-      "fecha_ultimo_cambio": "2024-07-31",
-      "dias_sin_actividad": 858,
-      "fecha_inicio": null,
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/7164"
-    },
-    {
-      "id": 7265,
-      "titulo": "CustomerSpreads",
-      "tipo": "Feature",
-      "estado": "New",
-      "proyecto_azure": "SUMMA",
-      "asignado": "Alejandro Martinez <alexandro.martinez@scisa.com.mx>",
-      "fecha_creacion": "2024-08-22",
-      "fecha_ultimo_cambio": "2024-08-22",
-      "dias_sin_actividad": 836,
-      "fecha_inicio": null,
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/7265"
-    },
-    {
-      "id": 7582,
-      "titulo": "Implementacion de header para Banco",
-      "tipo": "Feature",
-      "estado": "Pending Review",
-      "proyecto_azure": "ACTINVER_GIT",
-      "asignado": "Carlos Torres <carlos.torres@scisa.com.mx>",
-      "fecha_creacion": "2024-10-22",
-      "fecha_ultimo_cambio": "2026-04-08",
-      "dias_sin_actividad": 242,
-      "fecha_inicio": null,
-      "fecha_objetivo": "2024-11-01",
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/7582"
-    },
-    {
-      "id": 7601,
-      "titulo": "Implementacion de header para CB",
-      "tipo": "Feature",
-      "estado": "Pending Review",
-      "proyecto_azure": "ACTINVER_GIT",
-      "asignado": "Carlos Torres <carlos.torres@scisa.com.mx>",
-      "fecha_creacion": "2024-10-25",
-      "fecha_ultimo_cambio": "2026-04-08",
-      "dias_sin_actividad": 242,
-      "fecha_inicio": "2024-10-25",
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/7601"
-    },
-    {
-      "id": 8066,
-      "titulo": "MVP-316 Montos  de 0 a -1",
-      "tipo": "Feature",
-      "estado": "New",
-      "proyecto_azure": "SUMMA",
-      "asignado": "Salvador Isaí Zamora Martinez <salvador.zamora@scisa.com.mx>",
-      "fecha_creacion": "2025-02-05",
-      "fecha_ultimo_cambio": "2025-02-05",
-      "dias_sin_actividad": 669,
-      "fecha_inicio": null,
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/8066"
-    },
-    {
-      "id": 8300,
-      "titulo": "SCISA_02841 Modificar servicios para validar operaciones CCY.",
-      "tipo": "Feature",
-      "estado": "Pending Review",
-      "proyecto_azure": "ACTINVER_GIT",
+      "proyecto_azure": "SCISA_FRAMEWORK_2013_GIT",
       "asignado": "Jose Contreras <jose.contreras@scisa.com.mx>",
-      "fecha_creacion": "2025-03-27",
-      "fecha_ultimo_cambio": "2026-04-08",
-      "dias_sin_actividad": 242,
-      "fecha_inicio": "2025-03-28",
-      "fecha_objetivo": "2025-04-16",
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/8300"
-    },
-    {
-      "id": 8311,
-      "titulo": "Leer limites para bandas de operación desde excel \"reuters.xls\"",
-      "tipo": "Feature",
-      "estado": "Pending Review",
-      "proyecto_azure": "ACTINVER_GIT",
-      "asignado": "Jose Contreras <jose.contreras@scisa.com.mx>",
-      "fecha_creacion": "2025-04-08",
-      "fecha_ultimo_cambio": "2026-05-15",
-      "dias_sin_actividad": 205,
-      "fecha_inicio": "2025-04-10",
-      "fecha_objetivo": "2025-04-16",
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/8311"
-    },
-    {
-      "id": 8455,
-      "titulo": "SIGLOWEB: Captura de operaciones - Diseño agregar fml Tarjeta multidivisa",
-      "tipo": "Feature",
-      "estado": "Pending Review",
-      "proyecto_azure": "ACTINVER_GIT",
-      "asignado": "Noel Alejandro <noel.gonzalez@scisa.com.mx>",
-      "fecha_creacion": "2025-05-14",
-      "fecha_ultimo_cambio": "2026-04-08",
-      "dias_sin_actividad": 242,
-      "fecha_inicio": "2025-05-23",
-      "fecha_objetivo": "2025-05-19",
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/8455"
+      "fecha_creacion": "2024-03-11",
+      "fecha_ultimo_cambio": "2024-03-11",
+      "dias_sin_actividad": 1001,
+      "fecha_inicio": null,
+      "fecha_objetivo": null,
+      "url": "https://dev.azure.com/scisa/SCISA_FRAMEWORK_2013_GIT/_workitems/edit/6499"
     },
     {
       "id": 8582,
@@ -2012,66 +1746,24 @@
       "asignado": "Carlos Torres <carlos.torres@scisa.com.mx>",
       "fecha_creacion": "2025-06-10",
       "fecha_ultimo_cambio": "2026-07-01",
-      "dias_sin_actividad": 158,
+      "dias_sin_actividad": 159,
       "fecha_inicio": null,
       "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/SCISA_FRAMEWORK_2013_GIT/_workitems/edit/8582"
+      "url": "https://dev.azure.com/scisa/SCISA_FRAMEWORK_2013_GIT/_workitems/edit/8582"
     },
     {
-      "id": 8970,
-      "titulo": "2 Facturación",
-      "tipo": "Feature",
-      "estado": "To Do",
-      "proyecto_azure": "BRIDGECAPITAL_GIT",
-      "asignado": "Raul Ponce <raul.ponce@scisa.com.mx>",
-      "fecha_creacion": "2025-08-25",
-      "fecha_ultimo_cambio": "2025-10-07",
-      "dias_sin_actividad": 425,
-      "fecha_inicio": "2025-09-01",
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/BRIDGECAPITAL_GIT/_workitems/edit/8970"
-    },
-    {
-      "id": 8971,
-      "titulo": "3 Monitor (SDRs)",
-      "tipo": "Feature",
-      "estado": "To Do",
-      "proyecto_azure": "BRIDGECAPITAL_GIT",
-      "asignado": "Raul Ponce <raul.ponce@scisa.com.mx>",
-      "fecha_creacion": "2025-08-25",
-      "fecha_ultimo_cambio": "2025-10-07",
-      "dias_sin_actividad": 425,
-      "fecha_inicio": "2025-09-05",
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/BRIDGECAPITAL_GIT/_workitems/edit/8971"
-    },
-    {
-      "id": 8972,
-      "titulo": "4 Interfaces PLD",
-      "tipo": "Feature",
-      "estado": "To Do",
-      "proyecto_azure": "BRIDGECAPITAL_GIT",
-      "asignado": "Raul Ponce <raul.ponce@scisa.com.mx>",
-      "fecha_creacion": "2025-08-25",
-      "fecha_ultimo_cambio": "2025-10-07",
-      "dias_sin_actividad": 425,
-      "fecha_inicio": "2025-09-05",
-      "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/BRIDGECAPITAL_GIT/_workitems/edit/8972"
-    },
-    {
-      "id": 9393,
-      "titulo": "Creacion archivo Resources",
-      "tipo": "Feature",
+      "id": 6803,
+      "titulo": "Refactorizar T6788 11. El usuario puede consultar lo que se intenta importar del requestPayload",
+      "tipo": "Bug",
       "estado": "New",
-      "proyecto_azure": "KVELLCHI_GIT",
-      "asignado": "Neidy Hernandez <neidy.hernandez@scisa.com.mx>",
-      "fecha_creacion": "2025-11-12",
-      "fecha_ultimo_cambio": "2025-11-12",
-      "dias_sin_actividad": 389,
-      "fecha_inicio": "2025-11-12",
+      "proyecto_azure": "Scisa.Siglo.PLD.Importer",
+      "asignado": "Jose Contreras <jose.contreras@scisa.com.mx>",
+      "fecha_creacion": "2024-05-21",
+      "fecha_ultimo_cambio": "2024-05-21",
+      "dias_sin_actividad": 930,
+      "fecha_inicio": null,
       "fecha_objetivo": null,
-      "url": "https://scisa.visualstudio.com/KVELLCHI_GIT/_workitems/edit/9393"
+      "url": "https://dev.azure.com/scisa/Scisa.Siglo.PLD.Importer/_workitems/edit/6803"
     },
     {
       "id": 11166,
@@ -2082,10 +1774,10 @@
       "asignado": "Emilio Garza <emilio.garza@scisa.com.mx>",
       "fecha_creacion": "2026-06-11",
       "fecha_ultimo_cambio": "2026-06-30",
-      "dias_sin_actividad": 159,
+      "dias_sin_actividad": 160,
       "fecha_inicio": "2026-06-11",
       "fecha_objetivo": "2026-06-13",
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11166"
+      "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/11166"
     },
     {
       "id": 11247,
@@ -2096,24 +1788,10 @@
       "asignado": "Rosa Lopez <rosa.lopez@scisa.com.mx>",
       "fecha_creacion": "2026-06-19",
       "fecha_ultimo_cambio": "2026-06-23",
-      "dias_sin_actividad": 166,
+      "dias_sin_actividad": 167,
       "fecha_inicio": "2026-06-19",
       "fecha_objetivo": "2026-06-26",
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11247"
-    },
-    {
-      "id": 11454,
-      "titulo": "ACLME CBOLSA JULIO 2026 DEFINITIVA",
-      "tipo": "Feature",
-      "estado": "New",
-      "proyecto_azure": "ACTINVER_GIT",
-      "asignado": "Jesus Martínez <jesus.martinez@scisa.com.mx>",
-      "fecha_creacion": "2026-07-14",
-      "fecha_ultimo_cambio": "2026-10-09",
-      "dias_sin_actividad": 58,
-      "fecha_inicio": "2026-07-14",
-      "fecha_objetivo": "2026-07-21",
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11454"
+      "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/11247"
     },
     {
       "id": 11457,
@@ -2127,7 +1805,7 @@
       "dias_sin_actividad": 11,
       "fecha_inicio": "2026-07-16",
       "fecha_objetivo": "2026-09-21",
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11457"
+      "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/11457"
     },
     {
       "id": 11574,
@@ -2141,7 +1819,7 @@
       "dias_sin_actividad": 129,
       "fecha_inicio": "2026-07-31",
       "fecha_objetivo": "2026-07-31",
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11574"
+      "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/11574"
     },
     {
       "id": 11661,
@@ -2152,10 +1830,10 @@
       "asignado": "Jesus Martínez <jesus.martinez@scisa.com.mx>",
       "fecha_creacion": "2026-08-11",
       "fecha_ultimo_cambio": "2026-08-11",
-      "dias_sin_actividad": 117,
+      "dias_sin_actividad": 118,
       "fecha_inicio": "2026-08-11",
       "fecha_objetivo": "2026-08-13",
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11661"
+      "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/11661"
     },
     {
       "id": 11779,
@@ -2166,10 +1844,10 @@
       "asignado": "Jesus Martínez <jesus.martinez@scisa.com.mx>",
       "fecha_creacion": "2026-08-27",
       "fecha_ultimo_cambio": "2026-08-27",
-      "dias_sin_actividad": 101,
+      "dias_sin_actividad": 102,
       "fecha_inicio": "2026-08-27",
       "fecha_objetivo": "2026-09-04",
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11779"
+      "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/11779"
     },
     {
       "id": 12003,
@@ -2180,38 +1858,10 @@
       "asignado": "Jesus Martínez <jesus.martinez@scisa.com.mx>",
       "fecha_creacion": "2026-10-01",
       "fecha_ultimo_cambio": "2026-10-01",
-      "dias_sin_actividad": 66,
+      "dias_sin_actividad": 67,
       "fecha_inicio": "2026-10-01",
       "fecha_objetivo": "2026-10-09",
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12003"
-    },
-    {
-      "id": 12136,
-      "titulo": "Correcciones PROD",
-      "tipo": "Bug",
-      "estado": "New",
-      "proyecto_azure": "BANBAJIO_GIT",
-      "asignado": "Monica Barajas <monica.barajas@scisa.com.mx>",
-      "fecha_creacion": "2026-10-16",
-      "fecha_ultimo_cambio": "2026-11-06",
-      "dias_sin_actividad": 31,
-      "fecha_inicio": "2026-10-16",
-      "fecha_objetivo": "2026-10-16",
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12136"
-    },
-    {
-      "id": 12156,
-      "titulo": "Error al realizar busquedas en listas negras.",
-      "tipo": "Bug",
-      "estado": "Pending Review",
-      "proyecto_azure": "BANCREA_GIT",
-      "asignado": "Hervey Moreno <hervey.moreno@scisa.com.mx>",
-      "fecha_creacion": "2026-10-16",
-      "fecha_ultimo_cambio": "2026-10-19",
-      "dias_sin_actividad": 49,
-      "fecha_inicio": "2026-10-19",
-      "fecha_objetivo": "2026-10-16",
-      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12156"
+      "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12003"
     },
     {
       "id": 12184,
@@ -2225,119 +1875,7 @@
       "dias_sin_actividad": 19,
       "fecha_inicio": "2026-11-18",
       "fecha_objetivo": "2026-11-20",
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12184"
-    },
-    {
-      "id": 12212,
-      "titulo": "Carga Asíncrona y Apertura Inmediata de la Carta de Confirmación",
-      "tipo": "Feature",
-      "estado": "New",
-      "proyecto_azure": "MIFEL_GIT",
-      "asignado": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
-      "fecha_creacion": "2026-10-26",
-      "fecha_ultimo_cambio": "2026-10-26",
-      "dias_sin_actividad": 42,
-      "fecha_inicio": "2026-10-26",
-      "fecha_objetivo": "2026-10-26",
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12212"
-    },
-    {
-      "id": 12213,
-      "titulo": "Optimización Backend y Eliminación de Consultas N+1 en Repositorio de Carta de Confirmación",
-      "tipo": "Feature",
-      "estado": "New",
-      "proyecto_azure": "MIFEL_GIT",
-      "asignado": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
-      "fecha_creacion": "2026-10-26",
-      "fecha_ultimo_cambio": "2026-10-26",
-      "dias_sin_actividad": 41,
-      "fecha_inicio": "2026-10-26",
-      "fecha_objetivo": "2026-10-26",
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12213"
-    },
-    {
-      "id": 12217,
-      "titulo": "[BUG - SIGLONET] Actualización de Tipos de Cambio para Reporte ACLME Sección X",
-      "tipo": "Bug",
-      "estado": "New",
-      "proyecto_azure": "BANBAJIO_GIT",
-      "asignado": "Isaid Arena <isaid.arena@scisa.com.mx>",
-      "fecha_creacion": "2026-10-26",
-      "fecha_ultimo_cambio": "2026-10-27",
-      "dias_sin_actividad": 40,
-      "fecha_inicio": "2026-10-26",
-      "fecha_objetivo": "2026-10-26",
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12217"
-    },
-    {
-      "id": 12218,
-      "titulo": "[BUG-SIGLONET-ACLME] Actualización de Tipos de Cambio al Cierre en \"Tipos de Cambio ACLME X\" para Reporte ACLME Sección X",
-      "tipo": "Bug",
-      "estado": "New",
-      "proyecto_azure": "BANBAJIO_GIT",
-      "asignado": "Isaid Arena <isaid.arena@scisa.com.mx>",
-      "fecha_creacion": "2026-10-26",
-      "fecha_ultimo_cambio": "2026-11-06",
-      "dias_sin_actividad": 31,
-      "fecha_inicio": "2026-10-26",
-      "fecha_objetivo": "2026-10-26",
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12218"
-    },
-    {
-      "id": 12220,
-      "titulo": "[BUG-SIGLONET ACLME] Creación de Tarea (Job) para Actualización de Tipos de Cambio apertura en \"Tipos de Cambio ACLME X\"",
-      "tipo": "Bug",
-      "estado": "New",
-      "proyecto_azure": "BANBAJIO_GIT",
-      "asignado": "Isaid Arena <isaid.arena@scisa.com.mx>",
-      "fecha_creacion": "2026-10-26",
-      "fecha_ultimo_cambio": "2026-10-27",
-      "dias_sin_actividad": 41,
-      "fecha_inicio": "2026-10-26",
-      "fecha_objetivo": "2026-10-26",
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12220"
-    },
-    {
-      "id": 12247,
-      "titulo": "Reducir payload de facturas pendientes separando listado y detalle de layout",
-      "tipo": "Feature",
-      "estado": "New",
-      "proyecto_azure": "MIFEL_GIT",
-      "asignado": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
-      "fecha_creacion": "2026-10-27",
-      "fecha_ultimo_cambio": "2026-11-06",
-      "dias_sin_actividad": 30,
-      "fecha_inicio": "2026-10-27",
-      "fecha_objetivo": "2026-10-28",
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12247"
-    },
-    {
-      "id": 12362,
-      "titulo": "Referencia en Swift con Caracteres especiales-Opcionales",
-      "tipo": "Bug",
-      "estado": "New",
-      "proyecto_azure": "BANCREA_GIT",
-      "asignado": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
-      "fecha_creacion": "2026-11-05",
-      "fecha_ultimo_cambio": "2026-11-13",
-      "dias_sin_actividad": 23,
-      "fecha_inicio": "2026-11-05",
-      "fecha_objetivo": "2026-11-05",
-      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12362"
-    },
-    {
-      "id": 12422,
-      "titulo": "Permiso \"Actualizar Tipo de Cambio Valuación\" no aparece en Consola > Roles/Permisos y no se puede retirar por rol",
-      "tipo": "Bug",
-      "estado": "New",
-      "proyecto_azure": "MIFEL_GIT",
-      "asignado": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
-      "fecha_creacion": "2026-11-13",
-      "fecha_ultimo_cambio": "2026-11-18",
-      "dias_sin_actividad": 18,
-      "fecha_inicio": "2026-11-13",
-      "fecha_objetivo": "2026-11-20",
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12422"
+      "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12184"
     },
     {
       "id": 12474,
@@ -2348,10 +1886,10 @@
       "asignado": "Jesus Martínez <jesus.martinez@scisa.com.mx>",
       "fecha_creacion": "2026-11-19",
       "fecha_ultimo_cambio": "2026-11-19",
-      "dias_sin_actividad": 17,
+      "dias_sin_actividad": 18,
       "fecha_inicio": "2026-11-19",
       "fecha_objetivo": "2026-11-19",
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12474"
+      "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12474"
     },
     {
       "id": 12477,
@@ -2362,10 +1900,10 @@
       "asignado": "Jesus Martínez <jesus.martinez@scisa.com.mx>",
       "fecha_creacion": "2026-11-19",
       "fecha_ultimo_cambio": "2026-11-19",
-      "dias_sin_actividad": 17,
+      "dias_sin_actividad": 18,
       "fecha_inicio": "2026-11-19",
       "fecha_objetivo": "2026-11-19",
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12477"
+      "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12477"
     },
     {
       "id": 12478,
@@ -2379,7 +1917,7 @@
       "dias_sin_actividad": 11,
       "fecha_inicio": "2026-11-19",
       "fecha_objetivo": "2026-11-25",
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12478"
+      "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12478"
     },
     {
       "id": 12507,
@@ -2390,66 +1928,66 @@
       "asignado": "Jesus Martínez <jesus.martinez@scisa.com.mx>",
       "fecha_creacion": "2026-11-23",
       "fecha_ultimo_cambio": "2026-11-23",
-      "dias_sin_actividad": 13,
+      "dias_sin_actividad": 14,
       "fecha_inicio": "2026-11-23",
       "fecha_objetivo": "2026-11-27",
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12507"
+      "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12507"
     },
     {
-      "id": 12579,
-      "titulo": "No permitir que empleado opere en portafolios que ya no tiene autorizados",
+      "id": 12136,
+      "titulo": "Correcciones PROD",
       "tipo": "Bug",
       "estado": "New",
-      "proyecto_azure": "BURSAMETRICA_GIT",
-      "asignado": "Neidy Hernandez <neidy.hernandez@scisa.com.mx>",
-      "fecha_creacion": "2026-11-30",
-      "fecha_ultimo_cambio": "2026-12-04",
-      "dias_sin_actividad": 2,
-      "fecha_inicio": "2026-11-30",
-      "fecha_objetivo": "2026-12-28",
-      "url": "https://scisa.visualstudio.com/BURSAMETRICA_GIT/_workitems/edit/12579"
-    },
-    {
-      "id": 12584,
-      "titulo": "[TAREA] SIGLONET - Validar inclusión de los permisos de Contabilidad (RF-01) y del Reporte del último proceso contable (RF-07) en la consola de seguridad",
-      "tipo": "Task",
-      "estado": "To Do",
-      "proyecto_azure": "AFIRME_GIT",
+      "proyecto_azure": "BANBAJIO_GIT",
       "asignado": "Monica Barajas <monica.barajas@scisa.com.mx>",
-      "fecha_creacion": "2026-12-01",
-      "fecha_ultimo_cambio": "2026-12-07",
-      "dias_sin_actividad": 0,
-      "fecha_inicio": "2026-11-30",
-      "fecha_objetivo": "2026-12-02",
-      "url": "https://scisa.visualstudio.com/AFIRME_GIT/_workitems/edit/12584"
+      "fecha_creacion": "2026-10-16",
+      "fecha_ultimo_cambio": "2026-11-06",
+      "dias_sin_actividad": 31,
+      "fecha_inicio": "2026-10-16",
+      "fecha_objetivo": "2026-10-16",
+      "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12136"
     },
     {
-      "id": 12585,
-      "titulo": "[TAREA] SIGLONET - Definir parámetros de mantenimiento que aplican para AFIRME",
-      "tipo": "Task",
-      "estado": "To Do",
-      "proyecto_azure": "AFIRME_GIT",
-      "asignado": "Nayeli Hernandez <nayeli.hernandez@scisa.com.mx>",
-      "fecha_creacion": "2026-12-01",
-      "fecha_ultimo_cambio": "2026-12-01",
-      "dias_sin_actividad": 6,
-      "fecha_inicio": "2026-11-30",
-      "fecha_objetivo": "2026-12-02",
-      "url": "https://scisa.visualstudio.com/AFIRME_GIT/_workitems/edit/12585"
+      "id": 12217,
+      "titulo": "[BUG - SIGLONET] Actualización de Tipos de Cambio para Reporte ACLME Sección X",
+      "tipo": "Bug",
+      "estado": "New",
+      "proyecto_azure": "BANBAJIO_GIT",
+      "asignado": "Isaid Arena <isaid.arena@scisa.com.mx>",
+      "fecha_creacion": "2026-10-26",
+      "fecha_ultimo_cambio": "2026-10-27",
+      "dias_sin_actividad": 41,
+      "fecha_inicio": "2026-10-26",
+      "fecha_objetivo": "2026-10-26",
+      "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12217"
     },
     {
-      "id": 12586,
-      "titulo": "[TAREA] SIGLONET - Confirmar condición de edición de los parámetros Servicio contable y CyberArk",
-      "tipo": "Task",
-      "estado": "To Do",
-      "proyecto_azure": "AFIRME_GIT",
-      "asignado": "Michelle Ramirez <michelle.ramirez@scisa.com.mx>",
-      "fecha_creacion": "2026-12-01",
-      "fecha_ultimo_cambio": "2026-12-01",
-      "dias_sin_actividad": 6,
-      "fecha_inicio": "2026-11-30",
-      "fecha_objetivo": "2026-12-02",
-      "url": "https://scisa.visualstudio.com/AFIRME_GIT/_workitems/edit/12586"
+      "id": 12218,
+      "titulo": "[BUG-SIGLONET-ACLME] Actualización de Tipos de Cambio al Cierre en \"Tipos de Cambio ACLME X\" para Reporte ACLME Sección X",
+      "tipo": "Bug",
+      "estado": "New",
+      "proyecto_azure": "BANBAJIO_GIT",
+      "asignado": "Isaid Arena <isaid.arena@scisa.com.mx>",
+      "fecha_creacion": "2026-10-26",
+      "fecha_ultimo_cambio": "2026-11-06",
+      "dias_sin_actividad": 31,
+      "fecha_inicio": "2026-10-26",
+      "fecha_objetivo": "2026-10-26",
+      "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12218"
+    },
+    {
+      "id": 12220,
+      "titulo": "[BUG-SIGLONET ACLME] Creación de Tarea (Job) para Actualización de Tipos de Cambio apertura en \"Tipos de Cambio ACLME X\"",
+      "tipo": "Bug",
+      "estado": "New",
+      "proyecto_azure": "BANBAJIO_GIT",
+      "asignado": "Isaid Arena <isaid.arena@scisa.com.mx>",
+      "fecha_creacion": "2026-10-26",
+      "fecha_ultimo_cambio": "2026-10-27",
+      "dias_sin_actividad": 41,
+      "fecha_inicio": "2026-10-26",
+      "fecha_objetivo": "2026-10-26",
+      "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12220"
     },
     {
       "id": 12627,
@@ -2460,24 +1998,94 @@
       "asignado": "Isaid Arena <isaid.arena@scisa.com.mx>",
       "fecha_creacion": "2026-12-04",
       "fecha_ultimo_cambio": "2026-12-04",
-      "dias_sin_actividad": 3,
+      "dias_sin_actividad": 4,
       "fecha_inicio": "2026-12-03",
       "fecha_objetivo": "2026-12-04",
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12627"
+      "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12627"
     },
     {
-      "id": 12631,
-      "titulo": "BACK-03 · Alta y modificación del cliente",
-      "tipo": "Feature",
+      "id": 12156,
+      "titulo": "Error al realizar busquedas en listas negras.",
+      "tipo": "Bug",
       "estado": "Pending Review",
+      "proyecto_azure": "BANCREA_GIT",
+      "asignado": "Hervey Moreno <hervey.moreno@scisa.com.mx>",
+      "fecha_creacion": "2026-10-16",
+      "fecha_ultimo_cambio": "2026-10-19",
+      "dias_sin_actividad": 49,
+      "fecha_inicio": "2026-10-19",
+      "fecha_objetivo": "2026-10-16",
+      "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12156"
+    },
+    {
+      "id": 12362,
+      "titulo": "Referencia en Swift con Caracteres especiales-Opcionales",
+      "tipo": "Bug",
+      "estado": "New",
+      "proyecto_azure": "BANCREA_GIT",
+      "asignado": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
+      "fecha_creacion": "2026-11-05",
+      "fecha_ultimo_cambio": "2026-11-13",
+      "dias_sin_actividad": 24,
+      "fecha_inicio": "2026-11-05",
+      "fecha_objetivo": "2026-11-05",
+      "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12362"
+    },
+    {
+      "id": 12422,
+      "titulo": "Permiso \"Actualizar Tipo de Cambio Valuación\" no aparece en Consola > Roles/Permisos y no se puede retirar por rol",
+      "tipo": "Bug",
+      "estado": "New",
+      "proyecto_azure": "MIFEL_GIT",
+      "asignado": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
+      "fecha_creacion": "2026-11-13",
+      "fecha_ultimo_cambio": "2026-11-18",
+      "dias_sin_actividad": 19,
+      "fecha_inicio": "2026-11-13",
+      "fecha_objetivo": "2026-11-20",
+      "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12422"
+    },
+    {
+      "id": 12584,
+      "titulo": "[TAREA] SIGLONET - Validar inclusión de los permisos de Contabilidad (RF-01) y del Reporte del último proceso contable (RF-07) en la consola de seguridad",
+      "tipo": "Task",
+      "estado": "To Do",
       "proyecto_azure": "AFIRME_GIT",
-      "asignado": "Ibrahim Esparza <ibrahim.esparza@scisa.com.mx>",
-      "fecha_creacion": "2026-12-04",
-      "fecha_ultimo_cambio": "2026-12-04",
-      "dias_sin_actividad": 3,
-      "fecha_inicio": "2026-12-04",
-      "fecha_objetivo": "2026-12-04",
-      "url": "https://scisa.visualstudio.com/AFIRME_GIT/_workitems/edit/12631"
+      "asignado": "Monica Barajas <monica.barajas@scisa.com.mx>",
+      "fecha_creacion": "2026-12-01",
+      "fecha_ultimo_cambio": "2026-12-07",
+      "dias_sin_actividad": 1,
+      "fecha_inicio": "2026-11-30",
+      "fecha_objetivo": "2026-12-02",
+      "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12584"
+    },
+    {
+      "id": 12585,
+      "titulo": "[TAREA] SIGLONET - Definir parámetros de mantenimiento que aplican para AFIRME",
+      "tipo": "Task",
+      "estado": "To Do",
+      "proyecto_azure": "AFIRME_GIT",
+      "asignado": "Nayeli Hernandez <nayeli.hernandez@scisa.com.mx>",
+      "fecha_creacion": "2026-12-01",
+      "fecha_ultimo_cambio": "2026-12-01",
+      "dias_sin_actividad": 7,
+      "fecha_inicio": "2026-11-30",
+      "fecha_objetivo": "2026-12-02",
+      "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12585"
+    },
+    {
+      "id": 12586,
+      "titulo": "[TAREA] SIGLONET - Confirmar condición de edición de los parámetros Servicio contable y CyberArk",
+      "tipo": "Task",
+      "estado": "To Do",
+      "proyecto_azure": "AFIRME_GIT",
+      "asignado": "José Celestino <jose.celestino@scisa.com.mx>",
+      "fecha_creacion": "2026-12-01",
+      "fecha_ultimo_cambio": "2026-12-07",
+      "dias_sin_actividad": 0,
+      "fecha_inicio": "2026-11-30",
+      "fecha_objetivo": "2026-12-10",
+      "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12586"
     },
     {
       "id": 12657,
@@ -2488,10 +2096,10 @@
       "asignado": "Monica Barajas <monica.barajas@scisa.com.mx>",
       "fecha_creacion": "2026-12-07",
       "fecha_ultimo_cambio": "2026-12-07",
-      "dias_sin_actividad": 0,
+      "dias_sin_actividad": 1,
       "fecha_inicio": "2026-12-07",
       "fecha_objetivo": "2026-12-08",
-      "url": "https://scisa.visualstudio.com/AFIRME_GIT/_workitems/edit/12657"
+      "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12657"
     },
     {
       "id": 12659,
@@ -2499,13 +2107,13 @@
       "tipo": "Task",
       "estado": "To Do",
       "proyecto_azure": "AFIRME_GIT",
-      "asignado": "Michelle Ramirez <michelle.ramirez@scisa.com.mx>",
+      "asignado": "José Celestino <jose.celestino@scisa.com.mx>",
       "fecha_creacion": "2026-12-07",
       "fecha_ultimo_cambio": "2026-12-07",
       "dias_sin_actividad": 0,
       "fecha_inicio": "2026-12-07",
-      "fecha_objetivo": "2026-12-08",
-      "url": "https://scisa.visualstudio.com/AFIRME_GIT/_workitems/edit/12659"
+      "fecha_objetivo": "2026-12-10",
+      "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12659"
     },
     {
       "id": 12660,
@@ -2513,13 +2121,13 @@
       "tipo": "Task",
       "estado": "To Do",
       "proyecto_azure": "AFIRME_GIT",
-      "asignado": "Michelle Ramirez <michelle.ramirez@scisa.com.mx>",
+      "asignado": "José Celestino <jose.celestino@scisa.com.mx>",
       "fecha_creacion": "2026-12-07",
       "fecha_ultimo_cambio": "2026-12-07",
       "dias_sin_actividad": 0,
       "fecha_inicio": "2026-12-07",
-      "fecha_objetivo": "2026-12-08",
-      "url": "https://scisa.visualstudio.com/AFIRME_GIT/_workitems/edit/12660"
+      "fecha_objetivo": "2026-12-10",
+      "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12660"
     },
     {
       "id": 12661,
@@ -2530,10 +2138,10 @@
       "asignado": "Monica Barajas <monica.barajas@scisa.com.mx>",
       "fecha_creacion": "2026-12-07",
       "fecha_ultimo_cambio": "2026-12-07",
-      "dias_sin_actividad": 0,
+      "dias_sin_actividad": 1,
       "fecha_inicio": "2026-12-07",
       "fecha_objetivo": "2026-12-08",
-      "url": "https://scisa.visualstudio.com/AFIRME_GIT/_workitems/edit/12661"
+      "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12661"
     },
     {
       "id": 12662,
@@ -2544,10 +2152,10 @@
       "asignado": "Nayeli Hernandez <nayeli.hernandez@scisa.com.mx>",
       "fecha_creacion": "2026-12-07",
       "fecha_ultimo_cambio": "2026-12-07",
-      "dias_sin_actividad": 0,
+      "dias_sin_actividad": 1,
       "fecha_inicio": "2026-12-07",
       "fecha_objetivo": "2026-12-08",
-      "url": "https://scisa.visualstudio.com/AFIRME_GIT/_workitems/edit/12662"
+      "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12662"
     }
   ],
   "resumen_global": {
@@ -2556,7 +2164,7 @@
     "tickets_no_cubiertos": 0,
     "total_prs_pendientes": 11,
     "pr_mas_antiguo_dias": 60,
-    "total_tickets_sin_epic": 71,
+    "total_tickets_sin_epic": 43,
     "tickets_sin_epic_no_cubiertos": 0,
     "top_asignados_con_mas_tickets_estancados": [
       {
@@ -2600,7 +2208,8 @@
         "count": 3
       }
     ],
-    "proyectos_sin_acceso_o_error": []
+    "proyectos_sin_acceso_o_error": [],
+    "proyectos_incluidos": 10
   },
   "notas": [
     "Generado por script. Estados: New, To Do, Pending Review; dias_sin_actividad vs 2026-12-07. Cobertura 100% (sin muestreo) sobre proyectos _GIT + SUMMA + Scisa.Siglo.PLD.Importer + eFact API/Desarrollo + SCISA SigloNet Front Branches.",
