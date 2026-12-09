@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:00:00.000Z",
+  "generated_at": "2026-12-09T16:04:41.000Z",
   "proyectos": [
     {
       "proj_code": "SCISA_00000",
@@ -2148,11 +2148,11 @@
       "doc_url": "https://docs.google.com/spreadsheets/d/1ivP0drS2psNHOHy_pFDAhwqbp_bPUeQhzlWPHVzJmFA/edit?usp=drivesdk",
       "categorias": {
         "ANL": 111,
-        "DEV": 100,
-        "TST": 8
+        "DEV": 94,
+        "TST": 6
       },
-      "total": 219,
-      "nota": "plantilla con filas no estándar (Envío, Acompañamiento a pruebas, Integración versión productiva, Acompañamiento liberación, Seguimiento PMO); solo se mapearon Análisis/Desarrollo/Pruebas y Documentación, el resto no mapea a categorías estándar. Análisis y Desarrollo bajaron a la mitad desde la última corrida (111 y 100 contra 222 y 200 antes); revisado en la hoja en vivo, es un cambio real de la fuente."
+      "total": 211,
+      "nota": "plantilla con filas no estándar (Envío, Acompañamiento a pruebas, Integración versión productiva, Acompañamiento liberación, Seguimiento PMO); solo se mapearon Análisis/Desarrollo/Pruebas y Documentación, el resto no mapea a categorías estándar. Análisis y Desarrollo bajaron a la mitad desde la última corrida (111 y 100 contra 222 y 200 antes); revisado en la hoja en vivo, es un cambio real de la fuente. 2026-12-09: Desarrollo 100->94 y 'Pruebas y Documentación' 8->6 en la hoja (columna 'Horas equipo')."
     },
     {
       "proj_code": "SCISA_03058",
@@ -2740,15 +2740,15 @@
       "categorias": {
         "ANL": 10,
         "PTC": 12,
-        "DEV": 28,
+        "DEV": 25,
         "TST": 4,
         "DOC": 1,
         "ADV": 2,
         "ACO": 6,
         "ADM": 1
       },
-      "total": 64,
-      "nota": null
+      "total": 61,
+      "nota": "Desarrollo bajó en Drive de 28 a 25 (2026-12-09, columna 'Horas equipo'; la hoja ya no tiene columna 'Horas Ajustadas')."
     },
     {
       "proj_code": "SCISA_03136",
@@ -3292,17 +3292,17 @@
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/spreadsheets/d/1GiploTg-EtUtEbPN9WiBdo3SSEM9-AsR/edit?gid=373589777#gid=373589777",
       "categorias": {
-        "ANL": 27,
+        "ANL": 56,
         "PTC": 16,
         "DEV": 20,
         "TST": 18,
         "DOC": 4,
         "ADV": 3,
         "ACO": 37,
-        "ADM": 7
+        "ADM": 9
       },
-      "total": 132,
-      "nota": null
+      "total": 163,
+      "nota": "PT (.xlsx) actualizado en Drive (2026-12-09): Análisis 27->56, Gestión 7->9; total 132->163."
     },
     {
       "proj_code": "SCISA_03207",
@@ -4383,15 +4383,15 @@
       "categorias": {
         "ANL": 58,
         "PTC": 13,
-        "DEV": 17,
+        "DEV": 20,
         "TST": 13,
-        "DOC": 2,
-        "ADV": 2,
-        "ACO": 11,
+        "DOC": 9,
+        "ADV": 4,
+        "ACO": 22,
         "ADM": 18
       },
-      "total": 134,
-      "nota": "Análisis/Desarrollo/Pruebas se actualizaron en Drive desde la última corrida (antes 11/14/4, ahora 58/17/13); revisado en la hoja en vivo, es un cambio real de la fuente."
+      "total": 157,
+      "nota": "PT actualizado en Drive desde la última corrida (2026-12-09): Desarrollo 17->20, Documentación 2->9, Deploy 2->4, Soporte+Integración 11->22; total 134->157 (Estimación Final, Horas Ajustadas)."
     },
     {
       "proj_code": "SCISA_03345",
