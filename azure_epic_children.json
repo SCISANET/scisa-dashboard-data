@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:00:07.356Z",
+  "generated_at": "2026-12-09T15:00:10.680Z",
   "epics": [
     {
       "epic_id": 170,
@@ -11077,9 +11077,9 @@
           "id": 12652,
           "titulo": "[BUG] SIGLONET - Reporte del último proceso contable: Debe/Haber invertidos, portafolio fijo y agrupación por operación",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-07",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-08",
           "fecha_objetivo": "2026-12-10",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12652"
@@ -11138,6 +11138,17 @@
           "fecha_objetivo": "2026-12-10",
           "asignado": "José Celestino",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12658"
+        },
+        {
+          "id": 12684,
+          "titulo": "[BUG] SIGLONET - Liquidación de Operaciones: deshabilitar la interfaz Finacle/SPEI de MIFEL (siglo_spei_liq_corp, ops_xliquidar_externo y marca FinacleSettlement)",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-08",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-10",
+          "asignado": "Michelle Ramirez",
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12684"
         }
       ]
     },
@@ -15515,9 +15526,9 @@
           "id": 12675,
           "titulo": "Agregar y ejecutar pipelines Bancrea - Envíos Excel - development",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-08",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-08",
           "fecha_objetivo": "2026-12-11",
           "asignado": "Mauricio Gonzalez",
           "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12675"
@@ -15532,9 +15543,9 @@
           "id": 12674,
           "titulo": "[BUG-BBFX-SIGLONET] - Órdenes - El Módulo de Órdenes calcula mal los tipos de cambio con spread del cliente y está oculto en BBFX",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Committed",
           "fecha_inicio": "2026-12-08",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-09",
           "fecha_objetivo": "2026-12-11",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12674"
