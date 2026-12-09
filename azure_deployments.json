@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:51:45.514Z",
+  "generated_at": "2026-12-09T17:39:11.597Z",
   "entregas": [
     {
       "proyecto_azure": "PLDNet Bancrea",
@@ -439,6 +439,28 @@
       "estado": "failed",
       "ambiente": null,
       "disparado_por": "Mauricio Gonzalez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "AFIRME_GIT",
+      "pipeline": "Code Reviewer",
+      "build_id": 6154,
+      "build_number": "20261209.2",
+      "fecha": "2026-12-09T16:36:06.7428029Z",
+      "estado": "partiallySucceeded",
+      "ambiente": null,
+      "disparado_por": "José Celestino",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "AFIRME_GIT",
+      "pipeline": "Code Reviewer",
+      "build_id": 6147,
+      "build_number": "20261209.1",
+      "fecha": "2026-12-09T14:54:24.0157818Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "José Celestino",
       "artifacts": []
     },
     {
@@ -1385,6 +1407,39 @@
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Samuel Galindo",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6156,
+      "build_number": "20261209.3",
+      "fecha": "2026-12-09T17:24:12.3192529Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Axel Miguel Arcos Guerrero",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6155,
+      "build_number": "20261209.2",
+      "fecha": "2026-12-09T17:22:41.4229348Z",
+      "estado": "partiallySucceeded",
+      "ambiente": null,
+      "disparado_por": "Axel Miguel Arcos Guerrero",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6149,
+      "build_number": "20261209.1",
+      "fecha": "2026-12-09T15:26:16.1779776Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Jonathan Gael Mendoza Martinez",
       "artifacts": []
     },
     {
@@ -2863,7 +2918,7 @@
     }
   ],
   "resumen_global": {
-    "total_entregas": 260
+    "total_entregas": 265
   },
   "notas": [
     "Builds de los ultimos 90 dias (>= 2026-08-20). Generado por script."
