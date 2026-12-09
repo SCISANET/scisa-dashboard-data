@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:00:10.645Z",
+  "generated_at": "2026-12-09T18:00:10.421Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -48,9 +48,9 @@
           "fecha_inicio": null,
           "fecha_objetivo": "2024-10-04",
           "asignado": "Nayeli Hernandez",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 2,
+          "hijos_cerrados": 2,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/7436"
         },
         {
@@ -72,9 +72,9 @@
           "fecha_inicio": null,
           "fecha_objetivo": "2024-10-04",
           "asignado": "Nayeli Hernandez",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 4,
+          "hijos_cerrados": 4,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/7445"
         },
         {
@@ -84,9 +84,9 @@
           "fecha_inicio": null,
           "fecha_objetivo": null,
           "asignado": "Nayeli Hernandez",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 15,
+          "hijos_cerrados": 14,
+          "pct_progreso": 93,
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/7508"
         },
         {
@@ -96,9 +96,9 @@
           "fecha_inicio": null,
           "fecha_objetivo": null,
           "asignado": "Fabiola Castillo",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 1,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/7515"
         },
         {
@@ -469,8 +469,8 @@
         {
           "id": 11968,
           "titulo": "SCISA_03371",
-          "estado": "Done",
-          "fecha_inicio": "2026-09-22",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-09",
           "fecha_objetivo": "2026-11-06",
           "asignado": "Michelle Ramirez",
           "total_hijos": 18,
@@ -485,9 +485,9 @@
           "fecha_inicio": "2026-10-19",
           "fecha_objetivo": "2026-12-31",
           "asignado": "Emilio Graterol",
-          "total_hijos": 2,
+          "total_hijos": 3,
           "hijos_cerrados": 1,
-          "pct_progreso": 50,
+          "pct_progreso": 33,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12158"
         },
         {
@@ -695,8 +695,8 @@
           "fecha_objetivo": "2026-10-13",
           "asignado": "Isaid Arena",
           "total_hijos": 18,
-          "hijos_cerrados": 17,
-          "pct_progreso": 94,
+          "hijos_cerrados": 18,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12031"
         },
         {
@@ -707,8 +707,8 @@
           "fecha_objetivo": "2026-10-23",
           "asignado": "Isaid Arena",
           "total_hijos": 1,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12205"
         },
         {
@@ -726,13 +726,13 @@
         {
           "id": 12338,
           "titulo": "SCISA_03313_Creación de Pipelines",
-          "estado": "Done",
-          "fecha_inicio": "2026-11-04",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-09",
           "fecha_objetivo": "2026-11-06",
           "asignado": "Mauricio Gonzalez",
-          "total_hijos": 2,
+          "total_hijos": 4,
           "hijos_cerrados": 2,
-          "pct_progreso": 100,
+          "pct_progreso": 50,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12338"
         },
         {
@@ -755,8 +755,8 @@
           "fecha_objetivo": "2026-11-12",
           "asignado": "Isaid Arena",
           "total_hijos": 10,
-          "hijos_cerrados": 7,
-          "pct_progreso": 70,
+          "hijos_cerrados": 9,
+          "pct_progreso": 90,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12391"
         },
         {
@@ -827,8 +827,8 @@
           "fecha_objetivo": "2026-12-04",
           "asignado": "Isaid Arena",
           "total_hijos": 2,
-          "hijos_cerrados": 1,
-          "pct_progreso": 50,
+          "hijos_cerrados": 2,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12622"
         },
         {
@@ -839,8 +839,8 @@
           "fecha_objetivo": "2026-12-11",
           "asignado": "Isaid Arena",
           "total_hijos": 1,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12673"
         }
       ]
@@ -1090,14 +1090,14 @@
         },
         {
           "id": 11553,
-          "titulo": "Siglo 2.2.0.20260714",
+          "titulo": "V.2.4.2",
           "estado": "Done",
           "fecha_inicio": "2026-07-29",
           "fecha_objetivo": "2026-07-14",
           "asignado": "Eduar Hernandez",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 4,
+          "hijos_cerrados": 4,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/11553"
         },
         {
@@ -1267,6 +1267,19 @@
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12620"
+        },
+        {
+          "id": 12157,
+          "titulo": "Manejo de variables en memoria eFact - tareas monitor WS: Tareas cicladas sin funcionar",
+          "estado": "Done",
+          "fecha_inicio": "2026-10-19",
+          "fecha_objetivo": "2026-10-23",
+          "asignado": "Mauricio Gonzalez",
+          "total_hijos": 1,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
+          "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12157",
+          "_nota_manual": "Feature suelta sin Epic padre ni tickets ligados (ni jerarquia ni Related) en Azure; a peticion del usuario (2026-12-09) se cuenta como 1 ticket (ella misma) mientras se decide un tratamiento definitivo para este patron."
         }
       ]
     },
@@ -2227,9 +2240,9 @@
           "fecha_inicio": "2024-11-19",
           "fecha_objetivo": "2024-11-22",
           "asignado": "Gerardo Rendon",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 2,
+          "hijos_cerrados": 2,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/7746"
         },
         {
@@ -3138,9 +3151,9 @@
           "fecha_inicio": null,
           "fecha_objetivo": null,
           "asignado": "Jose Alfredo Moreno",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 3,
+          "hijos_cerrados": 3,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/8131"
         },
         {
@@ -3521,8 +3534,8 @@
           "fecha_objetivo": "2026-12-31",
           "asignado": "Raul Gonzalez",
           "total_hijos": 15,
-          "hijos_cerrados": 15,
-          "pct_progreso": 100,
+          "hijos_cerrados": 14,
+          "pct_progreso": 93,
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/10711"
         },
         {
@@ -4035,7 +4048,7 @@
           "fecha_inicio": null,
           "fecha_objetivo": null,
           "asignado": null,
-          "total_hijos": 0,
+          "total_hijos": 1,
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/BANCREA_SIGLONET/_workitems/edit/2592"
@@ -4250,9 +4263,9 @@
           "fecha_inicio": null,
           "fecha_objetivo": null,
           "asignado": "dev_innovation",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 1,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/SCISA%20SIA/_workitems/edit/4250"
         },
         {
@@ -4322,9 +4335,9 @@
           "fecha_inicio": "2024-03-21",
           "fecha_objetivo": "2024-03-27",
           "asignado": "Jorge Arce",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 1,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/SCISA%20SIA/_workitems/edit/6564"
         }
       ]
@@ -4356,9 +4369,9 @@
           "fecha_inicio": null,
           "fecha_objetivo": "2024-10-22",
           "asignado": "Alejandro Martinez",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 3,
+          "hijos_cerrados": 3,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/SCISA_Authenticator/_workitems/edit/7496"
         }
       ]
@@ -4373,9 +4386,9 @@
           "fecha_inicio": "2023-10-06",
           "fecha_objetivo": "2023-11-03",
           "asignado": "Gerardo Rendon",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 9,
+          "hijos_cerrados": 7,
+          "pct_progreso": 78,
           "url": "https://dev.azure.com/scisa/SCISA_OKRs/_workitems/edit/5814"
         }
       ]
@@ -4414,9 +4427,9 @@
           "fecha_inicio": "2022-06-23",
           "fecha_objetivo": "2022-06-29",
           "asignado": "Alejandro Martinez",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 1,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/3525"
         },
         {
@@ -4426,7 +4439,7 @@
           "fecha_inicio": null,
           "fecha_objetivo": null,
           "asignado": "Gerardo Rendon",
-          "total_hijos": 0,
+          "total_hijos": 1,
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/3751"
@@ -4462,9 +4475,9 @@
           "fecha_inicio": null,
           "fecha_objetivo": null,
           "asignado": "Gerardo Rendon",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 1,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/3859"
         },
         {
@@ -4474,9 +4487,9 @@
           "fecha_inicio": "2023-02-01",
           "fecha_objetivo": "2023-02-28",
           "asignado": "Alejandro Martinez",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 24,
+          "hijos_cerrados": 21,
+          "pct_progreso": 88,
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/4353"
         },
         {
@@ -4486,9 +4499,9 @@
           "fecha_inicio": "2023-03-13",
           "fecha_objetivo": "2023-09-29",
           "asignado": "Alejandro Martinez",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 7,
+          "hijos_cerrados": 6,
+          "pct_progreso": 86,
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/4591"
         },
         {
@@ -4498,9 +4511,9 @@
           "fecha_inicio": null,
           "fecha_objetivo": null,
           "asignado": "Gerardo Rendon",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 4,
+          "hijos_cerrados": 3,
+          "pct_progreso": 75,
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/4913"
         },
         {
@@ -4510,9 +4523,9 @@
           "fecha_inicio": null,
           "fecha_objetivo": null,
           "asignado": "Jorge Arce",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 1,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5155"
         },
         {
@@ -4522,9 +4535,9 @@
           "fecha_inicio": "2023-11-06",
           "fecha_objetivo": "2023-11-24",
           "asignado": "Jorge Arce",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 3,
+          "hijos_cerrados": 1,
+          "pct_progreso": 33,
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5298"
         },
         {
@@ -5230,9 +5243,9 @@
           "fecha_inicio": "2023-09-19",
           "fecha_objetivo": "2023-09-29",
           "asignado": "Gerardo Rendon",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 3,
+          "hijos_cerrados": 3,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5721"
         },
         {
@@ -5254,9 +5267,9 @@
           "fecha_inicio": "2023-10-03",
           "fecha_objetivo": "2023-10-27",
           "asignado": "Gerardo Rendon",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 28,
+          "hijos_cerrados": 15,
+          "pct_progreso": 54,
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5787"
         },
         {
@@ -5266,9 +5279,9 @@
           "fecha_inicio": "2023-11-06",
           "fecha_objetivo": "2023-11-24",
           "asignado": "Gerardo Rendon",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 1,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5882"
         },
         {
@@ -5278,7 +5291,7 @@
           "fecha_inicio": "2023-11-06",
           "fecha_objetivo": "2023-11-24",
           "asignado": "Alejandro Martinez",
-          "total_hijos": 0,
+          "total_hijos": 1,
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5968"
@@ -5302,9 +5315,9 @@
           "fecha_inicio": null,
           "fecha_objetivo": null,
           "asignado": "Gerardo Rendon",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 1,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/6031"
         },
         {
@@ -5406,9 +5419,9 @@
           "fecha_inicio": "2024-02-26",
           "fecha_objetivo": "2024-03-08",
           "asignado": "Jorge Arce",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 1,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/SUMMA/_workitems/edit/6391"
         },
         {
@@ -5560,9 +5573,9 @@
           "fecha_inicio": null,
           "fecha_objetivo": null,
           "asignado": "Gerardo Rendon",
-          "total_hijos": 0,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 1,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/eFact%20API/_workitems/edit/3924"
         }
       ]
