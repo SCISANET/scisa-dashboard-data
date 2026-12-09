@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:01:08",
+  "generated_at": "2026-12-09T18:01:17",
   "fuente": "https://scisa.visualstudio.com/SCISA_Common_IA/_git/SCISA_Metricas?path=/auditorias",
   "catalogo_errores": [
     {
@@ -119,47 +119,47 @@
     }
   ],
   "resumen": {
-    "total_hallazgos": 299,
+    "total_hallazgos": 318,
     "total_prs_analizados": 62,
     "total_autores": 20,
-    "calificacion_promedio_global": 92.5,
-    "autores_necesitan_atencion": 16,
-    "resueltos_sin_corregir": 64
+    "calificacion_promedio_global": 92,
+    "autores_necesitan_atencion": 15,
+    "resueltos_sin_corregir": 50
   },
   "por_categoria": {
     "sql": 18,
-    "bug_logico": 73,
+    "bug_logico": 79,
     "concurrencia": 2,
     "sin_categoria": 1,
-    "magic_values": 11,
+    "magic_values": 12,
     "excepciones": 3,
     "estandar": 3,
-    "otro": 98,
+    "otro": 104,
     "async": 1,
     "no_changelog_summary": 14,
-    "changelog_sin_ticket": 21,
+    "changelog_sin_ticket": 22,
     "changelog_version": 6,
     "null_sin_validar": 7,
     "sql_sin_parametrizar": 1,
     "limites": 8,
-    "posible_null_object": 6,
+    "posible_null_object": 7,
     "mala_gramatica": 4,
     "transaccion_incompleta": 6,
     "credenciales_hardcoded": 4,
     "changelog_ticket_ajeno": 1,
-    "try_catch_faltante": 5,
-    "dry": 3,
+    "try_catch_faltante": 7,
+    "dry": 5,
     "no_lock": 3
   },
   "por_repo": {
-    "AFIRME_GIT": 63,
+    "AFIRME_GIT": 69,
     "SIGLONET_Development": 1,
     "Scisa.Identity.Server": 15,
     "BANCREA_GIT": 19,
     "PLDNET_Actinver": 2,
-    "SIGLONET_Bankaool": 71,
+    "SIGLONET_Bankaool": 74,
     "FIX_Engine_BaseLine": 4,
-    "SCISA_SIGLO_PLDNet": 55,
+    "SCISA_SIGLO_PLDNet": 65,
     "SIA_FRONT": 22,
     "SIGLONET": 14,
     "SIGLO_BANK_WS": 4,
@@ -234,57 +234,155 @@
       "percentil_peor_equipo": 5
     },
     {
+      "autor": "Axel Miguel Arcos Guerrero",
+      "email": "axel.arcos@scisa.com.mx",
+      "hallazgos": 28,
+      "bugs": 0,
+      "posibles_bugs": 14,
+      "estandar": 14,
+      "sugerencias": 0,
+      "prs_revisados": 2,
+      "promedio_hallazgos_por_pr": 14,
+      "promedio_iteraciones_por_pr": 1.5,
+      "resueltos_sin_corregir": 0,
+      "ultima_fecha_pr": "2026-12-09",
+      "calificacion": 81,
+      "creditos_mes_actual": 15,
+      "propenso": true,
+      "categorias_propensas_mes_actual": [
+        "otro",
+        "magic_values",
+        "dry"
+      ],
+      "calificacion_bot_promedio": 87,
+      "complejidad_predominante": "Baja",
+      "lineas_agregadas": 328,
+      "lineas_eliminadas": 46,
+      "archivos_tocados": 11,
+      "categoria_mas_frecuente": "otro",
+      "categoria_racha_meses": 1,
+      "categorias": {
+        "bug_logico": 8,
+        "dry": 3,
+        "magic_values": 3,
+        "otro": 10,
+        "try_catch_faltante": 2,
+        "posible_null_object": 1,
+        "limites": 1
+      },
+      "repos": [
+        "AFIRME_GIT",
+        "SCISA_SIGLO_PLDNet"
+      ],
+      "atencion": "ok",
+      "tendencia": "empeorando",
+      "riesgo_score": 37,
+      "riesgo_nivel": "medio",
+      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
+      "serie_mensual": [
+        {
+          "mes": "2026-11",
+          "hallazgos": 1,
+          "prs": 1,
+          "calificacion_mes": 100,
+          "categoria_top": "bug_logico",
+          "creditos_mes": 100,
+          "propenso_mes": false,
+          "categorias_propensas_mes": []
+        },
+        {
+          "mes": "2026-12",
+          "hallazgos": 27,
+          "prs": 1,
+          "calificacion_mes": 61,
+          "categoria_top": "otro",
+          "creditos_mes": 15,
+          "propenso_mes": true,
+          "categorias_propensas_mes": [
+            "otro",
+            "magic_values",
+            "dry"
+          ]
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-11-30",
+          "hallazgos": 1,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "bug_logico"
+        },
+        {
+          "fecha": "2026-12-07",
+          "hallazgos": 17,
+          "prs": 1,
+          "calificacion_dia": 73,
+          "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-09",
+          "hallazgos": 10,
+          "prs": 1,
+          "calificacion_dia": 88,
+          "categoria_top": "otro"
+        }
+      ],
+      "percentil_peor_equipo": 10
+    },
+    {
       "autor": "Astrid Ovalle",
       "email": "astrid.ovalle@scisa.com.mx",
-      "hallazgos": 45,
-      "bugs": 5,
+      "hallazgos": 48,
+      "bugs": 6,
       "posibles_bugs": 16,
-      "estandar": 15,
-      "sugerencias": 9,
+      "estandar": 16,
+      "sugerencias": 10,
       "prs_revisados": 5,
-      "promedio_hallazgos_por_pr": 9,
-      "promedio_iteraciones_por_pr": 1.8,
+      "promedio_hallazgos_por_pr": 9.6,
+      "promedio_iteraciones_por_pr": 2,
       "resueltos_sin_corregir": 3,
-      "ultima_fecha_pr": "2026-12-08",
-      "calificacion": 84,
+      "ultima_fecha_pr": "2026-12-09",
+      "calificacion": 83,
       "creditos_mes_actual": 0,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "otro",
         "bug_logico"
       ],
-      "calificacion_bot_promedio": 78.2,
+      "calificacion_bot_promedio": 79.6,
       "complejidad_predominante": "Alta",
-      "lineas_agregadas": 916,
+      "lineas_agregadas": 911,
       "lineas_eliminadas": 280,
       "archivos_tocados": 42,
-      "categoria_mas_frecuente": "otro",
+      "categoria_mas_frecuente": "bug_logico",
       "categoria_racha_meses": 1,
       "categorias": {
-        "bug_logico": 13,
+        "bug_logico": 14,
         "otro": 14,
         "magic_values": 4,
         "posible_null_object": 1,
         "changelog_version": 1,
-        "changelog_sin_ticket": 8,
+        "changelog_sin_ticket": 9,
         "sql": 3,
-        "mala_gramatica": 1
+        "mala_gramatica": 1,
+        "try_catch_faltante": 1
       },
       "repos": [
         "SIGLONET_Bankaool"
       ],
       "atencion": "critico",
       "tendencia": "estable",
-      "riesgo_score": 60,
+      "riesgo_score": 64,
       "riesgo_nivel": "alto",
-      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
+      "recomendacion": "Repaso de lógica de negocio: validar condicionales y flujos completos antes de integrar.",
       "serie_mensual": [
         {
           "mes": "2026-12",
-          "hallazgos": 45,
+          "hallazgos": 48,
           "prs": 5,
-          "calificacion_mes": 84,
-          "categoria_top": "otro",
+          "calificacion_mes": 83,
+          "categoria_top": "bug_logico",
           "creditos_mes": 0,
           "propenso_mes": true,
           "categorias_propensas_mes": [
@@ -314,9 +412,16 @@
           "prs": 1,
           "calificacion_dia": 66,
           "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-09",
+          "hallazgos": 3,
+          "prs": 1,
+          "calificacion_dia": 92,
+          "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 10
+      "percentil_peor_equipo": 15
     },
     {
       "autor": "Ariadna Carreon",
@@ -411,7 +516,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 15
+      "percentil_peor_equipo": 20
     },
     {
       "autor": "Jose Contreras",
@@ -479,92 +584,6 @@
           "prs": 1,
           "calificacion_dia": 97,
           "categoria_top": "sql"
-        }
-      ],
-      "percentil_peor_equipo": 20
-    },
-    {
-      "autor": "Axel Miguel Arcos Guerrero",
-      "email": "axel.arcos@scisa.com.mx",
-      "hallazgos": 18,
-      "bugs": 0,
-      "posibles_bugs": 9,
-      "estandar": 9,
-      "sugerencias": 0,
-      "prs_revisados": 2,
-      "promedio_hallazgos_por_pr": 9,
-      "promedio_iteraciones_por_pr": 1,
-      "resueltos_sin_corregir": 17,
-      "ultima_fecha_pr": "2026-12-07",
-      "calificacion": 87,
-      "creditos_mes_actual": 65,
-      "propenso": true,
-      "categorias_propensas_mes_actual": [
-        "otro"
-      ],
-      "calificacion_bot_promedio": 86,
-      "complejidad_predominante": "Baja",
-      "lineas_agregadas": 345,
-      "lineas_eliminadas": 46,
-      "archivos_tocados": 11,
-      "categoria_mas_frecuente": "otro",
-      "categoria_racha_meses": 1,
-      "categorias": {
-        "bug_logico": 5,
-        "dry": 2,
-        "magic_values": 2,
-        "otro": 6,
-        "try_catch_faltante": 1,
-        "posible_null_object": 1,
-        "limites": 1
-      },
-      "repos": [
-        "AFIRME_GIT",
-        "SCISA_SIGLO_PLDNet"
-      ],
-      "atencion": "critico",
-      "tendencia": "empeorando",
-      "riesgo_score": 67,
-      "riesgo_nivel": "alto",
-      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
-      "serie_mensual": [
-        {
-          "mes": "2026-11",
-          "hallazgos": 1,
-          "prs": 1,
-          "calificacion_mes": 100,
-          "categoria_top": "bug_logico",
-          "creditos_mes": 100,
-          "propenso_mes": false,
-          "categorias_propensas_mes": []
-        },
-        {
-          "mes": "2026-12",
-          "hallazgos": 17,
-          "prs": 1,
-          "calificacion_mes": 73,
-          "categoria_top": "otro",
-          "creditos_mes": 65,
-          "propenso_mes": true,
-          "categorias_propensas_mes": [
-            "otro"
-          ]
-        }
-      ],
-      "serie_diaria": [
-        {
-          "fecha": "2026-11-30",
-          "hallazgos": 1,
-          "prs": 1,
-          "calificacion_dia": 100,
-          "categoria_top": "bug_logico"
-        },
-        {
-          "fecha": "2026-12-07",
-          "hallazgos": 17,
-          "prs": 1,
-          "calificacion_dia": 73,
-          "categoria_top": "otro"
         }
       ],
       "percentil_peor_equipo": 25
@@ -741,6 +760,119 @@
       "percentil_peor_equipo": 35
     },
     {
+      "autor": "José Celestino",
+      "email": "jose.celestino@scisa.com.mx",
+      "hallazgos": 26,
+      "bugs": 5,
+      "posibles_bugs": 15,
+      "estandar": 6,
+      "sugerencias": 0,
+      "prs_revisados": 6,
+      "promedio_hallazgos_por_pr": 4.3,
+      "promedio_iteraciones_por_pr": 1.8,
+      "resueltos_sin_corregir": 8,
+      "ultima_fecha_pr": "2026-12-09",
+      "calificacion": 93,
+      "creditos_mes_actual": 87,
+      "propenso": false,
+      "categorias_propensas_mes_actual": [],
+      "calificacion_bot_promedio": 88.3,
+      "complejidad_predominante": "Alta",
+      "lineas_agregadas": 1468,
+      "lineas_eliminadas": 299,
+      "archivos_tocados": 42,
+      "categoria_mas_frecuente": "sql",
+      "categoria_racha_meses": 0,
+      "categorias": {
+        "sql": 6,
+        "bug_logico": 6,
+        "concurrencia": 1,
+        "magic_values": 1,
+        "sql_sin_parametrizar": 1,
+        "transaccion_incompleta": 1,
+        "otro": 5,
+        "mala_gramatica": 1,
+        "null_sin_validar": 1,
+        "dry": 2,
+        "posible_null_object": 1
+      },
+      "repos": [
+        "AFIRME_GIT"
+      ],
+      "atencion": "critico",
+      "tendencia": "mejorando",
+      "riesgo_score": 41,
+      "riesgo_nivel": "medio",
+      "recomendacion": "Taller de consultas parametrizadas y prevención de inyección SQL.",
+      "serie_mensual": [
+        {
+          "mes": "2026-11",
+          "hallazgos": 7,
+          "prs": 1,
+          "calificacion_mes": 78,
+          "categoria_top": "sql",
+          "creditos_mes": 86,
+          "propenso_mes": false,
+          "categorias_propensas_mes": []
+        },
+        {
+          "mes": "2026-12",
+          "hallazgos": 19,
+          "prs": 5,
+          "calificacion_mes": 96,
+          "categoria_top": "otro",
+          "creditos_mes": 87,
+          "propenso_mes": false,
+          "categorias_propensas_mes": []
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-11-27",
+          "hallazgos": 7,
+          "prs": 1,
+          "calificacion_dia": 78,
+          "categoria_top": "sql"
+        },
+        {
+          "fecha": "2026-12-01",
+          "hallazgos": 0,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": null
+        },
+        {
+          "fecha": "2026-12-02",
+          "hallazgos": 1,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "sql_sin_parametrizar"
+        },
+        {
+          "fecha": "2026-12-03",
+          "hallazgos": 3,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "sql"
+        },
+        {
+          "fecha": "2026-12-07",
+          "hallazgos": 3,
+          "prs": 2,
+          "calificacion_dia": 100,
+          "categoria_top": "sql"
+        },
+        {
+          "fecha": "2026-12-09",
+          "hallazgos": 12,
+          "prs": 1,
+          "calificacion_dia": 81,
+          "categoria_top": "otro"
+        }
+      ],
+      "percentil_peor_equipo": 40
+    },
+    {
       "autor": "Andy Roberto Mesta Gonzalez",
       "email": "andy.mesta@scisa.com.mx",
       "hallazgos": 26,
@@ -836,7 +968,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 40
+      "percentil_peor_equipo": 45
     },
     {
       "autor": "Diego Lara",
@@ -905,7 +1037,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 45
+      "percentil_peor_equipo": 50
     },
     {
       "autor": "Gerardo Rendon",
@@ -975,7 +1107,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 50
+      "percentil_peor_equipo": 55
     },
     {
       "autor": "Andrés Alejandro Parra",
@@ -1050,7 +1182,7 @@
           "categoria_top": "no_lock"
         }
       ],
-      "percentil_peor_equipo": 55
+      "percentil_peor_equipo": 60
     },
     {
       "autor": "Isaid Arena",
@@ -1124,7 +1256,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 60
+      "percentil_peor_equipo": 65
     },
     {
       "autor": "Mauricio Gonzalez",
@@ -1200,118 +1332,6 @@
           "hallazgos": 5,
           "prs": 1,
           "calificacion_dia": 92,
-          "categoria_top": "otro"
-        }
-      ],
-      "percentil_peor_equipo": 65
-    },
-    {
-      "autor": "José Celestino",
-      "email": "jose.celestino@scisa.com.mx",
-      "hallazgos": 20,
-      "bugs": 3,
-      "posibles_bugs": 12,
-      "estandar": 5,
-      "sugerencias": 0,
-      "prs_revisados": 6,
-      "promedio_hallazgos_por_pr": 3.3,
-      "promedio_iteraciones_por_pr": 1.7,
-      "resueltos_sin_corregir": 5,
-      "ultima_fecha_pr": "2026-12-09",
-      "calificacion": 96,
-      "creditos_mes_actual": 95,
-      "propenso": false,
-      "categorias_propensas_mes_actual": [],
-      "calificacion_bot_promedio": 93.2,
-      "complejidad_predominante": "Alta",
-      "lineas_agregadas": 1469,
-      "lineas_eliminadas": 299,
-      "archivos_tocados": 42,
-      "categoria_mas_frecuente": "sql",
-      "categoria_racha_meses": 2,
-      "categorias": {
-        "sql": 6,
-        "bug_logico": 4,
-        "concurrencia": 1,
-        "magic_values": 1,
-        "sql_sin_parametrizar": 1,
-        "transaccion_incompleta": 1,
-        "otro": 3,
-        "mala_gramatica": 1,
-        "null_sin_validar": 1,
-        "dry": 1
-      },
-      "repos": [
-        "AFIRME_GIT"
-      ],
-      "atencion": "critico",
-      "tendencia": "mejorando",
-      "riesgo_score": 53,
-      "riesgo_nivel": "medio",
-      "recomendacion": "Taller de consultas parametrizadas y prevención de inyección SQL.",
-      "serie_mensual": [
-        {
-          "mes": "2026-11",
-          "hallazgos": 7,
-          "prs": 1,
-          "calificacion_mes": 78,
-          "categoria_top": "sql",
-          "creditos_mes": 86,
-          "propenso_mes": false,
-          "categorias_propensas_mes": []
-        },
-        {
-          "mes": "2026-12",
-          "hallazgos": 13,
-          "prs": 5,
-          "calificacion_mes": 99,
-          "categoria_top": "sql",
-          "creditos_mes": 95,
-          "propenso_mes": false,
-          "categorias_propensas_mes": []
-        }
-      ],
-      "serie_diaria": [
-        {
-          "fecha": "2026-11-27",
-          "hallazgos": 7,
-          "prs": 1,
-          "calificacion_dia": 78,
-          "categoria_top": "sql"
-        },
-        {
-          "fecha": "2026-12-01",
-          "hallazgos": 0,
-          "prs": 1,
-          "calificacion_dia": 100,
-          "categoria_top": null
-        },
-        {
-          "fecha": "2026-12-02",
-          "hallazgos": 1,
-          "prs": 1,
-          "calificacion_dia": 100,
-          "categoria_top": "sql_sin_parametrizar"
-        },
-        {
-          "fecha": "2026-12-03",
-          "hallazgos": 3,
-          "prs": 1,
-          "calificacion_dia": 100,
-          "categoria_top": "sql"
-        },
-        {
-          "fecha": "2026-12-07",
-          "hallazgos": 3,
-          "prs": 2,
-          "calificacion_dia": 100,
-          "categoria_top": "sql"
-        },
-        {
-          "fecha": "2026-12-09",
-          "hallazgos": 6,
-          "prs": 1,
-          "calificacion_dia": 97,
           "categoria_top": "otro"
         }
       ],
@@ -2774,17 +2794,17 @@
       "repo": "SCISA_SIGLO_PLDNet",
       "pr": "8106",
       "mes": "2026-12",
-      "fecha": "2026-12-07 17:34",
+      "fecha": "2026-12-09 11:24",
       "autor": "Axel Miguel Arcos Guerrero",
       "autor_email": "axel.arcos@scisa.com.mx",
-      "iteracion": 1,
-      "calificacion_bot": 87,
-      "complejidad": "Alta",
+      "iteracion": 2,
+      "calificacion_bot": 89,
+      "complejidad": "Media",
       "bugs": 0,
       "posibles_bugs": 0,
-      "estandares": 5,
+      "estandares": 3,
       "archivos": 8,
-      "lineas_agregadas": 333,
+      "lineas_agregadas": 316,
       "lineas_eliminadas": 42,
       "tickets": "12512",
       "epic_ok": "si",
@@ -2963,17 +2983,17 @@
       "repo": "SIGLONET_Bankaool",
       "pr": "8127",
       "mes": "2026-12",
-      "fecha": "2026-12-08 19:13",
+      "fecha": "2026-12-09 10:05",
       "autor": "Astrid Ovalle",
       "autor_email": "astrid.ovalle@scisa.com.mx",
-      "iteracion": 2,
-      "calificacion_bot": 79,
+      "iteracion": 3,
+      "calificacion_bot": 86,
       "complejidad": "Media",
       "bugs": 1,
-      "posibles_bugs": 2,
-      "estandares": 1,
+      "posibles_bugs": 0,
+      "estandares": 0,
       "archivos": 23,
-      "lineas_agregadas": 642,
+      "lineas_agregadas": 637,
       "lineas_eliminadas": 4,
       "tickets": "12488",
       "epic_ok": "si",
@@ -3005,17 +3025,17 @@
       "repo": "AFIRME_GIT",
       "pr": "8129",
       "mes": "2026-12",
-      "fecha": "2026-12-09 08:54",
+      "fecha": "2026-12-09 10:36",
       "autor": "José Celestino",
       "autor_email": "jose.celestino@scisa.com.mx",
-      "iteracion": 1,
-      "calificacion_bot": 90,
+      "iteracion": 2,
+      "calificacion_bot": 61,
       "complejidad": "Alta",
-      "bugs": 0,
+      "bugs": 2,
       "posibles_bugs": 0,
-      "estandares": 1,
+      "estandares": 0,
       "archivos": 8,
-      "lineas_agregadas": 197,
+      "lineas_agregadas": 196,
       "lineas_eliminadas": 31,
       "tickets": "12658",
       "epic_ok": "si",
@@ -6387,8 +6407,8 @@
       "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Controllers/HomeController.cs",
       "linea": "117",
       "mensaje": "Repites el mismo bloque catch de sesión expirada en más de diez acciones, con la misma condición y el mismo cuerpo. Corrección: Centraliza la lógica en un filtro de excepciones o en un método común que cada catch llame, y deja en cada acción solo la rama normal.",
-      "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 17:32",
@@ -6405,8 +6425,8 @@
       "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Controllers/LoginController.cs",
       "linea": "68",
       "mensaje": "Escribes el mensaje «La sesión ha expirado» como literal en el controlador, aunque el proyecto ya maneja textos en GlobalResource. Corrección: Mueve el texto a GlobalResource y usa esa clave aquí; si el helper muestra el mensaje de la excepción, unifica ambos orígenes.",
-      "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 17:32",
@@ -6424,7 +6444,7 @@
       "linea": "446",
       "mensaje": "Agregas un comentario en línea en código nuevo, lo que las reglas del proyecto no permiten. Corrección: Elimina el comentario y, si la intención debe quedar escrita, pásala al /// <summary> de TryFinalizeExpiredSession.",
       "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 17:32",
@@ -6441,8 +6461,8 @@
       "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Views/Home/Index.cshtml",
       "linea": "1",
       "mensaje": "Cambias la codificación de la primera línea (se agregó BOM), lo cual no forma parte del ticket. Corrección: Restaura el archivo sin BOM para que la línea 1 quede igual que antes.",
-      "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 17:32",
@@ -6460,7 +6480,7 @@
       "linea": "65",
       "mensaje": "Solo limpias la sesión anterior en el GET de Login/Index, así que un login enviado desde una pantalla cargada antes de la expiración no pasa por esa limpieza. Corrección: Revisa en el método POST de Login (no incluido en el diff) cómo se valida la sesión previa y, si no pasa por la misma limpieza, invócala antes de autenticar. Si el POST nunca se alcanza sin pasar por el GET, documenta por qué.",
       "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 17:32",
@@ -6477,8 +6497,8 @@
       "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Controllers/LoginController.cs",
       "linea": "478",
       "mensaje": "Usas un try/finally sin catch, así que si ReleaseContext lanza una excepción, esta sube sin control desde Login/Index. Corrección: Envuelve ReleaseContext en un try/catch con log dentro del bloque, de modo que el redireccionamiento siempre ocurra.",
-      "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 17:32",
@@ -6496,7 +6516,7 @@
       "linea": "66",
       "mensaje": "Compruebas window.NotificationsModule, pero en notifications.js el objeto se llama Notifications y el diff no muestra que se exponga como window.NotificationsModule. Corrección: Expón el objeto con el nombre que usas (por ejemplo window.NotificationsModule = Notifications; en notifications.js) o usa el nombre real en esta vista, y confirma en el navegador que la referencia existe.",
       "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 17:32",
@@ -6514,7 +6534,7 @@
       "linea": "22",
       "mensaje": "Conviertes exception.Code con Convert.ToInt32 sin validar; si el código es nulo o no numérico, la excepción ocurre dentro del filtro when. Corrección: Compara con int.TryParse, o sin convertir si Code ya es entero o enum, y devuelve false cuando no se pueda interpretar.",
       "estado_comentario": "wontFix",
-      "resuelto_sin_corregir": true
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 17:34",
@@ -6531,8 +6551,8 @@
       "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Controllers/HomeController.cs",
       "linea": "117",
       "mensaje": "El mismo bloque catch con el filtro 'when' y el mismo cuerpo (log y CreateResponse) se repite en más de 10 acciones de HomeController, y el mismo patrón aparece en NotificationsModuleController. Corrección: Centraliza la lógica en un filtro de excepciones (IExceptionFilter) o en un método base del controlador que reciba la excepción, y deja cada acción con un único catch genérico o sin catch adicional.",
-      "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 17:34",
@@ -6549,8 +6569,8 @@
       "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Controllers/LoginController.cs",
       "linea": "68",
       "mensaje": "El mensaje 'La sesión ha expirado' está escrito como literal en el controlador, mientras que el helper usa exception.Message para el mismo flujo. Corrección: Usa el recurso de idioma existente (GlobalResource) o el mensaje de la excepción, y reutiliza el mismo origen en ambos flujos.",
-      "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 17:34",
@@ -6568,7 +6588,7 @@
       "linea": "446",
       "mensaje": "Se agrega un comentario en línea dentro del método nuevo. Corrección: Elimina el comentario en línea y, si hace falta, explica en el /// <summary> del método.",
       "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 17:34",
@@ -6585,8 +6605,8 @@
       "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Controllers/HomeController.cs",
       "linea": "117",
       "mensaje": "Los catch nuevos están indentados con espacios, mientras que el resto del archivo usa tabuladores. Corrección: Reindenta los bloques nuevos con tabuladores para seguir el estilo del archivo.",
-      "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 17:34",
@@ -6603,8 +6623,8 @@
       "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Views/Home/Index.cshtml",
       "linea": "1",
       "mensaje": "La línea se modifica solo para agregar un BOM al inicio del archivo, un cambio no relacionado con el ticket. Corrección: Revierte el BOM para dejar el archivo con su encoding original y que el diff contenga solo los cambios del ticket.",
-      "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 17:34",
@@ -6622,7 +6642,7 @@
       "linea": "66",
       "mensaje": "Tu handler global de ajaxError consulta window.NotificationsModule, pero en notifications.js el objeto se declara como 'var Notifications' y en el diff no aparece ninguna asignación a window.NotificationsModule. Corrección: Expón explícitamente el objeto en window (por ejemplo window.NotificationsModule = Notifications) o llama directamente a un método global de redirección. Confirma que la asignación exista en el archivo completo, porque en el diff no se ve.",
       "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 17:34",
@@ -6640,7 +6660,7 @@
       "linea": "470",
       "mensaje": "La condición solo llama a OWIN SignOut cuando la identidad NO es Forms. Si la sesión expirada tiene una cookie OWIN de otro tipo, se cierra; si la identidad es Forms pero hay cookie OWIN activa, queda sin cerrar. Corrección: Define explícitamente qué cookies deben limpiarse en cada caso y cierra OWIN de forma incondicional si existe identidad, o documenta por qué el caso Forms no la necesita. Comprueba el comportamiento con una prueba de sesión expirada con cada tipo de autenticación.",
       "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 17:34",
@@ -6658,7 +6678,7 @@
       "linea": "22",
       "mensaje": "Se convierte exception.Code con Convert.ToInt32 sin validar el tipo ni el formato. Si Code no es numérico, la conversión lanza una excepción dentro de un filtro 'when', que se evalúa como false. Corrección: Compara el código contra las constantes de SCISAError usando el mismo tipo que expone Code, o valida el tipo antes de convertir. Confirma el tipo de Code en el código fuente de Scisa.Framework.Error, que no está en este repo.",
       "estado_comentario": "wontFix",
-      "resuelto_sin_corregir": true
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 17:34",
@@ -6676,7 +6696,7 @@
       "linea": "447",
       "mensaje": "Cada carga de la pantalla de login con token presente hace una llamada al servicio para validar la sesión, aunque el usuario no haya hecho nada. Corrección: Limita la validación a la condición que la necesita (por ejemplo, solo cuando el usuario ya está autenticado) o valida la expiración con un mecanismo local (ticket o timestamp de sesión) antes de llamar al servicio.",
       "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-07 17:43",
@@ -8313,7 +8333,7 @@
       "archivo": "Services/SIGLONET/Business/Scisa.Focys.Business.Components/PaymentInstructionComponent.cs",
       "linea": "56",
       "mensaje": "El mensaje dice «vacios» sin acento (debe ser «vacíos») y usa «Estos campos» para un solo campo; es un texto que verá el usuario. Corrección: Corrige a «Está vacío, favor de revisar la configuración: Nombre del Banco del Beneficiario» o el texto que defina el área de negocio para el mismo error.",
-      "estado_comentario": "active",
+      "estado_comentario": "fixed",
       "resuelto_sin_corregir": false
     },
     {
@@ -8331,7 +8351,7 @@
       "archivo": "Services/SIGLONET/Business/Scisa.Focys.Business.Components/PaymentInstructionComponent.cs",
       "linea": "453",
       "mensaje": "Accedes a BeneficiaryBankName sobre el resultado de GetById sin validar null. Cuando el corresponsal no tiene detalle, SettlementTypeDetailID llega en 0 y, si el repositorio regresa null para ese id, esta línea lanza NullReferenceException en lugar de tu error 90041. Corrección: Obtén el detalle en una variable, valida que no sea null y lanza el error 90041 también en ese caso. Antes de cerrar, confirma en el repositorio qué regresa GetById con un id inexistente.",
-      "estado_comentario": "active",
+      "estado_comentario": "wontFix",
       "resuelto_sin_corregir": false
     },
     {
@@ -8349,7 +8369,7 @@
       "archivo": "Front/Scisa.Focys.Presentation.WPF/Views/NewCompleteOperationView.xaml.cs",
       "linea": "3303",
       "mensaje": "Cambias la etiqueta de «BeneficiaryBak_Title» a «IntermediaryBank_Title». El ticket pide que el campo diga «Banco del Beneficiario», y esta clave dice «Intermediario», así que podrías estar aplicando lo contrario de lo pedido. Corrección: Verifica en los recursos es-MX el texto de ForeignBank_BeneficiaryBak_Title y ForeignBank_IntermediaryBank_Title. Si el texto correcto es «Banco del Beneficiario», usa la clave de beneficiario; si el texto de la clave es incorrecto, corrige el recurso y no el código.",
-      "estado_comentario": "active",
+      "estado_comentario": "wontFix",
       "resuelto_sin_corregir": false
     },
     {
@@ -8367,7 +8387,7 @@
       "archivo": "Services/SIGLONET/Services/SIGLONET.CoreWcfHost/ScisaContextEndpointBehavior.cs",
       "linea": "49",
       "mensaje": "Eliminas la clase pública ScisaFaultDetail y el fault ya no es FaultException<ScisaFaultDetail>. Desde este archivo no puedo verificar si otro cliente o proyecto la referencia; en el diff no aparece ningún uso. Corrección: Busca referencias a ScisaFaultDetail en toda la solución y en los clientes WCF antes de mergear. Si hay usos, mantén la clase o documenta el cambio de contrato en la descripción del PR.",
-      "estado_comentario": "active",
+      "estado_comentario": "wontFix",
       "resuelto_sin_corregir": false
     },
     {
@@ -8385,7 +8405,7 @@
       "archivo": "Services/SIGLONET/Business/Scisa.Focys.Business.Components/PaymentInstructionComponent.cs",
       "linea": "421",
       "mensaje": "Repites en este método las reglas de validación de SaveInstructiontList (SPID, forma de banco extranjero, nombre de banco) en lugar de extraerlas a un método común. El propio comentario dice que deben coincidir con las de SaveInstructiontList. Corrección: Extrae las reglas compartidas a un método privado que llamen ambos flujos, o haz que SaveInstructiontList llame a la misma validación antes de procesar.",
-      "estado_comentario": "active",
+      "estado_comentario": "wontFix",
       "resuelto_sin_corregir": false
     },
     {
@@ -8403,6 +8423,348 @@
       "archivo": "Front/Scisa.Focys.Presentation.WPF/ViewModels/NewCompleteOperationViewModel.cs",
       "linea": "1721",
       "mensaje": "Estás asignando el nombre del banco del corresponsal (o null si no hay detalle) sobre el banco del beneficiario que ya estaba capturado. Si la institución tiene formas de banco extranjero en la moneda pero ninguna con filas de detalle, el helper regresa null y aquí se borra el dato, que es exactamente el síntoma del ticket. Corrección: No escribas null sobre el dato del beneficiario cuando no hay detalle de corresponsal: conserva el valor actual. Confirma con negocio si el banco que debe mostrarse es el del beneficiario o el de la cuenta corresponsal, porque el ticket pide conservar el del beneficiario y el PR usa el de la institución.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-09 10:05",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8127",
+      "iteracion": "3",
+      "autor": "Astrid Ovalle",
+      "tipo": "bug",
+      "categoria": "bug_logico",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Services/SIGLONET/Business/Scisa.Focys.Business.Components/Rules/UniqueCorpayPurposeOfPaymentDescriptionRule.cs",
+      "linea": "27",
+      "mensaje": "Tu regla de unicidad busca por nombre con 'TOP 1' y compara solo contra un registro; si el nombre se compara sin distinguir mayúsculas o espacios, o si ya existen duplicados, el primero encontrado puede ser el propio registro y la validación deja pasar otro duplicado. Corrección: Cambia FindByName para que regrese si existe cualquier registro con ese nombre distinto de _purposeToSave.Id, por ejemplo con 'WHERE Name = @Name AND IdPurposeOfPayment <> @Id'.",
+      "estado_comentario": null,
+      "resuelto_sin_corregir": null
+    },
+    {
+      "fecha": "2026-12-09 10:05",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8127",
+      "iteracion": "3",
+      "autor": "Astrid Ovalle",
+      "tipo": "estandar",
+      "categoria": "try_catch_faltante",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Focys.Presentation.WPF/ViewModels/CorpayPurposeOfPaymentViewModel.cs",
+      "linea": "114",
+      "mensaje": "El método ListAction se invoca desde el constructor y no maneja errores de servicio; si el servicio no responde, la excepción sale del constructor de la vista. Corrección: Envuelve la llamada a proxy.GetList en try/catch y muestra el error con ShowStatusMessage, siguiendo el patrón de SaveAction, o confirma que el manejo lo hace ServiceClientAspect en las pantallas análogas.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-09 10:05",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8127",
+      "iteracion": "3",
+      "autor": "Astrid Ovalle",
+      "tipo": "changelog",
+      "categoria": "changelog_sin_ticket",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Solution Items/CHANGELOG.md",
+      "linea": "",
+      "mensaje": "Error de CHANGELOG: changelog_sin_ticket",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-09 10:36",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8129",
+      "iteracion": "2",
+      "autor": "José Celestino",
+      "tipo": "bug",
+      "categoria": "bug_logico",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Front/Scisa.Focys.Presentation.WPF/ViewModels/NewCompleteOperationViewModel.cs",
+      "linea": "1719",
+      "mensaje": "Cuando ningún detalle de la institución coincide con la cuenta corresponsal y la primera forma no tiene detalle, settlementTypeDetail es null y esta línea (junto con las de BeneficiaryBankName y BeneficiaryBankAccount) escribe null en el banco que el usuario ya había cargado para el beneficiario. Corrección: No sobrescribas los datos del banco del beneficiario cuando no hay detalle de corresponsal: asigna los valores solo si settlementTypeDetail no es null, y deja los valores actuales en el caso contrario. Confirma con el ticket si el reemplazo por la cuenta corresponsal es el comportamiento esperado.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-09 10:36",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8129",
+      "iteracion": "2",
+      "autor": "José Celestino",
+      "tipo": "bug",
+      "categoria": "bug_logico",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Front/Scisa.Focys.Presentation.WPF/ViewModels/NewCompleteOperationViewModel.cs",
+      "linea": "1808",
+      "mensaje": "El método dice en su resumen que usa «la primera forma con su primer detalle», pero firstDetail solo se llena con la primera forma. Si esa forma no tiene detalles y otra forma sí, el método devuelve null aunque exista un detalle válido. Corrección: Toma el primer detalle de cualquier forma que lo tenga, y devuelve también el id de esa forma. Si la documentación y el comportamiento deben ser distintos, ajusta el resumen y decídelo explícitamente.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-09 10:36",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8129",
+      "iteracion": "2",
+      "autor": "José Celestino",
+      "tipo": "posible_bug",
+      "categoria": "posible_null_object",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Services/SIGLONET/Business/Scisa.Focys.Business.Components/PaymentInstructionComponent.cs",
+      "linea": "452",
+      "mensaje": "Si SettlementTypeDetailID es 0 (el caso sin detalle que deja el ViewModel) o no existe en la base, GetById puede devolver null y esta línea lanzaría NullReferenceException en vez de la excepción 90041. Corrección: Verifica que GetById devuelva null cuando no encuentra el registro (revisa el repositorio, que no está en el diff). Si puede devolver null, valida antes de acceder a la propiedad y lanza 90041 en ese caso.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-09 10:36",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8129",
+      "iteracion": "2",
+      "autor": "José Celestino",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Focys.Presentation.WPF/Views/NewCompleteOperationView.xaml.cs",
+      "linea": "3303",
+      "mensaje": "El cambio reemplaza la clave ForeignBank_BeneficiaryBak_Title por ForeignBank_IntermediaryBank_Title, es decir, pasa a mostrar el texto «Banco Intermediario». La descripción del PR dice que el campo debería decir «Banco del Beneficiario», y el ticket no pide este cambio. Corrección: Confirma en el archivo de recursos qué texto tienen ambas claves. Si el campo debe decir «Banco del Beneficiario», restaura la clave original o usa la que tenga ese texto. Si el cambio es intencional, sácalo del ticket y justifícalo en la descripción del PR.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-09 10:36",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8129",
+      "iteracion": "2",
+      "autor": "José Celestino",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Services/SIGLONET/Services/SIGLONET.CoreWcfHost/ScisaContextEndpointBehavior.cs",
+      "linea": "49",
+      "mensaje": "ErrorDetailInfo se usa aquí, pero su definición no está en el diff, y el tipo público ScisaFaultDetail se eliminó sin verificar que ningún cliente o contrato lo referencie. No se puede confirmar en este diff que el código compile ni que el WPF pueda leer el nuevo formato. Corrección: Confirma que ErrorDetailInfo está definido y tiene DataContract, con los namespaces que se importan, y busca referencias a ScisaFaultDetail en todo el repo y en los clientes WPF antes de aprobar.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-09 10:36",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8129",
+      "iteracion": "2",
+      "autor": "José Celestino",
+      "tipo": "estandar",
+      "categoria": "dry",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Services/SIGLONET/Business/Scisa.Focys.Business.Components/PaymentInstructionComponent.cs",
+      "linea": "420",
+      "mensaje": "El método repite las reglas de SaveInstructiontList (cambio de moneda, SPID, banco extranjero) en vez de reutilizarlas, y ya existe una copia de la misma validación dentro de SaveInstructiontList. Corrección: Extrae las reglas de validación a un método privado que use tanto ValidateInstructionListToComplete como SaveInstructiontList, para que haya una sola fuente de verdad.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-09 11:23",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8106",
+      "iteracion": "2",
+      "autor": "Axel Miguel Arcos Guerrero",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Views/Home/Index.cshtml",
+      "linea": "1",
+      "mensaje": "La primera línea del archivo se modificó solo para agregar un BOM (﻿) al inicio, sin cambio funcional. Corrección: Revierte el BOM en la línea 1 para que el archivo conserve su codificación original y el diff solo contenga los cambios del ticket.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-09 11:23",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8106",
+      "iteracion": "2",
+      "autor": "Axel Miguel Arcos Guerrero",
+      "tipo": "posible_bug",
+      "categoria": "try_catch_faltante",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Controllers/LoginController.cs",
+      "linea": "476",
+      "mensaje": "Dentro de TryFinalizeExpiredSession, ReleaseContext() está en un try/finally sin catch, así que si lanza excepción esta se propaga desde Index hacia la página de login. Corrección: Envuelve ReleaseContext() en su propio try/catch que registre el error con _logger, de modo que el resto de la limpieza (Session.Clear/Abandon) y el redireccionamiento siempre se ejecuten. Confirma primero en el código de ClientContextStorageFactory si ReleaseContext puede lanzar excepciones.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-09 11:23",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8106",
+      "iteracion": "2",
+      "autor": "Axel Miguel Arcos Guerrero",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Views/Home/Index.cshtml",
+      "linea": "66",
+      "mensaje": "Este bloque depende de window.NotificationsModule, pero en el diff el objeto de notifications.js se declara como 'var Notifications' y no se ve que se exponga como window.NotificationsModule. Corrección: Confirma en notifications.js (o en el layout) cómo se expone el módulo al ámbito global. Si no existe window.NotificationsModule, expónlo explícitamente o llama directamente a Notifications.handleSessionExpired.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-09 11:24",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8106",
+      "iteracion": "2",
+      "autor": "Axel Miguel Arcos Guerrero",
+      "tipo": "estandar",
+      "categoria": "magic_values",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Controllers/LoginController.cs",
+      "linea": "68",
+      "mensaje": "El mensaje de sesión expirada está escrito como literal en el controlador, en vez de usar GlobalResource como el resto de la aplicación. Corrección: Mueve el texto a GlobalResource (o al recurso que el proyecto use para mensajes) y úsalo aquí y en el helper.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-09 11:24",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8106",
+      "iteracion": "2",
+      "autor": "Axel Miguel Arcos Guerrero",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Views/Home/Index.cshtml",
+      "linea": "1",
+      "mensaje": "La línea 1 se reescribe agregando un BOM (﻿), un cambio que no corresponde a la corrección del ticket. Corrección: Quita el BOM y restaura la línea original en Index.cshtml, dejando el cambio limitado al bloque de ajaxError.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-09 11:24",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8106",
+      "iteracion": "2",
+      "autor": "Axel Miguel Arcos Guerrero",
+      "tipo": "estandar",
+      "categoria": "dry",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Controllers/HomeController.cs",
+      "linea": "117",
+      "mensaje": "El mismo bloque catch con filtro de sesión expirada se repite en más de diez acciones de HomeController, y el mismo patrón se copia en NotificationsModuleController. Corrección: Extrae un método común (por ejemplo, un método en el controlador base o en el helper que reciba la excepción y el controlador) y reduce cada catch a una llamada.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-09 11:24",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8106",
+      "iteracion": "2",
+      "autor": "Axel Miguel Arcos Guerrero",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Controllers/LoginController.cs",
+      "linea": "437",
+      "mensaje": "Cuando Session[SessionTokenFilter.TOKEN_SESSION_KEY] es nulo, la condición de salida solo protege si Session['User'] existe; si un usuario con cookie Forms válida llega a Login sin esas claves, se ejecuta SignOut y Session.Abandon. Corrección: Verifica en el flujo de login exitoso dónde se setean Session['User'] y el token de sesión, y limita la finalización a la expiración real. Confirma que la condición no dispare en un login válido recién hecho antes de confiar en este bloque.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-09 11:24",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8106",
+      "iteracion": "2",
+      "autor": "Axel Miguel Arcos Guerrero",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Views/Home/Index.cshtml",
+      "linea": "66",
+      "mensaje": "El handler global consulta window.NotificationsModule, pero en notifications.js el objeto se declara como var Notifications y el diff no muestra que se exponga como NotificationsModule. Corrección: Confirma en el archivo de notifications.js cómo se expone el objeto (window.NotificationsModule o no). Si no existe, usa el nombre real o expón explícitamente el objeto antes de referenciarlo desde Index.cshtml.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-09 11:24",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8106",
+      "iteracion": "2",
+      "autor": "Axel Miguel Arcos Guerrero",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Controllers/LoginController.cs",
+      "linea": "446",
+      "mensaje": "En cada GET de Login con token en sesión se hace una llamada a GetActiveEntities solo para validar la sesión, y ese acceso ocurre en una acción anónima. Corrección: Confirma qué hace GetActiveEntities y si hay otra forma barata de validar la vigencia del token. Si no la hay, documenta el costo y limita la validación a los casos en los que realmente hace falta.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-09 11:24",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8106",
+      "iteracion": "2",
+      "autor": "Axel Miguel Arcos Guerrero",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Controllers/NotificationsModuleController.cs",
+      "linea": "57",
+      "mensaje": "El catch de expiración en GetNotifications retorna la respuesta sin registrar la excepción, a diferencia de los catch equivalentes de HomeController que sí llaman a _logger.Error. Corrección: Agrega _logger.Error(ex) antes del return, siguiendo el patrón de HomeController, siempre que el controlador tenga logger disponible.",
       "estado_comentario": null,
       "resuelto_sin_corregir": null
     }
