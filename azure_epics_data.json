@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:00:07.326Z",
+  "generated_at": "2026-12-09T15:00:10.645Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -473,9 +473,9 @@
           "fecha_inicio": "2026-09-22",
           "fecha_objetivo": "2026-11-06",
           "asignado": "Michelle Ramirez",
-          "total_hijos": 17,
-          "hijos_cerrados": 12,
-          "pct_progreso": 71,
+          "total_hijos": 18,
+          "hijos_cerrados": 13,
+          "pct_progreso": 72,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/11968"
         },
         {
@@ -834,7 +834,7 @@
         {
           "id": 12673,
           "titulo": "SCISA_03512 - BBFX - Órdenes",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-08",
           "fecha_objetivo": "2026-12-11",
           "asignado": "Isaid Arena",
@@ -1744,13 +1744,13 @@
         {
           "id": 12670,
           "titulo": "SCISA_03313_Creación de Pipelines",
-          "estado": "In Progress",
+          "estado": "On Hold",
           "fecha_inicio": "2026-12-07",
           "fecha_objetivo": "2026-12-11",
           "asignado": "Mauricio Gonzalez",
           "total_hijos": 3,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "hijos_cerrados": 1,
+          "pct_progreso": 33,
           "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12670"
         }
       ]
