@@ -1,6 +1,28 @@
 {
-  "generated_at": "2026-12-09T17:39:11.597Z",
+  "generated_at": "2026-12-09T22:03:59.483Z",
   "entregas": [
+    {
+      "proyecto_azure": "PLDNet Bancrea",
+      "pipeline": "CodeReviewer",
+      "build_id": 6163,
+      "build_number": "20261209.2",
+      "fecha": "2026-12-09T18:28:32.989743Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Brandon Ruiz",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "PLDNet Bancrea",
+      "pipeline": "CodeReviewer",
+      "build_id": 6162,
+      "build_number": "20261209.1",
+      "fecha": "2026-12-09T18:27:34.0235254Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Brandon Ruiz",
+      "artifacts": []
+    },
     {
       "proyecto_azure": "PLDNet Bancrea",
       "pipeline": "CodeReviewer",
@@ -439,6 +461,17 @@
       "estado": "failed",
       "ambiente": null,
       "disparado_por": "Mauricio Gonzalez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "AFIRME_GIT",
+      "pipeline": "Code Reviewer",
+      "build_id": 6165,
+      "build_number": "20261209.3",
+      "fecha": "2026-12-09T20:56:28.6811343Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "José Celestino",
       "artifacts": []
     },
     {
@@ -2115,17 +2148,6 @@
     },
     {
       "proyecto_azure": "BancoBase_GIT",
-      "pipeline": "Scisa.FxEngine",
-      "build_id": 5228,
-      "build_number": "20261109.1",
-      "fecha": "2026-11-09T16:38:09.2271456Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Gerardo Rendon",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "BancoBase_GIT",
       "pipeline": "Scisa.FxEngine.App (195)",
       "build_id": 5057,
       "build_number": "20261022.4",
@@ -2188,6 +2210,28 @@
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Gerardo Rendon",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BANBAJIO_GIT",
+      "pipeline": "Siglonet_Release",
+      "build_id": 6166,
+      "build_number": "20261209.2",
+      "fecha": "2026-12-09T21:30:06.0968004Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Mauricio Gonzalez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BANBAJIO_GIT",
+      "pipeline": "Siglonet_Release",
+      "build_id": 6160,
+      "build_number": "20261209.1",
+      "fecha": "2026-12-09T18:12:25.8682808Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Mauricio Gonzalez",
       "artifacts": []
     },
     {
@@ -2276,28 +2320,6 @@
       "estado": "partiallySucceeded",
       "ambiente": null,
       "disparado_por": "Angel Doria Moncada",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "BANBAJIO_GIT",
-      "pipeline": "CodeReviewMesaElectronica",
-      "build_id": 5742,
-      "build_number": "20261127.3",
-      "fecha": "2026-11-28T00:57:29.7240707Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Brandon Ruiz",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "BANBAJIO_GIT",
-      "pipeline": "CodeReviewMesaElectronica",
-      "build_id": 5732,
-      "build_number": "20261127.1",
-      "fecha": "2026-11-27T22:57:26.973434Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Brandon Ruiz",
       "artifacts": []
     },
     {
@@ -2449,17 +2471,6 @@
       "build_id": 4650,
       "build_number": "20260923.1",
       "fecha": "2026-09-23T18:06:19.7020779Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Isaid Arena",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "BANBAJIO_GIT",
-      "pipeline": "CodeReviewMesaElectronica",
-      "build_id": 4543,
-      "build_number": "20260910.1",
-      "fecha": "2026-09-11T04:54:17.0708735Z",
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Isaid Arena",
@@ -2918,7 +2929,7 @@
     }
   ],
   "resumen_global": {
-    "total_entregas": 265
+    "total_entregas": 266
   },
   "notas": [
     "Builds de los ultimos 90 dias (>= 2026-08-20). Generado por script."
