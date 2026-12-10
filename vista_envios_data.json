@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:00:21.927Z",
+  "generated_at": "2026-12-10T22:00:29.462Z",
   "envios": [
     {
       "cliente": "PLD SCISA",
@@ -9,7 +9,9 @@
       "producto": null,
       "ruta_artifact": "ftp",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "PLD SCISA",
@@ -19,7 +21,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "PLD SCISA",
@@ -29,7 +33,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANKAOOL",
@@ -39,7 +45,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "PLD SCISA",
@@ -49,7 +57,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12274",
       "backlog": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12274",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "SCISA SIGLO PLDNet"
     },
     {
       "cliente": "PLD SCISA",
@@ -59,7 +69,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12275",
       "backlog": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12275",
-      "pipe": "true"
+      "pipe": "true",
+      "justificacion": "",
+      "proyecto_azure": "SCISA SIGLO PLDNet"
     },
     {
       "cliente": "PLD SCISA",
@@ -69,7 +81,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_backlogs/backlog/SCISA%20SIGLO%20PLDNet%20Team/Epics?workitem=11318",
       "backlog": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_backlogs/backlog/SCISA%20SIGLO%20PLDNet%20Team/Epics?workitem=11318",
-      "pipe": "true"
+      "pipe": "true",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BASE",
@@ -79,7 +93,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/10531",
       "backlog": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/10531",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "BancoBase_GIT"
     },
     {
       "cliente": "BANCREA",
@@ -89,7 +105,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/10077",
       "backlog": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/10077",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "PLDNet Bancrea"
     },
     {
       "cliente": "BANCREA",
@@ -99,7 +117,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/9947",
       "backlog": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/9947",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "PLDNet Bancrea"
     },
     {
       "cliente": "BANCREA",
@@ -109,7 +129,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -119,7 +141,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -129,7 +153,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/10347/",
       "backlog": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/10347/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "PLDNet Bancrea"
     },
     {
       "cliente": "BANCREA",
@@ -139,7 +165,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -149,7 +177,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12502",
       "backlog": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12502",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "PLDNet Bancrea"
     },
     {
       "cliente": "BANCREA",
@@ -159,7 +189,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12235",
       "backlog": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12235",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "PLDNet Bancrea"
     },
     {
       "cliente": "BANCREA",
@@ -169,7 +201,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12518",
       "backlog": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12518",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "PLDNet Bancrea"
     },
     {
       "cliente": "BANCREA",
@@ -179,7 +213,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12518",
       "backlog": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12518",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "PLDNet Bancrea"
     },
     {
       "cliente": "BANCREA",
@@ -189,7 +225,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/11624/",
       "backlog": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/11624/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "PLDNet Bancrea"
     },
     {
       "cliente": "BANCREA",
@@ -199,7 +237,9 @@
       "producto": null,
       "ruta_artifact": "Versión",
       "backlog": null,
-      "pipe": "true"
+      "pipe": "true",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -209,7 +249,9 @@
       "producto": null,
       "ruta_artifact": "Versión",
       "backlog": null,
-      "pipe": "true"
+      "pipe": "true",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -219,7 +261,9 @@
       "producto": null,
       "ruta_artifact": "Versión",
       "backlog": null,
-      "pipe": "true"
+      "pipe": "true",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -229,7 +273,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/10731/",
       "backlog": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/10731/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANCREA_GIT"
     },
     {
       "cliente": "BANCREA",
@@ -239,7 +285,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -249,7 +297,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -259,7 +309,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -269,7 +321,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -279,7 +333,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -289,7 +345,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -299,7 +357,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -309,7 +369,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -319,7 +381,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -329,7 +393,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -339,7 +405,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -349,7 +417,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -359,7 +429,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -369,7 +441,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -379,7 +453,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -389,7 +465,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -399,7 +477,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -409,7 +489,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -419,7 +501,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
@@ -429,7 +513,9 @@
       "producto": null,
       "ruta_artifact": "Versión",
       "backlog": null,
-      "pipe": "true"
+      "pipe": "true",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -439,7 +525,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -449,7 +537,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -459,7 +549,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -469,7 +561,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -479,7 +573,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -489,7 +585,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -499,7 +597,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -509,7 +609,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -519,7 +621,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -529,7 +633,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -539,7 +645,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -549,7 +657,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -559,7 +669,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -569,7 +681,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -579,7 +693,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -589,7 +705,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -599,7 +717,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -609,7 +729,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -619,7 +741,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -629,7 +753,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -639,7 +765,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -649,7 +777,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/9814",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "PLDNET_Actinver"
     },
     {
       "cliente": "ACTINVER",
@@ -659,7 +789,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/11253",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "PLDNET_Actinver"
     },
     {
       "cliente": "ACTINVER",
@@ -669,7 +801,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/12436",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "🚨 Reincidencia",
+      "proyecto_azure": "PLDNET_Actinver"
     },
     {
       "cliente": "ACTINVER",
@@ -679,7 +813,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/10826/",
       "backlog": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/10826/",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "❌ Error detectado por Cliente",
+      "proyecto_azure": "PLDNET_Actinver"
     },
     {
       "cliente": "ACTINVER",
@@ -689,7 +825,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/10826/",
       "backlog": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/10826/",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "❌ Error detectado por Cliente",
+      "proyecto_azure": "PLDNET_Actinver"
     },
     {
       "cliente": "ACTINVER",
@@ -699,7 +837,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/10826/",
       "backlog": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/10826/",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "❌ Error detectado por Cliente",
+      "proyecto_azure": "PLDNET_Actinver"
     },
     {
       "cliente": "ACTINVER",
@@ -709,7 +849,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/10826/",
       "backlog": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/10826/",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "❌ Error detectado por Cliente",
+      "proyecto_azure": "PLDNET_Actinver"
     },
     {
       "cliente": "ACTINVER",
@@ -719,7 +861,9 @@
       "producto": null,
       "ruta_artifact": "Versión",
       "backlog": null,
-      "pipe": "true"
+      "pipe": "true",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -729,7 +873,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/12248",
       "backlog": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/12248",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "PLDNET_Actinver"
     },
     {
       "cliente": "ACTINVER",
@@ -739,7 +885,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -749,7 +897,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000096_20260302 - VarV1.3+RegInversion+FixReportesBanxico+FixMultidivisa.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -759,7 +909,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000074_20260302 - VarV1.2+Mulesoft+LibAutoCAC_V3.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -769,7 +921,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/SIGLO_BANK_WS?version=GBhotfix/9762_folios",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -779,7 +933,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/SIGLO_CB_WS?version=GBhotfix/9762_folios",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -789,7 +945,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000096_20260126 - VarV1.2+FixSwaps+FixReporte.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -799,7 +957,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000096_20260120 - VarV1.2+FixSwaps+FixReporte.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -809,7 +969,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_backlogs/backlog/ACTINVER_GIT%20Team/Epics?workitem=9859",
       "backlog": "https://scisa.visualstudio.com/ACTINVER_GIT/_backlogs/backlog/ACTINVER_GIT%20Team/Epics?workitem=9859",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -819,7 +981,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_backlogs/backlog/ACTINVER_GIT%20Team/Epics?workitem=9859",
       "backlog": "https://scisa.visualstudio.com/ACTINVER_GIT/_backlogs/backlog/ACTINVER_GIT%20Team/Epics?workitem=9859",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -829,7 +993,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/SIGLO_CB_WS?version=GB3036_VAR",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -839,7 +1005,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/SIGLO_BANK_WS?version=GB3036_VAR",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -849,7 +1017,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/Monitor_Services_CB?version=GB3036_VAR",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -859,7 +1029,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/Monitor_Services_CB?version=GB3036_VAR",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -869,7 +1041,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/Monitor_Services_CB?version=GBreleases%2Fv1.4.14",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -879,7 +1053,9 @@
       "producto": null,
       "ruta_artifact": "Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\PRODBanco_1.000096_20260204 - VarV1.3+FixSwaps+FixReporte",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -889,7 +1065,9 @@
       "producto": null,
       "ruta_artifact": "Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\PRODCBolsa_1.000074_20260106 - VarV1.2+LibAutoCAC_V2+FixSwaps",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -899,7 +1077,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/10083",
       "backlog": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/10083",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "ACTINVER_GIT"
     },
     {
       "cliente": "ACTINVER",
@@ -909,7 +1089,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/SIGLO_CB_WS?version=GBreleases%2Fv1.10.2",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -919,7 +1101,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/SIGLO_BANK_WS?version=GBreleases/v1.9.2",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -929,7 +1113,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000096_20260317 - VarV1.3+RegInversionV2+FixReportesBanxico+FixMultidivisa.zip\"",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -939,7 +1125,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000074_20260309 - VarV1.2+Mulesoft+LibAutoCAC_V3.zip\"",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -949,7 +1137,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000096_20260320 - VarV1.3+RegInversionV2+FixReportesBanxico+FixMultidivisa.zip\"",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -959,7 +1149,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/SIGLO_CB_WS?version=GBreleases%2Fv1.10.4",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -969,7 +1161,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/SIGLO_BANK_WS?version=GBreleases/v1.9.3",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -979,7 +1173,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000096_20260326 - VarV1.3+RegInversionV2+FixToken.zip\"",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -989,7 +1185,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000074_20260326 - VarV1.2+Mulesoft+LibAutoCAC_V3+FixToken.zip\"",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -999,7 +1197,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/SIGLO_BANK_WS?version=GBreleases/v1.9.7",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1009,7 +1209,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\PRODCBolsa_1.000074_20260428 - VarV1.2+Mulesoft+LibAutoCAC_V3+FixToken+ISOSwiftFase2.zip\"",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1019,7 +1221,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\PRODBco_1.000096_20260428 - VarV1.3+RegInversionV2+FixToken+ISOSwiftFase2.zip\"",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1029,7 +1233,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/Monitor_Services_CB?version=GBreleases%2Fv1.4.20",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1039,7 +1245,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/MonitorNotificaciones_Bank?version=GBreleases%2Fv2.4.1",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1049,7 +1257,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/SIGLO_CB_WS?version=GBreleases%2Fv1.11.0",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1059,7 +1269,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/SIGLO_BANK_WS?version=GBreleases%2Fv1.10.0",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1069,7 +1281,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000096_20260506 - ReferenciaSPID_OpsCcyV2_RegInvV4.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1079,7 +1293,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000074_20260506 - ACLME_OpsCcyV2.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1089,7 +1305,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000096_20260507 - RegInversionV5.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1099,7 +1317,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000074_20260511 - AclmeV2_OpsCcyV3.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1109,7 +1329,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000074_20260512 - AclmeV2.1_OpsCcyV3.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1119,7 +1341,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000096_20260513 - ReferenciaSPID_OpsCcyV3_RegInvV5.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1129,7 +1353,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000074_20260513 - AclmeV3_OpsCcyV3.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1139,7 +1365,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000096_20260514 - ReferenciaSPID_OpsCcyV3_RegInvV5.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1149,7 +1377,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000074_20260514 - AclmeV3_OpsCcyV3.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1159,7 +1389,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000074_20260515 - AclmeV3_OpsCcyV3.1zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1169,7 +1401,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000074_20260519 - AclmeV4_OpsCcyV3.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1179,7 +1413,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000096_20260520 - RegInversionV6.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1189,7 +1425,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000074_20260520 - AclmeV5_OpsCcyV4.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1199,7 +1437,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000074_20260527 - Facturacion.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1209,7 +1449,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/eFact_Bank?path=/&version=GB3057_fact",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1219,7 +1461,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/eFact_CB?path=/&version=GB3057_fact",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1229,7 +1473,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/MonitorFactAut_Bank?path=/&version=GB3057_fact",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1239,7 +1485,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/MonitorFactAut_CB?path=/&version=GB3057_fact",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1249,7 +1497,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000096_20260520 - ReferenciaSPID_OpsCcyV4_RegInvV5.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1259,7 +1509,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000074_20260601 - AclmeV9_OpsCcyV5.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1269,7 +1521,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000096_20260529 - ReferenciaSPID_OpsCcyV4_RegInvV6_OpsRelevantes.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1279,7 +1533,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000074_20260603 - AclmeV11_OpsCcyV5.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1289,7 +1545,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000075_20260604 - Facturacion_ISO.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1299,7 +1557,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000097_20260604 - Facturacion_ContEfectivo_ISO.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1309,7 +1569,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/SIGLO_CB_WS?version=GBreleases%2Fv1.11.1",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1319,7 +1581,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/SIGLO_BANK_WS?version=GBreleases%2Fv1.10.1",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1329,7 +1593,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/Monitor_Services_CB?version=GBreleases%2Fv1.4.21",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1339,7 +1605,9 @@
       "producto": null,
       "ruta_artifact": "Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\PRODBco_1.000096_20260529 - ReferenciaSPID_OpsCcyV4_RegInvV6_OpsRelevantes",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1349,7 +1617,9 @@
       "producto": null,
       "ruta_artifact": "Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\PRODCBolsa1.000074_20260603 - AclmeV11_OpsCcyV5",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1359,7 +1629,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000075_20260611 - Facturacion_ISOFase2V3.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1369,7 +1641,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000097_20260611 - Facturacion_ContEfectivoV2_ISOFase2V3.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1379,7 +1653,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000075_20260625 - Neteos.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1389,7 +1665,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000097_20260625 - Neteos.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1399,7 +1677,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000075_20260706 - ISOFase2V8_Fixes.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1409,7 +1689,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000097_20260706 - ContEfectivoV3_ISOFase2V8_Fixes.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1419,7 +1701,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000075_20260717 - FacturacionV1_NeteosV1.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1429,7 +1713,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000097_20260717 - FacturacionV1_NeteosV1.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1439,7 +1725,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/SIGLO_CB_WS?version=GBreleases%2Fv1.12.0",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1449,7 +1737,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/MonitorNotificaciones_CB?version=GBreleases%2Fv2.2.0",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1459,7 +1749,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\Actinver\\Pruebas_1.000075_20260724 - FacturacionV2_NeteosV1.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1469,7 +1761,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000097_20260724 - FacturacionV2_NeteosV1_FixMultidivisa.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1479,7 +1773,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/eFact_Bank?path=/&version=GB3057_fact",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1489,7 +1785,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/eFact_CB?path=/&version=GB3057_fact",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1499,7 +1797,9 @@
       "producto": null,
       "ruta_artifact": "\"Z:\\Aplicaciones\\SIGLO_PB_12\\ActinverBanco\\Pruebas_1.000097_20260731 - Fixes_Liq_AutMultidivisa_RepUtilidad.zip\"",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -1509,7 +1809,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11723/\nhttps://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12019/",
       "backlog": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11723/\nhttps://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12019/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "ACTINVER_GIT"
     },
     {
       "cliente": "ACTINVER",
@@ -1519,7 +1821,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11723/\nhttps://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12019/",
       "backlog": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11723/\nhttps://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12019/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "ACTINVER_GIT"
     },
     {
       "cliente": "ACTINVER",
@@ -1529,7 +1833,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11723/\nhttps://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12019/",
       "backlog": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11723/\nhttps://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12019/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "ACTINVER_GIT"
     },
     {
       "cliente": "ACTINVER",
@@ -1539,7 +1845,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11723/\nhttps://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12019/",
       "backlog": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11723/\nhttps://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12019/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "ACTINVER_GIT"
     },
     {
       "cliente": "ACTINVER",
@@ -1549,7 +1857,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11859/",
       "backlog": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11859/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "ACTINVER_GIT"
     },
     {
       "cliente": "ACTINVER",
@@ -1559,7 +1869,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11859/",
       "backlog": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11859/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "ACTINVER_GIT"
     },
     {
       "cliente": "ACTINVER",
@@ -1569,7 +1881,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12327",
       "backlog": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12327",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "ACTINVER_GIT"
     },
     {
       "cliente": "ACTINVER",
@@ -1579,7 +1893,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12327",
       "backlog": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12327",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "ACTINVER_GIT"
     },
     {
       "cliente": "ACTINVER",
@@ -1589,7 +1905,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11857/",
       "backlog": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11857/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "ACTINVER_GIT"
     },
     {
       "cliente": "ACTINVER",
@@ -1599,7 +1917,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11857/",
       "backlog": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11857/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "ACTINVER_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -1609,7 +1929,9 @@
       "producto": null,
       "ruta_artifact": "Artifacts",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1619,7 +1941,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1629,7 +1953,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1639,7 +1965,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1649,7 +1977,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1659,7 +1989,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1669,7 +2001,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/9669",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -1679,7 +2013,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_artifacts/feed/SigloServices_Prod/UPack/siglonet/versions/1.7.28",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1689,7 +2025,9 @@
       "producto": null,
       "ruta_artifact": "http://ftp.scisa.com.mx/deploy/Bajio/QA/Siglonet_V.3.12.61.zip",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1699,7 +2037,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_backlogs/backlog/BANBAJIO_GIT%20Team/Epics?workitem=9772",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_backlogs/backlog/BANBAJIO_GIT%20Team/Epics?workitem=9772",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1709,7 +2049,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1719,7 +2061,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1729,7 +2073,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1739,7 +2085,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1749,7 +2097,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1759,7 +2109,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1769,7 +2121,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1779,7 +2133,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1789,7 +2145,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1799,7 +2157,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1809,7 +2169,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1819,7 +2181,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1829,7 +2193,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1839,7 +2205,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1849,7 +2217,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1859,7 +2229,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1869,7 +2241,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1879,7 +2253,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1889,7 +2265,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1899,7 +2277,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1909,7 +2289,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1919,7 +2301,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1929,7 +2313,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1939,7 +2325,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1949,7 +2337,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/10148/",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/10148/",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -1959,7 +2349,9 @@
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1969,7 +2361,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/10037",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/10037",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -1979,7 +2373,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/9827",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/9827",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -1989,7 +2385,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_backlogs/backlog/BANBAJIO_GIT%20Team/Epics?workitem=9772",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_backlogs/backlog/BANBAJIO_GIT%20Team/Epics?workitem=9772",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -1999,7 +2397,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_backlogs/backlog/BANBAJIO_GIT%20Team/Epics?workitem=9772",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_backlogs/backlog/BANBAJIO_GIT%20Team/Epics?workitem=9772",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -2009,7 +2409,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/9843",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/9843",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -2019,7 +2421,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/9846",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/9846",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -2029,7 +2433,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -2039,7 +2445,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/9741/",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/9741/",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -2049,7 +2457,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12425",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12425",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "⚠️ Error Productivo, no versión",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -2059,7 +2469,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12425",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12425",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "⚠️ Error Productivo, no versión",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -2069,7 +2481,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12391/",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12391/",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "⚠️ Error Productivo, no versión",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -2079,7 +2493,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12522/",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12522/",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "⚠️ Error Productivo, no versión",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -2089,7 +2505,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12302",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12302",
-      "pipe": "true"
+      "pipe": "true",
+      "justificacion": "⚠️ Error Productivo, no versión",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -2099,7 +2517,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12522/",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12522/",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "⚠️ Error Productivo, no versión",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -2109,7 +2529,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12522",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12522",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "⚠️ Error Productivo, no versión",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -2119,7 +2541,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12425",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12425",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "⚠️ Error Productivo, no versión",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -2129,7 +2553,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12522",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12522",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "⚠️ Error Productivo, no versión",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -2139,7 +2565,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12563",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12563",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "⚠️ Error Productivo, no versión",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -2149,7 +2577,33 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12341",
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12341",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "BANBAJIO_GIT"
+    },
+    {
+      "cliente": "BAJIO",
+      "ambiente_cliente": "QA",
+      "version": "3.12.112-202612101521",
+      "fecha_envio": "2026-12-10",
+      "producto": null,
+      "ruta_artifact": "Versión",
+      "backlog": null,
+      "pipe": "true",
+      "justificacion": "",
+      "proyecto_azure": ""
+    },
+    {
+      "cliente": "BAJIO",
+      "ambiente_cliente": "QA",
+      "version": "2.4.15-202612101534",
+      "fecha_envio": "2026-12-10",
+      "producto": null,
+      "ruta_artifact": "Versión",
+      "backlog": null,
+      "pipe": "true",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2159,7 +2613,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2169,7 +2625,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2179,7 +2637,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2189,7 +2649,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2199,7 +2661,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2209,7 +2673,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2219,7 +2685,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2229,7 +2697,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2239,7 +2709,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2249,7 +2721,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2259,7 +2733,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2269,7 +2745,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2279,7 +2757,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2289,7 +2769,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2299,7 +2781,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2309,7 +2793,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2319,7 +2805,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2329,7 +2817,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2339,7 +2829,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2349,7 +2841,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2359,7 +2853,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2369,7 +2865,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2379,7 +2877,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2389,7 +2889,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2399,7 +2901,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2409,7 +2913,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2419,7 +2925,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2429,7 +2937,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2439,7 +2949,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2449,7 +2961,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2459,7 +2973,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2469,7 +2985,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2479,7 +2997,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2489,7 +3009,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2499,7 +3021,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2509,7 +3033,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2519,7 +3045,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2529,7 +3057,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2539,7 +3069,9 @@
       "producto": null,
       "ruta_artifact": "Versión",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2549,7 +3081,9 @@
       "producto": null,
       "ruta_artifact": "Versión",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2559,7 +3093,9 @@
       "producto": null,
       "ruta_artifact": "Versión",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2569,7 +3105,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12301/",
       "backlog": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12301/",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "MIFEL_GIT"
     },
     {
       "cliente": "MIFEL",
@@ -2579,7 +3117,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11570/",
       "backlog": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11570/",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "🚨 Reincidencia",
+      "proyecto_azure": "MIFEL_GIT"
     },
     {
       "cliente": "MIFEL",
@@ -2589,7 +3129,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11570/",
       "backlog": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11570/",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "🚨 Reincidencia",
+      "proyecto_azure": "MIFEL_GIT"
     },
     {
       "cliente": "MIFEL",
@@ -2599,7 +3141,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12002/",
       "backlog": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12002/",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "MIFEL_GIT"
     },
     {
       "cliente": "MIFEL",
@@ -2609,7 +3153,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11570/",
       "backlog": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11570/",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "🚨 Reincidencia",
+      "proyecto_azure": "MIFEL_GIT"
     },
     {
       "cliente": "MIFEL",
@@ -2619,7 +3165,9 @@
       "producto": null,
       "ruta_artifact": "Versión",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "MIFEL",
@@ -2629,7 +3177,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12223",
       "backlog": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12223",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "MIFEL_GIT"
     },
     {
       "cliente": "MIFEL",
@@ -2639,7 +3189,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12441",
       "backlog": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12441",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "❌ Error detectado por Cliente",
+      "proyecto_azure": "MIFEL_GIT"
     },
     {
       "cliente": "MIFEL",
@@ -2649,7 +3201,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12441",
       "backlog": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12441",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "❌ Error detectado por Cliente",
+      "proyecto_azure": "MIFEL_GIT"
     },
     {
       "cliente": "MIFEL",
@@ -2659,7 +3213,33 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12441",
       "backlog": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12441",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "❌ Error detectado por Cliente",
+      "proyecto_azure": "MIFEL_GIT"
+    },
+    {
+      "cliente": "MIFEL",
+      "ambiente_cliente": "Desarrollo",
+      "version": "1.5.1-202612101929",
+      "fecha_envio": "2026-12-10",
+      "producto": null,
+      "ruta_artifact": "Versión",
+      "backlog": null,
+      "pipe": "true",
+      "justificacion": "",
+      "proyecto_azure": ""
+    },
+    {
+      "cliente": "MIFEL",
+      "ambiente_cliente": "Desarrollo",
+      "version": "1.5.1-202612101947",
+      "fecha_envio": "2026-12-10",
+      "producto": null,
+      "ruta_artifact": "Versión",
+      "backlog": null,
+      "pipe": "true",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "Bankaool",
@@ -2669,7 +3249,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/Monitor_Prices/_workitems/edit/12448",
       "backlog": "https://scisa.visualstudio.com/Monitor_Prices/_workitems/edit/12448",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "Monitor_Prices"
     },
     {
       "cliente": "Bankaool",
@@ -2679,7 +3261,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12449",
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12449",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANKAOOL_GIT"
     },
     {
       "cliente": "Bankaool",
@@ -2689,7 +3273,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12450",
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12450",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANKAOOL_GIT"
     },
     {
       "cliente": "Bankaool",
@@ -2699,7 +3285,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/10011",
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/10011",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANKAOOL_GIT"
     },
     {
       "cliente": "Bankaool",
@@ -2709,7 +3297,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/SCISA_Security_Console/_workitems/edit/12446",
       "backlog": "https://scisa.visualstudio.com/SCISA_Security_Console/_workitems/edit/12446",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "SCISA_Security_Console"
     },
     {
       "cliente": "Bankaool",
@@ -2719,7 +3309,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/10154",
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/10154",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANKAOOL_GIT"
     },
     {
       "cliente": "Bankaool",
@@ -2729,7 +3321,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12447",
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12447",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANKAOOL_GIT"
     },
     {
       "cliente": "Bankaool",
@@ -2739,7 +3333,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/11989",
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/11989",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANKAOOL_GIT"
     },
     {
       "cliente": "Bankaool",
@@ -2749,7 +3345,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12344",
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12344",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANKAOOL_GIT"
     },
     {
       "cliente": "Bankaool",
@@ -2759,7 +3357,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12343",
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12343",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANKAOOL_GIT"
     },
     {
       "cliente": "Bankaool",
@@ -2769,7 +3369,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12337/",
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12337/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANKAOOL_GIT"
     },
     {
       "cliente": "Bankaool",
@@ -2779,7 +3381,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12337",
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12337",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANKAOOL_GIT"
     },
     {
       "cliente": "Bankaool",
@@ -2789,7 +3393,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12440",
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12440",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANKAOOL_GIT"
     },
     {
       "cliente": "Bankaool",
@@ -2799,7 +3405,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12536/",
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12536/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANKAOOL_GIT"
     },
     {
       "cliente": "KLU",
@@ -2809,7 +3417,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "KLU",
@@ -2819,7 +3429,9 @@
       "producto": null,
       "ruta_artifact": "Backlog",
       "backlog": "Backlog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "KLU",
@@ -2829,7 +3441,9 @@
       "producto": null,
       "ruta_artifact": "Backlog",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "TRB",
@@ -2839,7 +3453,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "TRB",
@@ -2849,7 +3465,9 @@
       "producto": null,
       "ruta_artifact": "BackLog",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "TRB",
@@ -2859,7 +3477,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "Bursametrica",
@@ -2869,7 +3489,9 @@
       "producto": null,
       "ruta_artifact": "Task 9944: Habilitar opción Plantillas de Correo",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "Bursametrica",
@@ -2879,7 +3501,9 @@
       "producto": null,
       "ruta_artifact": "Bug 10097: Habilitar Monitor de Divisas",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "Bursametrica",
@@ -2889,7 +3513,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BURSAMETRICA_GIT/_sprints/backlog/BURSAMETRICA_GIT%20Team/BURSAMETRICA_GIT/SCISA_MAR_26",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "Bursametrica",
@@ -2899,7 +3525,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BURSAMETRICA_GIT/_sprints/backlog/BURSAMETRICA_GIT%20Team/BURSAMETRICA_GIT/SCISA_03086",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "Bursametrica",
@@ -2909,7 +3537,9 @@
       "producto": null,
       "ruta_artifact": "Bug 10903: Error al completar operación, relacionado a estatus nuevo 5 - Por Autorizar / Completar",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BOFA",
@@ -2919,7 +3549,9 @@
       "producto": null,
       "ruta_artifact": "Backlog",
       "backlog": "Backlog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BOFA",
@@ -2929,7 +3561,9 @@
       "producto": null,
       "ruta_artifact": "Backlog",
       "backlog": "Backlog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BOFA",
@@ -2939,7 +3573,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "KVELLCHI",
@@ -2949,7 +3585,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANSI",
@@ -2959,7 +3597,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "RAISE",
@@ -2969,7 +3609,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/RAISEFINANCIAL_GIT/_workitems/edit/10000/",
       "backlog": "https://scisa.visualstudio.com/RAISEFINANCIAL_GIT/_workitems/edit/10000/",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "RAISEFINANCIAL_GIT"
     },
     {
       "cliente": "ASESOFT Corporation",
@@ -2979,7 +3621,9 @@
       "producto": null,
       "ruta_artifact": "Scisa.eFact.SDK.2012.dll",
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ASESOFT Corporation",
@@ -2989,7 +3633,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": null,
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BASE",
@@ -2999,7 +3645,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/12412/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BancoBase_GIT"
     },
     {
       "cliente": "BASE",
@@ -3009,7 +3657,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12370/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BancoBase_GIT"
     },
     {
       "cliente": "BASE",
@@ -3019,7 +3669,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12370/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BancoBase_GIT"
     },
     {
       "cliente": "BASE",
@@ -3029,7 +3681,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/11838/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BancoBase_GIT"
     },
     {
       "cliente": "BASE",
@@ -3039,7 +3693,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/11838/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BancoBase_GIT"
     },
     {
       "cliente": "BASE",
@@ -3049,7 +3705,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/11838/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BancoBase_GIT"
     },
     {
       "cliente": "BASE",
@@ -3059,7 +3717,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/12157",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "🏭 Producción",
+      "proyecto_azure": "BancoBase_GIT"
     },
     {
       "cliente": "BASE",
@@ -3069,7 +3729,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/11553",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BancoBase_GIT"
     },
     {
       "cliente": "BASE",
@@ -3079,7 +3741,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/11553",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BancoBase_GIT"
     },
     {
       "cliente": "BASE",
@@ -3089,7 +3753,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/12157/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "🏭 Producción",
+      "proyecto_azure": "BancoBase_GIT"
     },
     {
       "cliente": "BASE",
@@ -3099,7 +3765,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/11028",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BancoBase_GIT"
     },
     {
       "cliente": "BASE",
@@ -3109,7 +3777,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/11553",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BancoBase_GIT"
     },
     {
       "cliente": "ACTINVER",
@@ -3119,7 +3789,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3129,7 +3801,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3139,7 +3813,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3149,7 +3825,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3159,7 +3837,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3169,7 +3849,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3179,7 +3861,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3189,7 +3873,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3199,7 +3885,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3209,7 +3897,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3219,7 +3909,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3229,7 +3921,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3239,7 +3933,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3249,7 +3945,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3259,7 +3957,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3269,7 +3969,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3279,7 +3981,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3289,7 +3993,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3299,7 +4005,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3309,7 +4017,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3319,7 +4029,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "📝",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "ACTINVER",
@@ -3329,7 +4041,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/9814",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "PLDNET_Actinver"
     },
     {
       "cliente": "ACTINVER",
@@ -3339,7 +4053,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/11253",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": "PLDNET_Actinver"
     },
     {
       "cliente": "ACTINVER",
@@ -3349,7 +4065,9 @@
       "producto": null,
       "ruta_artifact": "💻",
       "backlog": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/12436",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "🚨 Reincidencia",
+      "proyecto_azure": "PLDNET_Actinver"
     },
     {
       "cliente": "BANCREA",
@@ -3359,7 +4077,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12495/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANCREA_GIT"
     },
     {
       "cliente": "BANCREA",
@@ -3369,7 +4089,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12070/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANCREA_GIT"
     },
     {
       "cliente": "BANCREA",
@@ -3379,7 +4101,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12417",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANCREA_GIT"
     },
     {
       "cliente": "BANCREA",
@@ -3389,7 +4113,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12163/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANCREA_GIT"
     },
     {
       "cliente": "BANCREA",
@@ -3399,7 +4125,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12432",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANCREA_GIT"
     },
     {
       "cliente": "BANCREA",
@@ -3409,7 +4137,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/9168/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANCREA_GIT"
     },
     {
       "cliente": "BANCREA",
@@ -3419,7 +4149,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12432",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANCREA_GIT"
     },
     {
       "cliente": "BANCREA",
@@ -3429,7 +4161,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12431",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANCREA_GIT"
     },
     {
       "cliente": "BANCREA",
@@ -3439,7 +4173,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12430",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANCREA_GIT"
     },
     {
       "cliente": "BANCREA",
@@ -3449,7 +4185,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/11351/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANCREA_GIT"
     },
     {
       "cliente": "BANCREA",
@@ -3459,7 +4197,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/11095/",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "BANCREA_GIT"
     },
     {
       "cliente": "BAJIO",
@@ -3469,7 +4209,9 @@
       "producto": null,
       "ruta_artifact": "Artifacts",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BAJIO",
@@ -3479,7 +4221,9 @@
       "producto": null,
       "ruta_artifact": "Z:\\Aplicaciones\\SIGLO_PB_12\\Bajio\\20260616_ISO_SWIFT.zip",
       "backlog": null,
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "KLU",
@@ -3489,7 +4233,9 @@
       "producto": null,
       "ruta_artifact": "Versión",
       "backlog": "BackLog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "KLU",
@@ -3499,7 +4245,9 @@
       "producto": null,
       "ruta_artifact": "Versión",
       "backlog": "Backlog",
-      "pipe": "false"
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "TRB",
@@ -3509,7 +4257,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": "BackLog",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "Bursametrica",
@@ -3519,7 +4269,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": "Task 9944: Habilitar opción Plantillas de Correo",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "Bursametrica",
@@ -3529,7 +4281,9 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/BURSAMETRICA_GIT/_artifacts/feed/Bursametrica_Siglonet_QA/UPack/siglonet/overview/2.9.11",
       "backlog": "Bug 10097: Habilitar Monitor de Divisas",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "Bursametrica",
@@ -3539,7 +4293,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": "https://scisa.visualstudio.com/BURSAMETRICA_GIT/_sprints/backlog/BURSAMETRICA_GIT%20Team/BURSAMETRICA_GIT/SCISA_MAR_26",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "Bursametrica",
@@ -3549,7 +4305,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": "https://scisa.visualstudio.com/BURSAMETRICA_GIT/_sprints/backlog/BURSAMETRICA_GIT%20Team/BURSAMETRICA_GIT/SCISA_03086",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "Bursametrica",
@@ -3559,7 +4317,9 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": "Bug 10903: Error al completar operación, relacionado a estatus nuevo 5 - Por Autorizar / Completar",
-      "pipe": null
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
     }
   ]
 }
