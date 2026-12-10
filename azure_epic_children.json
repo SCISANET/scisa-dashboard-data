@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:00:07.168Z",
+  "generated_at": "2026-12-10T15:00:09.674Z",
   "epics": [
     {
       "epic_id": 170,
@@ -9703,7 +9703,7 @@
           "asignado": null,
           "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/11006",
           "total_hijos": 5,
-          "hijos_cerrados": 4
+          "hijos_cerrados": 5
         },
         {
           "id": 11007,
@@ -9716,7 +9716,7 @@
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/11007",
           "total_hijos": 5,
-          "hijos_cerrados": 4
+          "hijos_cerrados": 5
         }
       ]
     },
@@ -13983,7 +13983,7 @@
           "id": 12658,
           "titulo": "[BUG] SIGLONET - Completar Operación: al elegir el Corresponsal se borran los datos del banco del beneficiario (forma Banco en el Extranjero)",
           "tipo": "Bug",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-07",
           "fecha_fin": "2026-12-09",
           "fecha_objetivo": "2026-12-10",
@@ -14635,7 +14635,7 @@
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12510",
           "total_hijos": 6,
-          "hijos_cerrados": 2
+          "hijos_cerrados": 3
         }
       ]
     },
@@ -16660,7 +16660,7 @@
           "id": 12690,
           "titulo": "Agregar y ejecutar pipelines Bajio - Envíos Excel - SIGLONET development.hotfix",
           "tipo": "Feature",
-          "estado": "New",
+          "estado": "In Progress",
           "fecha_inicio": "2026-12-09",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-11",
