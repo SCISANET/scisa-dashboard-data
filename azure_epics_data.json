@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:00:07.136Z",
+  "generated_at": "2026-12-10T15:00:09.605Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -474,8 +474,8 @@
           "fecha_objetivo": "2026-11-06",
           "asignado": "Michelle Ramirez",
           "total_hijos": 18,
-          "hijos_cerrados": 13,
-          "pct_progreso": 72,
+          "hijos_cerrados": 14,
+          "pct_progreso": 78,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/11968"
         },
         {
@@ -1267,19 +1267,6 @@
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12620"
-        },
-        {
-          "id": 12157,
-          "titulo": "Manejo de variables en memoria eFact - tareas monitor WS: Tareas cicladas sin funcionar",
-          "estado": "Done",
-          "fecha_inicio": "2026-10-19",
-          "fecha_objetivo": "2026-10-23",
-          "asignado": "Mauricio Gonzalez",
-          "total_hijos": 1,
-          "hijos_cerrados": 1,
-          "pct_progreso": 100,
-          "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12157",
-          "_nota_manual": "Feature suelta sin Epic padre ni tickets ligados (ni jerarquia ni Related) en Azure; a peticion del usuario (2026-12-09) se cuenta como 1 ticket (ella misma) mientras se decide un tratamiento definitivo para este patron."
         }
       ]
     },
