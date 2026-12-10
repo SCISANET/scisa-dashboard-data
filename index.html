@@ -3240,6 +3240,14 @@ const hoyEnvios = new Date();
 let enviosMeses = [String(hoyEnvios.getMonth()+1).padStart(2,'0')];
 let enviosAnios = [String(hoyEnvios.getFullYear())];
 let enviosCliente = '__all__';
+let enviosProducto = '__all__';
+// El Excel captura el mismo cliente con distintas mayúsculas ("BANKAOOL" / "Bankaool") en
+// distintas pestañas; se unifica en mayúsculas para que filtro, familias y reincidencias
+// lo traten como un solo cliente (2026-12-10).
+function normalizarClientesEnvios(d){
+  (d && d.envios || []).forEach(r=>{ if(r.cliente) r.cliente = String(r.cliente).trim().replace(/\s+/g,' ').toUpperCase(); });
+  return d;
+}
 let enviosMesesDd, enviosAniosDd;
 
 // Antes se intentaba primero leer el Sheet vía el conector MCP de Google Sheets del navegador
@@ -3253,7 +3261,7 @@ let enviosMesesDd, enviosAniosDd;
 // sandbox) jala el Sheet y lo guarda en vista_envios_data.json, que es lo único que el
 // dashboard lee — igual para cualquiera que lo abra, sin depender de ninguna cuenta de Google.
 async function fetchEnviosLive(){
-  return await fetchJSON('vista_envios_data.json');
+  return normalizarClientesEnvios(await fetchJSON('vista_envios_data.json'));
 }
 
 let INTEGRACIONES_DATA = null;
@@ -3308,6 +3316,7 @@ function initEnviosFilters(){
   document.getElementById('appEnvios').innerHTML = `
     <div class="filters" style="margin-bottom:14px;">
       <div class="field"><label for="enCliente">Cliente</label><select id="enCliente"><option value="__all__">Todos</option></select></div>
+      <div class="field"><label for="enProducto">Producto</label><select id="enProducto"><option value="__all__">Todos</option></select></div>
       <div class="field"><label for="enBuscar">Buscar</label><input type="text" id="enBuscar" placeholder="Cliente, versión, ambiente…"></div>
       <div class="field"><label>Mes</label><div id="enMes" class="cbx-dd"></div></div>
       <div class="field"><label>Año</label><div id="enAnio" class="cbx-dd"></div></div>
@@ -3322,6 +3331,13 @@ function initEnviosFilters(){
   });
   selC.value = enviosCliente;
   selC.addEventListener('change', ()=>{ enviosCliente = selC.value; renderEnvios(); });
+  const selP = document.getElementById('enProducto');
+  [...new Set((ENVIOS_DATA.envios||[]).map(r=>productoEnvio(r)).filter(Boolean))].sort().forEach(v=>{
+    const o=document.createElement('option'); o.value=v; o.textContent=v; selP.appendChild(o);
+  });
+  { const o=document.createElement('option'); o.value='__none__'; o.textContent='(Sin producto)'; selP.appendChild(o); }
+  selP.value = enviosProducto;
+  selP.addEventListener('change', ()=>{ enviosProducto = selP.value; renderEnvios(); });
   document.getElementById('enBuscar').value = enviosBuscar;
   document.getElementById('enBuscar').addEventListener('keydown', e=>{ if(e.key==='Enter'){ enviosBuscar=document.getElementById('enBuscar').value; renderEnvios(); } });
   document.getElementById('enBtnBuscar').addEventListener('click', ()=>{ enviosBuscar = document.getElementById('enBuscar').value; renderEnvios(); });
@@ -3344,6 +3360,7 @@ function initEnviosFilters(){
   document.getElementById('enBtnReset').addEventListener('click', ()=>{
     enviosBuscar=''; document.getElementById('enBuscar').value='';
     enviosCliente='__all__'; selC.value='__all__';
+    enviosProducto='__all__'; selP.value='__all__';
     enviosMeses = [String(hoyEnvios.getMonth()+1).padStart(2,'0')]; enviosMesesDd.setSelected(enviosMeses);
     enviosAnios = [String(hoyEnvios.getFullYear())]; enviosAniosDd.setSelected(enviosAnios);
     renderEnvios();
@@ -3525,6 +3542,7 @@ function renderEnvios(){
     // porque el envío más reciente de la familia era justo una de estas filas, sin Backlog).
     r.pipe!=='true' && r.pipe!==true &&
     (enviosCliente==='__all__' || r.cliente===enviosCliente) &&
+    (enviosProducto==='__all__' || (enviosProducto==='__none__' ? !productoEnvio(r) : productoEnvio(r)===enviosProducto)) &&
     (!q || [r.cliente, r.version, r.ambiente_cliente].some(v=>(v||'').toLowerCase().includes(q))) &&
     (enviosMeses.length===0 || enviosMeses.includes(r.fecha_envio.slice(5,7))) &&
     (enviosAnios.length===0 || enviosAnios.includes(r.fecha_envio.slice(0,4)))
@@ -3554,18 +3572,18 @@ function renderEnvios(){
     <div class="kpis">
       <div class="kpi"><div class="v">${fmtN(new Set(rows.map(r=>r.cliente)).size)}</div><div class="l">Clientes en vista</div></div>
       <div class="kpi"><div class="v">${fmtN(rows.length)}</div><div class="l">Envíos capturados</div></div>
-      <div class="kpi"><div class="v">${fmtN(versionesDistintas)}</div><div class="l">Versiones distintas enviadas</div></div>
       <div class="kpi"><div class="v">${fmtN(totalBugsVista)}</div><div class="l">Bugs resueltos</div></div>
       <div class="kpi"><div class="v">${fmtN(totalFeaturesVista)}</div><div class="l">Features hechas</div></div>
       <div class="kpi flag"><div class="v">${fmtN(totalReincidenciasEnVista)}</div><div class="l">Reincidencias detectadas</div></div>
+      <div class="kpi flag"><div class="v">${rows.length ? (totalReincidenciasEnVista/rows.length*100).toFixed(1) : '0.0'}%</div><div class="l">Porcentaje de Reincidencia</div></div>
     </div>
     <section>
       <h2>Real <button class="btn" id="btnExportEnvios" style="margin-left:auto; font-weight:600;">⬇ Exportar a Excel</button></h2>
       <p class="hint">"Real" = captura manual del Excel (una fila por versión raíz; sus patches, ej. 3.12.108.1/.2 sobre 3.12.108, se cuentan como envíos de esa misma versión — clic en "+" para el detalle). <!-- Grid "Pipeline" (archivos generados por la automatización en Integraciones) quitado por ahora a petición del usuario (2026-11-27); pipelineFilas/renderEnviosPipeline se dejan calculados/definidos para no tener que rehacerlos cuando se reactive. --> ${fmtGenAt(ENVIOS_DATA) ? 'Actualizado ' + fmtGenAt(ENVIOS_DATA) : ''} · Esta información sale de <a href="https://docs.google.com/spreadsheets/d/1wCvp7TjKPijZMTdLzj-HxV6zxZFoMVy3ZRQyZLm6nFE/edit" target="_blank" rel="noopener">este Excel (Google Sheets)</a> · ${fmtN((all||[]).length)} fila(s) crudas del Sheet</p>
       <div class="card table-wrap">
         <table id="tblEnvios"><thead><tr>
-          <th></th><th>Cliente</th><th>Ambiente</th><th>Versión</th><th>Último envío</th>
-          <th class="num">Envíos</th><th class="num">Tickets</th><th>Reincidencia</th>
+          <th></th><th>Cliente</th><th>Producto</th><th>Ambiente</th><th>Versión</th><th>Último envío</th>
+          <th class="num">Envíos</th><th class="num">Tickets</th><th>Reincidencia</th><th>Justificación</th>
         </tr></thead><tbody></tbody></table>
       </div>
     </section>
@@ -3583,11 +3601,13 @@ function renderEnvios(){
         name: 'Real',
         headers: [
           {label:'Cliente', key:'cliente'},
+          {label:'Producto', get:r=>productoEnvio(r)},
           {label:'Ambiente', key:'ambiente_cliente'},
           {label:'Versión', key:'version'},
           {label:'Fecha Envío', key:'fecha_envio'},
           {label:'Tickets', get:r=>{ const t=ticketsParaEnvio(r); return t===null||t===undefined?'':t; }},
           {label:'Reincidencia', get:r=> reincidentes.has(r) ? 'Sí' : ''},
+          {label:'Justificación', get:r=>justificacionEnvio(r)},
           {label:'En Pipeline', get:r=> pipeKeySet.has(envioKey(r.cliente, r.version)) ? 'Sí' : 'No'},
         ],
         rows,
@@ -3608,6 +3628,19 @@ function renderEnvios(){
   };
 }
 
+// Producto (2026-12-10): de la columna "Aplicacion" del Excel (SIGLONET -> Siglonet, SigloPLD -> PLD);
+// si el Apps Script no la manda, se infiere del proyecto Azure del ticket de Backlog.
+function productoEnvio(r){
+  const a = (r.aplicacion || r.producto || '').trim();
+  if(a){ if(/pld/i.test(a)) return 'PLD'; if(/siglo\s*net/i.test(a)) return 'Siglonet'; return a; }
+  const p = r.proyecto_azure || '';
+  if(/pld/i.test(p)) return 'PLD';
+  if(/_GIT$|siglo/i.test(p)) return 'Siglonet';
+  return '';
+}
+// Justificación: campo "Error Detected" del ticket de Backlog (vacío si no tiene).
+function justificacionEnvio(r){ return (r.justificacion || '').trim(); }
+function escapeHtmlEnv(s){ return String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 function envioKey(cliente, version){ return normalize(cliente||'')+'|'+normalize(version||'').replace(/^v\.?\s*/i,''); }
 
 function fillEnviosRealTable(families, pipeKeySet, reincidentes){
@@ -3627,10 +3660,11 @@ function fillEnviosRealTable(families, pipeKeySet, reincidentes){
         <td>${e.fecha_envio || '<span class="muted">—</span>'}</td>
         <td class="num">${(()=>{ const t=ticketsParaEnvio(e); if(t===null||t===undefined) return '<span class="muted">—</span>'; const tipo=ticketsTipoParaEnvio(e); return fmtN(t) + (tipo ? `<div class="muted" style="font-size:11px; font-weight:400;">${tipo}</div>` : ''); })()}</td>
         <td>${reincidentes.has(e) ? '<span class="pill crit">Sí</span>' : '<span class="pill ok">No</span>'}</td>
+        <td>${escapeHtmlEnv(justificacionEnvio(e))}</td>
       </tr>`).join('');
-      detailRow = `<tr class="epic-detail-row"><td colspan="8" style="background:var(--surface-2); padding:10px 14px;">
+      detailRow = `<tr class="epic-detail-row"><td colspan="10" style="background:var(--surface-2); padding:10px 14px;">
         <table style="width:100%; font-size:12px;"><thead><tr>
-          <th>Versión</th><th>Ambiente</th><th>Fecha Envío</th><th class="num">Tickets</th><th>Reincidencia</th>
+          <th>Versión</th><th>Ambiente</th><th>Fecha Envío</th><th class="num">Tickets</th><th>Reincidencia</th><th>Justificación</th>
         </tr></thead><tbody>${subRows}</tbody></table>
       </td></tr>`;
     }
@@ -3641,14 +3675,16 @@ function fillEnviosRealTable(families, pipeKeySet, reincidentes){
     return `<tr${faltaEnPipeline ? ' class="envio-row-missing-pipeline"' : ''} title="${faltaEnPipeline ? 'No se encontró archivo de Pipeline para esta versión' : ''}">
       <td>${fam.envios.length>1 ? `<button class="btn envio-expand-btn" data-key="${encodeURIComponent(key)}" style="padding:2px 8px; font-size:12px;">${expanded?'−':'+'}</button>` : ''}</td>
       <td>${fam.cliente || '<span class="muted">—</span>'}</td>
+      <td>${productoEnvio(ultimo) || '<span class="muted">—</span>'}</td>
       <td>${ultimo.ambiente_cliente || '<span class="muted">—</span>'}</td>
       <td>${versionLabel}</td>
       <td>${ultimo.fecha_envio || '<span class="muted">—</span>'}</td>
       <td class="num">${fmtN(fam.envios.length)}</td>
       <td class="num">${(()=>{ const {total,tipo}=ticketsFamiliaInfo(fam); if(total===null||total===undefined) return '<span class="muted">—</span>'; return fmtN(total) + (tipo ? `<div class="muted" style="font-size:11px; font-weight:400;">${tipo}</div>` : ''); })()}</td>
       <td>${familiaReincidente ? '<span class="pill crit">Sí</span>' : '<span class="pill ok">No</span>'}</td>
+      <td>${escapeHtmlEnv(justificacionEnvio(ultimo))}</td>
     </tr>${detailRow}`;
-  }).join('') || '<tr><td colspan=8 class="empty">Sin envíos para este filtro</td></tr>';
+  }).join('') || '<tr><td colspan=10 class="empty">Sin envíos para este filtro</td></tr>';
   tbody.querySelectorAll('.envio-expand-btn').forEach(btn=>{
     btn.onclick = ()=>{
       const key = decodeURIComponent(btn.dataset.key);
