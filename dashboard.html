@@ -857,7 +857,7 @@ function renderLastUpdated(){
   const azureDate = (LIVE_SYNC_AZURE && (!azurePipelineDate || LIVE_SYNC_AZURE > azurePipelineDate)) ? LIVE_SYNC_AZURE : azurePipelineDate;
   const rows = [
     ['SIA', siaDate],
-    ['ClickUp', LIVE_SYNC_CLICKUP],
+    ['ClickUp', (LIVE_SYNC_CLICKUP && (!siaDate || LIVE_SYNC_CLICKUP > siaDate)) ? LIVE_SYNC_CLICKUP : siaDate], // refresh_live.js mete ClickUp en el mismo JSON
     ['Azure DevOps', azureDate],
   ];
   el.innerHTML = rows.map(([label, d])=>{
@@ -1458,13 +1458,13 @@ async function refreshEpics(btn){
 
 function allEpicsFlat(){
   const out=[];
-  EPICS_DATA.proyectos.forEach(p=> p.epics.forEach(e=> out.push({...e, proyecto_azure:p.proyecto_azure, lider: liderDesdeClickUp(ticketCodeFromTitulo(e.titulo))})));
+  EPICS_DATA.proyectos.forEach(p=> p.epics.forEach(e=> out.push({...e, proyecto_azure:p.proyecto_azure, lider: (EPIC_REVIEWERS_MAP[e.id]) || liderDesdeClickUp(ticketCodeFromTitulo(e.titulo))})));
   return out.filter(e=> /^SCISA_0/i.test((e.titulo||'').trim()) && !isRaulGonzalez(e.asignado) && !EPICS_OCULTOS_IDS.has(e.id));
 }
 
 function allVersionEpicsFlat(){
   const out=[];
-  EPICS_DATA.proyectos.forEach(p=> p.epics.forEach(e=> out.push({...e, proyecto_azure:p.proyecto_azure, lider: liderDesdeClickUp(ticketCodeFromTitulo(e.titulo))})));
+  EPICS_DATA.proyectos.forEach(p=> p.epics.forEach(e=> out.push({...e, proyecto_azure:p.proyecto_azure, lider: (EPIC_REVIEWERS_MAP[e.id]) || liderDesdeClickUp(ticketCodeFromTitulo(e.titulo))})));
   return out.filter(e=> !/^SCISA_0/i.test((e.titulo||'').trim()) && /v\.?\s?\d+(\.\d+){0,4}/i.test((e.titulo||'').trim()) && !isRaulGonzalez(e.asignado) && !EPICS_OCULTOS_IDS.has(e.id));
 }
 
@@ -1529,7 +1529,7 @@ function initEpicFilters(){
 // Versión simple de entregaTiempoStatus() para un ticket individual (sin hijos): solo compara
 // fecha_objetivo (Target Date) contra hoy (si sigue abierto) o contra fecha_cambio_estado (si
 // ya se cerró), sin la lógica de EPIC_CHILDREN_MAP que no aplica a Feature/Bug/Task.
-const ESTADOS_SOPORTE_CERRADOS = new Set(['Done','Completed','Closed','Removed']);
+const ESTADOS_SOPORTE_CERRADOS = new Set(['Done','Committed','Completed','Closed','Removed']);
 function ticketTiempoStatus(t){
   if(!t.fecha_objetivo) return {txt:'Sin fecha objetivo', cls:'new'};
   const objetivo = t.fecha_objetivo.slice(0,10);
@@ -1548,6 +1548,47 @@ function epicStatusBucket(e){
   return 'stuck';
 }
 
+// Prioridad por retraso (Vista Proyectos y Soporte): días de atraso contra la fecha objetivo.
+// Mega urgente >30d, Urgente 15-30d, Atención 1-14d (o sin iniciar con fecha de inicio vencida),
+// Seguimiento: aún en plazo pero su objetivo vence en <=7 días. Completados no llevan prioridad.
+const URG_INFO = [
+  {txt:'Mega urgente', ico:'🔥', row:'rgba(220,38,38,.22)', bar:'#dc2626'},
+  {txt:'Urgente',      ico:'🚨', row:'rgba(234,88,12,.16)', bar:'#ea580c'},
+  {txt:'Atención',     ico:'⚠️', row:'rgba(234,179,8,.14)', bar:'#eab308'},
+  {txt:'Seguimiento',  ico:'👀', row:'rgba(59,130,246,.10)', bar:'#3b82f6'},
+];
+function urgenciaRowStyle(e, fn){
+  const i = URG_INFO[urgenciaEpic(e, fn).rank];
+  return i ? ` style="background:${i.row}; box-shadow: inset 4px 0 0 ${i.bar};"` : '';
+}
+function urgenciaEpic(e, fn){
+  fn = fn || entregaTiempoStatus;
+  // Solo Epics en "In Progress" llevan prioridad (color/icono y van arriba).
+  if(!/in progress/i.test(e.estado||"")) return {rank:9, dias:0};
+  const t = fn(e);
+  if(t.txt.startsWith('Completado') || !e.fecha_objetivo) return {rank:9, dias:0};
+  const hoy = new Date(new Date().toISOString().slice(0,10));
+  const dias = Math.floor((hoy - new Date(e.fecha_objetivo.slice(0,10)))/86400000);
+  if(dias>30) return {rank:0, dias};
+  if(dias>=15) return {rank:1, dias};
+  if(dias>=1 || t.txt==='Atrasado (sin iniciar)') return {rank:2, dias};
+  if(dias>=-7) return {rank:3, dias};
+  return {rank:9, dias};
+}
+function urgenciaPill(e, fn){
+  fn = fn || entregaTiempoStatus;
+  const u = urgenciaEpic(e, fn); const i = URG_INFO[u.rank];
+  if(!i){
+    // En tiempo / adelantado (solo In Progress): estrella o pulgar, sin pintar la fila.
+    if(!/in progress/i.test(e.estado||'')) return '';
+    const t = fn(e);
+    if(t.cls==='ahead') return '<span title="Adelantado" style="cursor:help">⭐</span> ';
+    if(!t.txt.startsWith('Atrasado') && !t.txt.startsWith('Completado') && e.fecha_objetivo) return '<span title="A tiempo" style="cursor:help">👍</span> ';
+    return '';
+  }
+  const tip = u.dias>0 ? u.dias+' día(s) de atraso' : (u.dias===0?'vence hoy':'vence en '+(-u.dias)+' día(s)');
+  return `<span title="${i.txt} · ${tip}" style="cursor:help">${i.ico}</span> `;
+}
 function entregaTiempoStatus(e){
   const hijos = (EPIC_CHILDREN_MAP[e.id] || []).filter(h=>h.estado!=='Removed');
   // "Terminado" = tiene fecha de fin real registrada, sin importar el nombre exacto del estado
@@ -1763,6 +1804,7 @@ function fillEpicsTable(epics){
   const tbody = document.querySelector('#tblEp tbody');
   const draw = ()=>{
     const sorted = [...epics].sort((a,b)=>{
+      const ur = urgenciaEpic(a).rank-urgenciaEpic(b).rank; if(ur) return ur;
       if(epicSort.k==='estado') return (estadoRank(a.estado)-estadoRank(b.estado))*epicSort.dir;
       let av=a[epicSort.k], bv=b[epicSort.k];
       if(av===null||av===undefined) av = epicSort.dir===1 ? '' : 'zzzz';
@@ -1797,10 +1839,10 @@ function fillEpicsTable(epics){
         </td></tr>`;
       }
       const tiempo = entregaTiempoStatus(e);
-      return `<tr id="${rowId}">
+      return `<tr id="${rowId}"${urgenciaRowStyle(e)}>
         <td>${canExpand ? `<button class="btn epic-expand-btn" data-epic="${e.id}" style="padding:2px 8px; font-size:12px;">${expanded?'−':'+'}</button>` : ''}</td>
         <td>${e.proyecto_azure.replace('_GIT','')}</td>
-        <td><a href="${e.url}" target="_blank" rel="noopener">${e.titulo}</a> <span class="muted">#${e.id}</span></td>
+        <td>${urgenciaPill(e)}<a href="${e.url}" target="_blank" rel="noopener">${e.titulo}</a> <span class="muted">#${e.id}</span></td>
         <td><span class="pill ${bucket==='done'?'done':bucket==='progress'?'progress':(e.estado&&e.estado.toLowerCase().includes('new')?'new':'stuck')}">${e.estado}</span></td>
         <td>${e.fecha_inicio || '<span class="muted">—</span>'}</td>
         <td>${e.fecha_objetivo || '<span class="muted">—</span>'}</td>
@@ -2046,6 +2088,7 @@ function fillSoporteEpicsTable(epics){
   if(!tbody) return;
   const draw = ()=>{
     const sorted = [...epics].sort((a,b)=>{
+      const ur = urgenciaEpic(a).rank-urgenciaEpic(b).rank; if(ur) return ur;
       if(soporteEpicSort.k==='estado') return (estadoRank(a.estado)-estadoRank(b.estado))*soporteEpicSort.dir;
       let av=a[soporteEpicSort.k], bv=b[soporteEpicSort.k];
       if(av===null||av===undefined) av = soporteEpicSort.dir===1 ? '' : 'zzzz';
@@ -2079,10 +2122,10 @@ function fillSoporteEpicsTable(epics){
         </td></tr>`;
       }
       const tiempo = entregaTiempoStatus(e);
-      return `<tr>
+      return `<tr${urgenciaRowStyle(e)}>
         <td>${canExpand ? `<button class="btn epic-expand-btn" data-epic="${e.id}" style="padding:2px 8px; font-size:12px;">${expanded?'−':'+'}</button>` : ''}</td>
         <td>${e.proyecto_azure.replace('_GIT','')}</td>
-        <td><a href="${e.url}" target="_blank" rel="noopener">${e.titulo}</a> <span class="muted">#${e.id}</span></td>
+        <td>${urgenciaPill(e)}<a href="${e.url}" target="_blank" rel="noopener">${e.titulo}</a> <span class="muted">#${e.id}</span></td>
         <td><span class="pill ${bucket==='done'?'done':bucket==='progress'?'progress':(e.estado&&e.estado.toLowerCase().includes('new')?'new':'stuck')}">${e.estado}</span></td>
         <td>${e.fecha_inicio || '<span class="muted">—</span>'}</td>
         <td>${e.fecha_objetivo || '<span class="muted">—</span>'}</td>
@@ -2119,6 +2162,7 @@ function fillSoporteTicketsTable(tickets){
   const draw = ()=>{
     const {k, dir} = soporteSort;
     const sorted = [...tickets].sort((a,b)=>{
+      const ur = urgenciaEpic(a,ticketTiempoStatus).rank-urgenciaEpic(b,ticketTiempoStatus).rank; if(ur) return ur;
       let av=a[k], bv=b[k];
       if(typeof av==='string') av=av.toLowerCase();
       if(typeof bv==='string') bv=bv.toLowerCase();
@@ -2130,9 +2174,9 @@ function fillSoporteTicketsTable(tickets){
     });
     tbody.innerHTML = sorted.slice(0,300).map(t=>{
       const tiempo = ticketTiempoStatus(t);
-      return `<tr>
+      return `<tr${urgenciaRowStyle(t,ticketTiempoStatus)}>
         <td>${(t.proyecto_azure||'').replace('_GIT','')}</td>
-        <td><a href="${t.url}" target="_blank" rel="noopener">${t.titulo||''}</a> <span class="muted">#${t.id}</span></td>
+        <td>${urgenciaPill(t,ticketTiempoStatus)}<a href="${t.url}" target="_blank" rel="noopener">${t.titulo||''}</a> <span class="muted">#${t.id}</span></td>
         <td><span class="pill ${t.estado==='On Hold'?'stuck':t.estado==='In Progress'?'progress':'new'}">${t.estado}</span></td>
         <td>${t.fecha_creacion ? t.fecha_creacion.slice(0,10) : '<span class="muted">—</span>'}</td>
         <td>${t.fecha_objetivo ? t.fecha_objetivo.slice(0,10) : '<span class="muted">—</span>'}</td>
@@ -3514,7 +3558,9 @@ function buildEnvioFamilies(rows){
       const nv = versionNums(v).map(Number);
       const parent = roots.find(fam=>{
         const nr = versionNums(fam.root).map(Number);
-        return nv.length>nr.length && nr.every((n,i)=>n===nv[i]);
+        // Una versión sin números (vacía/"null") nunca es raíz de otras: si no, se "come" a
+        // todas las versiones del cliente al usar el historial completo (2026-12-11).
+        return nr.length>0 && nv.length>nr.length && nr.every((n,i)=>n===nv[i]);
       });
       if(parent) parent.versions.push(v); else roots.push({root:v, versions:[v]});
     });
@@ -3543,11 +3589,18 @@ function renderEnvios(){
     r.pipe!=='true' && r.pipe!==true &&
     (enviosCliente==='__all__' || r.cliente===enviosCliente) &&
     (enviosProducto==='__all__' || (enviosProducto==='__none__' ? !productoEnvio(r) : productoEnvio(r)===enviosProducto)) &&
-    (!q || [r.cliente, r.version, r.ambiente_cliente].some(v=>(v||'').toLowerCase().includes(q))) &&
-    (enviosMeses.length===0 || enviosMeses.includes(r.fecha_envio.slice(5,7))) &&
-    (enviosAnios.length===0 || enviosAnios.includes(r.fecha_envio.slice(0,4)))
+    (!q || [r.cliente, r.version, r.ambiente_cliente].some(v=>(v||'').toLowerCase().includes(q)))
   );
-  const families = buildEnvioFamilies(rows).sort((a,b)=> (a.cliente||'').localeCompare(b.cliente||'') || (b.envios[0].fecha_envio||'').localeCompare(a.envios[0].fecha_envio||''));
+  const enPeriodo = r=>
+    (enviosMeses.length===0 || enviosMeses.includes(r.fecha_envio.slice(5,7))) &&
+    (enviosAnios.length===0 || enviosAnios.includes(r.fecha_envio.slice(0,4)));
+  const rowsHistoricas = rows.splice(0, rows.length);
+  rowsHistoricas.filter(enPeriodo).forEach(r=>rows.push(r));
+  // (2026-12-11) Las familias se arman con TODO el historial del cliente/versión, y el filtro de
+  // mes/año solo decide qué familias se muestran (las que tienen al menos un envío en el periodo).
+  // Así "Envíos" cuenta todos los envíos de esa versión: 2.4.13 enviada 2 veces en noviembre y
+  // reenviada en diciembre muestra 3 con filtro de diciembre, no 1.
+  const families = buildEnvioFamilies(rowsHistoricas).filter(f=>f.envios.some(enPeriodo)).sort((a,b)=> (a.cliente||'').localeCompare(b.cliente||'') || (b.envios[0].fecha_envio||'').localeCompare(a.envios[0].fecha_envio||''));
   const totalReincidenciasEnVista = rows.filter(r=>reincidentes.has(r)).length;
   const pipelineFilas = buildEnviosPipelineFilas(all);
   const versionesDistintas = new Set(rows.map(r=> normalize(r.cliente||'')+'|'+normalize(r.version||''))).size;
