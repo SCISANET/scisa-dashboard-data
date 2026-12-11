@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:04:42.859Z",
+  "generated_at": "2026-12-11T22:04:13.908Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -1848,6 +1848,12 @@
       "proyecto_azure": "SCISA SIGLO PLDNet",
       "lider_nombre": "Raul Gonzalez",
       "lider_email": "raul.gonzalez@scisa.com.mx"
+    },
+    {
+      "epic_id": 12752,
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "lider_nombre": "Brandon Ruiz",
+      "lider_email": "brandon.ruiz@scisa.com.mx"
     },
     {
       "epic_id": 3742,
