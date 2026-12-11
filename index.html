@@ -3335,6 +3335,56 @@ async function loadEnvios(){
   }
 }
 
+// Botón "Actualizar envíos": lee el Sheet de envíos EN VIVO con el conector Google Sheets
+// de quien lo presiona (decisión del usuario 2026-12-11, sabiendo que cada cuenta puede ver
+// distinto según su acceso). Justificación/Proyecto Azure no están en el Sheet (los pone
+// refresh_live.js desde Azure), se conservan del JSON por cliente|ambiente|versión|fecha.
+const ENVIOS_SHEET_ID = '1wCvp7TjKPijZMTdLzj-HxV6zxZFoMVy3ZRQyZLm6nFE';
+const ENVIOS_SHEET_TABS = ['Banco BASE','Actinver PLD','Bancrea PLD','Bancrea Siglo','Actinver Siglo','Bajio','MIFEL','Bankaool','KLU','PLD','TRB','Bursametrica','BOFA','KVELLCHI','BanSi','Gestor','Raise'];
+async function leerEnviosSheet_(){
+  const mcp = await claude.use('mcp');
+  if(!mcp) throw new Error('Conector no disponible en este visor');
+  const norm = s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim();
+  const vacio = v=> (v===undefined || v===null || String(v).trim()==='') ? null : String(v);
+  const envios = [];
+  const res = await Promise.all(ENVIOS_SHEET_TABS.map(tab=>
+    mcp.callTool('Google Sheets','get_values',{spreadsheetId:ENVIOS_SHEET_ID, range:"'"+tab+"'!A1:Z"})
+      .then(r=>((r&&r.payload)||r||{}).values||[]).catch(e=>{ console.warn('Envíos: pestaña',tab,e); return null; })));
+  let ok = 0;
+  res.forEach(values=>{
+    if(!values || !values.length) return; ok++;
+    const h = values[0].map(norm);
+    const col = (...names)=>{ for(const n of names){ const i=h.findIndex(x=>x.startsWith(n)); if(i>=0) return i; } return -1; };
+    const c = { cli:col('cliente'), amb:col('ambiente'), ver:col('version'), fe:col('fecha envio'), prod:col('producto'), ruta:col('ruta'), back:col('backlog'), pipe:col('pipe') };
+    values.slice(1).forEach(row=>{
+      const g = i=> i>=0 ? row[i] : undefined;
+      if(!vacio(g(c.cli)) || !vacio(g(c.fe))) return;
+      const pipe = vacio(g(c.pipe));
+      envios.push({ cliente:String(g(c.cli)).trim(), ambiente_cliente:vacio(g(c.amb)), version:vacio(g(c.ver)) ? String(g(c.ver)).trim() : null,
+        fecha_envio:String(g(c.fe)).slice(0,10), producto:vacio(g(c.prod)), ruta_artifact:vacio(g(c.ruta)), backlog:vacio(g(c.back)),
+        pipe: pipe ? pipe.toLowerCase() : null, justificacion:'', proyecto_azure:'' });
+    });
+  });
+  if(!ok) throw new Error('No se pudo leer ninguna pestaña del Sheet');
+  const key = r=> [String(r.cliente||'').trim().toUpperCase(), r.ambiente_cliente, r.version, r.fecha_envio].join('|');
+  const prev = {}; ((ENVIOS_DATA&&ENVIOS_DATA.envios)||[]).forEach(r=>{ prev[key(r)] = r; });
+  envios.forEach(r=>{ const p = prev[key(r)]; if(p){ r.justificacion = p.justificacion||''; r.proyecto_azure = p.proyecto_azure||''; } });
+  return normalizarClientesEnvios({ generated_at:new Date().toISOString(), envios });
+}
+async function refreshEnviosSheet(btn){
+  const msg = ()=>document.getElementById('enSheetMsg');
+  if(btn){ btn.disabled = true; btn.textContent = 'Leyendo Excel…'; }
+  try{
+    ENVIOS_DATA = await leerEnviosSheet_();
+    await loadIntegracionesData();
+    renderEnvios();
+    if(msg()) msg().textContent = 'Leído del Excel ' + new Date().toLocaleTimeString('es-MX',{hour:'2-digit',minute:'2-digit'}) + ' · ' + ENVIOS_DATA.envios.length + ' envíos';
+  }catch(e){
+    console.error('Actualizar envíos', e);
+    if(msg()) msg().textContent = 'No se pudo leer el Excel (' + (e && (e.code||e.message) || 'error') + '). Revisa que tengas Google Sheets conectado en Claude.';
+  }finally{ if(btn){ btn.disabled = false; btn.textContent = '↻ Actualizar envíos'; } }
+}
+
 async function refreshEnvios(btn){
   if(btn){ btn.disabled = true; btn.textContent = 'Actualizando…'; }
   try{
@@ -3366,6 +3416,8 @@ function initEnviosFilters(){
       <div class="field"><label>Año</label><div id="enAnio" class="cbx-dd"></div></div>
       <button class="btn" id="enBtnBuscar" style="font-weight:600;">Buscar</button>
       <button class="btn" id="enBtnReset">Limpiar</button>
+      <button class="btn" onclick="refreshEnviosSheet(this)" title="Vuelve a leer el Excel de envíos con tu cuenta de Google conectada">↻ Actualizar envíos</button>
+      <span id="enSheetMsg" class="muted" style="font-size:12px;"></span>
     </div>
     <div id="appEnviosBody"></div>
   `;
