@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:00:29.462Z",
+  "generated_at": "2026-12-11T18:00:21.585Z",
   "envios": [
     {
       "cliente": "PLD SCISA",
@@ -96,6 +96,18 @@
       "pipe": null,
       "justificacion": "",
       "proyecto_azure": "BancoBase_GIT"
+    },
+    {
+      "cliente": "BASE",
+      "ambiente_cliente": "QA",
+      "version": "3.8.2-202612111745",
+      "fecha_envio": "2026-12-11",
+      "producto": null,
+      "ruta_artifact": "Versión",
+      "backlog": null,
+      "pipe": "true",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "BANCREA",
