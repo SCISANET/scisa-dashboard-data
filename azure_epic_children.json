@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:04:42.859Z",
+  "generated_at": "2026-12-11T22:04:13.908Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -4846,7 +4846,7 @@
           "id": 12694,
           "titulo": "[BUG-SIGLONET-3.12.110] - Liquidación - Preliquidación de Operaciones: el filtro debe validar divisa de venta distinta de USD/MXN en lugar de IsBuying",
           "tipo": "Bug",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-10",
           "fecha_fin": "2026-12-11",
           "fecha_objetivo": "2026-12-11",
@@ -6316,6 +6316,19 @@
           "fecha_objetivo": "2026-12-11",
           "asignado": "Mauricio Gonzalez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12730",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12751,
+          "titulo": "Eliminar el pipeline de despliegue de CommonServices (Banco BASE)",
+          "tipo": "Feature",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-11",
+          "asignado": "Mauricio Gonzalez",
+          "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12751",
           "total_hijos": 0,
           "hijos_cerrados": 0
         }
@@ -9019,7 +9032,7 @@
           "id": 12604,
           "titulo": "[Corpay] Corrección de observaciones de auditoría en Batch Corpay (PR 7968 / T9948)",
           "tipo": "Bug",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-10",
           "fecha_fin": "2026-12-10",
           "fecha_objetivo": "2026-12-10",
@@ -9030,7 +9043,7 @@
           "id": 12607,
           "titulo": "Unificación del enum LayoutBankTypeEnum: se eliminan los valores duplicados Swift (10) y Bofa (11)",
           "tipo": "Bug",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-03",
           "fecha_fin": "2026-12-11",
           "fecha_objetivo": "2026-12-04",
@@ -9052,7 +9065,7 @@
           "id": 12630,
           "titulo": "UPDATE del estatus generado",
           "tipo": "Bug",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-07",
           "fecha_fin": "2026-12-10",
           "fecha_objetivo": "2026-12-09",
@@ -9618,7 +9631,307 @@
     {
       "epic_id": 12738,
       "proyecto_azure": "BANKAOOL_GIT",
-      "hijos": []
+      "hijos": [
+        {
+          "id": 12755,
+          "titulo": "[RF-01] - Configuración de entornos independientes y credenciales para la API Exact Payments",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12755",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12756,
+          "titulo": "[RF-02] - Comunicación segura bidireccional mediante certificado digital mTLS",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12756",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12757,
+          "titulo": "[RF-03] - Obtención y renovación automática del token de acceso de sesión",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12757",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12758,
+          "titulo": "[RF-04] - Firma electrónica de solicitudes de transferencia de pago (PS256)",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12758",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12759,
+          "titulo": "[RF-05] - Consulta y actualización en caché local de catálogos oficiales de referencia de Exact Payments",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12759",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12760,
+          "titulo": "[RF-06] - Consulta de cuentas bancarias y saldos disponibles en Exact Payments",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12760",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12761,
+          "titulo": "[RF-07] - Homologación de catálogos de SIGLONET contra catálogos oficiales de Maccorp (Exact Payments)",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12761",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12762,
+          "titulo": "[RF-08] - Alta y modificación de ordenantes Persona Física vía API (Pagos en nombre de terceros)",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12762",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12763,
+          "titulo": "[RF-09] - Alta y modificación de ordenantes Persona Jurídica vía API (Pagos en nombre de terceros)",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12763",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12764,
+          "titulo": "[RF-10] - Declaración y actualización de Titulares Reales de Persona Jurídica vía API",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12764",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12765,
+          "titulo": "[RF-11] - Verificación previa obligatoria del beneficiario en pagos hacia zona SEPA (API)",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12765",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12766,
+          "titulo": "[RF-12] - Carga previa de documentos adjuntos al pago y soporte de datos adicionales (API)",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12766",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12767,
+          "titulo": "[RF-13] - Envío y trazabilidad de órdenes de pago vía API Exact Payments",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12767",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12768,
+          "titulo": "[RF-14] - Consulta y actualización del estado e historial de pagos enviados vía API",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12768",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12769,
+          "titulo": "[RF-15] - Registro de bitácora y manejo funcional de errores de la API Exact Payments",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12769",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12770,
+          "titulo": "[RF-16] - Generación de archivo Batch Excel para Maccorp – Pagos en Nombre de Persona Física (Respaldo)",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12770",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12771,
+          "titulo": "[RF-17] - Generación de archivo Batch Excel para Maccorp – Pagos en Nombre de Persona Jurídica (Respaldo)",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12771",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12772,
+          "titulo": "[RF-18] - Inclusión de sección de Titulares Reales en archivo Batch Excel de Maccorp (Respaldo)",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12772",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12773,
+          "titulo": "[RF-19] - Particionamiento automático de archivos Batch en lotes máximos de 16 órdenes",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12773",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12774,
+          "titulo": "[RE-01] - Habilitación de Maccorp y selección de canal prioritario (API) / respaldo (Batch) en Ejecución de Pagos (PaymentView)",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12774",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12775,
+          "titulo": "[RE-02] - Validación de completitud de datos obligatorios en Catálogo de Clientes y Catálogo de Beneficiarios (PayeeView)",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12775",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12776,
+          "titulo": "[RE-03] - Validación y formato del Motivo de Transferencia y Referencia en Completar Operación -> Instrucción de Liquidación",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12776",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12777,
+          "titulo": "[RF-00] - Documentación",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-03-31",
+          "asignado": "Raul Ponce",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12777",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        }
+      ]
     },
     {
       "epic_id": 10902,
@@ -12622,7 +12935,7 @@
           "id": 12473,
           "titulo": "[RF-00] - Documentación",
           "tipo": "Feature",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-11",
           "fecha_fin": "2026-12-11",
           "fecha_objetivo": "2026-12-11",
@@ -13665,9 +13978,9 @@
           "id": 12667,
           "titulo": "CORPLD-11349 (Script de configuración RF-07 incorrecto: elimina valores y parámetros y deja bloqueada la alarma SPID en DEV)",
           "tipo": "Bug",
-          "estado": "On Hold",
+          "estado": "Committed",
           "fecha_inicio": "2026-12-08",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-11",
           "fecha_objetivo": "2026-12-09",
           "asignado": "Jairo Jahir Chavarria Maldonado",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12667"
@@ -14152,7 +14465,7 @@
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12274",
           "total_hijos": 3,
-          "hijos_cerrados": 2
+          "hijos_cerrados": 1
         }
       ]
     },
@@ -14339,7 +14652,7 @@
           "tipo": "Bug",
           "estado": "Committed",
           "fecha_inicio": "2026-12-08",
-          "fecha_fin": "2026-12-10",
+          "fecha_fin": "2026-12-11",
           "fecha_objetivo": "2026-12-09",
           "asignado": "Carlos Arturo Saldivar Morales",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12651"
@@ -15042,9 +15355,9 @@
           "id": 12634,
           "titulo": "[RF-01] - Diseño del modelo de datos del catálogo de mensajes",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Committed",
           "fecha_inicio": "2026-12-10",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-11",
           "fecha_objetivo": "2026-12-07",
           "asignado": "Michael Albertini González González",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12634",
@@ -15178,6 +15491,38 @@
           "fecha_objetivo": "2027-01-07",
           "asignado": "Michael Albertini González González",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12644",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        }
+      ]
+    },
+    {
+      "epic_id": 12752,
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "hijos": [
+        {
+          "id": 12753,
+          "titulo": "Agregar y ejecutar pipelines Base - Envíos Excel - (lts/LTS.master)",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-16",
+          "asignado": "Mauricio Gonzalez",
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12753",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12754,
+          "titulo": "Agregar y ejecutar pipelines Base - Envíos Excel - (lts/LTS.development)",
+          "tipo": "Feature",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-16",
+          "asignado": "Mauricio Gonzalez",
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12754",
           "total_hijos": 0,
           "hijos_cerrados": 0
         }
@@ -18509,7 +18854,7 @@
           "asignado": null,
           "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/11006",
           "total_hijos": 6,
-          "hijos_cerrados": 5
+          "hijos_cerrados": 6
         },
         {
           "id": 11007,
@@ -18522,7 +18867,7 @@
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/11007",
           "total_hijos": 6,
-          "hijos_cerrados": 5
+          "hijos_cerrados": 6
         }
       ]
     },
