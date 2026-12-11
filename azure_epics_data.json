@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:04:42.859Z",
+  "generated_at": "2026-12-11T22:04:13.908Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -1375,14 +1375,14 @@
         {
           "id": 12728,
           "titulo": "SCISA_03313_Creación de Pipelines",
-          "estado": "Done",
-          "fecha_inicio": "2026-12-10",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-11",
           "fecha_objetivo": "2026-12-11",
           "asignado": "Mauricio Gonzalez",
           "revisado_por": "Brandon Ruiz <brandon.ruiz@scisa.com.mx>",
-          "total_hijos": 2,
+          "total_hijos": 3,
           "hijos_cerrados": 2,
-          "pct_progreso": 100,
+          "pct_progreso": 67,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12728"
         },
         {
@@ -2301,7 +2301,7 @@
           "fecha_objetivo": "2027-03-31",
           "asignado": "Raul Ponce",
           "revisado_por": "Raul Ponce <raul.ponce@scisa.com.mx>",
-          "total_hijos": 0,
+          "total_hijos": 23,
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12738"
@@ -3746,8 +3746,8 @@
           "asignado": "Jairo Jahir Chavarria Maldonado",
           "revisado_por": "Orlando Ruben De la Rosa Garcia <orlando.garcia@scisa.com.mx>",
           "total_hijos": 3,
-          "hijos_cerrados": 2,
-          "pct_progreso": 67,
+          "hijos_cerrados": 3,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12629"
         }
       ]
@@ -4081,9 +4081,22 @@
           "asignado": "Michael Albertini González González",
           "revisado_por": "Raul Gonzalez <raul.gonzalez@scisa.com.mx>",
           "total_hijos": 12,
+          "hijos_cerrados": 1,
+          "pct_progreso": 8,
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12632"
+        },
+        {
+          "id": 12752,
+          "titulo": "SCISA_03313_Creación de Pipelines",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-11",
+          "fecha_objetivo": "2026-12-16",
+          "asignado": "Mauricio Gonzalez",
+          "revisado_por": "Brandon Ruiz <brandon.ruiz@scisa.com.mx>",
+          "total_hijos": 2,
           "hijos_cerrados": 0,
           "pct_progreso": 0,
-          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12632"
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12752"
         }
       ]
     },
@@ -6131,7 +6144,7 @@
   ],
   "resumen_global": {
     "total_proyectos": 42,
-    "total_epics": 455
+    "total_epics": 456
   },
   "notas": [
     "Generado por script (REST API de Azure DevOps), sin LLM.",
