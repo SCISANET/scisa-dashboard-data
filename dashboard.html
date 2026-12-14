@@ -1379,7 +1379,7 @@ function estadoRank(estado){
 }
 let epicSort = {k:'estado', dir:1};
 let epicsExpanded = new Set();
-let epDdAnio = null, epDdMes = null;
+let epDdAnio = null, epDdMes = null, epDdAsignado = null;
 
 function ticketCodeFromTitulo(titulo){
   const m = (titulo||'').match(/SCISA[_\s]?0*(\d{3,6})/i);
@@ -1462,10 +1462,12 @@ function allEpicsFlat(){
   return out.filter(e=> /^SCISA_0/i.test((e.titulo||'').trim()) && !isRaulGonzalez(e.asignado) && !EPICS_OCULTOS_IDS.has(e.id));
 }
 
-function allVersionEpicsFlat(){
+// incluirRaul: Vista Soporte > Epics de Producción sí muestra los Epics de versión asignados a
+// Raúl González (ej. #12049 "LTS v.4.0.Z" con tickets de otros devs); el resto de vistas los oculta.
+function allVersionEpicsFlat(incluirRaul=false){
   const out=[];
   EPICS_DATA.proyectos.forEach(p=> p.epics.forEach(e=> out.push({...e, proyecto_azure:p.proyecto_azure, lider: (EPIC_REVIEWERS_MAP[e.id]) || liderDesdeClickUp(ticketCodeFromTitulo(e.titulo))})));
-  return out.filter(e=> !/^SCISA_0/i.test((e.titulo||'').trim()) && /v\.?\s?\d+(\.\d+){0,4}/i.test((e.titulo||'').trim()) && !isRaulGonzalez(e.asignado) && !EPICS_OCULTOS_IDS.has(e.id));
+  return out.filter(e=> !/^SCISA_0/i.test((e.titulo||'').trim()) && /v\.?\s?\d+(\.\d+){0,4}/i.test((e.titulo||'').trim()) && (incluirRaul || !isRaulGonzalez(e.asignado)) && !EPICS_OCULTOS_IDS.has(e.id));
 }
 
 function initEpicFilters(){
@@ -1480,7 +1482,7 @@ function initEpicFilters(){
         <option value="detenidos">Detenidos</option>
         <option value="terminado">Terminado</option>
       </select></div>
-      <div class="field"><label for="epAsignado">Asignado</label><input list="epDlAsignados" id="epAsignado" placeholder="Nombre…"><datalist id="epDlAsignados"></datalist></div>
+      <div class="field"><label>Asignado</label><div id="epAsignado" style="min-width:180px;"></div></div>
       <div class="field"><label for="epLider">Líder (ClickUp)</label><select id="epLider"><option value="__all__">Todos</option></select></div>
       <div class="field"><label for="epDev">Desarrollador</label><select id="epDev"><option value="__all__">Todos</option></select></div>
       <div class="field"><label for="epBuscar">Buscar Epic</label><input type="text" id="epBuscar" placeholder="ID o título…"></div>
@@ -1502,8 +1504,7 @@ function initEpicFilters(){
   const selL = document.getElementById('epLider');
   lideres.forEach(l=>{ const o=document.createElement('option'); o.value=l; o.textContent=l; selL.appendChild(o); });
   const asignados = [...new Set(allEpicsFlat().map(e=>e.asignado).filter(Boolean))].sort();
-  const dl = document.getElementById('epDlAsignados');
-  asignados.forEach(a=>{ const o=document.createElement('option'); o.value=a; dl.appendChild(o); });
+  epDdAsignado = makeCheckboxDropdown(document.getElementById('epAsignado'), asignados.map(a=>({value:a,label:a})), {onChange: renderEpics});
   const selDev = document.getElementById('epDev');
   asignados.forEach(a=>{ const o=document.createElement('option'); o.value=a; o.textContent=a; selDev.appendChild(o); });
 
@@ -1515,12 +1516,11 @@ function initEpicFilters(){
 
   const selECU = document.getElementById('epEstadoCU');
   [selP, selE, selECU, selL, selDev].forEach(el=>el.addEventListener('change', renderEpics));
-  document.getElementById('epAsignado').addEventListener('change', renderEpics);
   document.getElementById('epBuscar').addEventListener('keydown', e=>{ if(e.key==='Enter') renderEpics(); });
   document.getElementById('epBtnBuscar').addEventListener('click', renderEpics);
   document.getElementById('epBtnReset').addEventListener('click', ()=>{
     selP.value='__all__'; selE.value='__all__'; selECU.value='en_desarrollo'; selL.value='__all__'; selDev.value='__all__';
-    document.getElementById('epAsignado').value=''; document.getElementById('epBuscar').value='';
+    epDdAsignado.setSelected([]); document.getElementById('epBuscar').value='';
     epDdAnio.setSelected([]); epDdMes.setSelected([]);
     renderEpics();
   });
@@ -1728,7 +1728,7 @@ function renderEpics(){
   const proy = document.getElementById('epProy').value;
   const estado = document.getElementById('epEstado').value;
   const estadoCU = document.getElementById('epEstadoCU').value;
-  const asignado = document.getElementById('epAsignado').value.trim().toLowerCase();
+  const asignadosSel = epDdAsignado ? epDdAsignado.getSelected() : [];
   const lider = document.getElementById('epLider').value;
   const dev = document.getElementById('epDev').value;
   const q = document.getElementById('epBuscar').value.trim().toLowerCase();
@@ -1747,7 +1747,7 @@ function renderEpics(){
     }
     if(proy!=='__all__' && e.proyecto_azure!==proy) return false;
     if(estado!=='__all__' && e.estado!==estado) return false;
-    if(asignado && !(e.asignado||'').toLowerCase().includes(asignado)) return false;
+    if(asignadosSel.length && !asignadosSel.includes(e.asignado)) return false;
     if(lider!=='__all__' && e.lider!==lider) return false;
     if(dev!=='__all__' && e.asignado!==dev) return false;
     if(q && !(String(e.id).includes(q) || (e.titulo||'').toLowerCase().includes(q) || e.proyecto_azure.toLowerCase().includes(q))) return false;
@@ -2022,9 +2022,23 @@ function renderSoporteEpics(){
   const revisorPorEpic = new Map(
     ((TICKETS_SOPORTE && TICKETS_SOPORTE.tickets) || []).filter(t=>t.tipo==='Epic').map(t=>[t.id, t.revisor])
   );
-  const epicsProduccion = (EPICS_DATA ? allVersionEpicsFlat() : [])
+  // Sin filtro de Año/Mes: ese aplica al Epic por su fecha objetivo, no a la creación del ticket.
+  const epicIdsConTickets = new Set(soporteTicketsBase().filter(t=>{
+    if(proy!=='__all__' && t.proyecto_azure!==proy) return false;
+    if(dev!=='__all__' && canonicalAllowedNameOpInterna(t.asignado)!==dev) return false;
+    if(q && !(String(t.id).includes(q) || (t.titulo||'').toLowerCase().includes(q))) return false;
+    return true;
+  }).map(t=>t.epic_id).filter(Boolean));
+  const epicsProduccion = (EPICS_DATA ? allVersionEpicsFlat(true) : [])
     .map(e=>({...e, lider: revisorPorEpic.get(e.id) || null}))
     .filter(e=>{
+      // Asignado / Proyecto / Buscar también filtran los Epics: se queda el Epic si alguno de sus
+      // tickets (por epic_id, que ya resuelve nietos como Ticket→Feature "V.4.0.7"→Epic) cumple.
+      if(proy!=='__all__' && e.proyecto_azure!==proy) return false;
+      if(dev!=='__all__' || q){
+        const epicMatchQ = q && (String(e.id).includes(q) || (e.titulo||'').toLowerCase().includes(q));
+        if(!epicMatchQ && !epicIdsConTickets.has(e.id)) return false;
+      }
       if(!aniosSel.length && !mesesSel.length) return true;
       if(!e.fecha_objetivo) return false;
       const y = e.fecha_objetivo.slice(0,4), m = e.fecha_objetivo.slice(5,7);
