@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:04:13.908Z",
+  "generated_at": "2026-12-14T22:04:11.939Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -1052,6 +1052,12 @@
       "lider_email": "raul.ponce@scisa.com.mx"
     },
     {
+      "epic_id": 12779,
+      "proyecto_azure": "BANKAOOL_GIT",
+      "lider_nombre": "Brandon Ruiz",
+      "lider_email": "brandon.ruiz@scisa.com.mx"
+    },
+    {
       "epic_id": 10902,
       "proyecto_azure": "BANSI_GIT",
       "lider_nombre": "Monica Barajas",
@@ -1848,12 +1854,6 @@
       "proyecto_azure": "SCISA SIGLO PLDNet",
       "lider_nombre": "Raul Gonzalez",
       "lider_email": "raul.gonzalez@scisa.com.mx"
-    },
-    {
-      "epic_id": 12752,
-      "proyecto_azure": "SCISA SIGLO PLDNet",
-      "lider_nombre": "Brandon Ruiz",
-      "lider_email": "brandon.ruiz@scisa.com.mx"
     },
     {
       "epic_id": 3742,
