@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:05:13",
+  "generated_at": "2026-12-14T15:06:53",
   "fuente": "https://scisa.visualstudio.com/SCISA_Common_IA/_git/SCISA_Metricas?path=/auditorias",
   "catalogo_errores": [
     {
@@ -119,29 +119,29 @@
     }
   ],
   "resumen": {
-    "total_hallazgos": 519,
-    "total_prs_analizados": 84,
-    "total_autores": 22,
-    "calificacion_promedio_global": 89.5,
-    "autores_necesitan_atencion": 21,
-    "resueltos_sin_corregir": 84
+    "total_hallazgos": 557,
+    "total_prs_analizados": 91,
+    "total_autores": 23,
+    "calificacion_promedio_global": 90,
+    "autores_necesitan_atencion": 22,
+    "resueltos_sin_corregir": 90
   },
   "por_categoria": {
     "sql": 29,
-    "bug_logico": 120,
+    "bug_logico": 127,
     "concurrencia": 2,
     "sin_categoria": 1,
     "magic_values": 15,
     "excepciones": 3,
     "estandar": 3,
-    "otro": 184,
+    "otro": 199,
     "async": 3,
     "no_changelog_summary": 21,
-    "changelog_sin_ticket": 32,
+    "changelog_sin_ticket": 34,
     "changelog_version": 8,
-    "null_sin_validar": 8,
+    "null_sin_validar": 9,
     "sql_sin_parametrizar": 1,
-    "limites": 14,
+    "limites": 15,
     "posible_null_object": 7,
     "mala_gramatica": 5,
     "transaccion_incompleta": 8,
@@ -149,13 +149,15 @@
     "changelog_ticket_ajeno": 4,
     "try_catch_faltante": 20,
     "dry": 7,
-    "no_lock": 6,
-    "dependencias": 4,
-    "magic_number": 3,
-    "validacion_parametros": 3,
-    "codigo_muerto": 1,
-    "catch_vacio": 1,
-    "codigo_duplicado": 2
+    "no_lock": 7,
+    "dependencias": 5,
+    "magic_number": 6,
+    "validacion_parametros": 4,
+    "codigo_muerto": 4,
+    "catch_vacio": 2,
+    "codigo_duplicado": 2,
+    "sin_paginacion": 1,
+    "catch_generico": 1
   },
   "por_repo": {
     "AFIRME_GIT": 94,
@@ -165,14 +167,15 @@
     "PLDNET_Actinver": 2,
     "SIGLONET_Bankaool": 108,
     "FIX_Engine_BaseLine": 4,
-    "SCISA_SIGLO_PLDNet": 125,
-    "SIA_FRONT": 25,
+    "SCISA_SIGLO_PLDNet": 144,
+    "SIA_FRONT": 32,
     "SIGLONET": 17,
     "SIGLO_BANK_WS": 4,
     "PLDNet_Bancrea": 71,
-    "SIA_API": 12,
+    "SIA_API": 23,
     "MesaElectronica": 13,
-    "Scisa.FxEngine.App": 5
+    "Scisa.FxEngine.App": 5,
+    "BURSAMETRICA_GIT": 1
   },
   "autores": [
     {
@@ -255,59 +258,63 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 5
+      "percentil_peor_equipo": 4
     },
     {
       "autor": "Carlos Arturo Saldivar Morales",
       "email": "carlos.saldivar@scisa.com.mx",
-      "hallazgos": 27,
+      "hallazgos": 45,
       "bugs": 5,
-      "posibles_bugs": 12,
-      "estandar": 8,
-      "sugerencias": 2,
-      "prs_revisados": 2,
-      "promedio_hallazgos_por_pr": 13.5,
-      "promedio_iteraciones_por_pr": 2,
-      "resueltos_sin_corregir": 0,
-      "ultima_fecha_pr": "2026-12-10",
-      "calificacion": 77,
-      "creditos_mes_actual": 36,
+      "posibles_bugs": 22,
+      "estandar": 14,
+      "sugerencias": 4,
+      "prs_revisados": 3,
+      "promedio_hallazgos_por_pr": 15,
+      "promedio_iteraciones_por_pr": 2.3,
+      "resueltos_sin_corregir": 3,
+      "ultima_fecha_pr": "2026-12-11",
+      "calificacion": 76,
+      "creditos_mes_actual": 0,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "otro"
       ],
-      "calificacion_bot_promedio": 78,
-      "complejidad_predominante": "Media",
-      "lineas_agregadas": 314,
-      "lineas_eliminadas": 46,
-      "archivos_tocados": 23,
+      "calificacion_bot_promedio": 82.3,
+      "complejidad_predominante": "Alta",
+      "lineas_agregadas": 905,
+      "lineas_eliminadas": 125,
+      "archivos_tocados": 45,
       "categoria_mas_frecuente": "otro",
       "categoria_racha_meses": 1,
       "categorias": {
-        "bug_logico": 8,
+        "bug_logico": 12,
         "limites": 3,
-        "otro": 10,
+        "otro": 17,
         "sql": 2,
-        "changelog_sin_ticket": 2,
+        "changelog_sin_ticket": 4,
         "no_lock": 1,
-        "try_catch_faltante": 1
+        "try_catch_faltante": 1,
+        "magic_number": 2,
+        "codigo_muerto": 1,
+        "sin_paginacion": 1,
+        "catch_generico": 1
       },
       "repos": [
         "SCISA_SIGLO_PLDNet"
       ],
       "atencion": "critico",
       "tendencia": "estable",
-      "riesgo_score": 27,
-      "riesgo_nivel": "bajo",
+      "riesgo_score": 72,
+      "riesgo_nivel": "alto",
       "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
       "serie_mensual": [
         {
           "mes": "2026-12",
-          "hallazgos": 27,
-          "prs": 2,
-          "calificacion_mes": 77,
+          "hallazgos": 45,
+          "prs": 3,
+          "calificacion_mes": 76,
           "categoria_top": "otro",
-          "creditos_mes": 36,
+          "creditos_mes": 0,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "otro"
@@ -334,6 +341,13 @@
           "hallazgos": 14,
           "prs": 1,
           "calificacion_dia": 67,
+          "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-11",
+          "hallazgos": 18,
+          "prs": 1,
+          "calificacion_dia": 75,
           "categoria_top": "otro"
         }
       ],
@@ -402,7 +416,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 14
+      "percentil_peor_equipo": 13
     },
     {
       "autor": "Axel Miguel Arcos Guerrero",
@@ -499,7 +513,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 18
+      "percentil_peor_equipo": 17
     },
     {
       "autor": "Astrid Ovalle",
@@ -609,7 +623,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 23
+      "percentil_peor_equipo": 22
     },
     {
       "autor": "Jose Contreras",
@@ -679,110 +693,7 @@
           "categoria_top": "sql"
         }
       ],
-      "percentil_peor_equipo": 27
-    },
-    {
-      "autor": "Ariadna Carreon",
-      "email": "ariadna.carreon@scisa.com.mx",
-      "hallazgos": 37,
-      "bugs": 6,
-      "posibles_bugs": 16,
-      "estandar": 9,
-      "sugerencias": 6,
-      "prs_revisados": 6,
-      "promedio_hallazgos_por_pr": 6.2,
-      "promedio_iteraciones_por_pr": 1.8,
-      "resueltos_sin_corregir": 8,
-      "ultima_fecha_pr": "2026-12-10",
-      "calificacion": 87,
-      "creditos_mes_actual": 0,
-      "propenso": true,
-      "categorias_propensas_mes_actual": [
-        "bug_logico",
-        "otro"
-      ],
-      "calificacion_bot_promedio": 95.5,
-      "complejidad_predominante": "Alta",
-      "lineas_agregadas": 7782,
-      "lineas_eliminadas": 5129,
-      "archivos_tocados": 198,
-      "categoria_mas_frecuente": "bug_logico",
-      "categoria_racha_meses": 1,
-      "categorias": {
-        "no_changelog_summary": 4,
-        "null_sin_validar": 1,
-        "bug_logico": 11,
-        "limites": 4,
-        "try_catch_faltante": 2,
-        "otro": 9,
-        "transaccion_incompleta": 1,
-        "posible_null_object": 1,
-        "changelog_version": 2,
-        "mala_gramatica": 1,
-        "dry": 1
-      },
-      "repos": [
-        "SIA_FRONT",
-        "SIA_API"
-      ],
-      "atencion": "critico",
-      "tendencia": "estable",
-      "riesgo_score": 59,
-      "riesgo_nivel": "alto",
-      "recomendacion": "Repaso de lógica de negocio: validar condicionales y flujos completos antes de integrar.",
-      "serie_mensual": [
-        {
-          "mes": "2026-12",
-          "hallazgos": 37,
-          "prs": 6,
-          "calificacion_mes": 87,
-          "categoria_top": "bug_logico",
-          "creditos_mes": 0,
-          "propenso_mes": true,
-          "categorias_propensas_mes": [
-            "bug_logico",
-            "otro"
-          ]
-        }
-      ],
-      "serie_diaria": [
-        {
-          "fecha": "2026-12-03",
-          "hallazgos": 3,
-          "prs": 2,
-          "calificacion_dia": 100,
-          "categoria_top": "no_changelog_summary"
-        },
-        {
-          "fecha": "2026-12-04",
-          "hallazgos": 12,
-          "prs": 1,
-          "calificacion_dia": 81,
-          "categoria_top": "bug_logico"
-        },
-        {
-          "fecha": "2026-12-07",
-          "hallazgos": 11,
-          "prs": 2,
-          "calificacion_dia": 84,
-          "categoria_top": "bug_logico"
-        },
-        {
-          "fecha": "2026-12-08",
-          "hallazgos": 8,
-          "prs": 1,
-          "calificacion_dia": 78,
-          "categoria_top": "otro"
-        },
-        {
-          "fecha": "2026-12-10",
-          "hallazgos": 3,
-          "prs": 1,
-          "calificacion_dia": 92,
-          "categoria_top": "bug_logico"
-        }
-      ],
-      "percentil_peor_equipo": 32
+      "percentil_peor_equipo": 26
     },
     {
       "autor": "Hervey Moreno",
@@ -863,7 +774,123 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 36
+      "percentil_peor_equipo": 30
+    },
+    {
+      "autor": "Ariadna Carreon",
+      "email": "ariadna.carreon@scisa.com.mx",
+      "hallazgos": 55,
+      "bugs": 6,
+      "posibles_bugs": 27,
+      "estandar": 16,
+      "sugerencias": 6,
+      "prs_revisados": 10,
+      "promedio_hallazgos_por_pr": 5.5,
+      "promedio_iteraciones_por_pr": 1.9,
+      "resueltos_sin_corregir": 9,
+      "ultima_fecha_pr": "2026-12-11",
+      "calificacion": 90,
+      "creditos_mes_actual": 0,
+      "propenso": true,
+      "categorias_propensas_mes_actual": [
+        "bug_logico",
+        "otro"
+      ],
+      "calificacion_bot_promedio": 81.7,
+      "complejidad_predominante": "Alta",
+      "lineas_agregadas": 9552,
+      "lineas_eliminadas": 5169,
+      "archivos_tocados": 258,
+      "categoria_mas_frecuente": "otro",
+      "categoria_racha_meses": 1,
+      "categorias": {
+        "no_changelog_summary": 4,
+        "null_sin_validar": 2,
+        "bug_logico": 14,
+        "limites": 5,
+        "try_catch_faltante": 2,
+        "otro": 15,
+        "transaccion_incompleta": 1,
+        "posible_null_object": 1,
+        "changelog_version": 2,
+        "mala_gramatica": 1,
+        "dry": 1,
+        "no_lock": 1,
+        "magic_number": 1,
+        "dependencias": 1,
+        "codigo_muerto": 2,
+        "catch_vacio": 1,
+        "validacion_parametros": 1
+      },
+      "repos": [
+        "SIA_FRONT",
+        "SIA_API"
+      ],
+      "atencion": "critico",
+      "tendencia": "estable",
+      "riesgo_score": 59,
+      "riesgo_nivel": "alto",
+      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
+      "serie_mensual": [
+        {
+          "mes": "2026-12",
+          "hallazgos": 55,
+          "prs": 10,
+          "calificacion_mes": 90,
+          "categoria_top": "otro",
+          "creditos_mes": 0,
+          "propenso_mes": true,
+          "categorias_propensas_mes": [
+            "bug_logico",
+            "otro"
+          ]
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-12-03",
+          "hallazgos": 3,
+          "prs": 2,
+          "calificacion_dia": 100,
+          "categoria_top": "no_changelog_summary"
+        },
+        {
+          "fecha": "2026-12-04",
+          "hallazgos": 12,
+          "prs": 1,
+          "calificacion_dia": 81,
+          "categoria_top": "bug_logico"
+        },
+        {
+          "fecha": "2026-12-07",
+          "hallazgos": 11,
+          "prs": 2,
+          "calificacion_dia": 84,
+          "categoria_top": "bug_logico"
+        },
+        {
+          "fecha": "2026-12-08",
+          "hallazgos": 8,
+          "prs": 1,
+          "calificacion_dia": 78,
+          "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-10",
+          "hallazgos": 3,
+          "prs": 1,
+          "calificacion_dia": 92,
+          "categoria_top": "bug_logico"
+        },
+        {
+          "fecha": "2026-12-11",
+          "hallazgos": 18,
+          "prs": 4,
+          "calificacion_dia": 95,
+          "categoria_top": "otro"
+        }
+      ],
+      "percentil_peor_equipo": 35
     },
     {
       "autor": "Ibrahim Esparza",
@@ -953,7 +980,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 41
+      "percentil_peor_equipo": 39
     },
     {
       "autor": "Andy Roberto Mesta Gonzalez",
@@ -1066,7 +1093,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 45
+      "percentil_peor_equipo": 43
     },
     {
       "autor": "Andrés Alejandro Parra",
@@ -1141,7 +1168,7 @@
           "categoria_top": "no_lock"
         }
       ],
-      "percentil_peor_equipo": 50
+      "percentil_peor_equipo": 48
     },
     {
       "autor": "Michelle Ramirez",
@@ -1236,7 +1263,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 55
+      "percentil_peor_equipo": 52
     },
     {
       "autor": "Isaid Arena",
@@ -1310,7 +1337,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 59
+      "percentil_peor_equipo": 57
     },
     {
       "autor": "José Celestino",
@@ -1432,7 +1459,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 64
+      "percentil_peor_equipo": 61
     },
     {
       "autor": "Diego Lara",
@@ -1510,7 +1537,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 68
+      "percentil_peor_equipo": 65
     },
     {
       "autor": "Michael Albertini González González",
@@ -1578,7 +1605,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 73
+      "percentil_peor_equipo": 70
     },
     {
       "autor": "Samuel Galindo",
@@ -1657,7 +1684,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 77
+      "percentil_peor_equipo": 74
     },
     {
       "autor": "Jonathan Gael Mendoza Martinez",
@@ -1746,37 +1773,37 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 82
+      "percentil_peor_equipo": 78
     },
     {
       "autor": "Mauricio Gonzalez",
       "email": "mauricio.gonzalez@scisa.com.mx",
-      "hallazgos": 20,
+      "hallazgos": 21,
       "bugs": 0,
       "posibles_bugs": 9,
-      "estandar": 6,
+      "estandar": 7,
       "sugerencias": 5,
-      "prs_revisados": 5,
-      "promedio_hallazgos_por_pr": 4,
+      "prs_revisados": 6,
+      "promedio_hallazgos_por_pr": 3.5,
       "promedio_iteraciones_por_pr": 1,
-      "resueltos_sin_corregir": 15,
-      "ultima_fecha_pr": "2026-12-10",
+      "resueltos_sin_corregir": 16,
+      "ultima_fecha_pr": "2026-12-11",
       "calificacion": 97,
       "creditos_mes_actual": 89,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "otro"
       ],
-      "calificacion_bot_promedio": 87,
+      "calificacion_bot_promedio": 89.2,
       "complejidad_predominante": "Media",
-      "lineas_agregadas": 270,
-      "lineas_eliminadas": 595,
-      "archivos_tocados": 30,
+      "lineas_agregadas": 368,
+      "lineas_eliminadas": 1025,
+      "archivos_tocados": 32,
       "categoria_mas_frecuente": "otro",
       "categoria_racha_meses": 1,
       "categorias": {
         "no_changelog_summary": 5,
-        "otro": 14,
+        "otro": 15,
         "try_catch_faltante": 1
       },
       "repos": [
@@ -1784,7 +1811,8 @@
         "PLDNet_Bancrea",
         "BANCREA_GIT",
         "MesaElectronica",
-        "SIGLONET_Development"
+        "SIGLONET_Development",
+        "SCISA_SIGLO_PLDNet"
       ],
       "atencion": "critico",
       "tendencia": "estable",
@@ -1794,8 +1822,8 @@
       "serie_mensual": [
         {
           "mes": "2026-12",
-          "hallazgos": 20,
-          "prs": 5,
+          "hallazgos": 21,
+          "prs": 6,
           "calificacion_mes": 97,
           "categoria_top": "otro",
           "creditos_mes": 89,
@@ -1840,9 +1868,16 @@
           "prs": 1,
           "calificacion_dia": 100,
           "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-11",
+          "hallazgos": 1,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 86
+      "percentil_peor_equipo": 83
     },
     {
       "autor": "Gerardo Rendon",
@@ -1921,7 +1956,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 91
+      "percentil_peor_equipo": 87
     },
     {
       "autor": "Antonio Pequeño",
@@ -1979,7 +2014,7 @@
           "categoria_top": "sin_categoria"
         }
       ],
-      "percentil_peor_equipo": 95
+      "percentil_peor_equipo": 91
     },
     {
       "autor": "Orlando Ruben De la Rosa Garcia",
@@ -2035,6 +2070,64 @@
           "prs": 1,
           "calificacion_dia": 100,
           "categoria_top": "bug_logico"
+        }
+      ],
+      "percentil_peor_equipo": 96
+    },
+    {
+      "autor": "Neidy Hernandez",
+      "email": "neidy.hernandez@scisa.com.mx",
+      "hallazgos": 1,
+      "bugs": 0,
+      "posibles_bugs": 1,
+      "estandar": 0,
+      "sugerencias": 0,
+      "prs_revisados": 1,
+      "promedio_hallazgos_por_pr": 1,
+      "promedio_iteraciones_por_pr": 2,
+      "resueltos_sin_corregir": 1,
+      "ultima_fecha_pr": "2026-12-11",
+      "calificacion": 100,
+      "creditos_mes_actual": 100,
+      "propenso": false,
+      "categorias_propensas_mes_actual": [],
+      "calificacion_bot_promedio": 90,
+      "complejidad_predominante": "Media",
+      "lineas_agregadas": 20,
+      "lineas_eliminadas": 2,
+      "archivos_tocados": 3,
+      "categoria_mas_frecuente": "otro",
+      "categoria_racha_meses": 1,
+      "categorias": {
+        "otro": 1
+      },
+      "repos": [
+        "BURSAMETRICA_GIT"
+      ],
+      "atencion": "critico",
+      "tendencia": "estable",
+      "riesgo_score": 35,
+      "riesgo_nivel": "medio",
+      "recomendacion": "Sin necesidad de capacitación específica por ahora.",
+      "serie_mensual": [
+        {
+          "mes": "2026-12",
+          "hallazgos": 1,
+          "prs": 1,
+          "calificacion_mes": 100,
+          "categoria_top": "otro",
+          "creditos_mes": 100,
+          "propenso_mes": false,
+          "categorias_propensas_mes": []
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-12-11",
+          "hallazgos": 1,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "otro"
         }
       ],
       "percentil_peor_equipo": 100
@@ -3803,6 +3896,153 @@
       "tickets": "12488",
       "epic_ok": "si",
       "concordancia": "Sí",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "mes": "2026-12",
+      "fecha": "2026-12-11 18:16",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "autor_email": "carlos.saldivar@scisa.com.mx",
+      "iteracion": 3,
+      "calificacion_bot": 91,
+      "complejidad": "Alta",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 2,
+      "archivos": 22,
+      "lineas_agregadas": 591,
+      "lineas_eliminadas": 79,
+      "tickets": "12651",
+      "epic_ok": "si",
+      "concordancia": "Parcial",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SIA_API",
+      "pr": "8198",
+      "mes": "2026-12",
+      "fecha": "2026-12-11 17:05",
+      "autor": "Ariadna Carreon",
+      "autor_email": "ariadna.carreon@scisa.com.mx",
+      "iteracion": 3,
+      "calificacion_bot": 39,
+      "complejidad": "Alta",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 2,
+      "archivos": 15,
+      "lineas_agregadas": 320,
+      "lineas_eliminadas": 1,
+      "tickets": null,
+      "epic_ok": null,
+      "concordancia": "N/A",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SIA_FRONT",
+      "pr": "8199",
+      "mes": "2026-12",
+      "fecha": "2026-12-11 17:20",
+      "autor": "Ariadna Carreon",
+      "autor_email": "ariadna.carreon@scisa.com.mx",
+      "iteracion": 3,
+      "calificacion_bot": 69,
+      "complejidad": "Media",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 1,
+      "archivos": 15,
+      "lineas_agregadas": 519,
+      "lineas_eliminadas": 19,
+      "tickets": null,
+      "epic_ok": null,
+      "concordancia": "N/A",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "BURSAMETRICA_GIT",
+      "pr": "8195",
+      "mes": "2026-12",
+      "fecha": "2026-12-11 16:37",
+      "autor": "Neidy Hernandez",
+      "autor_email": "neidy.hernandez@scisa.com.mx",
+      "iteracion": 2,
+      "calificacion_bot": 90,
+      "complejidad": "Media",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 0,
+      "archivos": 3,
+      "lineas_agregadas": 20,
+      "lineas_eliminadas": 2,
+      "tickets": "12685",
+      "epic_ok": "no",
+      "concordancia": "Sí",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8200",
+      "mes": "2026-12",
+      "fecha": "2026-12-11 17:15",
+      "autor": "Mauricio Gonzalez",
+      "autor_email": "mauricio.gonzalez@scisa.com.mx",
+      "iteracion": 1,
+      "calificacion_bot": 100,
+      "complejidad": "Media",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 0,
+      "archivos": 2,
+      "lineas_agregadas": 98,
+      "lineas_eliminadas": 430,
+      "tickets": "12753",
+      "epic_ok": "si",
+      "concordancia": "Sí",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SIA_API",
+      "pr": "8202",
+      "mes": "2026-12",
+      "fecha": "2026-12-11 18:36",
+      "autor": "Ariadna Carreon",
+      "autor_email": "ariadna.carreon@scisa.com.mx",
+      "iteracion": 1,
+      "calificacion_bot": 97,
+      "complejidad": "Alta",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 0,
+      "archivos": 15,
+      "lineas_agregadas": 368,
+      "lineas_eliminadas": 1,
+      "tickets": null,
+      "epic_ok": null,
+      "concordancia": "N/A",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SIA_FRONT",
+      "pr": "8203",
+      "mes": "2026-12",
+      "fecha": "2026-12-11 18:38",
+      "autor": "Ariadna Carreon",
+      "autor_email": "ariadna.carreon@scisa.com.mx",
+      "iteracion": 1,
+      "calificacion_bot": 39,
+      "complejidad": "Media",
+      "bugs": 0,
+      "posibles_bugs": 1,
+      "estandares": 0,
+      "archivos": 15,
+      "lineas_agregadas": 563,
+      "lineas_eliminadas": 19,
+      "tickets": null,
+      "epic_ok": null,
+      "concordancia": "N/A",
       "modelo": "claude-haiku-5-5"
     }
   ],
@@ -13148,6 +13388,690 @@
       "mensaje": "Error de CHANGELOG: changelog_sin_ticket",
       "estado_comentario": "fixed",
       "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:06",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "2",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "WS/PLDNET/Business/Scisa.Siglo.PLDNET.Business.Components/LockedPersonComponent.cs",
+      "linea": "390",
+      "mensaje": "Estás llamando a GetByIdIfExists dentro del ciclo de lectura, así que cada persona existente del archivo dispara una consulta adicional a la BD. Corrección: Usa la información que ya cargaste en CargarExistentes: amplía LockedPersonKey (o carga una vez un diccionario con las columnas conservables) y elimina la consulta por fila. Si necesitas el registro completo, obtenlo en una sola consulta por lote antes del ciclo.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:06",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "2",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "WS/PLDNET/Business/Scisa.Siglo.PLDNET.Business.Components/LockedPersonComponent.cs",
+      "linea": "65",
+      "mensaje": "Estás guardando el texto \"POR DEFINIR\" como Tipo de Lista en la BD para todos los renglones que no lo traen, y el ticket dice que ese valor sigue pendiente con negocio. Corrección: No subas el cambio con este valor. Deja el valor por defecto como configuración (web.config o catálogo) o bloquea el merge hasta que negocio defina el valor, y agrega el valor definitivo al ticket.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:06",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "2",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "estandar",
+      "categoria": "magic_number",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Views/LockedPerson/Create.cshtml",
+      "linea": "270",
+      "mensaje": "Estás limitando el valor en el cliente a 19 caracteres, mientras que el helper usa maxlength = 18 y la validación del modelo acepta solo 18 dígitos. Corrección: Define una constante de 18 dígitos y úsala en el helper (maxlength), en el JavaScript (substring) y en el RegularExpression del modelo.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:06",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "2",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "WS/PLDNET/Business/Scisa.Siglo.PLDNET.Business.Entities/DTO/ImportResultDTO.cs",
+      "linea": "1",
+      "mensaje": "Estás quitando el BOM del archivo, un cambio de encoding que no pide el ticket y que aparece como cambio de la primera línea en el diff. Corrección: Restaura el BOM del archivo (﻿using) y deja solo los campos nuevos en el diff.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:06",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "2",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "estandar",
+      "categoria": "codigo_muerto",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "WS/Scisa.Focys.I18n/Resources/FocysErrors.resx",
+      "linea": "969",
+      "mensaje": "Estás agregando la clave ErrorCode_800705, que no se usa en ningún archivo del diff. Corrección: Elimina la clave de FocysErrors.resx y FocysErrors.en-US.resx, o úsala en el código si la intención era el mensaje de archivo sin registros válidos.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:06",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "2",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNetJobs/LoeckedPersonImportJob.cs",
+      "linea": "103",
+      "mensaje": "Estás pasando solo los conteos de cargados y omitidos al mensaje de éxito, sin los motivos que quedaron en result.Errors. Corrección: Confirma en la UI cómo se muestra result.Errors. Si no se muestra, incluye los motivos (o al menos los primeros N con su línea) en el resultado del job. Si el resultado ya se muestra en otro lado, cita ese archivo en la descripción del PR.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:06",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "2",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Business/Scisa.Siglo.PLDNET.Business.Components/LockedPersonComponent.cs",
+      "linea": "666",
+      "mensaje": "Estás conservando solo las columnas de ColumnasConservables, y IsLegalPerson no está en esa lista, así que cuando el archivo no trae esa columna su valor se reemplaza por false (parseModel: model.IsLegalPerson == \"1\"). Corrección: Agrega IsLegalPerson a ColumnasConservables con su nombre de columna del archivo, o verifica con el layout anterior que la columna siempre viene y documenta ese supuesto en el ticket.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:06",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "2",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "posible_bug",
+      "categoria": "sin_paginacion",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Business/Scisa.Siglo.PLDNET.Business.Components/LockedPersonComponent.cs",
+      "linea": "580",
+      "mensaje": "Estás cargando en memoria todas las personas bloqueadas con CURP o RFC antes de procesar el archivo, sin límite ni filtro por los datos del archivo. Corrección: Confirma con la BD el número de registros de CatPLDLockedPerson (acceso-bd.md). Si es grande, consulta solo las claves del archivo por lotes (WHERE CURP IN (...) o RFC IN (...)) en vez de cargar toda la tabla.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:06",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "2",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Business/Scisa.Siglo.PLDNET.Business.Entities/LockedPersonEntry.cs",
+      "linea": "216",
+      "mensaje": "Estás declarando PersonNumber como long no nullable, así que una celda vacía en NoPersona hace que CsvHelper lance excepción y la fila completa se omita como dato inválido. Corrección: Confirma si NoPersona es obligatorio en ambos layouts. Si es opcional, declara la propiedad como long? en LockedPersonEntry y aplica el mismo cambio en la conversión a LockedPerson.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:06",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "2",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "posible_bug",
+      "categoria": "catch_generico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Business/Scisa.Siglo.PLDNET.Business.Components/LockedPersonComponent.cs",
+      "linea": "349",
+      "mensaje": "Estás capturando cualquier excepción al leer el renglón, incluidos errores de I/O o de configuración del parser, y tratándolas como una fila inválida. Corrección: Captura solo la excepción de conversión de CsvHelper (CsvHelperException o TypeConverterException, según la versión) y deja que las demás se propaguen.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:06",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "2",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "changelog",
+      "categoria": "changelog_sin_ticket",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "CHANGELOG.md",
+      "linea": "",
+      "mensaje": "Error de CHANGELOG: changelog_sin_ticket",
+      "estado_comentario": null,
+      "resuelto_sin_corregir": null
+    },
+    {
+      "fecha": "2026-12-11 16:29",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8198",
+      "iteracion": "1",
+      "autor": "Ariadna Carreon",
+      "tipo": "posible_bug",
+      "categoria": "no_lock",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "app/models/project.rb",
+      "linea": "436",
+      "mensaje": "Revisas purchase_orders.exists? sin bloquear el proyecto, y la validación de PurchaseOrder (project_requires_purchase_order) lee project.requires_purchase_order de su propia carga; si las dos operaciones corren a la vez, ambas pueden pasar. Corrección: Bloquea la fila del proyecto con with_lock tanto en el alta de la OC como en el cambio del flag, y repite dentro del lock la validación de requires_purchase_order y la existencia de OC. Un índice único no protege esta regla porque involucra dos tablas.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:29",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8198",
+      "iteracion": "1",
+      "autor": "Ariadna Carreon",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "app/controllers/api/v1/purchase_orders_controller.rb",
+      "linea": "6",
+      "mensaje": "La acción index devuelve las OC del proyecto sin llamar a authorize ni a una policy scope, así que cualquier usuario autenticado que conozca el id del proyecto puede leer sus órdenes de compra. Corrección: Confirma en el BaseController o en la policy de proyecto qué roles pueden ver las OC. Si no hay una validación previa, agrega authorize con una policy de lectura (index?) o filtra por los proyectos visibles para el usuario.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:31",
+      "mes": "2026-12",
+      "repo": "SIA_FRONT",
+      "pr": "8199",
+      "iteracion": "1",
+      "autor": "Ariadna Carreon",
+      "tipo": "estandar",
+      "categoria": "magic_number",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "app/vue/metrics/src/components/projects/overview/AddPurchaseOrderDialog.vue",
+      "linea": "91",
+      "mensaje": "La divisa 'MXN' está escrita como literal en el estado inicial del formulario y se repite al reiniciarlo en el watch. El valor por defecto no sale de la lista de divisas que devuelve el API. Corrección: Usa como valor por defecto la primera divisa de la lista recibida, o una constante centralizada si MXN es realmente obligatorio. Aplícalo en el estado inicial y en el watch.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:31",
+      "mes": "2026-12",
+      "repo": "SIA_FRONT",
+      "pr": "8199",
+      "iteracion": "1",
+      "autor": "Ariadna Carreon",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "app/vue/metrics/src/components/projects/overview/AddPurchaseOrderDialog.vue",
+      "linea": "161",
+      "mensaje": "Si el API responde con errores de campo y también con un error de base, el mensaje de base se descarta: el serverError solo se asigna cuando no hay ningún error de campo, y base no se mapea a ningún campo visible. Corrección: Muestra siempre el error base en serverError, sin condicionarlo a la ausencia de errores de campo. Ajusta la condición para que solo oculte el error general cuando no hay mensaje base.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:31",
+      "mes": "2026-12",
+      "repo": "SIA_FRONT",
+      "pr": "8199",
+      "iteracion": "1",
+      "autor": "Ariadna Carreon",
+      "tipo": "estandar",
+      "categoria": "dependencias",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "package-lock.json",
+      "linea": "131",
+      "mensaje": "El lockfile marca como peer muchísimos paquetes (vue, chart.js, angular, tslib, firebase, entre otros) que no tienen relación con esta funcionalidad. Esto no lo explica el título ni la descripción del PR, que solo mencionan la versión 1.49.0. Corrección: Revierte los cambios de peer no relacionados con el PR y deja en el lockfile solo la actualización de la versión del proyecto. Si el cambio es esperado, explícalo en la descripción del PR.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:37",
+      "mes": "2026-12",
+      "repo": "BURSAMETRICA_GIT",
+      "pr": "8195",
+      "iteracion": "2",
+      "autor": "Neidy Hernandez",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "SIGLONET/Front/Scisa.Focys.Presentation.WPF/ViewModels/CompleteOperationViewModel.cs",
+      "linea": "655",
+      "mensaje": "Aquí redondeas el monto de la instrucción con Math.Round (redondeo bancario por defecto), pero el encabezado de la operación se calcula en la línea anterior con FocysMathUtil.MultiplyCurrencyByRate, que puede usar otra política de redondeo. Si ese helper no devuelve exactamente 2 decimales, la instrucción y el encabezado pueden diferir en centavos. Corrección: Usa el mismo redondeo monetario que el encabezado y que el resto del ViewModel. Si MultiplyCurrencyByRate ya devuelve el monto a 2 decimales, asigna directamente CompleteTransaction.SellAmount (y BuyAmount en la rama de venta). Si no, aplica el redondeo que use FocysMathUtil, no Math.Round, y verifica su firma en el código antes de usarlo.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-11 16:55",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8198",
+      "iteracion": "2",
+      "autor": "Ariadna Carreon",
+      "tipo": "estandar",
+      "categoria": "codigo_muerto",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "app/controllers/api/v1/purchase_orders_controller.rb",
+      "linea": "24",
+      "mensaje": "El comentario dice que dos altas simultáneas pasan la validación, pero el alta se ejecuta dentro de @project.with_lock, que serializa las altas del mismo proyecto. La segunda alta espera el commit de la primera y su validación de unicidad ya ve la OC existente, así que el rescue de RecordNotUnique no se alcanza en ese escenario. Corrección: Corrige el comentario para que describa la protección real (el lock del proyecto serializa las altas y el índice es la última defensa). Si el rescue no tiene otra ruta de ejecución, elimínalo; si la tiene, documenta cuál.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:55",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8198",
+      "iteracion": "2",
+      "autor": "Ariadna Carreon",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "app/controllers/api/v1/purchase_orders_controller.rb",
+      "linea": "6",
+      "mensaje": "La acción index no llama a authorize ni a una política de lectura: solo se autentica el token y se busca el proyecto, así que cualquier usuario autenticado puede listar las OC y sus montos de cualquier proyecto. PurchaseOrderPolicy solo define create?. Corrección: Autoriza el listado con una regla de lectura en PurchaseOrderPolicy (index?) y llama a authorize en index. Si BaseController ya aplica verificación de autorización automática, indícalo en la descripción del PR.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 16:57",
+      "mes": "2026-12",
+      "repo": "SIA_FRONT",
+      "pr": "8199",
+      "iteracion": "2",
+      "autor": "Ariadna Carreon",
+      "tipo": "posible_bug",
+      "categoria": "null_sin_validar",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "app/vue/metrics/src/utils/projects/audits.ts",
+      "linea": "62",
+      "mensaje": "Con este cambio HistoryEntry.version pasa a ser number | null, y las entradas de OC llegan con version null. Si algún componente que consume el historial usa entry.version como número (comparaciones, formato o concatenación), no lo actualizaste en este PR y no aparece en el diff. Corrección: Busca con grep todos los usos de HistoryEntry.version y de entry.version en el proyecto. Donde se use como número, agrega la guarda para null o trátalo como texto opcional. Si no hay otros usos, confírmalo en la descripción del PR.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 17:05",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8198",
+      "iteracion": "3",
+      "autor": "Ariadna Carreon",
+      "tipo": "estandar",
+      "categoria": "codigo_muerto",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "app/models/concerns/has_currency.rb",
+      "linea": "1",
+      "mensaje": "El comentario dice que el catálogo también es usado por el monto del proyecto, pero Project no incluye HasCurrency en este PR y no aparece ningún otro uso. Corrección: Corrige el comentario para que diga solo lo que hace hoy (catálogo de divisas de las órdenes de compra), o quita la mención al monto del proyecto.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 17:05",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8198",
+      "iteracion": "3",
+      "autor": "Ariadna Carreon",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "db/migrate/20261208120000_create_purchase_orders.rb",
+      "linea": "4",
+      "mensaje": "t.references crea un índice sobre project_id, y el add_index de la línea siguiente crea un índice único compuesto que empieza por project_id; el primero queda redundante. Corrección: Usa t.references :project con index: false, o elimina el índice simple y deja solo el compuesto. Ajusta también db/schema.rb para que coincida.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 17:05",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8198",
+      "iteracion": "3",
+      "autor": "Ariadna Carreon",
+      "tipo": "posible_bug",
+      "categoria": "limites",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "app/models/purchase_order.rb",
+      "linea": "13",
+      "mensaje": "La validación acepta montos con más de dos decimales, pero la columna es decimal(15,2) y la base de datos redondea en silencio al guardar. Corrección: Agrega una validación que rechace montos con más de dos decimales (o los redondee de forma explícita antes de validar) y cubre el caso con una prueba.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 17:05",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8198",
+      "iteracion": "3",
+      "autor": "Ariadna Carreon",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "app/models/project.rb",
+      "linea": "437",
+      "mensaje": "La validación toma un bloqueo de fila sobre el proyecto como efecto secundario y descarta el resultado; si valid? se llama fuera de una transacción, el bloqueo se libera de inmediato y no protege nada. Corrección: Saca el bloqueo de la validación y muévelo a un before_update (o a un método que se llame dentro de with_lock) donde quede explícito que la transacción del save lo sostiene, y deja la validación solo con la comprobación de purchase_orders.exists?.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 17:15",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8200",
+      "iteracion": "1",
+      "autor": "Mauricio Gonzalez",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "azure-pipelines.yml",
+      "linea": "2",
+      "mensaje": "Cambias el trigger de PR de `pr: branches include master` a `pr: none`, y ni el ticket ni la descripción del PR lo mencionan. Corrección: Si el cambio es intencional, documenta en la descripción del PR que el pipeline ya no se dispara por PR. Si no lo es, restaura el bloque `pr` del yml original.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-11 17:20",
+      "mes": "2026-12",
+      "repo": "SIA_FRONT",
+      "pr": "8199",
+      "iteracion": "3",
+      "autor": "Ariadna Carreon",
+      "tipo": "estandar",
+      "categoria": "catch_vacio",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "app/vue/metrics/src/components/projects/overview/PurchaseOrderBlock.vue",
+      "linea": "136",
+      "mensaje": "En load() el catch cambia el estado a 'failed' pero descarta el error sin registrarlo, así que una falla del servicio no deja rastro para diagnosticarla. Corrección: Recibe el error en el catch y regístralo con el logger que use el proyecto para errores de API, antes de marcar el estado como fallido. Mantén la comprobación de request para no pisar una respuesta más reciente.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 18:16",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "3",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Business/Scisa.Siglo.PLDNET.Business.Components/LockedPersonComponent.cs",
+      "linea": "344",
+      "mensaje": "Si el CURP de la fila coincide con la persona A y el RFC con la persona B, BuscarExistente devuelve solo A y la fila sobrescribe A con el RFC de B, sin revisar que B también lo tiene. Corrección: Busca por CURP y RFC por separado; si apuntan a registros distintos, omite la fila con motivo de conflicto o define con negocio qué registro prevalece. No copies el RFC de B sobre A.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 18:16",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "3",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "estandar",
+      "categoria": "magic_number",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "WS/PLDNET/Business/Scisa.Siglo.PLDNET.Business.Components/LockedPersonComponent.cs",
+      "linea": "597",
+      "mensaje": "Las longitudes de cada columna (200, 60, 50, 150, 18...) están escritas como literales en la validación, sin constantes ni fuente única. Corrección: Define constantes con nombre por columna, o toma las longitudes de la misma fuente que usa el mapeo de la entidad, y documenta de dónde salen.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-11 18:16",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "3",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Directory.Build.targets",
+      "linea": "8",
+      "mensaje": "El cambio solo agrega salto de línea al final del archivo; igual en FocysErrors.resx, FocysErrors.en-US.resx y Resource.en-US.resx, no forma parte del ticket. Corrección: Revierte los cambios de fin de archivo que no son del ticket, o sepáralos en un commit de formato aparte.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-11 18:16",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "3",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNetJobs/LoeckedPersonImportJob.cs",
+      "linea": "102",
+      "mensaje": "El job solo pasa conteos al mensaje; result.Errors con el motivo de cada línea omitida no se usa en ningún punto de este diff. Corrección: Expón los motivos en el resultado que consume la pantalla (o en el mensaje, en un bloque acotado) y muéstralos. Si la pantalla ya lee result.Errors, indícalo y cita el archivo en el PR.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 18:16",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "3",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Business/Scisa.Siglo.PLDNET.Business.Components/LockedPersonComponent.cs",
+      "linea": "65",
+      "mensaje": "El tipo de lista por defecto es el literal 'POR DEFINIR', que el propio ticket marca como pendiente con negocio, y se guarda en producción. Corrección: Confirma el valor con negocio antes de fusionar. Si aún no hay definición, deja el valor en configuración (no en constante) y documenta en el PR que es provisional.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 18:16",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "3",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "si",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Business/Scisa.Siglo.PLDNET.Business.Components/LockedPersonComponent.cs",
+      "linea": "574",
+      "mensaje": "El bloque de documentación original de AssemblePersonName quedó encima de NoPersonaEnRango: documenta un parámetro 'model' que ese método no tiene y AssemblePersonName queda sin su /// <summary>. Corrección: Mueve el bloque original justo encima de AssemblePersonName y deja a NoPersonaEnRango y DatosCabenEnTabla con su propio <summary>, <param> y <returns>.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-11 18:16",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8194",
+      "iteracion": "3",
+      "autor": "Carlos Arturo Saldivar Morales",
+      "tipo": "changelog",
+      "categoria": "changelog_sin_ticket",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "CHANGELOG.md",
+      "linea": "",
+      "mensaje": "Error de CHANGELOG: changelog_sin_ticket",
+      "estado_comentario": null,
+      "resuelto_sin_corregir": null
+    },
+    {
+      "fecha": "2026-12-11 18:36",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8202",
+      "iteracion": "1",
+      "autor": "Ariadna Carreon",
+      "tipo": "posible_bug",
+      "categoria": "validacion_parametros",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "app/models/purchase_order.rb",
+      "linea": "31",
+      "mensaje": "Si el monto llega con separador de miles, como '250,000.00', BigDecimal(..., exception: false) devuelve nil y esta línea sale sin marcar error. Rails castea entonces el texto a 250.0 y el monto se guarda truncado sin aviso. Corrección: Valida el formato de lo capturado antes de castear: acepta solo número plano con hasta 2 decimales y rechaza cualquier otro valor con amount_decimals. Confirma también cómo envía el frontend el monto.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 18:36",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8202",
+      "iteracion": "1",
+      "autor": "Ariadna Carreon",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "app/controllers/api/v1/purchase_orders_controller.rb",
+      "linea": "6",
+      "mensaje": "Tu acción index devuelve el listado completo de OC del proyecto sin llamar a authorize, mientras create sí autoriza con PurchaseOrderPolicy. La política solo define create?. Corrección: Autoriza la lectura igual que la escritura: agrega index? en PurchaseOrderPolicy y llama authorize en index. Si BaseController ya lo resuelve, indícalo en el código con una prueba que lo demuestre.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 18:36",
+      "mes": "2026-12",
+      "repo": "SIA_API",
+      "pr": "8202",
+      "iteracion": "1",
+      "autor": "Ariadna Carreon",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "app/models/concerns/auditable.rb",
+      "linea": "39",
+      "mensaje": "La clave de estado solo existe para la acción create (purchaseorder.audit_states), pero la línea interpola cualquier audit.action. Si una OC se actualiza o se destruye, I18n devuelve 'translation missing' en el historial. Corrección: Agrega las claves update y destroy a purchaseorder.audit_states en es.yml, o usa un valor por defecto en I18n.t para acciones no contempladas.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 18:38",
+      "mes": "2026-12",
+      "repo": "SIA_FRONT",
+      "pr": "8203",
+      "iteracion": "1",
+      "autor": "Ariadna Carreon",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "app/vue/metrics/src/components/projects/overview/PurchaseOrderBlock.vue",
+      "linea": "129",
+      "mensaje": "Al cambiar de proyecto, si la sección ya está en 'ready', load() no cambia a 'loading' y la tabla sigue mostrando las OC del proyecto anterior hasta que llega la respuesta de la nueva consulta, mientras el botón 'Agregar OC' queda habilitado. Corrección: Marca la carga como pendiente cuando cambia el proyecto, no solo cuando el estado no es 'ready'. Guarda el id del proyecto cargado y pasa a 'loading' si no coincide con el actual.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-11 18:38",
+      "mes": "2026-12",
+      "repo": "SIA_FRONT",
+      "pr": "8203",
+      "iteracion": "1",
+      "autor": "Ariadna Carreon",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "app/vue/metrics/src/utils/projects/audits.ts",
+      "linea": "51",
+      "mensaje": "Se reemplaza el orden por versión por un orden solo por id, y el comentario que lo justifica dice que el id da el orden real sin que el diff muestre cómo se verificó. El código anterior ordenaba primero por versión y luego por id. Corrección: Confirma con el API o la BD que el id de los audits de proyecto sigue el orden cronológico. Si no está garantizado, conserva el orden por versión para los audits de Project y ordena el resto por id.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
     }
   ]
 }
