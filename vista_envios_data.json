@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:00:22.335Z",
+  "generated_at": "2026-12-14T22:00:23.017Z",
   "envios": [
     {
       "cliente": "PLD SCISA",
@@ -288,6 +288,18 @@
       "pipe": "true",
       "justificacion": "",
       "proyecto_azure": ""
+    },
+    {
+      "cliente": "BANCREA",
+      "ambiente_cliente": "QA",
+      "version": "4.11.8-202612141842",
+      "fecha_envio": "2026-12-14",
+      "producto": null,
+      "ruta_artifact": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12518/",
+      "backlog": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12518/",
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": "PLDNet Bancrea"
     },
     {
       "cliente": "BANCREA",
@@ -906,6 +918,18 @@
       "ambiente_cliente": "QA",
       "version": "2.13.4",
       "fecha_envio": "2026-11-30",
+      "producto": null,
+      "ruta_artifact": "📝",
+      "backlog": "📝",
+      "pipe": "false",
+      "justificacion": "",
+      "proyecto_azure": ""
+    },
+    {
+      "cliente": "ACTINVER",
+      "ambiente_cliente": "QA",
+      "version": "2.13.4",
+      "fecha_envio": "2026-12-09",
       "producto": null,
       "ruta_artifact": "📝",
       "backlog": "📝",
