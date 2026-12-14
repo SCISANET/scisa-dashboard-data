@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:04:11.939Z",
+  "generated_at": "2026-12-14T23:37:37.448Z",
   "entregas": [
     {
       "proyecto_azure": "PLDNet Bancrea",
@@ -1044,6 +1044,17 @@
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Samuel Galindo",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6356,
+      "build_number": "20261214.6",
+      "fecha": "2026-12-14T23:01:28.8316233Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Carlos Arturo Saldivar Morales",
       "artifacts": []
     },
     {
@@ -2940,7 +2951,7 @@
     }
   ],
   "resumen_global": {
-    "total_entregas": 267
+    "total_entregas": 268
   },
   "notas": [
     "Builds de los ultimos 90 dias (>= 2026-08-20). Generado por script."
