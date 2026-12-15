@@ -1264,7 +1264,7 @@ function fillProyTable(cliente, liderSel, devSel, proyectoQ, estatus, monthsSet,
           </div>`;
         }).join('');
         const quienes = (op && op.quien_metio_horas && op.quien_metio_horas.length) ? op.quien_metio_horas.join(', ') : '<span class="muted">sin registros</span>';
-        detailRow = `<tr class="epic-detail-row"><td colspan="12" style="background:var(--surface-2); padding:12px 14px;">
+        detailRow = `<tr class="epic-detail-row"><td colspan="11" style="background:var(--surface-2); padding:12px 14px;">
           <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:10px;">${catCards || '<span class="muted">Sin horas por categoría registradas</span>'}</div>
           <p class="hint" style="margin:0;"><strong>Quién metió horas al proyecto:</strong> ${quienes}</p>
         </td></tr>`;
@@ -4279,6 +4279,22 @@ function openCatalogoErroresModal(){
 // mensual del modal usa el historial completo de metricas_codigo_data.json, no este filtro).
 // prs (roster de prs.csv) es la fuente real de "a cuántos PRs se revisó" — así un autor con PRs
 // limpios en el periodo (sin hallazgos) también aparece, en vez de quedar invisible.
+// Traduce la categoría técnica del bot al área de capacitación que necesita el autor.
+const MET_AREA_CAPACITACION = {
+  bug_logico:'Reglas de negocio', limites:'Reglas de negocio', validacion_parametros:'Reglas de negocio',
+  sql:'SQL', sql_sin_parametrizar:'SQL', transaccion_incompleta:'SQL', no_lock:'SQL', sin_paginacion:'SQL',
+  excepciones:'Manejo de errores', try_catch_faltante:'Manejo de errores', catch_vacio:'Manejo de errores', catch_generico:'Manejo de errores',
+  null:'Validación de nulos', null_sin_validar:'Validación de nulos', posible_null_object:'Validación de nulos',
+  concurrencia:'Concurrencia / async', async:'Concurrencia / async',
+  credenciales_hardcoded:'Seguridad',
+  magic_values:'Buenas prácticas de código', magic_number:'Buenas prácticas de código', dry:'Buenas prácticas de código',
+  codigo_muerto:'Buenas prácticas de código', codigo_duplicado:'Buenas prácticas de código', estandar:'Buenas prácticas de código',
+  mala_gramatica:'Buenas prácticas de código', dependencias:'Buenas prácticas de código',
+  no_changelog_summary:'Documentación (changelog)', changelog_sin_ticket:'Documentación (changelog)',
+  changelog_version:'Documentación (changelog)', changelog_ticket_ajeno:'Documentación (changelog)',
+};
+function metAreaCapacitacion(cat){ return MET_AREA_CAPACITACION[cat] || null; }
+
 function metAgregarPorAutor(hallazgos, prs){
   const porAutor = {};
   (prs||[]).forEach(p=>{
@@ -4297,8 +4313,8 @@ function metAgregarPorAutor(hallazgos, prs){
     if(metCuentaParaPenalizacion(h)) a.puntos += metPesoDe(h);
     if(h.tipo==='bug') a.bugs++; else if(h.tipo==='posible_bug') a.posiblesBugs++; else if(h.tipo==='estandar') a.estandar++; else a.sugerencias++;
     if(h.resuelto_sin_corregir) a.resueltosSinCorregir++;
-    const cat = h.categoria || 'sin_categoria';
-    a.categorias[cat] = (a.categorias[cat]||0)+1;
+    const area = metAreaCapacitacion(h.categoria);
+    if(area) a.categorias[area] = (a.categorias[area]||0)+1;
     a.top.push({...h, peso:metPesoDe(h)});
   });
   return Object.values(porAutor).map(a=>{
@@ -4372,18 +4388,14 @@ function renderMetricas(){
           <th></th>
           <th class="sortable" data-k="autor">Autor</th>
           <th class="sortable num" data-k="calificacion">Calificación</th>
-          <th class="sortable num" data-k="hallazgos">Hallazgos</th>
-          <th class="sortable num" data-k="posibles_bugs">Posibles bugs</th>
+          <th class="sortable num" data-k="bugs" title="Solo hallazgos tipo bug (críticos), sin contar posibles bugs">Bugs críticos</th>
           <th class="sortable num" data-k="prs_periodo">PRs</th>
           <th title="Histórico: fecha del PR más reciente que se le revisó, no cambia con el filtro de periodo">Fecha de PR</th>
           <th>Severidad</th>
-          <th>Categoría más frecuente</th>
+          <th title="Área donde más comete errores en el periodo">Necesita capacitación en</th>
           <th>Estatus</th>
-          <th title="Histórico: no cambia con el filtro de periodo">Riesgo (histórico)</th>
           <th>Tendencia</th>
-          <th class="num" title="100 créditos cada mes, no se acumulan. Cada hallazgo resta, y si es la 2a/3a/... vez en la MISMA categoría ese mes la resta crece en Fibonacci (3,5,8,13...). Si el filtro de periodo deja un solo mes seleccionado, muestra los créditos de ese mes; si no, muestra el mes calendario actual.">Créditos${mesObjetivo ? ` (${mesObjetivo})` : ' (mes)'}</th>
-          <th title="Propenso = ya falló 3+ veces en la misma categoría este mes (patrón repetido), aunque su calificación general sea alta">Patrón</th>
-        </tr></thead><tbody></tbody></table>
+          <th class="num" title="100 créditos cada mes, no se acumulan. Cada hallazgo resta, y si es la 2a/3a/... vez en la MISMA categoría ese mes la resta crece en Fibonacci (3,5,8,13...). Si el filtro de periodo deja un solo mes seleccionado, muestra los créditos de ese mes; si no, muestra el mes calendario actual.">Créditos${mesObjetivo ? ` (${mesObjetivo})` : ' (mes)'}</th>        </tr></thead><tbody></tbody></table>
       </div>
     </section>
   `;
@@ -4408,7 +4420,7 @@ function fillMetricasAutorTable(autores, mesObjetivo){
       const mesCreditos = mesObjetivo
         ? { creditos: mesDelAutor ? mesDelAutor.creditos_mes : 100, propenso: mesDelAutor ? mesDelAutor.propenso_mes : false, categoriasPropensas: mesDelAutor ? mesDelAutor.categorias_propensas_mes : [] }
         : { creditos: ag.creditos_mes_actual ?? 100, propenso: ag.propenso, categoriasPropensas: ag.categorias_propensas_mes_actual };
-      const top5Row = expanded ? `<tr class="epic-detail-row"><td colspan="14" style="background:var(--surface-2); padding:12px 14px;">
+      const top5Row = expanded ? `<tr class="epic-detail-row"><td colspan="11" style="background:var(--surface-2); padding:12px 14px;">
           <div style="font-size:12px; margin-bottom:10px; background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:10px 14px;">
             <strong>Recomendación de capacitación:</strong> ${ag.recomendacion || 'Sin datos suficientes.'}
             ${ag.promedio_iteraciones_por_pr ? ` <span class="muted">· Promedio de ${ag.promedio_iteraciones_por_pr} iteración(es) de revisión por PR (histórico)</span>` : ''}
@@ -4434,21 +4446,16 @@ function fillMetricasAutorTable(autores, mesObjetivo){
         <td><button type="button" class="btn met-expand-btn" data-autor-e="${encodeURIComponent(a.autor)}" style="padding:2px 8px; font-size:12px;">${expanded?'−':'+'}</button></td>
         <td>${a.autor}</td>
         <td class="num">${a.calificacion}</td>
-        <td class="num">${fmtN(a.hallazgos)}</td>
-        <td class="num">${fmtN(a.posibles_bugs)}</td>
+        <td class="num">${fmtN(a.bugs)}</td>
         <td class="num">${fmtN(a.prs_periodo)}</td>
         <td>${ag.ultima_fecha_pr || '<span class="muted">—</span>'}</td>
         <td><span class="pill ${a.dificultad.cls}">${a.dificultad.txt}</span></td>
         <td>${a.categoria_mas_frecuente || '<span class="muted">—</span>'}</td>
         <td>${atencionPill(a.atencion)}</td>
-        <td>${ag.riesgo_nivel ? riesgoPill(ag.riesgo_nivel, ag.riesgo_score) : '<span class="muted">—</span>'}</td>
         <td><button type="button" class="btn met-tendencia-btn" data-autor-t="${encodeURIComponent(a.autor)}" style="font-size:11px; padding:2px 8px;">${tendenciaIcono(ag.tendencia)} Ver gráfica</button></td>
-        <td class="num">${mesCreditos.creditos}</td>
-        <td>${mesCreditos.propenso
-          ? `<span class="pill crit" title="Repitió 3+ veces: ${(mesCreditos.categoriasPropensas||[]).join(', ')}">Propenso</span>`
-          : '<span class="pill ok">En Orden</span>'}</td>
+        <td class="num"${mesCreditos.creditos<0?' style="color:var(--crit,#d03b3b); font-weight:700;"':''}>${mesCreditos.creditos}</td>
       </tr>${top5Row}`;
-    }).join('') || '<tr><td colspan=14 class="empty">Sin hallazgos registrados en este periodo</td></tr>';
+    }).join('') || '<tr><td colspan=11 class="empty">Sin hallazgos registrados en este periodo</td></tr>';
     tbody.querySelectorAll('.met-expand-btn').forEach(btn=>{
       btn.addEventListener('click', e=>{
         e.stopPropagation();
