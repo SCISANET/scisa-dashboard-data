@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:22:07.761Z",
+  "generated_at": "2026-12-15T18:04:21.272Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -920,9 +920,9 @@
           "fecha_objetivo": "2027-01-08",
           "asignado": "Isaid Arena",
           "revisado_por": "Isaid Arena <isaid.arena@scisa.com.mx>",
-          "total_hijos": 3,
+          "total_hijos": 11,
           "hijos_cerrados": 2,
-          "pct_progreso": 67,
+          "pct_progreso": 18,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12725"
         }
       ]
@@ -2158,8 +2158,8 @@
           "asignado": "Astrid Ovalle",
           "revisado_por": "Andy Roberto Mesta Gonzalez <andy.mesta@scisa.com.mx>",
           "total_hijos": 13,
-          "hijos_cerrados": 6,
-          "pct_progreso": 46,
+          "hijos_cerrados": 7,
+          "pct_progreso": 54,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12255"
         },
         {
@@ -2307,17 +2307,17 @@
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12738"
         },
         {
-          "id": 12779,
-          "titulo": "SCISA_03313_Creación de Pipelines",
-          "estado": "In Progress",
-          "fecha_inicio": "2026-12-14",
-          "fecha_objetivo": "2026-12-16",
-          "asignado": "Mauricio Gonzalez",
-          "revisado_por": "Brandon Ruiz <brandon.ruiz@scisa.com.mx>",
-          "total_hijos": 4,
-          "hijos_cerrados": 4,
-          "pct_progreso": 100,
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12779"
+          "id": 12820,
+          "titulo": "V.1.1.10",
+          "estado": "New",
+          "fecha_inicio": "2026-12-15",
+          "fecha_objetivo": "2026-12-18",
+          "asignado": "Andy Roberto Mesta Gonzalez",
+          "revisado_por": "Misael Sebastián Sarmiento <misael.sarmiento@scisa.com.mx>",
+          "total_hijos": 2,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12820"
         }
       ]
     },
