@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:37:37.448Z",
+  "generated_at": "2026-12-15T00:07:03.674Z",
   "tickets_estancados": [
     {
       "id": 6499,
@@ -2208,7 +2208,7 @@
       "asignado": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
       "fecha_creacion": "2026-11-05",
       "fecha_ultimo_cambio": "2026-11-05",
-      "dias_sin_actividad": 38,
+      "dias_sin_actividad": 39,
       "fecha_inicio": "2026-11-05",
       "fecha_objetivo": "2026-11-05",
       "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12368"
@@ -2222,7 +2222,7 @@
       "asignado": "Orlando Ruben De la Rosa Garcia <orlando.garcia@scisa.com.mx>",
       "fecha_creacion": "2026-06-01",
       "fecha_ultimo_cambio": "2026-06-15",
-      "dias_sin_actividad": 181,
+      "dias_sin_actividad": 182,
       "fecha_inicio": "2026-06-01",
       "fecha_objetivo": "2026-06-10",
       "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/11076"
@@ -2296,20 +2296,6 @@
       "fecha_inicio": "2026-10-15",
       "fecha_objetivo": "2026-10-20",
       "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12121"
-    },
-    {
-      "id": 12753,
-      "titulo": "Agregar y ejecutar pipelines PLDNet - Envíos Excel - (lts/LTS.master)",
-      "tipo": "Feature",
-      "estado": "In Progress",
-      "proyecto_azure": "SCISA SIGLO PLDNet",
-      "asignado": "Mauricio Gonzalez <mauricio.gonzalez@scisa.com.mx>",
-      "fecha_creacion": "2026-12-11",
-      "fecha_ultimo_cambio": "2026-12-14",
-      "dias_sin_actividad": 0,
-      "fecha_inicio": "2026-12-11",
-      "fecha_objetivo": "2026-12-16",
-      "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12753"
     },
     {
       "id": 12754,
@@ -2488,7 +2474,7 @@
       "asignado": "Pedro Adán Bustos de Haro <pedro.bustos@scisa.com.mx>",
       "fecha_creacion": "2023-01-18",
       "fecha_ultimo_cambio": "2023-01-18",
-      "dias_sin_actividad": 1425,
+      "dias_sin_actividad": 1426,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/Alterna%20PROD/_workitems/edit/4264"
@@ -2530,7 +2516,7 @@
       "asignado": null,
       "fecha_creacion": "2023-10-19",
       "fecha_ultimo_cambio": "2023-10-19",
-      "dias_sin_actividad": 1151,
+      "dias_sin_actividad": 1152,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/Alterna%20PROD/_workitems/edit/5898"
@@ -3146,7 +3132,7 @@
       "asignado": "Isaid Arena <isaid.arena@scisa.com.mx>",
       "fecha_creacion": "2023-09-13",
       "fecha_ultimo_cambio": "2023-09-21",
-      "dias_sin_actividad": 1179,
+      "dias_sin_actividad": 1180,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SCISA_OKRs/_workitems/edit/5682"
@@ -3412,7 +3398,7 @@
       "asignado": "Alfredo Rodriguez <alfredo.rodriguez@scisa.com.mx>",
       "fecha_creacion": "2025-08-04",
       "fecha_ultimo_cambio": "2025-08-15",
-      "dias_sin_actividad": 485,
+      "dias_sin_actividad": 486,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/8852"
@@ -3566,7 +3552,7 @@
       "asignado": "Jorge Arce <jorge.arce@scisa.com.mx>",
       "fecha_creacion": "2024-03-12",
       "fecha_ultimo_cambio": "2026-12-01",
-      "dias_sin_actividad": 12,
+      "dias_sin_actividad": 13,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SUMMA/_workitems/edit/6525"
@@ -3830,7 +3816,7 @@
     "tickets_no_cubiertos": 0,
     "total_prs_pendientes": 11,
     "pr_mas_antiguo_dias": 60,
-    "total_tickets_sin_epic": 162,
+    "total_tickets_sin_epic": 161,
     "tickets_sin_epic_no_cubiertos": 0,
     "top_asignados_con_mas_tickets_estancados": [
       {
