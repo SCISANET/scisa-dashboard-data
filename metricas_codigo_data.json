@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-15T15:23:17",
+  "generated_at": "2026-12-15T18:05:31",
   "fuente": "https://scisa.visualstudio.com/SCISA_Common_IA/_git/SCISA_Metricas?path=/auditorias",
   "catalogo_errores": [
     {
       "clave": "mala_gramatica",
       "label": "Mala gramática/redacción (nombres, comentarios, mensajes)",
-      "credito_base": 5
+      "credito_base": 3
     },
     {
       "clave": "null_sin_validar",
       "label": "Objeto usado sin validar null (riesgo de NullReferenceException)",
-      "credito_base": 5
+      "credito_base": 3
     },
     {
       "clave": "sql_sin_parametrizar",
       "label": "SQL concatenado en vez de parametrizado (riesgo de inyección)",
-      "credito_base": 5
+      "credito_base": 3
     },
     {
       "clave": "try_catch_faltante",
       "label": "Bloque riesgoso sin try/catch",
-      "credito_base": 5
+      "credito_base": 3
     },
     {
       "clave": "credenciales_hardcoded",
       "label": "Credenciales/connection string/API key quemadas en código",
-      "credito_base": 5
+      "credito_base": 3
     },
     {
       "clave": "transaccion_incompleta",
       "label": "Operación multi-paso sin transacción",
-      "credito_base": 5
+      "credito_base": 3
     },
     {
       "clave": "bug_logico",
       "label": "Error de lógica de negocio (condicional/flujo incorrecto)",
-      "credito_base": 3
+      "credito_base": 1
     },
     {
       "clave": "sql",
       "label": "Error de SQL (consulta/sentencia incorrecta, no necesariamente inyección)",
-      "credito_base": 3
+      "credito_base": 1
     },
     {
       "clave": "otro",
@@ -50,47 +50,47 @@
     {
       "clave": "no_lock",
       "label": "Sección crítica/recurso compartido sin lock",
-      "credito_base": 3
+      "credito_base": 1
     },
     {
       "clave": "posible_null_object",
       "label": "Objeto que podría ser null más adelante, sin validación defensiva",
-      "credito_base": 3
+      "credito_base": 1
     },
     {
       "clave": "no_changelog_summary",
       "label": "PR sin actualizar ChangeLog.md ni descripción/summary",
-      "credito_base": 3
+      "credito_base": 1
     },
     {
       "clave": "catch_vacio",
       "label": "catch que solo loguea o no hace nada",
-      "credito_base": 3
+      "credito_base": 1
     },
     {
       "clave": "catch_generico",
       "label": "catch (Exception e) en vez de la excepción específica",
-      "credito_base": 3
+      "credito_base": 1
     },
     {
       "clave": "validacion_parametros",
       "label": "Método público sin validar sus parámetros de entrada",
-      "credito_base": 3
+      "credito_base": 1
     },
     {
       "clave": "sin_paginacion",
       "label": "Consulta/listado sin límite ni paginación",
-      "credito_base": 3
+      "credito_base": 1
     },
     {
       "clave": "recurso_sin_dispose",
       "label": "Conexión/stream/transacción sin using/Dispose()",
-      "credito_base": 3
+      "credito_base": 1
     },
     {
       "clave": "inconsistencia_ticket",
       "label": "El PR no concuerda con lo que pide el ticket/Epic",
-      "credito_base": 3
+      "credito_base": 1
     },
     {
       "clave": "codigo_duplicado",
@@ -119,27 +119,27 @@
     }
   ],
   "resumen": {
-    "total_hallazgos": 612,
-    "total_prs_analizados": 101,
+    "total_hallazgos": 627,
+    "total_prs_analizados": 104,
     "total_autores": 23,
-    "calificacion_promedio_global": 91.7,
+    "calificacion_promedio_global": 91.8,
     "autores_necesitan_atencion": 22,
-    "resueltos_sin_corregir": 124
+    "resueltos_sin_corregir": 123
   },
   "por_categoria": {
     "sql": 32,
-    "bug_logico": 145,
+    "bug_logico": 154,
     "concurrencia": 2,
     "sin_categoria": 1,
     "magic_values": 15,
     "excepciones": 3,
     "estandar": 3,
-    "otro": 211,
+    "otro": 212,
     "async": 3,
     "no_changelog_summary": 23,
-    "changelog_sin_ticket": 34,
+    "changelog_sin_ticket": 35,
     "changelog_version": 11,
-    "null_sin_validar": 9,
+    "null_sin_validar": 10,
     "sql_sin_parametrizar": 2,
     "limites": 20,
     "posible_null_object": 7,
@@ -151,13 +151,14 @@
     "dry": 7,
     "no_lock": 10,
     "dependencias": 10,
-    "magic_number": 7,
+    "magic_number": 8,
     "validacion_parametros": 4,
     "codigo_muerto": 4,
     "catch_vacio": 2,
-    "codigo_duplicado": 3,
+    "codigo_duplicado": 4,
     "sin_paginacion": 1,
-    "catch_generico": 1
+    "catch_generico": 1,
+    "sin_prueba": 1
   },
   "por_repo": {
     "AFIRME_GIT": 94,
@@ -165,9 +166,9 @@
     "Scisa.Identity.Server": 21,
     "BANCREA_GIT": 19,
     "PLDNET_Actinver": 2,
-    "SIGLONET_Bankaool": 113,
+    "SIGLONET_Bankaool": 120,
     "FIX_Engine_BaseLine": 4,
-    "SCISA_SIGLO_PLDNet": 171,
+    "SCISA_SIGLO_PLDNet": 179,
     "SIA_FRONT": 34,
     "SIGLONET": 17,
     "SIGLO_BANK_WS": 4,
@@ -192,7 +193,7 @@
       "resueltos_sin_corregir": 13,
       "ultima_fecha_pr": "2026-12-14",
       "calificacion": 64,
-      "creditos_mes_actual": -2520,
+      "creditos_mes_actual": 68,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "otro"
@@ -235,7 +236,7 @@
           "prs": 3,
           "calificacion_mes": 64,
           "categoria_top": "otro",
-          "creditos_mes": -2520,
+          "creditos_mes": 68,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "otro"
@@ -268,39 +269,139 @@
       "percentil_peor_equipo": 4
     },
     {
+      "autor": "Carlos Arturo Saldivar Morales",
+      "email": "carlos.saldivar@scisa.com.mx",
+      "hallazgos": 53,
+      "bugs": 5,
+      "posibles_bugs": 30,
+      "estandar": 14,
+      "sugerencias": 4,
+      "prs_revisados": 4,
+      "promedio_hallazgos_por_pr": 13.3,
+      "promedio_iteraciones_por_pr": 2.3,
+      "resueltos_sin_corregir": 5,
+      "ultima_fecha_pr": "2026-12-14",
+      "calificacion": 82,
+      "creditos_mes_actual": 83,
+      "propenso": true,
+      "categorias_propensas_mes_actual": [
+        "otro"
+      ],
+      "calificacion_bot_promedio": 84.8,
+      "complejidad_predominante": "Media",
+      "lineas_agregadas": 946,
+      "lineas_eliminadas": 154,
+      "archivos_tocados": 49,
+      "categoria_mas_frecuente": "otro",
+      "categoria_racha_meses": 1,
+      "categorias": {
+        "bug_logico": 15,
+        "limites": 6,
+        "otro": 18,
+        "sql": 3,
+        "changelog_sin_ticket": 4,
+        "no_lock": 1,
+        "try_catch_faltante": 1,
+        "magic_number": 2,
+        "codigo_muerto": 1,
+        "sin_paginacion": 1,
+        "catch_generico": 1
+      },
+      "repos": [
+        "SCISA_SIGLO_PLDNet"
+      ],
+      "atencion": "critico",
+      "tendencia": "estable",
+      "riesgo_score": 69,
+      "riesgo_nivel": "alto",
+      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
+      "serie_mensual": [
+        {
+          "mes": "2026-12",
+          "hallazgos": 53,
+          "prs": 4,
+          "calificacion_mes": 82,
+          "categoria_top": "otro",
+          "creditos_mes": 83,
+          "propenso_mes": true,
+          "categorias_propensas_mes": [
+            "otro"
+          ]
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-12-03",
+          "hallazgos": 1,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "bug_logico"
+        },
+        {
+          "fecha": "2026-12-09",
+          "hallazgos": 12,
+          "prs": 1,
+          "calificacion_dia": 86,
+          "categoria_top": "bug_logico"
+        },
+        {
+          "fecha": "2026-12-10",
+          "hallazgos": 14,
+          "prs": 1,
+          "calificacion_dia": 67,
+          "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-11",
+          "hallazgos": 18,
+          "prs": 1,
+          "calificacion_dia": 75,
+          "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-14",
+          "hallazgos": 8,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "bug_logico"
+        }
+      ],
+      "percentil_peor_equipo": 9
+    },
+    {
       "autor": "Astrid Ovalle",
       "email": "astrid.ovalle@scisa.com.mx",
-      "hallazgos": 73,
+      "hallazgos": 75,
       "bugs": 10,
-      "posibles_bugs": 27,
+      "posibles_bugs": 28,
       "estandar": 22,
-      "sugerencias": 14,
-      "prs_revisados": 7,
-      "promedio_hallazgos_por_pr": 10.4,
-      "promedio_iteraciones_por_pr": 2.1,
-      "resueltos_sin_corregir": 4,
-      "ultima_fecha_pr": "2026-12-11",
-      "calificacion": 82,
-      "creditos_mes_actual": -534,
+      "sugerencias": 15,
+      "prs_revisados": 8,
+      "promedio_hallazgos_por_pr": 9.4,
+      "promedio_iteraciones_por_pr": 2,
+      "resueltos_sin_corregir": 5,
+      "ultima_fecha_pr": "2026-12-15",
+      "calificacion": 84,
+      "creditos_mes_actual": 69,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "otro",
         "bug_logico"
       ],
-      "calificacion_bot_promedio": 74.9,
+      "calificacion_bot_promedio": 77,
       "complejidad_predominante": "Alta",
-      "lineas_agregadas": 1856,
-      "lineas_eliminadas": 300,
-      "archivos_tocados": 76,
+      "lineas_agregadas": 1860,
+      "lineas_eliminadas": 301,
+      "archivos_tocados": 78,
       "categoria_mas_frecuente": "otro",
       "categoria_racha_meses": 1,
       "categorias": {
-        "bug_logico": 20,
+        "bug_logico": 21,
         "otro": 23,
         "magic_values": 4,
         "posible_null_object": 1,
         "changelog_version": 1,
-        "changelog_sin_ticket": 13,
+        "changelog_sin_ticket": 14,
         "sql": 4,
         "mala_gramatica": 2,
         "try_catch_faltante": 1,
@@ -313,17 +414,17 @@
       ],
       "atencion": "critico",
       "tendencia": "estable",
-      "riesgo_score": 66,
+      "riesgo_score": 63,
       "riesgo_nivel": "alto",
       "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
       "serie_mensual": [
         {
           "mes": "2026-12",
-          "hallazgos": 73,
-          "prs": 7,
-          "calificacion_mes": 82,
+          "hallazgos": 75,
+          "prs": 8,
+          "calificacion_mes": 84,
           "categoria_top": "otro",
-          "creditos_mes": -534,
+          "creditos_mes": 69,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "otro",
@@ -373,103 +474,10 @@
           "prs": 1,
           "calificacion_dia": 88,
           "categoria_top": "otro"
-        }
-      ],
-      "percentil_peor_equipo": 9
-    },
-    {
-      "autor": "Carlos Arturo Saldivar Morales",
-      "email": "carlos.saldivar@scisa.com.mx",
-      "hallazgos": 53,
-      "bugs": 5,
-      "posibles_bugs": 30,
-      "estandar": 14,
-      "sugerencias": 4,
-      "prs_revisados": 4,
-      "promedio_hallazgos_por_pr": 13.3,
-      "promedio_iteraciones_por_pr": 2.3,
-      "resueltos_sin_corregir": 5,
-      "ultima_fecha_pr": "2026-12-14",
-      "calificacion": 82,
-      "creditos_mes_actual": -290,
-      "propenso": true,
-      "categorias_propensas_mes_actual": [
-        "otro"
-      ],
-      "calificacion_bot_promedio": 84.8,
-      "complejidad_predominante": "Media",
-      "lineas_agregadas": 946,
-      "lineas_eliminadas": 154,
-      "archivos_tocados": 49,
-      "categoria_mas_frecuente": "otro",
-      "categoria_racha_meses": 1,
-      "categorias": {
-        "bug_logico": 15,
-        "limites": 6,
-        "otro": 18,
-        "sql": 3,
-        "changelog_sin_ticket": 4,
-        "no_lock": 1,
-        "try_catch_faltante": 1,
-        "magic_number": 2,
-        "codigo_muerto": 1,
-        "sin_paginacion": 1,
-        "catch_generico": 1
-      },
-      "repos": [
-        "SCISA_SIGLO_PLDNet"
-      ],
-      "atencion": "critico",
-      "tendencia": "estable",
-      "riesgo_score": 69,
-      "riesgo_nivel": "alto",
-      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
-      "serie_mensual": [
-        {
-          "mes": "2026-12",
-          "hallazgos": 53,
-          "prs": 4,
-          "calificacion_mes": 82,
-          "categoria_top": "otro",
-          "creditos_mes": -290,
-          "propenso_mes": true,
-          "categorias_propensas_mes": [
-            "otro"
-          ]
-        }
-      ],
-      "serie_diaria": [
-        {
-          "fecha": "2026-12-03",
-          "hallazgos": 1,
-          "prs": 1,
-          "calificacion_dia": 100,
-          "categoria_top": "bug_logico"
         },
         {
-          "fecha": "2026-12-09",
-          "hallazgos": 12,
-          "prs": 1,
-          "calificacion_dia": 86,
-          "categoria_top": "bug_logico"
-        },
-        {
-          "fecha": "2026-12-10",
-          "hallazgos": 14,
-          "prs": 1,
-          "calificacion_dia": 67,
-          "categoria_top": "otro"
-        },
-        {
-          "fecha": "2026-12-11",
-          "hallazgos": 18,
-          "prs": 1,
-          "calificacion_dia": 75,
-          "categoria_top": "otro"
-        },
-        {
-          "fecha": "2026-12-14",
-          "hallazgos": 8,
+          "fecha": "2026-12-15",
+          "hallazgos": 2,
           "prs": 1,
           "calificacion_dia": 100,
           "categoria_top": "bug_logico"
@@ -491,7 +499,7 @@
       "resueltos_sin_corregir": 0,
       "ultima_fecha_pr": "2026-12-04",
       "calificacion": 86,
-      "creditos_mes_actual": 89,
+      "creditos_mes_actual": 94,
       "propenso": false,
       "categorias_propensas_mes_actual": [],
       "calificacion_bot_promedio": 100,
@@ -524,7 +532,7 @@
           "prs": 1,
           "calificacion_mes": 86,
           "categoria_top": "sql",
-          "creditos_mes": 89,
+          "creditos_mes": 94,
           "propenso_mes": false,
           "categorias_propensas_mes": []
         }
@@ -561,7 +569,7 @@
       "resueltos_sin_corregir": 0,
       "ultima_fecha_pr": "2026-12-03",
       "calificacion": 90,
-      "creditos_mes_actual": 97,
+      "creditos_mes_actual": 98,
       "propenso": false,
       "categorias_propensas_mes_actual": [],
       "calificacion_bot_promedio": 82.3,
@@ -595,7 +603,7 @@
           "prs": 2,
           "calificacion_mes": 88,
           "categoria_top": "excepciones",
-          "creditos_mes": 80,
+          "creditos_mes": 94,
           "propenso_mes": false,
           "categorias_propensas_mes": []
         },
@@ -605,7 +613,7 @@
           "prs": 1,
           "calificacion_mes": 94,
           "categoria_top": "otro",
-          "creditos_mes": 97,
+          "creditos_mes": 98,
           "propenso_mes": false,
           "categorias_propensas_mes": []
         }
@@ -631,18 +639,18 @@
     {
       "autor": "Axel Miguel Arcos Guerrero",
       "email": "axel.arcos@scisa.com.mx",
-      "hallazgos": 34,
+      "hallazgos": 36,
       "bugs": 0,
-      "posibles_bugs": 20,
+      "posibles_bugs": 22,
       "estandar": 14,
       "sugerencias": 0,
       "prs_revisados": 4,
-      "promedio_hallazgos_por_pr": 8.5,
-      "promedio_iteraciones_por_pr": 1.3,
-      "resueltos_sin_corregir": 9,
-      "ultima_fecha_pr": "2026-12-14",
+      "promedio_hallazgos_por_pr": 9,
+      "promedio_iteraciones_por_pr": 1.5,
+      "resueltos_sin_corregir": 7,
+      "ultima_fecha_pr": "2026-12-15",
       "calificacion": 90,
-      "creditos_mes_actual": 15,
+      "creditos_mes_actual": 87,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "otro",
@@ -657,7 +665,7 @@
       "categoria_mas_frecuente": "bug_logico",
       "categoria_racha_meses": 2,
       "categorias": {
-        "bug_logico": 14,
+        "bug_logico": 16,
         "dry": 3,
         "magic_values": 3,
         "otro": 10,
@@ -671,7 +679,7 @@
       ],
       "atencion": "critico",
       "tendencia": "empeorando",
-      "riesgo_score": 85,
+      "riesgo_score": 88,
       "riesgo_nivel": "alto",
       "recomendacion": "Repaso de lógica de negocio: validar condicionales y flujos completos antes de integrar.",
       "serie_mensual": [
@@ -687,11 +695,11 @@
         },
         {
           "mes": "2026-12",
-          "hallazgos": 33,
+          "hallazgos": 35,
           "prs": 3,
           "calificacion_mes": 87,
           "categoria_top": "bug_logico",
-          "creditos_mes": 15,
+          "creditos_mes": 87,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "otro",
@@ -728,6 +736,13 @@
           "prs": 2,
           "calificacion_dia": 100,
           "categoria_top": "bug_logico"
+        },
+        {
+          "fecha": "2026-12-15",
+          "hallazgos": 2,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "bug_logico"
         }
       ],
       "percentil_peor_equipo": 26
@@ -746,7 +761,7 @@
       "resueltos_sin_corregir": 17,
       "ultima_fecha_pr": "2026-12-14",
       "calificacion": 90,
-      "creditos_mes_actual": -204,
+      "creditos_mes_actual": 73,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "bug_logico",
@@ -794,7 +809,7 @@
           "prs": 11,
           "calificacion_mes": 90,
           "categoria_top": "otro",
-          "creditos_mes": -204,
+          "creditos_mes": 73,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "bug_logico",
@@ -869,7 +884,7 @@
       "resueltos_sin_corregir": 4,
       "ultima_fecha_pr": "2026-12-14",
       "calificacion": 90,
-      "creditos_mes_actual": 81,
+      "creditos_mes_actual": 95,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "bug_logico"
@@ -904,7 +919,7 @@
           "prs": 2,
           "calificacion_mes": 90,
           "categoria_top": "bug_logico",
-          "creditos_mes": 81,
+          "creditos_mes": 95,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "bug_logico"
@@ -943,7 +958,7 @@
       "resueltos_sin_corregir": 0,
       "ultima_fecha_pr": "2026-12-07",
       "calificacion": 91,
-      "creditos_mes_actual": 80,
+      "creditos_mes_actual": 93,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "otro"
@@ -980,7 +995,7 @@
           "prs": 3,
           "calificacion_mes": 91,
           "categoria_top": "otro",
-          "creditos_mes": 80,
+          "creditos_mes": 93,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "otro"
@@ -1022,32 +1037,32 @@
     {
       "autor": "Andy Roberto Mesta Gonzalez",
       "email": "andy.mesta@scisa.com.mx",
-      "hallazgos": 35,
-      "bugs": 8,
-      "posibles_bugs": 11,
-      "estandar": 6,
+      "hallazgos": 40,
+      "bugs": 9,
+      "posibles_bugs": 14,
+      "estandar": 7,
       "sugerencias": 10,
-      "prs_revisados": 11,
-      "promedio_hallazgos_por_pr": 3.2,
-      "promedio_iteraciones_por_pr": 2.3,
+      "prs_revisados": 12,
+      "promedio_hallazgos_por_pr": 3.3,
+      "promedio_iteraciones_por_pr": 2.2,
       "resueltos_sin_corregir": 0,
-      "ultima_fecha_pr": "2026-12-10",
+      "ultima_fecha_pr": "2026-12-15",
       "calificacion": 92,
-      "creditos_mes_actual": 61,
+      "creditos_mes_actual": 84,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "bug_logico",
         "otro"
       ],
-      "calificacion_bot_promedio": 91.1,
+      "calificacion_bot_promedio": 86.8,
       "complejidad_predominante": "Alta",
-      "lineas_agregadas": 4542,
-      "lineas_eliminadas": 641,
-      "archivos_tocados": 157,
+      "lineas_agregadas": 4806,
+      "lineas_eliminadas": 662,
+      "archivos_tocados": 172,
       "categoria_mas_frecuente": "bug_logico",
       "categoria_racha_meses": 2,
       "categorias": {
-        "bug_logico": 9,
+        "bug_logico": 13,
         "sql": 3,
         "otro": 7,
         "concurrencia": 1,
@@ -1058,14 +1073,15 @@
         "changelog_version": 2,
         "null_sin_validar": 1,
         "magic_values": 1,
-        "no_lock": 1
+        "no_lock": 1,
+        "codigo_duplicado": 1
       },
       "repos": [
         "SIGLONET_Bankaool"
       ],
       "atencion": "critico",
       "tendencia": "mejorando",
-      "riesgo_score": 23,
+      "riesgo_score": 22,
       "riesgo_nivel": "bajo",
       "recomendacion": "Repaso de lógica de negocio: validar condicionales y flujos completos antes de integrar.",
       "serie_mensual": [
@@ -1075,17 +1091,17 @@
           "prs": 1,
           "calificacion_mes": 73,
           "categoria_top": "bug_logico",
-          "creditos_mes": 88,
+          "creditos_mes": 96,
           "propenso_mes": false,
           "categorias_propensas_mes": []
         },
         {
           "mes": "2026-12",
-          "hallazgos": 31,
-          "prs": 11,
-          "calificacion_mes": 95,
+          "hallazgos": 36,
+          "prs": 12,
+          "calificacion_mes": 94,
           "categoria_top": "bug_logico",
-          "creditos_mes": 61,
+          "creditos_mes": 84,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "bug_logico",
@@ -1128,6 +1144,13 @@
           "prs": 1,
           "calificacion_dia": 81,
           "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-15",
+          "hallazgos": 5,
+          "prs": 1,
+          "calificacion_dia": 89,
+          "categoria_top": "bug_logico"
         }
       ],
       "percentil_peor_equipo": 43
@@ -1146,7 +1169,7 @@
       "resueltos_sin_corregir": 8,
       "ultima_fecha_pr": "2026-12-10",
       "calificacion": 94,
-      "creditos_mes_actual": 39,
+      "creditos_mes_actual": 89,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "bug_logico"
@@ -1181,7 +1204,7 @@
           "prs": 7,
           "calificacion_mes": 94,
           "categoria_top": "bug_logico",
-          "creditos_mes": 39,
+          "creditos_mes": 89,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "bug_logico"
@@ -1241,7 +1264,7 @@
       "resueltos_sin_corregir": 10,
       "ultima_fecha_pr": "2026-12-08",
       "calificacion": 94,
-      "creditos_mes_actual": 86,
+      "creditos_mes_actual": 93,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "otro"
@@ -1276,7 +1299,7 @@
           "prs": 3,
           "calificacion_mes": 94,
           "categoria_top": "otro",
-          "creditos_mes": 86,
+          "creditos_mes": 93,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "otro"
@@ -1315,7 +1338,7 @@
       "resueltos_sin_corregir": 1,
       "ultima_fecha_pr": "2026-12-14",
       "calificacion": 94,
-      "creditos_mes_actual": 71,
+      "creditos_mes_actual": 89,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "credenciales_hardcoded"
@@ -1354,7 +1377,7 @@
           "prs": 5,
           "calificacion_mes": 94,
           "categoria_top": "credenciales_hardcoded",
-          "creditos_mes": 71,
+          "creditos_mes": 89,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "credenciales_hardcoded"
@@ -1400,7 +1423,7 @@
       "resueltos_sin_corregir": 5,
       "ultima_fecha_pr": "2026-12-14",
       "calificacion": 94,
-      "creditos_mes_actual": 83,
+      "creditos_mes_actual": 96,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "bug_logico"
@@ -1435,7 +1458,7 @@
           "prs": 3,
           "calificacion_mes": 94,
           "categoria_top": "bug_logico",
-          "creditos_mes": 83,
+          "creditos_mes": 96,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "bug_logico"
@@ -1481,7 +1504,7 @@
       "resueltos_sin_corregir": 14,
       "ultima_fecha_pr": "2026-12-11",
       "calificacion": 95,
-      "creditos_mes_actual": 86,
+      "creditos_mes_actual": 94,
       "propenso": false,
       "categorias_propensas_mes_actual": [],
       "calificacion_bot_promedio": 89.9,
@@ -1521,7 +1544,7 @@
           "prs": 1,
           "calificacion_mes": 78,
           "categoria_top": "sql",
-          "creditos_mes": 86,
+          "creditos_mes": 96,
           "propenso_mes": false,
           "categorias_propensas_mes": []
         },
@@ -1531,7 +1554,7 @@
           "prs": 7,
           "calificacion_mes": 97,
           "categoria_top": "otro",
-          "creditos_mes": 86,
+          "creditos_mes": 94,
           "propenso_mes": false,
           "categorias_propensas_mes": []
         }
@@ -1603,7 +1626,7 @@
       "resueltos_sin_corregir": 4,
       "ultima_fecha_pr": "2026-12-04",
       "calificacion": 96,
-      "creditos_mes_actual": 94,
+      "creditos_mes_actual": 96,
       "propenso": false,
       "categorias_propensas_mes_actual": [],
       "calificacion_bot_promedio": 84.5,
@@ -1645,7 +1668,7 @@
           "prs": 1,
           "calificacion_mes": 92,
           "categoria_top": "bug_logico",
-          "creditos_mes": 94,
+          "creditos_mes": 96,
           "propenso_mes": false,
           "categorias_propensas_mes": []
         }
@@ -1671,37 +1694,39 @@
     {
       "autor": "Jonathan Gael Mendoza Martinez",
       "email": "gael.mendoza@scisa.com.mx",
-      "hallazgos": 28,
+      "hallazgos": 34,
       "bugs": 3,
-      "posibles_bugs": 12,
-      "estandar": 11,
+      "posibles_bugs": 16,
+      "estandar": 13,
       "sugerencias": 2,
-      "prs_revisados": 6,
-      "promedio_hallazgos_por_pr": 4.7,
+      "prs_revisados": 7,
+      "promedio_hallazgos_por_pr": 4.9,
       "promedio_iteraciones_por_pr": 2.3,
       "resueltos_sin_corregir": 5,
-      "ultima_fecha_pr": "2026-12-10",
+      "ultima_fecha_pr": "2026-12-15",
       "calificacion": 96,
-      "creditos_mes_actual": 62,
+      "creditos_mes_actual": 91,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "otro"
       ],
-      "calificacion_bot_promedio": 97,
-      "complejidad_predominante": "Baja",
-      "lineas_agregadas": 65244,
-      "lineas_eliminadas": 312,
-      "archivos_tocados": 124,
+      "calificacion_bot_promedio": 96.4,
+      "complejidad_predominante": "Media",
+      "lineas_agregadas": 65384,
+      "lineas_eliminadas": 313,
+      "archivos_tocados": 134,
       "categoria_mas_frecuente": "otro",
       "categoria_racha_meses": 1,
       "categorias": {
-        "otro": 17,
-        "null_sin_validar": 2,
-        "bug_logico": 4,
+        "otro": 18,
+        "null_sin_validar": 3,
+        "bug_logico": 6,
         "magic_values": 1,
         "sql": 1,
         "no_changelog_summary": 2,
-        "dependencias": 1
+        "dependencias": 1,
+        "magic_number": 1,
+        "sin_prueba": 1
       },
       "repos": [
         "SCISA_SIGLO_PLDNet"
@@ -1714,11 +1739,11 @@
       "serie_mensual": [
         {
           "mes": "2026-12",
-          "hallazgos": 28,
-          "prs": 6,
+          "hallazgos": 34,
+          "prs": 7,
           "calificacion_mes": 96,
           "categoria_top": "otro",
-          "creditos_mes": 62,
+          "creditos_mes": 91,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "otro"
@@ -1753,6 +1778,13 @@
           "prs": 3,
           "calificacion_dia": 93,
           "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-15",
+          "hallazgos": 6,
+          "prs": 1,
+          "calificacion_dia": 97,
+          "categoria_top": "bug_logico"
         }
       ],
       "percentil_peor_equipo": 74
@@ -1771,7 +1803,7 @@
       "resueltos_sin_corregir": 18,
       "ultima_fecha_pr": "2026-12-14",
       "calificacion": 96,
-      "creditos_mes_actual": 65,
+      "creditos_mes_actual": 93,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "otro"
@@ -1811,7 +1843,7 @@
           "prs": 7,
           "calificacion_mes": 96,
           "categoria_top": "otro",
-          "creditos_mes": 65,
+          "creditos_mes": 93,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "otro"
@@ -1885,7 +1917,7 @@
       "resueltos_sin_corregir": 2,
       "ultima_fecha_pr": "2026-12-14",
       "calificacion": 97,
-      "creditos_mes_actual": 91,
+      "creditos_mes_actual": 96,
       "propenso": false,
       "categorias_propensas_mes_actual": [],
       "calificacion_bot_promedio": 88,
@@ -1920,7 +1952,7 @@
           "prs": 4,
           "calificacion_mes": 97,
           "categoria_top": "otro",
-          "creditos_mes": 91,
+          "creditos_mes": 96,
           "propenso_mes": false,
           "categorias_propensas_mes": []
         }
@@ -1971,7 +2003,7 @@
       "resueltos_sin_corregir": 4,
       "ultima_fecha_pr": "2026-12-09",
       "calificacion": 97,
-      "creditos_mes_actual": 94,
+      "creditos_mes_actual": 97,
       "propenso": false,
       "categorias_propensas_mes_actual": [],
       "calificacion_bot_promedio": 98.3,
@@ -2006,7 +2038,7 @@
           "prs": 4,
           "calificacion_mes": 97,
           "categoria_top": "otro",
-          "creditos_mes": 94,
+          "creditos_mes": 97,
           "propenso_mes": false,
           "categorias_propensas_mes": []
         }
@@ -4211,10 +4243,10 @@
       "repo": "SCISA_SIGLO_PLDNet",
       "pr": "8213",
       "mes": "2026-12",
-      "fecha": "2026-12-14 12:49",
+      "fecha": "2026-12-15 11:46",
       "autor": "Axel Miguel Arcos Guerrero",
       "autor_email": "axel.arcos@scisa.com.mx",
-      "iteracion": 1,
+      "iteracion": 2,
       "calificacion_bot": 92,
       "complejidad": "Alta",
       "bugs": 0,
@@ -4328,6 +4360,69 @@
       "archivos": 6,
       "lineas_agregadas": 141,
       "lineas_eliminadas": 2,
+      "tickets": null,
+      "epic_ok": null,
+      "concordancia": "N/A",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8238",
+      "mes": "2026-12",
+      "fecha": "2026-12-15 10:34",
+      "autor": "Astrid Ovalle",
+      "autor_email": "astrid.ovalle@scisa.com.mx",
+      "iteracion": 1,
+      "calificacion_bot": 92,
+      "complejidad": "Media",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 0,
+      "archivos": 2,
+      "lineas_agregadas": 4,
+      "lineas_eliminadas": 1,
+      "tickets": "12492",
+      "epic_ok": "si",
+      "concordancia": "Parcial",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8240",
+      "mes": "2026-12",
+      "fecha": "2026-12-15 10:45",
+      "autor": "Andy Roberto Mesta Gonzalez",
+      "autor_email": "andy.mesta@scisa.com.mx",
+      "iteracion": 1,
+      "calificacion_bot": 39,
+      "complejidad": "Alta",
+      "bugs": 1,
+      "posibles_bugs": 0,
+      "estandares": 1,
+      "archivos": 15,
+      "lineas_agregadas": 264,
+      "lineas_eliminadas": 21,
+      "tickets": "12487",
+      "epic_ok": "si",
+      "concordancia": "Parcial",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8241",
+      "mes": "2026-12",
+      "fecha": "2026-12-15 11:53",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "autor_email": "gael.mendoza@scisa.com.mx",
+      "iteracion": 2,
+      "calificacion_bot": 93,
+      "complejidad": "Media",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 0,
+      "archivos": 10,
+      "lineas_agregadas": 140,
+      "lineas_eliminadas": 1,
       "tickets": null,
       "epic_ok": null,
       "concordancia": "N/A",
@@ -14845,7 +14940,7 @@
       "linea": "302",
       "mensaje": "Estás sobrescribiendo request.RecordCount69B con el conteo de registros 69B de listToUse, que depende del origen de la caché y de los filtros posteriores, y no se sabe si el valor que llega en el request ya tenía otro significado. Corrección: Confirma en el código dónde se asigna RecordCount69B antes de este punto y si su valor es el que debe usar la lógica. Si el conteo debe calcularse aquí, usa una variable local y no mutes el request, o documenta por qué el request debe reflejar el conteo actual.",
       "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-14 12:49",
@@ -14863,7 +14958,7 @@
       "linea": "858",
       "mensaje": "Reemplazaste la condición searchInLocalList por listToUse.Count > 0, así que ahora todo el bloque de algoritmos (y la rama de RFC de UseTaxIdInBLSearch) también corre cuando la búsqueda usa proveedor externo. Corrección: Confirma que es intencional que los algoritmos locales corran con proveedor externo y que el proveedor no devuelve de nuevo las listas locales. Si no lo es, restringe la rama a searchInLocalList o a las listas que sí son locales, y documenta el flujo en la descripción del PR.",
       "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-14 13:07",
@@ -15350,6 +15445,276 @@
       "mensaje": "Error de CHANGELOG: changelog_version",
       "estado_comentario": null,
       "resuelto_sin_corregir": null
+    },
+    {
+      "fecha": "2026-12-15 10:34",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8238",
+      "iteracion": "1",
+      "autor": "Astrid Ovalle",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Services/SIGLONET/Data/Scisa.Focys.Data/BatchCorpayRepository.cs",
+      "linea": "277",
+      "mensaje": "Esta consulta de validación de propósito de pago ahora filtra por MovementStatusCode = 30 y CreditDebit = 'D', pero el ticket solo pide el filtro para la consulta de pagos del batch. Corrección: Confirma en la descripción del PR o en el ticket que la validación de propósito de pago debe limitarse a ventas con estado 30. Si no es así, revierte los dos filtros añadidos en esta consulta y deja solo el de la consulta principal.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-15 10:34",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8238",
+      "iteracion": "1",
+      "autor": "Astrid Ovalle",
+      "tipo": "changelog",
+      "categoria": "changelog_sin_ticket",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Solution Items/CHANGELOG.md",
+      "linea": "",
+      "mensaje": "Error de CHANGELOG: changelog_sin_ticket",
+      "estado_comentario": null,
+      "resuelto_sin_corregir": null
+    },
+    {
+      "fecha": "2026-12-15 10:45",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8240",
+      "iteracion": "1",
+      "autor": "Andy Roberto Mesta Gonzalez",
+      "tipo": "bug",
+      "categoria": "bug_logico",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Services/SIGLONET/Business/Scisa.Focys.Business.Components/Rules/ForeingBank/ValidateForeignBankCodes.cs",
+      "linea": "54",
+      "mensaje": "En .NET, '$' acepta un salto de línea final, y \\d acepta dígitos de otros alfabetos; por eso el ABA '123456789\\n' o '١٢٣٤٥٦٧٨٩' pasa la validación de exactamente 9 dígitos numéricos. Corrección: Usa [0-9] en lugar de \\d y \\z en lugar de $ en el patrón del ABA y en SwiftBicPattern, aquí y en PayeeViewModel. Agrega un caso de prueba con salto de línea final.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 10:45",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8240",
+      "iteracion": "1",
+      "autor": "Andy Roberto Mesta Gonzalez",
+      "tipo": "estandar",
+      "categoria": "codigo_duplicado",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Front/Scisa.Focys.Presentation.WPF/ViewModels/PayeeViewModel.cs",
+      "linea": "2281",
+      "mensaje": "El patrón SWIFT/BIC está copiado en el front y en el servicio, y el comentario lo reconoce; cualquier cambio tiene que hacerse en dos lugares. Corrección: Mueve el patrón a una constante compartida del proyecto de entidades o de SigloNetEnums y úsala en ambos lados. Si el front no puede referenciarla, deja la duplicación documentada con un caso de prueba que compare los dos valores.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 10:45",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8240",
+      "iteracion": "1",
+      "autor": "Andy Roberto Mesta Gonzalez",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Services/SIGLONET/Business/Scisa.Focys.Business.Components/PayeeSettlementTypeComponent.cs",
+      "linea": "68",
+      "mensaje": "Llamas a la validación del servicio solo cuando isIntegration && !isveritran; en el guardado normal desde la pantalla no se valida en el servidor. Corrección: Confirma qué significan isIntegration e isveritran en ese método. Si la validación debe correr en todo guardado, quita la condición; si no, corrige el CHANGELOG y el ticket para que digan que el servidor valida solo en la integración.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 10:45",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8240",
+      "iteracion": "1",
+      "autor": "Andy Roberto Mesta Gonzalez",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Services/SIGLONET/Data/Scisa.Focys.Data/BatchCorpayRepository.cs",
+      "linea": "60",
+      "mensaje": "IntermediarySWIFTCode ahora se vacía si el tipo de cuenta del intermediario no es SWIFT, aunque antes salía el valor almacenado tal cual. Corrección: Mantén IntermediaryBankAccount tal cual, como antes, y deja la validación del intermediario solo para la regla de USD fuera de EE.UU. Si se quiere condicionar, confirma primero la regla con el ticket y agrega una validación de exclusión en el servicio.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 10:45",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8240",
+      "iteracion": "1",
+      "autor": "Andy Roberto Mesta Gonzalez",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Services/SIGLONET/Data/Scisa.Focys.Data/BatchCorpayRepository.cs",
+      "linea": "139",
+      "mensaje": "La moneda para la regla de USD se toma de la operación de forex (compra o venta), mientras que la validación en pantalla usa la moneda de la forma de pago (PayeeSettlementType.CurrencyID). Corrección: Verifica con la BD o con el modelo de datos qué moneda determina el pago al beneficiario y usa esa misma fuente en el batch y en la validación del servicio. Si no coinciden, documenta la regla en el ticket.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 11:43",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8241",
+      "iteracion": "1",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "tipo": "estandar",
+      "categoria": "magic_number",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Scisa.Siglo.PLDNET.BlackListProviders.Services/Providers/PLDComplianceV2Warning.cs",
+      "linea": "47",
+      "mensaje": "La clasificación depende de cadenas literales ('candidatos', 'maximo', 'levenshtein') incrustadas en el código, sin constantes que las nombren. Corrección: Extrae las subcadenas de clasificación a constantes privadas con nombre (por ejemplo, CandidatesKeyword, MaximumKeyword, LevenshteinKeyword) y úsalas en ClassifyOne.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 11:43",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8241",
+      "iteracion": "1",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "tipo": "posible_bug",
+      "categoria": "null_sin_validar",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Scisa.Siglo.PLDNET.BlackListProviders.Services/Providers/PLDComplianceV2Warning.cs",
+      "linea": "26",
+      "mensaje": "Si una advertencia de la lista es null, el filtro IsNullOrWhiteSpace la descarta correctamente, pero si el propio arreglo de advertencias del proveedor llega con elementos null, el WithoutAccents ya no se ejecuta sobre ellos; sin embargo, en el método de respuesta el propio contrato espera que advertencias[] no tenga nulos. Corrección: No hay un fallo confirmado en el diff. Si quieres ser explícito, documenta en el comentario de Classify que los elementos nulos se descartan a propósito.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 11:43",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8241",
+      "iteracion": "1",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "tipo": "estandar",
+      "categoria": "sin_prueba",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Scisa.Siglo.PLDNET.BlackListProviders.Services/Providers/PLDComplianceV2Warning.cs",
+      "linea": "24",
+      "mensaje": "La clasificación por texto es lógica crítica (decide qué aviso ve el usuario y si se registra el tope), y el PR declara pruebas de CustomTest, pero el archivo de pruebas de este método no está en el diff revisado. Corrección: Confirma que PLDComplianceV2WarningTest.cs cubre Classify con texto con y sin acento, texto en mayúsculas y advertencias desconocidas; si no, agrega esos casos.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 11:46",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8213",
+      "iteracion": "2",
+      "autor": "Axel Miguel Arcos Guerrero",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Business/Scisa.Siglo.PLDNET.Business.Components/SearchPersonComponent.cs",
+      "linea": "302",
+      "mensaje": "Estás sobrescribiendo request.RecordCount69B con el conteo de registros 69B de listToUse, que depende del origen de la caché y de los filtros posteriores, y no se sabe si el valor que llega en el request ya tenía otro significado. Corrección: Confirma en el código dónde se asigna RecordCount69B antes de este punto y si su valor es el que debe usar la lógica. Si el conteo debe calcularse aquí, usa una variable local y no mutes el request, o documenta por qué el request debe reflejar el conteo actual.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 11:46",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8213",
+      "iteracion": "2",
+      "autor": "Axel Miguel Arcos Guerrero",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Business/Scisa.Siglo.PLDNET.Business.Components/SearchPersonComponent.cs",
+      "linea": "858",
+      "mensaje": "Reemplazaste la condición searchInLocalList por listToUse.Count > 0, así que ahora todo el bloque de algoritmos (y la rama de RFC de UseTaxIdInBLSearch) también corre cuando la búsqueda usa proveedor externo. Corrección: Confirma que es intencional que los algoritmos locales corran con proveedor externo y que el proveedor no devuelve de nuevo las listas locales. Si no lo es, restringe la rama a searchInLocalList o a las listas que sí son locales, y documenta el flujo en la descripción del PR.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 11:53",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8241",
+      "iteracion": "2",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Views/BlackListSearch/Index.cshtml",
+      "linea": "418",
+      "mensaje": "Si el bloque previo ya mostró el conteo con createAlert(message, 3, 6), este nuevo createAlert vuelve a mostrar el mismo mensaje del conteo en una segunda alerta, aunque el comentario dice que debe haber una sola alerta visible. Corrección: Haz que el conteo se muestre una sola vez: si hay avisos, no ejecutes el createAlert(message, 3, 6) previo, o bien arma un único mensaje con el conteo y los avisos y muéstralo una vez. Confirma en la pantalla que solo aparece una alerta.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 11:53",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8241",
+      "iteracion": "2",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Scisa.Siglo.PLDNET.BlackListProviders.Services/Providers/PLDComplianceV2Warning.cs",
+      "linea": "53",
+      "mensaje": "La advertencia de porcentaje mínimo se detecta buscando la palabra 'levenshtein' en el texto del proveedor, palabra que la especificación del PR no menciona; cualquier advertencia de porcentaje que no la contenga cae en Other. Corrección: Confirma con una respuesta real del proveedor el texto exacto de la advertencia de porcentaje mínimo y ajusta la palabra clave a una que aparezca en ese texto. Agrega una prueba unitaria con ese texto real en PLDComplianceV2WarningTest.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 11:53",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8241",
+      "iteracion": "2",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/Scisa.Focys.I18n/Resources/Resource.resx",
+      "linea": "10740",
+      "mensaje": "El mensaje de la categoría Other afirma que los resultados se muestran completos, pero el código no verifica eso: cualquier advertencia no clasificada cae aquí, incluida una que pudiera indicar resultados incompletos. Corrección: Cambia el texto de PLDComplianceV2Warning_Other para que solo diga que hubo una advertencia del proveedor y que revise los resultados, sin afirmar que están completos. Aplícalo también en Resource.en-US.resx.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
     }
   ]
 }
