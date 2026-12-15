@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:07:03.674Z",
+  "generated_at": "2026-12-15T15:22:07.761Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -2698,6 +2698,61 @@
           "fecha_objetivo": "2026-11-27",
           "asignado": "Ibrahim Esparza",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12542"
+        },
+        {
+          "id": 12805,
+          "titulo": "[BUG] SIGLONET - El Deal de Confirmar Operaciones no muestra la Clave Única de Operación",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-14",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-16",
+          "asignado": "Michelle Ramirez",
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12805"
+        },
+        {
+          "id": 12806,
+          "titulo": "[BUG] SIGLONET - La opción \"Exportar a Excel\" de los reportes no incluye la Clave Única de Operación",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-14",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-16",
+          "asignado": "Michelle Ramirez",
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12806"
+        },
+        {
+          "id": 12807,
+          "titulo": "[BUG] SIGLONET - El reporte de Operaciones Contratadas x Fecha de Operación muestra la Clave Única de Operación en las filas de totales",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-14",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-16",
+          "asignado": "Michelle Ramirez",
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12807"
+        },
+        {
+          "id": 12808,
+          "titulo": "[BUG] SIGLONET - El reporte de Utilidad por Promotor muestra el logo y el nombre de Mifel",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-14",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-16",
+          "asignado": "Michelle Ramirez",
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12808"
+        },
+        {
+          "id": 12809,
+          "titulo": "[BUG] SIGLONET - Facturación de Operaciones conserva el Concepto de la operación consultada antes",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-14",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-16",
+          "asignado": "Michelle Ramirez",
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12809"
         }
       ]
     },
@@ -4994,6 +5049,17 @@
           "fecha_objetivo": "2026-12-16",
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12727"
+        },
+        {
+          "id": 12810,
+          "titulo": "[BUG-SIGLONET-PENDIENTE DE DEFINICIÓN] - Liquidación SWIFT - pacs.008: la dirección del ordenante no incluye la clave ISO del país",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-15",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-16",
+          "asignado": "Brandon Ruiz",
+          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12810"
         }
       ]
     },
@@ -8127,8 +8193,8 @@
           "id": 12747,
           "titulo": "Entity Framework Code First Migrations",
           "tipo": "Feature",
-          "estado": "On Hold",
-          "fecha_inicio": "2026-12-11",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-15",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-17",
           "asignado": "Hervey Moreno",
