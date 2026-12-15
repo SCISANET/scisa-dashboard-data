@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:22:07.761Z",
+  "generated_at": "2026-12-15T18:04:21.272Z",
   "entregas": [
     {
       "proyecto_azure": "PLDNet Bancrea",
@@ -1044,6 +1044,50 @@
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Samuel Galindo",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6379,
+      "build_number": "20261215.3",
+      "fecha": "2026-12-15T17:52:48.7364981Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Jonathan Gael Mendoza Martinez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6378,
+      "build_number": "20261215.2",
+      "fecha": "2026-12-15T17:46:14.8121169Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Axel Miguel Arcos Guerrero",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6377,
+      "build_number": "20261215.1",
+      "fecha": "2026-12-15T17:43:08.7228228Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Jonathan Gael Mendoza Martinez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "PLD_PUI",
+      "build_id": 6372,
+      "build_number": "20261215.1",
+      "fecha": "2026-12-15T16:24:47.3154511Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Gerardo Rendon",
       "artifacts": []
     },
     {
@@ -2973,7 +3017,7 @@
     }
   ],
   "resumen_global": {
-    "total_entregas": 270
+    "total_entregas": 274
   },
   "notas": [
     "Builds de los ultimos 90 dias (>= 2026-08-20). Generado por script."
