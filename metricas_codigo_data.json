@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:38:30",
+  "generated_at": "2026-12-15T00:08:10",
   "fuente": "https://scisa.visualstudio.com/SCISA_Common_IA/_git/SCISA_Metricas?path=/auditorias",
   "catalogo_errores": [
     {
@@ -124,7 +124,7 @@
     "total_autores": 23,
     "calificacion_promedio_global": 91.7,
     "autores_necesitan_atencion": 22,
-    "resueltos_sin_corregir": 121
+    "resueltos_sin_corregir": 120
   },
   "por_categoria": {
     "sql": 32,
@@ -192,7 +192,7 @@
       "resueltos_sin_corregir": 13,
       "ultima_fecha_pr": "2026-12-14",
       "calificacion": 64,
-      "creditos_mes_actual": 0,
+      "creditos_mes_actual": -2520,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "otro"
@@ -235,7 +235,7 @@
           "prs": 3,
           "calificacion_mes": 64,
           "categoria_top": "otro",
-          "creditos_mes": 0,
+          "creditos_mes": -2520,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "otro"
@@ -281,7 +281,7 @@
       "resueltos_sin_corregir": 4,
       "ultima_fecha_pr": "2026-12-11",
       "calificacion": 82,
-      "creditos_mes_actual": 0,
+      "creditos_mes_actual": -534,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "otro",
@@ -323,7 +323,7 @@
           "prs": 7,
           "calificacion_mes": 82,
           "categoria_top": "otro",
-          "creditos_mes": 0,
+          "creditos_mes": -534,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "otro",
@@ -391,7 +391,7 @@
       "resueltos_sin_corregir": 5,
       "ultima_fecha_pr": "2026-12-14",
       "calificacion": 82,
-      "creditos_mes_actual": 0,
+      "creditos_mes_actual": -290,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "otro"
@@ -431,7 +431,7 @@
           "prs": 4,
           "calificacion_mes": 82,
           "categoria_top": "otro",
-          "creditos_mes": 0,
+          "creditos_mes": -290,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "otro"
@@ -561,7 +561,7 @@
       "resueltos_sin_corregir": 15,
       "ultima_fecha_pr": "2026-12-14",
       "calificacion": 89,
-      "creditos_mes_actual": 0,
+      "creditos_mes_actual": -204,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "bug_logico",
@@ -609,7 +609,7 @@
           "prs": 10,
           "calificacion_mes": 89,
           "categoria_top": "bug_logico",
-          "creditos_mes": 0,
+          "creditos_mes": -204,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "bug_logico",
@@ -1755,7 +1755,7 @@
       "prs_revisados": 7,
       "promedio_hallazgos_por_pr": 3.7,
       "promedio_iteraciones_por_pr": 1.3,
-      "resueltos_sin_corregir": 19,
+      "resueltos_sin_corregir": 18,
       "ultima_fecha_pr": "2026-12-14",
       "calificacion": 96,
       "creditos_mes_actual": 65,
@@ -14070,7 +14070,7 @@
       "linea": "2",
       "mensaje": "Cambias el trigger de PR de `pr: branches include master` a `pr: none`, y ni el ticket ni la descripción del PR lo mencionan. Corrección: Si el cambio es intencional, documenta en la descripción del PR que el pipeline ya no se dispara por PR. Si no lo es, restaura el bloque `pr` del yml original.",
       "estado_comentario": "fixed",
-      "resuelto_sin_corregir": true
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-11 17:20",
