@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:18:16.458Z",
+  "generated_at": "2026-12-15T18:00:21.415Z",
   "envios": [
     {
       "cliente": "PLD SCISA",
@@ -3590,6 +3590,18 @@
       "proyecto_azure": ""
     },
     {
+      "cliente": "Bursametrica",
+      "ambiente_cliente": "QA",
+      "version": "44441",
+      "fecha_envio": "2026-12-11",
+      "producto": null,
+      "ruta_artifact": "Bug12685-Actualizar el monto de la instrucción de pago en divisa débil al cambiar el TC pactado",
+      "backlog": null,
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
+    },
+    {
       "cliente": "BOFA",
       "ambiente_cliente": "QA",
       "version": "2.0.0",
@@ -4365,6 +4377,18 @@
       "producto": null,
       "ruta_artifact": null,
       "backlog": "Bug 10903: Error al completar operación, relacionado a estatus nuevo 5 - Por Autorizar / Completar",
+      "pipe": null,
+      "justificacion": "",
+      "proyecto_azure": ""
+    },
+    {
+      "cliente": "Bursametrica",
+      "ambiente_cliente": "QA",
+      "version": "2021-09-02",
+      "fecha_envio": "2026-12-11",
+      "producto": null,
+      "ruta_artifact": null,
+      "backlog": "Bug12685-Actualizar el monto de la instrucción de pago en divisa débil al cambiar el TC pactado",
       "pipe": null,
       "justificacion": "",
       "proyecto_azure": ""
