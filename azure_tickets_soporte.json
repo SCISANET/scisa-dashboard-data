@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:38:57.247Z",
+  "generated_at": "2026-12-15T00:08:36.974Z",
   "proyectos_incluidos": [
     "ACTINVER_GIT",
     "AFIRME_GIT",
@@ -44,7 +44,7 @@
     "eFact Desarrollo",
     "Efact_GIT"
   ],
-  "total_tickets": 1702,
+  "total_tickets": 1697,
   "tickets": [
     {
       "id": 149,
@@ -5375,6 +5375,22 @@
       "url": "https://scisa.visualstudio.com/SCISA%20SigloNet%20Front%20Branches/_workitems/edit/727"
     },
     {
+      "id": 271,
+      "titulo": "Cambiar nombres de Objetos en BD",
+      "tipo": "Bug",
+      "estado": "New",
+      "proyecto_azure": "SCISA SigloNet Front Branches",
+      "asignado": "Yessenia López",
+      "revisor": null,
+      "epic_id": null,
+      "fecha_creacion": "2018-10-25T18:45:06.11Z",
+      "fecha_objetivo": null,
+      "fecha_cambio_estado": "2019-01-18T23:38:34.703Z",
+      "dias_en_estado": 2887,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/SCISA%20SigloNet%20Front%20Branches/_workitems/edit/271"
+    },
+    {
       "id": 559,
       "titulo": "ForexTransactionRepository",
       "tipo": "Bug",
@@ -5407,22 +5423,6 @@
       "url": "https://scisa.visualstudio.com/SCISA%20SigloNet%20Front%20Branches/_workitems/edit/572"
     },
     {
-      "id": 271,
-      "titulo": "Cambiar nombres de Objetos en BD",
-      "tipo": "Bug",
-      "estado": "New",
-      "proyecto_azure": "SCISA SigloNet Front Branches",
-      "asignado": "Yessenia López",
-      "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2018-10-25T18:45:06.11Z",
-      "fecha_objetivo": null,
-      "fecha_cambio_estado": "2019-01-18T23:38:34.703Z",
-      "dias_en_estado": 2886,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/SCISA%20SigloNet%20Front%20Branches/_workitems/edit/271"
-    },
-    {
       "id": 782,
       "titulo": "I04-Traspasos",
       "tipo": "Task",
@@ -5450,7 +5450,7 @@
       "fecha_creacion": "2019-01-25T23:41:15.457Z",
       "fecha_objetivo": null,
       "fecha_cambio_estado": "2019-01-25T23:41:15.457Z",
-      "dias_en_estado": 2879,
+      "dias_en_estado": 2880,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SCISA%20SigloNet%20Front%20Branches/_workitems/edit/800"
     },
@@ -6634,7 +6634,7 @@
       "fecha_creacion": "2021-10-08T00:02:08.19Z",
       "fecha_objetivo": null,
       "fecha_cambio_estado": "2021-10-08T00:02:08.19Z",
-      "dias_en_estado": 1893,
+      "dias_en_estado": 1894,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/ACTINVERBanco%20Desarrollo/_workitems/edit/2799"
     },
@@ -8511,6 +8511,22 @@
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3307"
     },
     {
+      "id": 3348,
+      "titulo": "Escenario: No poder completar porque el beneficiario de alguna de las instrucciones de pago se encuentra en listas negras",
+      "tipo": "Feature",
+      "estado": "Closed",
+      "proyecto_azure": "SCISA_SIGLONET_WEB",
+      "asignado": "Nayeli Hernandez",
+      "revisor": null,
+      "epic_id": null,
+      "fecha_creacion": "2022-04-29T14:31:19.46Z",
+      "fecha_objetivo": "2022-05-13T05:00:00Z",
+      "fecha_cambio_estado": "2022-05-09T23:39:55.137Z",
+      "dias_en_estado": 1680,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3348"
+    },
+    {
       "id": 3367,
       "titulo": "Añadir los escenario faltantes de la busqueda de personas",
       "tipo": "Task",
@@ -8525,22 +8541,6 @@
       "dias_en_estado": 1680,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3367"
-    },
-    {
-      "id": 3348,
-      "titulo": "Escenario: No poder completar porque el beneficiario de alguna de las instrucciones de pago se encuentra en listas negras",
-      "tipo": "Feature",
-      "estado": "Closed",
-      "proyecto_azure": "SCISA_SIGLONET_WEB",
-      "asignado": "Nayeli Hernandez",
-      "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2022-04-29T14:31:19.46Z",
-      "fecha_objetivo": "2022-05-13T05:00:00Z",
-      "fecha_cambio_estado": "2022-05-09T23:39:55.137Z",
-      "dias_en_estado": 1679,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3348"
     },
     {
       "id": 3378,
@@ -10447,6 +10447,70 @@
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3486"
     },
     {
+      "id": 3494,
+      "titulo": "Cambios TC Fix y Valuaciones",
+      "tipo": "Bug",
+      "estado": "Closed",
+      "proyecto_azure": "SCISA_SIGLONET_WEB",
+      "asignado": "Nayeli Hernandez",
+      "revisor": null,
+      "epic_id": null,
+      "fecha_creacion": "2022-06-13T19:48:19.35Z",
+      "fecha_objetivo": null,
+      "fecha_cambio_estado": "2022-08-30T23:40:09.653Z",
+      "dias_en_estado": 1567,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3494"
+    },
+    {
+      "id": 3540,
+      "titulo": "Destinatario de pago Teléfonos ",
+      "tipo": "Bug",
+      "estado": "Closed",
+      "proyecto_azure": "SCISA_SIGLONET_WEB",
+      "asignado": "Nayeli Hernandez",
+      "revisor": null,
+      "epic_id": null,
+      "fecha_creacion": "2022-06-28T14:04:48.56Z",
+      "fecha_objetivo": null,
+      "fecha_cambio_estado": "2022-08-31T00:03:39.24Z",
+      "dias_en_estado": 1567,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3540"
+    },
+    {
+      "id": 3559,
+      "titulo": "Los mensajes de error 400 no se muestra algo legible para el usuario",
+      "tipo": "Bug",
+      "estado": "Closed",
+      "proyecto_azure": "SCISA_SIGLONET_WEB",
+      "asignado": "Nayeli Hernandez",
+      "revisor": null,
+      "epic_id": null,
+      "fecha_creacion": "2022-06-29T17:15:40.627Z",
+      "fecha_objetivo": null,
+      "fecha_cambio_estado": "2022-08-31T00:06:43.683Z",
+      "dias_en_estado": 1567,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3559"
+    },
+    {
+      "id": 3562,
+      "titulo": "Cuando quitamos la opcion de 72/96 para autorizacion de portafolio, se quita la opcion de SPOT",
+      "tipo": "Bug",
+      "estado": "Closed",
+      "proyecto_azure": "SCISA_SIGLONET_WEB",
+      "asignado": "Nayeli Hernandez",
+      "revisor": null,
+      "epic_id": null,
+      "fecha_creacion": "2022-06-29T17:43:01.813Z",
+      "fecha_objetivo": null,
+      "fecha_cambio_estado": "2022-08-30T23:40:57.013Z",
+      "dias_en_estado": 1567,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3562"
+    },
+    {
       "id": 3298,
       "titulo": "El usuario puede cancelar operaciones de días anteriores",
       "tipo": "Feature",
@@ -10495,20 +10559,20 @@
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3485"
     },
     {
-      "id": 3494,
-      "titulo": "Cambios TC Fix y Valuaciones",
+      "id": 3518,
+      "titulo": "El usuario debe ver el nombre de los pares de divisa en el GET /currency-pairs",
       "tipo": "Bug",
       "estado": "Closed",
       "proyecto_azure": "SCISA_SIGLONET_WEB",
-      "asignado": "Nayeli Hernandez",
+      "asignado": "Alejandro Martinez",
       "revisor": null,
       "epic_id": null,
-      "fecha_creacion": "2022-06-13T19:48:19.35Z",
+      "fecha_creacion": "2022-06-21T16:30:05.33Z",
       "fecha_objetivo": null,
-      "fecha_cambio_estado": "2022-08-30T23:40:09.653Z",
-      "dias_en_estado": 1566,
+      "fecha_cambio_estado": "2022-08-31T00:07:21.48Z",
+      "dias_en_estado": 1567,
       "comentarios": null,
-      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3494"
+      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3518"
     },
     {
       "id": 3532,
@@ -10525,54 +10589,6 @@
       "dias_en_estado": 1566,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3532"
-    },
-    {
-      "id": 3540,
-      "titulo": "Destinatario de pago Teléfonos ",
-      "tipo": "Bug",
-      "estado": "Closed",
-      "proyecto_azure": "SCISA_SIGLONET_WEB",
-      "asignado": "Nayeli Hernandez",
-      "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2022-06-28T14:04:48.56Z",
-      "fecha_objetivo": null,
-      "fecha_cambio_estado": "2022-08-31T00:03:39.24Z",
-      "dias_en_estado": 1566,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3540"
-    },
-    {
-      "id": 3559,
-      "titulo": "Los mensajes de error 400 no se muestra algo legible para el usuario",
-      "tipo": "Bug",
-      "estado": "Closed",
-      "proyecto_azure": "SCISA_SIGLONET_WEB",
-      "asignado": "Nayeli Hernandez",
-      "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2022-06-29T17:15:40.627Z",
-      "fecha_objetivo": null,
-      "fecha_cambio_estado": "2022-08-31T00:06:43.683Z",
-      "dias_en_estado": 1566,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3559"
-    },
-    {
-      "id": 3562,
-      "titulo": "Cuando quitamos la opcion de 72/96 para autorizacion de portafolio, se quita la opcion de SPOT",
-      "tipo": "Bug",
-      "estado": "Closed",
-      "proyecto_azure": "SCISA_SIGLONET_WEB",
-      "asignado": "Nayeli Hernandez",
-      "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2022-06-29T17:43:01.813Z",
-      "fecha_objetivo": null,
-      "fecha_cambio_estado": "2022-08-30T23:40:57.013Z",
-      "dias_en_estado": 1566,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3562"
     },
     {
       "id": 3585,
@@ -10829,22 +10845,6 @@
       "dias_en_estado": 1566,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3476"
-    },
-    {
-      "id": 3518,
-      "titulo": "El usuario debe ver el nombre de los pares de divisa en el GET /currency-pairs",
-      "tipo": "Bug",
-      "estado": "Closed",
-      "proyecto_azure": "SCISA_SIGLONET_WEB",
-      "asignado": "Alejandro Martinez",
-      "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2022-06-21T16:30:05.33Z",
-      "fecha_objetivo": null,
-      "fecha_cambio_estado": "2022-08-31T00:07:21.48Z",
-      "dias_en_estado": 1566,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3518"
     },
     {
       "id": 3519,
@@ -11535,6 +11535,22 @@
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3395"
     },
     {
+      "id": 3525,
+      "titulo": "Implementar 2FA en el SCISA Framework",
+      "tipo": "Epic",
+      "estado": "Done",
+      "proyecto_azure": "SCISA_SIGLONET_WEB",
+      "asignado": "Alejandro Martinez",
+      "revisor": null,
+      "epic_id": null,
+      "fecha_creacion": "2022-06-23T14:48:39.463Z",
+      "fecha_objetivo": "2022-06-29T05:00:00Z",
+      "fecha_cambio_estado": "2023-01-14T00:06:22.24Z",
+      "dias_en_estado": 1431,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3525"
+    },
+    {
       "id": 3859,
       "titulo": "TODO Entregable 4",
       "tipo": "Epic",
@@ -11549,22 +11565,6 @@
       "dias_en_estado": 1431,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3859"
-    },
-    {
-      "id": 3525,
-      "titulo": "Implementar 2FA en el SCISA Framework",
-      "tipo": "Epic",
-      "estado": "Done",
-      "proyecto_azure": "SCISA_SIGLONET_WEB",
-      "asignado": "Alejandro Martinez",
-      "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2022-06-23T14:48:39.463Z",
-      "fecha_objetivo": "2022-06-29T05:00:00Z",
-      "fecha_cambio_estado": "2023-01-14T00:06:22.24Z",
-      "dias_en_estado": 1430,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/3525"
     },
     {
       "id": 4235,
@@ -12030,7 +12030,7 @@
       "fecha_creacion": "2023-04-10T23:45:07.653Z",
       "fecha_objetivo": null,
       "fecha_cambio_estado": "2023-04-10T23:45:07.653Z",
-      "dias_en_estado": 1343,
+      "dias_en_estado": 1344,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/BURSAMETRICA%20Produccion/_workitems/edit/4724"
     },
@@ -12142,7 +12142,7 @@
       "fecha_creacion": "2023-05-04T00:00:55.717Z",
       "fecha_objetivo": null,
       "fecha_cambio_estado": "2023-05-04T00:00:55.717Z",
-      "dias_en_estado": 1320,
+      "dias_en_estado": 1321,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/4829"
     },
@@ -13715,6 +13715,22 @@
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/5307"
     },
     {
+      "id": 5310,
+      "titulo": "Resumen Redirect",
+      "tipo": "Task",
+      "estado": "To Do",
+      "proyecto_azure": "SCISA_SIGLONET_WEB",
+      "asignado": "dev_innovation",
+      "revisor": null,
+      "epic_id": null,
+      "fecha_creacion": "2023-07-27T00:00:13.493Z",
+      "fecha_objetivo": null,
+      "fecha_cambio_estado": "2023-07-27T00:00:13.493Z",
+      "dias_en_estado": 1237,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/5310"
+    },
+    {
       "id": 5279,
       "titulo": "LDAP_Injection @ AccountController.cs",
       "tipo": "Bug",
@@ -13729,22 +13745,6 @@
       "dias_en_estado": 1236,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/5279"
-    },
-    {
-      "id": 5310,
-      "titulo": "Resumen Redirect",
-      "tipo": "Task",
-      "estado": "To Do",
-      "proyecto_azure": "SCISA_SIGLONET_WEB",
-      "asignado": "dev_innovation",
-      "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2023-07-27T00:00:13.493Z",
-      "fecha_objetivo": null,
-      "fecha_cambio_estado": "2023-07-27T00:00:13.493Z",
-      "dias_en_estado": 1236,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/5310"
     },
     {
       "id": 5326,
@@ -13827,6 +13827,22 @@
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/5357"
     },
     {
+      "id": 5366,
+      "titulo": "Validación captura rápida",
+      "tipo": "Epic",
+      "estado": "In Progress",
+      "proyecto_azure": "SCISA_SIGLONET_WEB",
+      "asignado": "Nayeli Hernandez",
+      "revisor": null,
+      "epic_id": null,
+      "fecha_creacion": "2023-07-31T23:28:26.06Z",
+      "fecha_objetivo": "2024-03-22T06:00:00Z",
+      "fecha_cambio_estado": "2023-07-31T23:46:59.413Z",
+      "dias_en_estado": 1232,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/5366"
+    },
+    {
       "id": 3958,
       "titulo": "Mantenimiento de Clientes - Actualizar ACLME ",
       "tipo": "Feature",
@@ -13905,22 +13921,6 @@
       "dias_en_estado": 1232,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/4353"
-    },
-    {
-      "id": 5366,
-      "titulo": "Validación captura rápida",
-      "tipo": "Epic",
-      "estado": "In Progress",
-      "proyecto_azure": "SCISA_SIGLONET_WEB",
-      "asignado": "Nayeli Hernandez",
-      "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2023-07-31T23:28:26.06Z",
-      "fecha_objetivo": "2024-03-22T06:00:00Z",
-      "fecha_cambio_estado": "2023-07-31T23:46:59.413Z",
-      "dias_en_estado": 1231,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/5366"
     },
     {
       "id": 5388,
@@ -15326,7 +15326,7 @@
       "fecha_creacion": "2023-09-13T18:43:02.51Z",
       "fecha_objetivo": null,
       "fecha_cambio_estado": "2023-09-21T23:46:13.1Z",
-      "dias_en_estado": 1179,
+      "dias_en_estado": 1180,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SCISA_OKRs/_workitems/edit/5682"
     },
@@ -15714,7 +15714,7 @@
       "fecha_creacion": "2023-10-19T23:45:31.487Z",
       "fecha_objetivo": null,
       "fecha_cambio_estado": "2023-10-19T23:45:31.487Z",
-      "dias_en_estado": 1151,
+      "dias_en_estado": 1152,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/Alterna%20PROD/_workitems/edit/5898"
     },
@@ -17063,6 +17063,22 @@
       "url": "https://scisa.visualstudio.com/SCISA_Authenticator/_workitems/edit/6620"
     },
     {
+      "id": 6622,
+      "titulo": "[SigloNetPruebas] Ordenes- Operaciones",
+      "tipo": "Bug",
+      "estado": "New",
+      "proyecto_azure": "SCISA_SIGLONET_WEB",
+      "asignado": "Nayeli Hernandez",
+      "revisor": null,
+      "epic_id": null,
+      "fecha_creacion": "2024-04-05T00:04:16.08Z",
+      "fecha_objetivo": null,
+      "fecha_cambio_estado": "2024-04-05T00:04:16.08Z",
+      "dias_en_estado": 984,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/6622"
+    },
+    {
       "id": 6615,
       "titulo": "Manejo de permisos en la consola",
       "tipo": "Feature",
@@ -17125,22 +17141,6 @@
       "dias_en_estado": 984,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/6603"
-    },
-    {
-      "id": 6622,
-      "titulo": "[SigloNetPruebas] Ordenes- Operaciones",
-      "tipo": "Bug",
-      "estado": "New",
-      "proyecto_azure": "SCISA_SIGLONET_WEB",
-      "asignado": "Nayeli Hernandez",
-      "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2024-04-05T00:04:16.08Z",
-      "fecha_objetivo": null,
-      "fecha_cambio_estado": "2024-04-05T00:04:16.08Z",
-      "dias_en_estado": 983,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/6622"
     },
     {
       "id": 6548,
@@ -17319,6 +17319,22 @@
       "url": "https://scisa.visualstudio.com/Scisa.Siglo.PLD.Importer/_workitems/edit/6521"
     },
     {
+      "id": 6702,
+      "titulo": "[SIGLONET] Corregir diseño de Carta de Confirmación",
+      "tipo": "Feature",
+      "estado": "In Progress",
+      "proyecto_azure": "BANBAJIO-Deployments",
+      "asignado": "German Hernandez",
+      "revisor": null,
+      "epic_id": null,
+      "fecha_creacion": "2024-04-25T22:34:57.933Z",
+      "fecha_objetivo": null,
+      "fecha_cambio_estado": "2024-05-08T00:05:28.37Z",
+      "dias_en_estado": 951,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/BANBAJIO-Deployments/_workitems/edit/6702"
+    },
+    {
       "id": 6708,
       "titulo": "[SIGLONET]Revisar las interfaz de operaciones de los servicios que sea crearon todos lleguen a un punto común para su creación",
       "tipo": "Feature",
@@ -17365,22 +17381,6 @@
       "dias_en_estado": 951,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SUMMA/_workitems/edit/6391"
-    },
-    {
-      "id": 6702,
-      "titulo": "[SIGLONET] Corregir diseño de Carta de Confirmación",
-      "tipo": "Feature",
-      "estado": "In Progress",
-      "proyecto_azure": "BANBAJIO-Deployments",
-      "asignado": "German Hernandez",
-      "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2024-04-25T22:34:57.933Z",
-      "fecha_objetivo": null,
-      "fecha_cambio_estado": "2024-05-08T00:05:28.37Z",
-      "dias_en_estado": 950,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/BANBAJIO-Deployments/_workitems/edit/6702"
     },
     {
       "id": 6767,
@@ -17842,7 +17842,7 @@
       "fecha_creacion": "2024-07-23T15:54:52.803Z",
       "fecha_objetivo": null,
       "fecha_cambio_estado": "2024-07-27T00:05:08.297Z",
-      "dias_en_estado": 870,
+      "dias_en_estado": 871,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/TRB_GIT/_workitems/edit/7128"
     },
@@ -18146,7 +18146,7 @@
       "fecha_creacion": "2024-08-19T18:06:19.76Z",
       "fecha_objetivo": null,
       "fecha_cambio_estado": "2024-08-27T23:58:09.54Z",
-      "dias_en_estado": 838,
+      "dias_en_estado": 839,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/7250"
     },
@@ -18210,7 +18210,7 @@
       "fecha_creacion": "2024-10-25T22:08:38.107Z",
       "fecha_objetivo": null,
       "fecha_cambio_estado": "2024-10-25T23:59:19.467Z",
-      "dias_en_estado": 779,
+      "dias_en_estado": 780,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/7601"
     },
@@ -21334,7 +21334,7 @@
       "fecha_creacion": "2026-04-22T19:27:13.783Z",
       "fecha_objetivo": null,
       "fecha_cambio_estado": "2026-05-16T00:00:29.287Z",
-      "dias_en_estado": 212,
+      "dias_en_estado": 213,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/10684"
     },
@@ -22583,6 +22583,38 @@
       "url": "https://scisa.visualstudio.com/BURSAMETRICA_GIT/_workitems/edit/11480"
     },
     {
+      "id": 10928,
+      "titulo": "V.1.2.22",
+      "tipo": "Epic",
+      "estado": "Done",
+      "proyecto_azure": "BANKAOOL_GIT",
+      "asignado": "Misael Sebastián Sarmiento",
+      "revisor": "Brandon Ruiz",
+      "epic_id": null,
+      "fecha_creacion": "2026-05-13T17:19:19.563Z",
+      "fecha_objetivo": "2026-05-20T17:19:00Z",
+      "fecha_cambio_estado": "2026-07-28T00:02:55.85Z",
+      "dias_en_estado": 140,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/10928"
+    },
+    {
+      "id": 11436,
+      "titulo": "SCISA_03124",
+      "tipo": "Epic",
+      "estado": "Done",
+      "proyecto_azure": "BANKAOOL_GIT",
+      "asignado": "Misael Sebastián Sarmiento",
+      "revisor": "Brandon Ruiz",
+      "epic_id": null,
+      "fecha_creacion": "2026-07-09T15:27:12.873Z",
+      "fecha_objetivo": "2026-12-31T06:00:00Z",
+      "fecha_cambio_estado": "2026-07-28T00:02:42.967Z",
+      "dias_en_estado": 140,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/11436"
+    },
+    {
       "id": 11469,
       "titulo": "v.1.3.3",
       "tipo": "Epic",
@@ -22645,38 +22677,6 @@
       "dias_en_estado": 139,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/10531"
-    },
-    {
-      "id": 10928,
-      "titulo": "V.1.2.22",
-      "tipo": "Epic",
-      "estado": "Done",
-      "proyecto_azure": "BANKAOOL_GIT",
-      "asignado": "Misael Sebastián Sarmiento",
-      "revisor": "Brandon Ruiz",
-      "epic_id": null,
-      "fecha_creacion": "2026-05-13T17:19:19.563Z",
-      "fecha_objetivo": "2026-05-20T17:19:00Z",
-      "fecha_cambio_estado": "2026-07-28T00:02:55.85Z",
-      "dias_en_estado": 139,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/10928"
-    },
-    {
-      "id": 11436,
-      "titulo": "SCISA_03124",
-      "tipo": "Epic",
-      "estado": "Done",
-      "proyecto_azure": "BANKAOOL_GIT",
-      "asignado": "Misael Sebastián Sarmiento",
-      "revisor": "Brandon Ruiz",
-      "epic_id": null,
-      "fecha_creacion": "2026-07-09T15:27:12.873Z",
-      "fecha_objetivo": "2026-12-31T06:00:00Z",
-      "fecha_cambio_estado": "2026-07-28T00:02:42.967Z",
-      "dias_en_estado": 139,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/11436"
     },
     {
       "id": 11554,
@@ -23754,7 +23754,7 @@
       "fecha_creacion": "2026-10-10T00:01:48.387Z",
       "fecha_objetivo": "2026-10-13T06:00:00Z",
       "fecha_cambio_estado": "2026-10-10T00:01:48.387Z",
-      "dias_en_estado": 65,
+      "dias_en_estado": 66,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12076"
     },
@@ -23834,7 +23834,7 @@
       "fecha_creacion": "2026-10-08T21:47:37.69Z",
       "fecha_objetivo": "2026-10-23T06:00:00Z",
       "fecha_cambio_estado": "2026-10-15T00:07:23.03Z",
-      "dias_en_estado": 60,
+      "dias_en_estado": 61,
       "comentarios": {
         "texto": "@German Hernandez segun la llamada que tuvimos, la liquidacion se realiza primero antes del neteo. Asi funciona. No hay cambios, por lo que me comento german, queda en Hold",
         "autor": "Eduar Hernandez",
@@ -23891,6 +23891,22 @@
       "url": "https://scisa.visualstudio.com/AFIRME_GIT/_workitems/edit/12158"
     },
     {
+      "id": 12166,
+      "titulo": "Response incorrecto GetDetalleOperacionSiglo",
+      "tipo": "Bug",
+      "estado": "In Progress",
+      "proyecto_azure": "BancoBase_GIT",
+      "asignado": "Daniel Gonzalez",
+      "revisor": null,
+      "epic_id": null,
+      "fecha_creacion": "2026-10-19T23:39:01.243Z",
+      "fecha_objetivo": "2026-10-19T23:36:00Z",
+      "fecha_cambio_estado": "2026-10-19T23:39:34.473Z",
+      "dias_en_estado": 56,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/12166"
+    },
+    {
       "id": 12156,
       "titulo": "Error al realizar busquedas en listas negras.",
       "tipo": "Bug",
@@ -23937,22 +23953,6 @@
       "dias_en_estado": 55,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/11990"
-    },
-    {
-      "id": 12166,
-      "titulo": "Response incorrecto GetDetalleOperacionSiglo",
-      "tipo": "Bug",
-      "estado": "In Progress",
-      "proyecto_azure": "BancoBase_GIT",
-      "asignado": "Daniel Gonzalez",
-      "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2026-10-19T23:39:01.243Z",
-      "fecha_objetivo": "2026-10-19T23:36:00Z",
-      "fecha_cambio_estado": "2026-10-19T23:39:34.473Z",
-      "dias_en_estado": 55,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/12166"
     },
     {
       "id": 11884,
@@ -24227,6 +24227,22 @@
       "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12185"
     },
     {
+      "id": 11885,
+      "titulo": "SCISA_03343",
+      "tipo": "Epic",
+      "estado": "Done",
+      "proyecto_azure": "ACTINVER_GIT",
+      "asignado": "Jesus Martínez",
+      "revisor": "Nayeli Hernandez",
+      "epic_id": null,
+      "fecha_creacion": "2026-09-21T18:40:28.833Z",
+      "fecha_objetivo": "2026-10-28T06:00:00Z",
+      "fecha_cambio_estado": "2026-11-04T23:54:58.31Z",
+      "dias_en_estado": 40,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11885"
+    },
+    {
       "id": 12070,
       "titulo": "SCISA_03457_Proveedor de Precios SMARTTRADE",
       "tipo": "Epic",
@@ -24243,22 +24259,6 @@
       "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12070"
     },
     {
-      "id": 11885,
-      "titulo": "SCISA_03343",
-      "tipo": "Epic",
-      "estado": "Done",
-      "proyecto_azure": "ACTINVER_GIT",
-      "asignado": "Jesus Martínez",
-      "revisor": "Nayeli Hernandez",
-      "epic_id": null,
-      "fecha_creacion": "2026-09-21T18:40:28.833Z",
-      "fecha_objetivo": "2026-10-28T06:00:00Z",
-      "fecha_cambio_estado": "2026-11-04T23:54:58.31Z",
-      "dias_en_estado": 39,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11885"
-    },
-    {
       "id": 12362,
       "titulo": "Referencia en Swift con Caracteres especiales-Opcionales",
       "tipo": "Bug",
@@ -24273,6 +24273,22 @@
       "dias_en_estado": 39,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12362"
+    },
+    {
+      "id": 12368,
+      "titulo": "MER-Marcar una X al Cálcular el nivel de riesgo manual.",
+      "tipo": "Bug",
+      "estado": "New",
+      "proyecto_azure": "PLDNet Bancrea",
+      "asignado": "Antonio Pequeño",
+      "revisor": null,
+      "epic_id": null,
+      "fecha_creacion": "2026-11-05T23:58:36.463Z",
+      "fecha_objetivo": "2026-11-05T23:58:00Z",
+      "fecha_cambio_estado": "2026-11-05T23:58:36.463Z",
+      "dias_en_estado": 39,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12368"
     },
     {
       "id": 12381,
@@ -24357,22 +24373,6 @@
       "dias_en_estado": 38,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/12370"
-    },
-    {
-      "id": 12368,
-      "titulo": "MER-Marcar una X al Cálcular el nivel de riesgo manual.",
-      "tipo": "Bug",
-      "estado": "New",
-      "proyecto_azure": "PLDNet Bancrea",
-      "asignado": "Antonio Pequeño",
-      "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2026-11-05T23:58:36.463Z",
-      "fecha_objetivo": "2026-11-05T23:58:00Z",
-      "fecha_cambio_estado": "2026-11-05T23:58:36.463Z",
-      "dias_en_estado": 38,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12368"
     },
     {
       "id": 12341,
@@ -24563,6 +24563,22 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12407"
     },
     {
+      "id": 12391,
+      "titulo": "V.3.12.108: Integración y Resolución de Errores Críticos, Altos Postproducción",
+      "tipo": "Epic",
+      "estado": "Done",
+      "proyecto_azure": "BANBAJIO_GIT",
+      "asignado": "Isaid Arena",
+      "revisor": "Monica Barajas",
+      "epic_id": null,
+      "fecha_creacion": "2026-11-09T18:54:37.88Z",
+      "fecha_objetivo": "2026-11-12T06:00:00Z",
+      "fecha_cambio_estado": "2026-11-14T00:06:15.743Z",
+      "dias_en_estado": 31,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12391"
+    },
+    {
       "id": 12422,
       "titulo": "Permiso \"Actualizar Tipo de Cambio Valuación\" no aparece en Consola > Roles/Permisos y no se puede retirar por rol",
       "tipo": "Bug",
@@ -24593,22 +24609,6 @@
       "dias_en_estado": 31,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12235"
-    },
-    {
-      "id": 12391,
-      "titulo": "V.3.12.108: Integración y Resolución de Errores Críticos, Altos Postproducción",
-      "tipo": "Epic",
-      "estado": "Done",
-      "proyecto_azure": "BANBAJIO_GIT",
-      "asignado": "Isaid Arena",
-      "revisor": "Monica Barajas",
-      "epic_id": null,
-      "fecha_creacion": "2026-11-09T18:54:37.88Z",
-      "fecha_objetivo": "2026-11-12T06:00:00Z",
-      "fecha_cambio_estado": "2026-11-14T00:06:15.743Z",
-      "dias_en_estado": 30,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12391"
     },
     {
       "id": 12428,
@@ -24723,6 +24723,22 @@
       "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12478"
     },
     {
+      "id": 12418,
+      "titulo": "SCISA_03520 Recomendaciones de Indices Siglo",
+      "tipo": "Epic",
+      "estado": "Done",
+      "proyecto_azure": "BancoBase_GIT",
+      "asignado": "Emilio Graterol",
+      "revisor": "Astrid Ovalle",
+      "epic_id": null,
+      "fecha_creacion": "2026-11-13T15:56:49.843Z",
+      "fecha_objetivo": "2026-11-18T06:00:00Z",
+      "fecha_cambio_estado": "2026-11-19T23:45:50.91Z",
+      "dias_en_estado": 25,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/12418"
+    },
+    {
       "id": 12163,
       "titulo": "SCISA_03159",
       "tipo": "Epic",
@@ -24737,22 +24753,6 @@
       "dias_en_estado": 25,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12163"
-    },
-    {
-      "id": 12418,
-      "titulo": "SCISA_03520 Recomendaciones de Indices Siglo",
-      "tipo": "Epic",
-      "estado": "Done",
-      "proyecto_azure": "BancoBase_GIT",
-      "asignado": "Emilio Graterol",
-      "revisor": "Astrid Ovalle",
-      "epic_id": null,
-      "fecha_creacion": "2026-11-13T15:56:49.843Z",
-      "fecha_objetivo": "2026-11-18T06:00:00Z",
-      "fecha_cambio_estado": "2026-11-19T23:45:50.91Z",
-      "dias_en_estado": 24,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/12418"
     },
     {
       "id": 12417,
@@ -24963,6 +24963,22 @@
       "url": "https://scisa.visualstudio.com/AFIRME_GIT/_workitems/edit/12505"
     },
     {
+      "id": 12502,
+      "titulo": "V.4.11.7",
+      "tipo": "Epic",
+      "estado": "Done",
+      "proyecto_azure": "PLDNet Bancrea",
+      "asignado": "Jesury Garcia",
+      "revisor": "Vicente",
+      "epic_id": null,
+      "fecha_creacion": "2026-11-20T20:48:49.067Z",
+      "fecha_objetivo": "2026-11-20T20:48:00Z",
+      "fecha_cambio_estado": "2026-11-23T23:58:13.413Z",
+      "dias_en_estado": 21,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12502"
+    },
+    {
       "id": 12049,
       "titulo": "LTS v.4.0.Z",
       "tipo": "Epic",
@@ -25043,22 +25059,6 @@
       "url": "https://scisa.visualstudio.com/AFIRME_GIT/_workitems/edit/12285"
     },
     {
-      "id": 12502,
-      "titulo": "V.4.11.7",
-      "tipo": "Epic",
-      "estado": "Done",
-      "proyecto_azure": "PLDNet Bancrea",
-      "asignado": "Jesury Garcia",
-      "revisor": "Vicente",
-      "epic_id": null,
-      "fecha_creacion": "2026-11-20T20:48:49.067Z",
-      "fecha_objetivo": "2026-11-20T20:48:00Z",
-      "fecha_cambio_estado": "2026-11-23T23:58:13.413Z",
-      "dias_en_estado": 20,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12502"
-    },
-    {
       "id": 12518,
       "titulo": "V.4.11.8",
       "tipo": "Epic",
@@ -25086,7 +25086,7 @@
       "fecha_creacion": "2026-11-24T23:04:37.72Z",
       "fecha_objetivo": "2026-11-24T23:00:00Z",
       "fecha_cambio_estado": "2026-11-24T23:50:07.557Z",
-      "dias_en_estado": 19,
+      "dias_en_estado": 20,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12528"
     },
@@ -26303,22 +26303,6 @@
       "url": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/12737"
     },
     {
-      "id": 12635,
-      "titulo": "[RF-02] - Desarrollo del componente clasificador de mensajes",
-      "tipo": "Feature",
-      "estado": "In Progress",
-      "proyecto_azure": "SCISA SIGLO PLDNet",
-      "asignado": "Michael Albertini González González",
-      "revisor": null,
-      "epic_id": 12632,
-      "fecha_creacion": "2026-12-04T17:50:54.877Z",
-      "fecha_objetivo": "2026-12-09T00:00:00Z",
-      "fecha_cambio_estado": "2026-12-10T23:26:41.957Z",
-      "dias_en_estado": 4,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12635"
-    },
-    {
       "id": 12736,
       "titulo": "QEQ Service Detect parámetro regeneración",
       "tipo": "Bug",
@@ -26879,20 +26863,20 @@
       "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12646"
     },
     {
-      "id": 12753,
-      "titulo": "Agregar y ejecutar pipelines PLDNet - Envíos Excel - (lts/LTS.master)",
-      "tipo": "Feature",
+      "id": 12734,
+      "titulo": "Optimización modulo listas dashboard",
+      "tipo": "Bug",
       "estado": "In Progress",
       "proyecto_azure": "SCISA SIGLO PLDNet",
-      "asignado": "Mauricio Gonzalez",
+      "asignado": "José Celestino",
       "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2026-12-11T18:22:22.443Z",
+      "epic_id": 12049,
+      "fecha_creacion": "2026-12-10T22:59:57.79Z",
       "fecha_objetivo": "2026-12-16T06:00:00Z",
-      "fecha_cambio_estado": "2026-12-11T23:07:19.357Z",
+      "fecha_cambio_estado": "2026-12-11T23:49:53.52Z",
       "dias_en_estado": 3,
       "comentarios": null,
-      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12753"
+      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12734"
     },
     {
       "id": 12754,
@@ -26925,22 +26909,6 @@
       "dias_en_estado": 2,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12778"
-    },
-    {
-      "id": 12734,
-      "titulo": "Optimización modulo listas dashboard",
-      "tipo": "Bug",
-      "estado": "In Progress",
-      "proyecto_azure": "SCISA SIGLO PLDNet",
-      "asignado": "José Celestino",
-      "revisor": null,
-      "epic_id": 12049,
-      "fecha_creacion": "2026-12-10T22:59:57.79Z",
-      "fecha_objetivo": "2026-12-16T06:00:00Z",
-      "fecha_cambio_estado": "2026-12-11T23:49:53.52Z",
-      "dias_en_estado": 2,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12734"
     },
     {
       "id": 11904,
@@ -27157,54 +27125,6 @@
       "dias_en_estado": 0,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12779"
-    },
-    {
-      "id": 12780,
-      "titulo": "Agregar y ejecutar pipelines Bankaool - Envíos Excel - (v1.1.4)",
-      "tipo": "Feature",
-      "estado": "In Progress",
-      "proyecto_azure": "BANKAOOL_GIT",
-      "asignado": "Mauricio Gonzalez",
-      "revisor": null,
-      "epic_id": 12779,
-      "fecha_creacion": "2026-12-14T15:02:53.213Z",
-      "fecha_objetivo": "2026-12-16T06:00:00Z",
-      "fecha_cambio_estado": "2026-12-14T20:55:21.607Z",
-      "dias_en_estado": 0,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12780"
-    },
-    {
-      "id": 12781,
-      "titulo": "Agregar y ejecutar pipelines Bankaool - Envíos Excel - (v1.1.5)",
-      "tipo": "Feature",
-      "estado": "In Progress",
-      "proyecto_azure": "BANKAOOL_GIT",
-      "asignado": "Mauricio Gonzalez",
-      "revisor": null,
-      "epic_id": 12779,
-      "fecha_creacion": "2026-12-14T15:03:10.58Z",
-      "fecha_objetivo": "2026-12-16T06:00:00Z",
-      "fecha_cambio_estado": "2026-12-14T21:13:32.777Z",
-      "dias_en_estado": 0,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12781"
-    },
-    {
-      "id": 12782,
-      "titulo": "Agregar y ejecutar pipelines Bankaool - Envíos Excel - (v1.1.6)",
-      "tipo": "Feature",
-      "estado": "In Progress",
-      "proyecto_azure": "BANKAOOL_GIT",
-      "asignado": "Mauricio Gonzalez",
-      "revisor": null,
-      "epic_id": 12779,
-      "fecha_creacion": "2026-12-14T15:03:28.803Z",
-      "fecha_objetivo": "2026-12-16T06:00:00Z",
-      "fecha_cambio_estado": "2026-12-14T22:07:06.71Z",
-      "dias_en_estado": 0,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12782"
     },
     {
       "id": 12783,
