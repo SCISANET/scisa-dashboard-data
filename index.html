@@ -413,7 +413,7 @@ th[data-k="nombre"]{min-width:200px;}
 
 // Versión del Artifact publicado — se actualiza a mano en cada publish para poder confirmar,
 // a simple vista, si lo que alguien está viendo ya es la última versión o una vieja en caché.
-const DASH_VERSION = 'v294';
+const DASH_VERSION = 'v295';
 const DATA_URL = 'scisa_dashboard_data.json';
 let DATA = null;
 let ddAnio = null, ddMes = null;
@@ -4253,21 +4253,17 @@ function openCatalogoErroresModal(){
     return curr;
   };
   el.querySelector('#metModalBody').innerHTML = `
-    <p class="hint">Cada autor arranca el mes con 100 créditos (no se acumulan de un mes a otro). Cada hallazgo resta su crédito base la 1a vez; si se repite la MISMA categoría ese mes, la resta escala (Fibonacci sembrado con ese base) — a la 3a repetición se marca "Propenso".</p>
+    <p class="hint">Cada autor arranca el mes con 100 créditos (no se acumulan de un mes a otro). Cada error descuenta siempre su crédito, aunque se repita. Si la MISMA categoría se repite 3 veces en el mes se marca "Propenso".</p>
     <div class="table-wrap">
       <table><thead><tr>
         <th>Tipo de error</th><th>Ejemplo</th>
-        <th class="num" title="Lo que resta la 1a vez en el mes">Crédito base</th>
-        <th class="num">2a vez</th><th class="num">3a vez</th><th class="num">4a vez</th>
+        <th class="num" title="Lo que descuenta cada error de este tipo">Descuento por error</th>
       </tr></thead><tbody>
         ${catalogo.length ? catalogo.map(c=>`<tr>
           <td><code>${c.clave}</code></td>
           <td>${c.label}</td>
           <td class="num">-${c.credito_base}</td>
-          <td class="num">-${fila(c.credito_base,2)}</td>
-          <td class="num">-${fila(c.credito_base,3)}</td>
-          <td class="num">-${fila(c.credito_base,4)}</td>
-        </tr>`).join('') : '<tr><td colspan=6 class="empty">El JSON todavía no trae catalogo_errores (corre el refresh).</td></tr>'}
+        </tr>`).join('') : '<tr><td colspan=3 class="empty">El JSON todavía no trae catalogo_errores (corre el refresh).</td></tr>'}
       </tbody></table>
     </div>
   `;
@@ -4395,7 +4391,7 @@ function renderMetricas(){
           <th class="sortable" data-k="_capacitacion" title="Área donde más comete errores en el periodo">Necesita capacitación en</th>
           <th class="sortable" data-k="_estatus">Estatus</th>
           <th class="sortable" data-k="_tendencia">Tendencia</th>
-          <th class="sortable num" data-k="_creditos" title="100 créditos cada mes, no se acumulan. Cada hallazgo resta, y si es la 2a/3a/... vez en la MISMA categoría ese mes la resta crece en Fibonacci (3,5,8,13...). Si el filtro de periodo deja un solo mes seleccionado, muestra los créditos de ese mes; si no, muestra el mes calendario actual.">Créditos${mesObjetivo ? ` (${mesObjetivo})` : ' (mes)'}</th>        </tr></thead><tbody></tbody></table>
+          <th class="sortable num" data-k="_creditos" title="100 créditos cada mes, no se acumulan. Cada error descuenta su crédito fijo (ver catálogo), aunque se repita. Si el filtro de periodo deja un solo mes seleccionado, muestra los créditos de ese mes; si no, muestra el mes calendario actual.">Créditos${mesObjetivo ? ` (${mesObjetivo})` : ' (mes)'}</th>        </tr></thead><tbody></tbody></table>
       </div>
     </section>
   `;
