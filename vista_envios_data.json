@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:00:21.415Z",
+  "generated_at": "2026-12-15T22:00:21.521Z",
   "envios": [
     {
       "cliente": "PLD SCISA",
@@ -81,6 +81,18 @@
       "producto": null,
       "ruta_artifact": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_backlogs/backlog/SCISA%20SIGLO%20PLDNet%20Team/Epics?workitem=11318",
       "backlog": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_backlogs/backlog/SCISA%20SIGLO%20PLDNet%20Team/Epics?workitem=11318",
+      "pipe": "true",
+      "justificacion": "",
+      "proyecto_azure": ""
+    },
+    {
+      "cliente": "PLD SCISA",
+      "ambiente_cliente": "LTS",
+      "version": "3.21.28-202612152104",
+      "fecha_envio": "2026-12-15",
+      "producto": null,
+      "ruta_artifact": "Versión",
+      "backlog": null,
       "pipe": "true",
       "justificacion": "",
       "proyecto_azure": ""
@@ -3456,6 +3468,42 @@
       "pipe": "false",
       "justificacion": "",
       "proyecto_azure": "BANKAOOL_GIT"
+    },
+    {
+      "cliente": "Bankaool",
+      "ambiente_cliente": "Desarrollo",
+      "version": "1.1.6-202612152040",
+      "fecha_envio": "2026-12-15",
+      "producto": null,
+      "ruta_artifact": "Versión",
+      "backlog": null,
+      "pipe": "true",
+      "justificacion": "",
+      "proyecto_azure": ""
+    },
+    {
+      "cliente": "Bankaool",
+      "ambiente_cliente": "Desarrollo",
+      "version": "1.1.5-202612152006",
+      "fecha_envio": "2026-12-15",
+      "producto": null,
+      "ruta_artifact": "Versión",
+      "backlog": null,
+      "pipe": "true",
+      "justificacion": "",
+      "proyecto_azure": ""
+    },
+    {
+      "cliente": "Bankaool",
+      "ambiente_cliente": "Desarrollo",
+      "version": "1.1.4-202612151801",
+      "fecha_envio": "2026-12-15",
+      "producto": null,
+      "ruta_artifact": "Versión",
+      "backlog": null,
+      "pipe": "true",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "KLU",
