@@ -413,7 +413,7 @@ th[data-k="nombre"]{min-width:200px;}
 
 // Versión del Artifact publicado — se actualiza a mano en cada publish para poder confirmar,
 // a simple vista, si lo que alguien está viendo ya es la última versión o una vieja en caché.
-const DASH_VERSION = 'v293';
+const DASH_VERSION = 'v294';
 const DATA_URL = 'scisa_dashboard_data.json';
 let DATA = null;
 let ddAnio = null, ddMes = null;
@@ -4390,12 +4390,12 @@ function renderMetricas(){
           <th class="sortable num" data-k="calificacion">Calificación</th>
           <th class="sortable num" data-k="bugs" title="Solo hallazgos tipo bug (críticos), sin contar posibles bugs">Bugs críticos</th>
           <th class="sortable num" data-k="prs_periodo">PRs</th>
-          <th title="Histórico: fecha del PR más reciente que se le revisó, no cambia con el filtro de periodo">Fecha de PR</th>
-          <th>Severidad</th>
-          <th title="Área donde más comete errores en el periodo">Necesita capacitación en</th>
-          <th>Estatus</th>
-          <th>Tendencia</th>
-          <th class="num" title="100 créditos cada mes, no se acumulan. Cada hallazgo resta, y si es la 2a/3a/... vez en la MISMA categoría ese mes la resta crece en Fibonacci (3,5,8,13...). Si el filtro de periodo deja un solo mes seleccionado, muestra los créditos de ese mes; si no, muestra el mes calendario actual.">Créditos${mesObjetivo ? ` (${mesObjetivo})` : ' (mes)'}</th>        </tr></thead><tbody></tbody></table>
+          <th class="sortable" data-k="_fecha_pr" title="Histórico: fecha del PR más reciente que se le revisó, no cambia con el filtro de periodo">Fecha de PR</th>
+          <th class="sortable" data-k="_severidad">Severidad</th>
+          <th class="sortable" data-k="_capacitacion" title="Área donde más comete errores en el periodo">Necesita capacitación en</th>
+          <th class="sortable" data-k="_estatus">Estatus</th>
+          <th class="sortable" data-k="_tendencia">Tendencia</th>
+          <th class="sortable num" data-k="_creditos" title="100 créditos cada mes, no se acumulan. Cada hallazgo resta, y si es la 2a/3a/... vez en la MISMA categoría ese mes la resta crece en Fibonacci (3,5,8,13...). Si el filtro de periodo deja un solo mes seleccionado, muestra los créditos de ese mes; si no, muestra el mes calendario actual.">Créditos${mesObjetivo ? ` (${mesObjetivo})` : ' (mes)'}</th>        </tr></thead><tbody></tbody></table>
       </div>
     </section>
   `;
@@ -4405,6 +4405,18 @@ function renderMetricas(){
 
 function fillMetricasAutorTable(autores, mesObjetivo){
   const tbody = document.querySelector('#tblMetAutor tbody');
+  // Claves de orden para las columnas calculadas (todas las columnas son ordenables).
+  const ORD_SEV = {Baja:1, Media:2, Alta:3}, ORD_EST = {ok:1, seguimiento:2, critico:3}, ORD_TEN = {empeorando:1, estable:2, mejorando:3};
+  autores.forEach(a=>{
+    const ag = METRICAS_GLOBAL_AUTOR(a.autor) || {};
+    const m = mesObjetivo ? (ag.serie_mensual||[]).find(x=>x.mes===mesObjetivo) : null;
+    a._fecha_pr = ag.ultima_fecha_pr || '';
+    a._severidad = ORD_SEV[a.dificultad && a.dificultad.txt] || 0;
+    a._capacitacion = a.categoria_mas_frecuente || '';
+    a._estatus = ORD_EST[a.atencion] || 1;
+    a._tendencia = ORD_TEN[ag.tendencia] || 2;
+    a._creditos = mesObjetivo ? (m ? m.creditos_mes : 100) : (ag.creditos_mes_actual ?? 100);
+  });
   const draw = ()=>{
     const sorted = [...autores].sort((a,b)=>{
       let av=a[metricasAutorSort.k], bv=b[metricasAutorSort.k];
