@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:22:07.761Z",
+  "generated_at": "2026-12-15T18:04:21.272Z",
   "tickets_estancados": [
     {
       "id": 6499,
@@ -1676,7 +1676,7 @@
       "asignado": "Jesus Martínez <jesus.martinez@scisa.com.mx>",
       "fecha_creacion": "2026-07-31",
       "fecha_ultimo_cambio": "2026-07-31",
-      "dias_sin_actividad": 136,
+      "dias_sin_actividad": 137,
       "fecha_inicio": "2026-07-31",
       "fecha_objetivo": "2026-07-31",
       "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/11574"
@@ -1690,7 +1690,7 @@
       "asignado": "Jesus Martínez <jesus.martinez@scisa.com.mx>",
       "fecha_creacion": "2026-08-11",
       "fecha_ultimo_cambio": "2026-08-11",
-      "dias_sin_actividad": 125,
+      "dias_sin_actividad": 126,
       "fecha_inicio": "2026-08-11",
       "fecha_objetivo": "2026-08-13",
       "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/11661"
@@ -1704,7 +1704,7 @@
       "asignado": "Jesus Martínez <jesus.martinez@scisa.com.mx>",
       "fecha_creacion": "2026-08-27",
       "fecha_ultimo_cambio": "2026-08-27",
-      "dias_sin_actividad": 109,
+      "dias_sin_actividad": 110,
       "fecha_inicio": "2026-08-27",
       "fecha_objetivo": "2026-09-04",
       "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/11779"
@@ -1718,7 +1718,7 @@
       "asignado": "Jesus Martínez <jesus.martinez@scisa.com.mx>",
       "fecha_creacion": "2026-10-01",
       "fecha_ultimo_cambio": "2026-10-01",
-      "dias_sin_actividad": 74,
+      "dias_sin_actividad": 75,
       "fecha_inicio": "2026-10-01",
       "fecha_objetivo": "2026-10-09",
       "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12003"
@@ -1746,7 +1746,7 @@
       "asignado": "Jesus Martínez <jesus.martinez@scisa.com.mx>",
       "fecha_creacion": "2026-11-06",
       "fecha_ultimo_cambio": "2026-11-06",
-      "dias_sin_actividad": 38,
+      "dias_sin_actividad": 39,
       "fecha_inicio": "2026-11-06",
       "fecha_objetivo": "2026-11-06",
       "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12381"
@@ -1760,7 +1760,7 @@
       "asignado": "Jesus Martínez <jesus.martinez@scisa.com.mx>",
       "fecha_creacion": "2026-11-19",
       "fecha_ultimo_cambio": "2026-11-19",
-      "dias_sin_actividad": 25,
+      "dias_sin_actividad": 26,
       "fecha_inicio": "2026-11-19",
       "fecha_objetivo": "2026-11-19",
       "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12474"
@@ -1788,7 +1788,7 @@
       "asignado": "Jesus Martínez <jesus.martinez@scisa.com.mx>",
       "fecha_creacion": "2026-11-23",
       "fecha_ultimo_cambio": "2026-11-23",
-      "dias_sin_actividad": 21,
+      "dias_sin_actividad": 22,
       "fecha_inicio": "2026-11-23",
       "fecha_objetivo": "2026-11-27",
       "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12507"
@@ -1802,7 +1802,7 @@
       "asignado": "Samuel Galindo <samuel.galindo@scisa.com.mx>",
       "fecha_creacion": "2026-11-23",
       "fecha_ultimo_cambio": "2026-12-04",
-      "dias_sin_actividad": 10,
+      "dias_sin_actividad": 11,
       "fecha_inicio": "2026-11-23",
       "fecha_objetivo": "2026-11-23",
       "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12505"
@@ -1886,7 +1886,7 @@
       "asignado": "Monica Barajas <monica.barajas@scisa.com.mx>",
       "fecha_creacion": "2026-10-16",
       "fecha_ultimo_cambio": "2026-11-06",
-      "dias_sin_actividad": 38,
+      "dias_sin_actividad": 39,
       "fecha_inicio": "2026-10-16",
       "fecha_objetivo": "2026-10-16",
       "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12136"
@@ -1914,7 +1914,7 @@
       "asignado": "Hervey Moreno <hervey.moreno@scisa.com.mx>",
       "fecha_creacion": "2026-10-16",
       "fecha_ultimo_cambio": "2026-10-19",
-      "dias_sin_actividad": 56,
+      "dias_sin_actividad": 57,
       "fecha_inicio": "2026-10-19",
       "fecha_objetivo": "2026-10-16",
       "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12156"
@@ -1970,7 +1970,7 @@
       "asignado": "Andy Roberto Mesta Gonzalez <andy.mesta@scisa.com.mx>",
       "fecha_creacion": "2026-12-10",
       "fecha_ultimo_cambio": "2026-12-11",
-      "dias_sin_actividad": 3,
+      "dias_sin_actividad": 4,
       "fecha_inicio": "2026-12-10",
       "fecha_objetivo": "2026-12-11",
       "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12724"
@@ -1979,71 +1979,15 @@
       "id": 12784,
       "titulo": "TRANSFINT: identificador, razón social, apellidos y nombre del cliente en mayúsculas y sin caracteres especiales",
       "tipo": "Bug",
-      "estado": "New",
+      "estado": "In Progress",
       "proyecto_azure": "BANKAOOL_GIT",
       "asignado": "Andy Roberto Mesta Gonzalez <andy.mesta@scisa.com.mx>",
       "fecha_creacion": "2026-12-14",
-      "fecha_ultimo_cambio": "2026-12-14",
+      "fecha_ultimo_cambio": "2026-12-15",
       "dias_sin_actividad": 0,
-      "fecha_inicio": "2026-12-14",
+      "fecha_inicio": "2026-12-15",
       "fecha_objetivo": "2026-12-15",
       "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12784"
-    },
-    {
-      "id": 12785,
-      "titulo": "Evitar cobros duplicados cuando falla el registro de movimientos en bitácora",
-      "tipo": "Bug",
-      "estado": "New",
-      "proyecto_azure": "BANKAOOL_GIT",
-      "asignado": "Brandon Ruiz <brandon.ruiz@scisa.com.mx>",
-      "fecha_creacion": "2026-12-14",
-      "fecha_ultimo_cambio": "2026-12-14",
-      "dias_sin_actividad": 0,
-      "fecha_inicio": "2026-12-14",
-      "fecha_objetivo": "2026-12-16",
-      "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12785"
-    },
-    {
-      "id": 12798,
-      "titulo": "Degradación en el proceso de Liquidación de Operaciones",
-      "tipo": "Bug",
-      "estado": "New",
-      "proyecto_azure": "BANKAOOL_GIT",
-      "asignado": "Brandon Ruiz <brandon.ruiz@scisa.com.mx>",
-      "fecha_creacion": "2026-12-14",
-      "fecha_ultimo_cambio": "2026-12-14",
-      "dias_sin_actividad": 0,
-      "fecha_inicio": "2026-12-14",
-      "fecha_objetivo": "2026-12-16",
-      "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12798"
-    },
-    {
-      "id": 12799,
-      "titulo": "Cambia solo Transferencias SIGLO (TRANSFINT): la columna 24, estado de nacimiento.",
-      "tipo": "Bug",
-      "estado": "New",
-      "proyecto_azure": "BANKAOOL_GIT",
-      "asignado": "Andy Roberto Mesta Gonzalez <andy.mesta@scisa.com.mx>",
-      "fecha_creacion": "2026-12-14",
-      "fecha_ultimo_cambio": "2026-12-14",
-      "dias_sin_actividad": 0,
-      "fecha_inicio": "2026-12-14",
-      "fecha_objetivo": "2026-12-14",
-      "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12799"
-    },
-    {
-      "id": 12804,
-      "titulo": "Cambia dos cosas: el XML de Transferencias CNBV (TIF), en los campos bic_aba y operacion_destino, y la columna 31 de TRANSFINT.",
-      "tipo": "Bug",
-      "estado": "New",
-      "proyecto_azure": "BANKAOOL_GIT",
-      "asignado": "Andy Roberto Mesta Gonzalez <andy.mesta@scisa.com.mx>",
-      "fecha_creacion": "2026-12-14",
-      "fecha_ultimo_cambio": "2026-12-14",
-      "dias_sin_actividad": 0,
-      "fecha_inicio": "2026-12-14",
-      "fecha_objetivo": "2026-12-14",
-      "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12804"
     },
     {
       "id": 12428,
@@ -2068,7 +2012,7 @@
       "asignado": "Raul Ponce <raul.ponce@scisa.com.mx>",
       "fecha_creacion": "2025-08-25",
       "fecha_ultimo_cambio": "2025-10-07",
-      "dias_sin_actividad": 433,
+      "dias_sin_actividad": 434,
       "fecha_inicio": "2025-09-01",
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/BRIDGECAPITAL_GIT/_workitems/edit/8970"
@@ -2082,7 +2026,7 @@
       "asignado": "Raul Ponce <raul.ponce@scisa.com.mx>",
       "fecha_creacion": "2025-08-25",
       "fecha_ultimo_cambio": "2025-10-07",
-      "dias_sin_actividad": 433,
+      "dias_sin_actividad": 434,
       "fecha_inicio": "2025-09-05",
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/BRIDGECAPITAL_GIT/_workitems/edit/8971"
@@ -2096,7 +2040,7 @@
       "asignado": "Raul Ponce <raul.ponce@scisa.com.mx>",
       "fecha_creacion": "2025-08-25",
       "fecha_ultimo_cambio": "2025-10-07",
-      "dias_sin_actividad": 433,
+      "dias_sin_actividad": 434,
       "fecha_inicio": "2025-09-05",
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/BRIDGECAPITAL_GIT/_workitems/edit/8972"
@@ -2138,7 +2082,7 @@
       "asignado": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
       "fecha_creacion": "2026-10-27",
       "fecha_ultimo_cambio": "2026-11-06",
-      "dias_sin_actividad": 38,
+      "dias_sin_actividad": 39,
       "fecha_inicio": "2026-10-27",
       "fecha_objetivo": "2026-10-28",
       "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12247"
@@ -2166,7 +2110,7 @@
       "asignado": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
       "fecha_creacion": "2026-11-13",
       "fecha_ultimo_cambio": "2026-11-18",
-      "dias_sin_actividad": 26,
+      "dias_sin_actividad": 27,
       "fecha_inicio": "2026-11-13",
       "fecha_objetivo": "2026-11-20",
       "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12422"
@@ -2222,7 +2166,7 @@
       "asignado": "Jairo Jahir Chavarria Maldonado <jairo.chavarria@scisa.com.mx>",
       "fecha_creacion": "2026-12-10",
       "fecha_ultimo_cambio": "2026-12-11",
-      "dias_sin_actividad": 3,
+      "dias_sin_actividad": 4,
       "fecha_inicio": "2026-12-10",
       "fecha_objetivo": "2026-12-14",
       "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12737"
@@ -2236,7 +2180,7 @@
       "asignado": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
       "fecha_creacion": "2026-09-15",
       "fecha_ultimo_cambio": "2026-09-29",
-      "dias_sin_actividad": 76,
+      "dias_sin_actividad": 77,
       "fecha_inicio": "2026-09-15",
       "fecha_objetivo": "2026-09-18",
       "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11874"
@@ -2334,7 +2278,7 @@
       "asignado": "Carlos Torres <carlos.torres@scisa.com.mx>",
       "fecha_creacion": "2025-06-10",
       "fecha_ultimo_cambio": "2026-07-01",
-      "dias_sin_actividad": 166,
+      "dias_sin_actividad": 167,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SCISA_FRAMEWORK_2013_GIT/_workitems/edit/8582"
@@ -2474,7 +2418,7 @@
       "asignado": "Emilio Garza <emilio.garza@scisa.com.mx>",
       "fecha_creacion": "2023-02-08",
       "fecha_ultimo_cambio": "2023-02-10",
-      "dias_sin_actividad": 1403,
+      "dias_sin_actividad": 1404,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/Alterna%20PROD/_workitems/edit/4381"
@@ -2488,7 +2432,7 @@
       "asignado": "Nancy Altamirano <nancy.altamirano@scisa.com.mx>",
       "fecha_creacion": "2023-02-08",
       "fecha_ultimo_cambio": "2023-02-08",
-      "dias_sin_actividad": 1405,
+      "dias_sin_actividad": 1406,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/Alterna%20PROD/_workitems/edit/4383"
@@ -2600,7 +2544,7 @@
       "asignado": null,
       "fecha_creacion": "2021-07-09",
       "fecha_ultimo_cambio": "2021-07-09",
-      "dias_sin_actividad": 1984,
+      "dias_sin_actividad": 1985,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/BANCREA_SIGLONET/_workitems/edit/2591"
@@ -2614,7 +2558,7 @@
       "asignado": null,
       "fecha_creacion": "2021-07-09",
       "fecha_ultimo_cambio": "2021-07-09",
-      "dias_sin_actividad": 1984,
+      "dias_sin_actividad": 1985,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/BANCREA_SIGLONET/_workitems/edit/2593"
@@ -2684,7 +2628,7 @@
       "asignado": "Nancy Altamirano <nancy.altamirano@scisa.com.mx>",
       "fecha_creacion": "2023-02-07",
       "fecha_ultimo_cambio": "2023-02-21",
-      "dias_sin_actividad": 1392,
+      "dias_sin_actividad": 1393,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/BURSAMETRICA%20Produccion/_workitems/edit/4376"
@@ -2712,7 +2656,7 @@
       "asignado": "Jesus Martínez <jesus.martinez@scisa.com.mx>",
       "fecha_creacion": "2023-05-30",
       "fecha_ultimo_cambio": "2023-05-30",
-      "dias_sin_actividad": 1294,
+      "dias_sin_actividad": 1295,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/BURSAMETRICA%20Produccion/_workitems/edit/4948"
@@ -2754,7 +2698,7 @@
       "asignado": "Jesus Martínez <jesus.martinez@scisa.com.mx>",
       "fecha_creacion": "2024-01-06",
       "fecha_ultimo_cambio": "2024-01-10",
-      "dias_sin_actividad": 1069,
+      "dias_sin_actividad": 1070,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/BURSAMETRICA%20Produccion/_workitems/edit/6189"
@@ -2824,7 +2768,7 @@
       "asignado": "Nayeli Hernandez <nayeli.hernandez@scisa.com.mx>",
       "fecha_creacion": "2021-03-22",
       "fecha_ultimo_cambio": "2021-04-26",
-      "dias_sin_actividad": 2058,
+      "dias_sin_actividad": 2059,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/GestorCFDI%20-%20GIT/_workitems/edit/2414"
@@ -2852,7 +2796,7 @@
       "asignado": null,
       "fecha_creacion": "2023-12-05",
       "fecha_ultimo_cambio": "2023-12-11",
-      "dias_sin_actividad": 1099,
+      "dias_sin_actividad": 1100,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/Monitor_Prices/_workitems/edit/6106"
@@ -2866,7 +2810,7 @@
       "asignado": "Jorge Arce <jorge.arce@scisa.com.mx>",
       "fecha_creacion": "2024-01-19",
       "fecha_ultimo_cambio": "2024-01-19",
-      "dias_sin_actividad": 1060,
+      "dias_sin_actividad": 1061,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/Monitor_Prices/_workitems/edit/6246"
@@ -2880,7 +2824,7 @@
       "asignado": "Ivan Gerardo Martínez Flores <ivan.martinez@scisa.com.mx>",
       "fecha_creacion": "2022-12-12",
       "fecha_ultimo_cambio": "2022-12-12",
-      "dias_sin_actividad": 1463,
+      "dias_sin_actividad": 1464,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/OLUFIN%20Produccion/_workitems/edit/4085"
@@ -2978,7 +2922,7 @@
       "asignado": "Alejandro Martinez <alexandro.martinez@scisa.com.mx>",
       "fecha_creacion": "2024-03-12",
       "fecha_ultimo_cambio": "2024-03-12",
-      "dias_sin_actividad": 1007,
+      "dias_sin_actividad": 1008,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SCISA_Authenticator/_workitems/edit/6509"
@@ -3076,7 +3020,7 @@
       "asignado": "Jose Saldana <jose.saldana@scisa.com.mx>",
       "fecha_creacion": "2024-08-19",
       "fecha_ultimo_cambio": "2024-08-21",
-      "dias_sin_actividad": 845,
+      "dias_sin_actividad": 846,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SCISA_Authenticator/_workitems/edit/7252"
@@ -3160,7 +3104,7 @@
       "asignado": "Gerardo Rendon <gerardo.rendon@scisa.com.mx>",
       "fecha_creacion": "2023-10-06",
       "fecha_ultimo_cambio": "2023-10-27",
-      "dias_sin_actividad": 1144,
+      "dias_sin_actividad": 1145,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SCISA_OKRs/_workitems/edit/5819"
@@ -3188,7 +3132,7 @@
       "asignado": "Carlos Torres <carlos.torres@scisa.com.mx>",
       "fecha_creacion": "2023-10-27",
       "fecha_ultimo_cambio": "2023-10-27",
-      "dias_sin_actividad": 1144,
+      "dias_sin_actividad": 1145,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SCISA_OKRs/_workitems/edit/5928"
@@ -3202,7 +3146,7 @@
       "asignado": "Ibrahim Esparza <ibrahim.esparza@scisa.com.mx>",
       "fecha_creacion": "2023-10-27",
       "fecha_ultimo_cambio": "2023-10-27",
-      "dias_sin_actividad": 1144,
+      "dias_sin_actividad": 1145,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SCISA_OKRs/_workitems/edit/5930"
@@ -3258,7 +3202,7 @@
       "asignado": "Antonio Fuentes <antonio.fuentes@scisa.com.mx>",
       "fecha_creacion": "2024-04-04",
       "fecha_ultimo_cambio": "2024-04-09",
-      "dias_sin_actividad": 979,
+      "dias_sin_actividad": 980,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SCISA_Security_Console_DotnetCore/_workitems/edit/6615"
@@ -3300,7 +3244,7 @@
       "asignado": "Nayeli Hernandez <nayeli.hernandez@scisa.com.mx>",
       "fecha_creacion": "2024-04-16",
       "fecha_ultimo_cambio": "2024-04-18",
-      "dias_sin_actividad": 970,
+      "dias_sin_actividad": 971,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SCISA_Security_Console_DotnetCore/_workitems/edit/6647"
@@ -3314,7 +3258,7 @@
       "asignado": "Gerardo Rendon <gerardo.rendon@scisa.com.mx>",
       "fecha_creacion": "2024-04-22",
       "fecha_ultimo_cambio": "2024-04-22",
-      "dias_sin_actividad": 966,
+      "dias_sin_actividad": 967,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SCISA_Security_Console_DotnetCore/_workitems/edit/6689"
@@ -3342,7 +3286,7 @@
       "asignado": "Carlos Torres <carlos.torres@scisa.com.mx>",
       "fecha_creacion": "2025-05-21",
       "fecha_ultimo_cambio": "2026-07-01",
-      "dias_sin_actividad": 166,
+      "dias_sin_actividad": 167,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SCISA_Security_Console_DotnetCore/_workitems/edit/8486"
@@ -3356,7 +3300,7 @@
       "asignado": "Noel Alejandro <noel.gonzalez@scisa.com.mx>",
       "fecha_creacion": "2025-07-18",
       "fecha_ultimo_cambio": "2025-07-18",
-      "dias_sin_actividad": 514,
+      "dias_sin_actividad": 515,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SCISA_Security_Console_DotnetCore/_workitems/edit/8781"
@@ -3412,7 +3356,7 @@
       "asignado": "Hervey Moreno <hervey.moreno@scisa.com.mx>",
       "fecha_creacion": "2025-09-11",
       "fecha_ultimo_cambio": "2025-11-05",
-      "dias_sin_actividad": 404,
+      "dias_sin_actividad": 405,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/9081"
@@ -3454,7 +3398,7 @@
       "asignado": null,
       "fecha_creacion": "2025-11-05",
       "fecha_ultimo_cambio": "2025-11-05",
-      "dias_sin_actividad": 404,
+      "dias_sin_actividad": 405,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/9335"
@@ -3468,7 +3412,7 @@
       "asignado": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
       "fecha_creacion": "2025-11-06",
       "fecha_ultimo_cambio": "2026-02-19",
-      "dias_sin_actividad": 298,
+      "dias_sin_actividad": 299,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/9351"
@@ -3482,7 +3426,7 @@
       "asignado": null,
       "fecha_creacion": "2025-11-06",
       "fecha_ultimo_cambio": "2025-11-06",
-      "dias_sin_actividad": 403,
+      "dias_sin_actividad": 404,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/9354"
@@ -3524,7 +3468,7 @@
       "asignado": "Jorge Arce <jorge.arce@scisa.com.mx>",
       "fecha_creacion": "2024-03-07",
       "fecha_ultimo_cambio": "2024-03-07",
-      "dias_sin_actividad": 1012,
+      "dias_sin_actividad": 1013,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SUMMA/_workitems/edit/6463"
@@ -3594,7 +3538,7 @@
       "asignado": "Carlos Torres <carlos.torres@scisa.com.mx>",
       "fecha_creacion": "2024-05-23",
       "fecha_ultimo_cambio": "2024-05-23",
-      "dias_sin_actividad": 935,
+      "dias_sin_actividad": 936,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SUMMA/_workitems/edit/6813"
@@ -3622,7 +3566,7 @@
       "asignado": "Alejandro Martinez <alexandro.martinez@scisa.com.mx>",
       "fecha_creacion": "2024-05-27",
       "fecha_ultimo_cambio": "2024-05-27",
-      "dias_sin_actividad": 931,
+      "dias_sin_actividad": 932,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SUMMA/_workitems/edit/6821"
@@ -3636,7 +3580,7 @@
       "asignado": "Alejandro Martinez <alexandro.martinez@scisa.com.mx>",
       "fecha_creacion": "2024-05-27",
       "fecha_ultimo_cambio": "2024-05-27",
-      "dias_sin_actividad": 931,
+      "dias_sin_actividad": 932,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SUMMA/_workitems/edit/6822"
@@ -3650,7 +3594,7 @@
       "asignado": "Gerardo Rendon <gerardo.rendon@scisa.com.mx>",
       "fecha_creacion": "2024-06-17",
       "fecha_ultimo_cambio": "2024-06-17",
-      "dias_sin_actividad": 910,
+      "dias_sin_actividad": 911,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SUMMA/_workitems/edit/6911"
@@ -3706,7 +3650,7 @@
       "asignado": "Jose Saldana <jose.saldana@scisa.com.mx>",
       "fecha_creacion": "2024-07-17",
       "fecha_ultimo_cambio": "2024-08-14",
-      "dias_sin_actividad": 852,
+      "dias_sin_actividad": 853,
       "fecha_inicio": "2024-08-06",
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SUMMA/_workitems/edit/7112"
@@ -3720,7 +3664,7 @@
       "asignado": "Noel Alejandro <noel.gonzalez@scisa.com.mx>",
       "fecha_creacion": "2024-07-18",
       "fecha_ultimo_cambio": "2024-07-18",
-      "dias_sin_actividad": 879,
+      "dias_sin_actividad": 880,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SUMMA/_workitems/edit/7116"
@@ -3748,7 +3692,7 @@
       "asignado": "Alejandro Martinez <alexandro.martinez@scisa.com.mx>",
       "fecha_creacion": "2024-08-22",
       "fecha_ultimo_cambio": "2024-08-22",
-      "dias_sin_actividad": 844,
+      "dias_sin_actividad": 845,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/SUMMA/_workitems/edit/7265"
@@ -3790,7 +3734,7 @@
       "asignado": "Noel Alejandro <noel.gonzalez@scisa.com.mx>",
       "fecha_creacion": "2024-07-05",
       "fecha_ultimo_cambio": "2024-08-01",
-      "dias_sin_actividad": 865,
+      "dias_sin_actividad": 866,
       "fecha_inicio": null,
       "fecha_objetivo": null,
       "url": "https://dev.azure.com/scisa/Scisa.Siglo.PLD.Importer/_workitems/edit/7029"
@@ -3802,7 +3746,7 @@
     "tickets_no_cubiertos": 0,
     "total_prs_pendientes": 11,
     "pr_mas_antiguo_dias": 60,
-    "total_tickets_sin_epic": 160,
+    "total_tickets_sin_epic": 156,
     "tickets_sin_epic_no_cubiertos": 0,
     "top_asignados_con_mas_tickets_estancados": [
       {
