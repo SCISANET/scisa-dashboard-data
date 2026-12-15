@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:04:21.272Z",
+  "generated_at": "2026-12-15T22:04:10.675Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -5164,6 +5164,19 @@
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12819",
           "total_hijos": 0,
           "hijos_cerrados": 0
+        },
+        {
+          "id": 12821,
+          "titulo": "[FEAT-SIGLONET-3.12.112] - Facturación - Facturación Automática: se debe ejecutar como job programado después del cierre del día, por lotes, con timeout configurable y reintentos dentro de una ventana",
+          "tipo": "Feature",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-15",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-22",
+          "asignado": "Gael Flores",
+          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12821",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
         }
       ]
     },
@@ -9242,9 +9255,9 @@
           "id": 12487,
           "titulo": "[RF-02] - Validaciones Bancarias",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Committed",
           "fecha_inicio": "2026-12-11",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-15",
           "fecha_objetivo": "2026-11-30",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12487",
@@ -15719,7 +15732,7 @@
           "id": 12635,
           "titulo": "[RF-02] - Desarrollo del componente clasificador de mensajes",
           "tipo": "Feature",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-10",
           "fecha_fin": "2026-12-14",
           "fecha_objetivo": "2026-12-09",
@@ -15732,9 +15745,9 @@
           "id": 12636,
           "titulo": "[RF-03] - Registro del componente en la aplicación",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Committed",
           "fecha_inicio": "2026-12-14",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-15",
           "fecha_objetivo": "2026-12-11",
           "asignado": "Michael Albertini González González",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12636",
