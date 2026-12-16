@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:12:48.793Z",
+  "generated_at": "2026-12-16T19:25:54.086Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -1856,6 +1856,12 @@
       "lider_email": "raul.gonzalez@scisa.com.mx"
     },
     {
+      "epic_id": 12834,
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "lider_nombre": "Brandon Ruiz",
+      "lider_email": "brandon.ruiz@scisa.com.mx"
+    },
+    {
       "epic_id": 3742,
       "proyecto_azure": "SCISA_FRAMEWORK_2013_GIT",
       "lider_nombre": null,
@@ -2040,6 +2046,12 @@
       "proyecto_azure": "Monitor_Prices",
       "lider_nombre": "Andy Roberto Mesta Gonzalez",
       "lider_email": "andy.mesta@scisa.com.mx"
+    },
+    {
+      "epic_id": 12830,
+      "proyecto_azure": "Monitor_Prices",
+      "lider_nombre": "Brandon Ruiz",
+      "lider_email": "brandon.ruiz@scisa.com.mx"
     },
     {
       "epic_id": 4485,
@@ -2643,6 +2655,12 @@
     },
     {
       "epic_id": 11005,
+      "proyecto_azure": "SCISA_Utilities",
+      "lider_nombre": null,
+      "lider_email": null
+    },
+    {
+      "epic_id": 12823,
       "proyecto_azure": "SCISA_Utilities",
       "lider_nombre": null,
       "lider_email": null
