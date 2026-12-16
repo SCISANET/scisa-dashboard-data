@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:15:29",
+  "generated_at": "2026-12-16T19:27:17",
   "fuente": "https://scisa.visualstudio.com/SCISA_Common_IA/_git/SCISA_Metricas?path=/auditorias",
   "catalogo_errores": [
     {
@@ -119,7 +119,7 @@
     }
   ],
   "resumen": {
-    "total_hallazgos": 682,
+    "total_hallazgos": 683,
     "total_prs_analizados": 119,
     "total_autores": 24,
     "calificacion_promedio_global": 92.6,
@@ -138,7 +138,7 @@
     "async": 3,
     "no_changelog_summary": 24,
     "changelog_sin_ticket": 38,
-    "changelog_version": 15,
+    "changelog_version": 16,
     "null_sin_validar": 13,
     "sql_sin_parametrizar": 2,
     "limites": 20,
@@ -166,7 +166,7 @@
     "Scisa.Identity.Server": 21,
     "BANCREA_GIT": 19,
     "PLDNET_Actinver": 2,
-    "SIGLONET_Bankaool": 137,
+    "SIGLONET_Bankaool": 138,
     "FIX_Engine_BaseLine": 4,
     "SCISA_SIGLO_PLDNet": 197,
     "SIA_FRONT": 34,
@@ -1053,13 +1053,13 @@
     {
       "autor": "Andy Roberto Mesta Gonzalez",
       "email": "andy.mesta@scisa.com.mx",
-      "hallazgos": 54,
+      "hallazgos": 55,
       "bugs": 10,
       "posibles_bugs": 21,
       "estandar": 11,
-      "sugerencias": 12,
+      "sugerencias": 13,
       "prs_revisados": 15,
-      "promedio_hallazgos_por_pr": 3.6,
+      "promedio_hallazgos_por_pr": 3.7,
       "promedio_iteraciones_por_pr": 2.1,
       "resueltos_sin_corregir": 2,
       "ultima_fecha_pr": "2026-12-16",
@@ -1071,7 +1071,7 @@
         "otro",
         "codigo_duplicado"
       ],
-      "calificacion_bot_promedio": 87.7,
+      "calificacion_bot_promedio": 90.6,
       "complejidad_predominante": "Alta",
       "lineas_agregadas": 5219,
       "lineas_eliminadas": 716,
@@ -1087,7 +1087,7 @@
         "excepciones": 1,
         "no_changelog_summary": 5,
         "changelog_sin_ticket": 4,
-        "changelog_version": 3,
+        "changelog_version": 4,
         "null_sin_validar": 1,
         "magic_values": 1,
         "no_lock": 1,
@@ -1114,7 +1114,7 @@
         },
         {
           "mes": "2026-12",
-          "hallazgos": 50,
+          "hallazgos": 51,
           "prs": 15,
           "calificacion_mes": 94,
           "categoria_top": "bug_logico",
@@ -1172,10 +1172,10 @@
         },
         {
           "fecha": "2026-12-16",
-          "hallazgos": 4,
+          "hallazgos": 5,
           "prs": 2,
           "calificacion_dia": 95,
-          "categoria_top": "no_changelog_summary"
+          "categoria_top": "changelog_version"
         }
       ],
       "percentil_peor_equipo": 42
@@ -4836,15 +4836,15 @@
       "repo": "SIGLONET_Bankaool",
       "pr": "8248",
       "mes": "2026-12",
-      "fecha": "2026-12-16 12:38",
+      "fecha": "2026-12-16 13:25",
       "autor": "Andy Roberto Mesta Gonzalez",
       "autor_email": "andy.mesta@scisa.com.mx",
       "iteracion": 2,
-      "calificacion_bot": 49,
+      "calificacion_bot": 92,
       "complejidad": "Media",
-      "bugs": 1,
+      "bugs": 0,
       "posibles_bugs": 0,
-      "estandares": 1,
+      "estandares": 0,
       "archivos": 7,
       "lineas_agregadas": 97,
       "lineas_eliminadas": 33,
@@ -17172,6 +17172,24 @@
       "mensaje": "Error de CHANGELOG: changelog_sin_ticket",
       "estado_comentario": null,
       "resuelto_sin_corregir": null
+    },
+    {
+      "fecha": "2026-12-16 13:25",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8248",
+      "iteracion": "2",
+      "autor": "Andy Roberto Mesta Gonzalez",
+      "tipo": "changelog",
+      "categoria": "changelog_version",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Solution Items/CHANGELOG.md",
+      "linea": "",
+      "mensaje": "Error de CHANGELOG: changelog_version",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
     }
   ]
 }
