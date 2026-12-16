@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:15:55.356Z",
+  "generated_at": "2026-12-16T19:27:41.936Z",
   "proyectos_incluidos": [
     "ACTINVER_GIT",
     "AFIRME_GIT",
@@ -5274,7 +5274,7 @@
       "fecha_creacion": "2018-12-04T18:55:16.67Z",
       "fecha_objetivo": null,
       "fecha_cambio_estado": "2018-12-19T19:21:00.443Z",
-      "dias_en_estado": 2918,
+      "dias_en_estado": 2919,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SCISA%20SigloNet%20Front%20Branches/_workitems/edit/583"
     },
@@ -16322,7 +16322,7 @@
       "fecha_creacion": "2024-01-15T19:21:10.003Z",
       "fecha_objetivo": null,
       "fecha_cambio_estado": "2024-01-15T19:21:10.003Z",
-      "dias_en_estado": 1065,
+      "dias_en_estado": 1066,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/6224"
     },
@@ -16418,7 +16418,7 @@
       "fecha_creacion": "2024-01-23T23:29:43.81Z",
       "fecha_objetivo": null,
       "fecha_cambio_estado": "2024-01-25T19:24:55.67Z",
-      "dias_en_estado": 1055,
+      "dias_en_estado": 1056,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/6256"
     },
@@ -16567,6 +16567,38 @@
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/6177"
     },
     {
+      "id": 6404,
+      "titulo": "[SigloNetPruebas] Escenarios de validación -  Guardar/Guardar y completar test",
+      "tipo": "Feature",
+      "estado": "New",
+      "proyecto_azure": "SCISA_SIGLONET_WEB",
+      "asignado": "Nayeli Hernandez",
+      "revisor": null,
+      "epic_id": null,
+      "fecha_creacion": "2024-02-26T19:21:43.31Z",
+      "fecha_objetivo": "2024-02-28T06:00:00Z",
+      "fecha_cambio_estado": "2024-02-26T19:21:43.31Z",
+      "dias_en_estado": 1024,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/6404"
+    },
+    {
+      "id": 6405,
+      "titulo": "Documentación de Matriz de pruebas",
+      "tipo": "Task",
+      "estado": "To Do",
+      "proyecto_azure": "SCISA_SIGLONET_WEB",
+      "asignado": "Nayeli Hernandez",
+      "revisor": null,
+      "epic_id": null,
+      "fecha_creacion": "2024-02-26T19:26:09.803Z",
+      "fecha_objetivo": "2024-02-29T06:00:00Z",
+      "fecha_cambio_estado": "2024-02-26T19:26:09.803Z",
+      "dias_en_estado": 1024,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/6405"
+    },
+    {
       "id": 5693,
       "titulo": "Guardar actividades con un formato de CSV",
       "tipo": "Epic",
@@ -16599,22 +16631,6 @@
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/6271"
     },
     {
-      "id": 6404,
-      "titulo": "[SigloNetPruebas] Escenarios de validación -  Guardar/Guardar y completar test",
-      "tipo": "Feature",
-      "estado": "New",
-      "proyecto_azure": "SCISA_SIGLONET_WEB",
-      "asignado": "Nayeli Hernandez",
-      "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2024-02-26T19:21:43.31Z",
-      "fecha_objetivo": "2024-02-28T06:00:00Z",
-      "fecha_cambio_estado": "2024-02-26T19:21:43.31Z",
-      "dias_en_estado": 1023,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/6404"
-    },
-    {
       "id": 6410,
       "titulo": "Mejora de Identity a SIGLO WEB ",
       "tipo": "Feature",
@@ -16645,22 +16661,6 @@
       "dias_en_estado": 1023,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/6352"
-    },
-    {
-      "id": 6405,
-      "titulo": "Documentación de Matriz de pruebas",
-      "tipo": "Task",
-      "estado": "To Do",
-      "proyecto_azure": "SCISA_SIGLONET_WEB",
-      "asignado": "Nayeli Hernandez",
-      "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2024-02-26T19:26:09.803Z",
-      "fecha_objetivo": "2024-02-29T06:00:00Z",
-      "fecha_cambio_estado": "2024-02-26T19:26:09.803Z",
-      "dias_en_estado": 1023,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/6405"
     },
     {
       "id": 6406,
@@ -17954,7 +17954,7 @@
       "fecha_creacion": "2024-08-19T19:25:07.84Z",
       "fecha_objetivo": null,
       "fecha_cambio_estado": "2024-08-19T19:25:07.84Z",
-      "dias_en_estado": 848,
+      "dias_en_estado": 849,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SCISA_Authenticator/_workitems/edit/7252"
     },
@@ -19911,6 +19911,54 @@
       "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/10504"
     },
     {
+      "id": 9781,
+      "titulo": "SCISA_03034 [SIT-2060] - Migración SIGLO a Mulesoft",
+      "tipo": "Epic",
+      "estado": "Done",
+      "proyecto_azure": "ACTINVER_GIT",
+      "asignado": "Claudia Loya",
+      "revisor": null,
+      "epic_id": null,
+      "fecha_creacion": "2026-02-05T18:04:55.75Z",
+      "fecha_objetivo": null,
+      "fecha_cambio_estado": "2026-04-16T19:15:50.533Z",
+      "dias_en_estado": 244,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/9781"
+    },
+    {
+      "id": 9859,
+      "titulo": "SCISA_03036 - VAR En línea",
+      "tipo": "Epic",
+      "estado": "Done",
+      "proyecto_azure": "ACTINVER_GIT",
+      "asignado": null,
+      "revisor": null,
+      "epic_id": null,
+      "fecha_creacion": "2026-02-12T22:38:04.383Z",
+      "fecha_objetivo": null,
+      "fecha_cambio_estado": "2026-04-16T19:15:37.997Z",
+      "dias_en_estado": 244,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/9859"
+    },
+    {
+      "id": 10021,
+      "titulo": "SCISA_03016",
+      "tipo": "Epic",
+      "estado": "Done",
+      "proyecto_azure": "ACTINVER_GIT",
+      "asignado": "Jesus Martínez",
+      "revisor": "Nayeli Hernandez",
+      "epic_id": null,
+      "fecha_creacion": "2026-02-25T15:54:50.327Z",
+      "fecha_objetivo": null,
+      "fecha_cambio_estado": "2026-04-16T19:16:17.903Z",
+      "dias_en_estado": 244,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/10021"
+    },
+    {
       "id": 10083,
       "titulo": "SCISA_03109_Cambio Alcance SIT-2129 Fase II",
       "tipo": "Epic",
@@ -19957,54 +20005,6 @@
       "dias_en_estado": 244,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/10632"
-    },
-    {
-      "id": 9781,
-      "titulo": "SCISA_03034 [SIT-2060] - Migración SIGLO a Mulesoft",
-      "tipo": "Epic",
-      "estado": "Done",
-      "proyecto_azure": "ACTINVER_GIT",
-      "asignado": "Claudia Loya",
-      "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2026-02-05T18:04:55.75Z",
-      "fecha_objetivo": null,
-      "fecha_cambio_estado": "2026-04-16T19:15:50.533Z",
-      "dias_en_estado": 243,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/9781"
-    },
-    {
-      "id": 9859,
-      "titulo": "SCISA_03036 - VAR En línea",
-      "tipo": "Epic",
-      "estado": "Done",
-      "proyecto_azure": "ACTINVER_GIT",
-      "asignado": null,
-      "revisor": null,
-      "epic_id": null,
-      "fecha_creacion": "2026-02-12T22:38:04.383Z",
-      "fecha_objetivo": null,
-      "fecha_cambio_estado": "2026-04-16T19:15:37.997Z",
-      "dias_en_estado": 243,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/9859"
-    },
-    {
-      "id": 10021,
-      "titulo": "SCISA_03016",
-      "tipo": "Epic",
-      "estado": "Done",
-      "proyecto_azure": "ACTINVER_GIT",
-      "asignado": "Jesus Martínez",
-      "revisor": "Nayeli Hernandez",
-      "epic_id": null,
-      "fecha_creacion": "2026-02-25T15:54:50.327Z",
-      "fecha_objetivo": null,
-      "fecha_cambio_estado": "2026-04-16T19:16:17.903Z",
-      "dias_en_estado": 243,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/10021"
     },
     {
       "id": 10325,
@@ -21782,7 +21782,7 @@
       "fecha_creacion": "2026-06-11T19:26:17.177Z",
       "fecha_objetivo": "2026-06-13T06:00:00Z",
       "fecha_cambio_estado": "2026-06-11T19:26:17.177Z",
-      "dias_en_estado": 187,
+      "dias_en_estado": 188,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11166"
     },
@@ -22994,7 +22994,7 @@
       "fecha_creacion": "2026-04-28T17:26:46.49Z",
       "fecha_objetivo": "2026-05-08T06:00:00Z",
       "fecha_cambio_estado": "2026-08-28T19:24:04.623Z",
-      "dias_en_estado": 109,
+      "dias_en_estado": 110,
       "comentarios": {
         "texto": "@Misael Sebastián Sarmiento que paso con este ticket?",
         "autor": "Brandon Ruiz",
@@ -23210,7 +23210,7 @@
       "fecha_creacion": "2026-08-29T00:08:34.973Z",
       "fecha_objetivo": "2026-09-04T06:00:00Z",
       "fecha_cambio_estado": "2026-09-08T19:20:57.713Z",
-      "dias_en_estado": 98,
+      "dias_en_estado": 99,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11790"
     },
@@ -23647,6 +23647,22 @@
       "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/11861"
     },
     {
+      "id": 12055,
+      "titulo": "Error Instrucciones Exportar Deal: Carta Pactada PDF",
+      "tipo": "Bug",
+      "estado": "In Progress",
+      "proyecto_azure": "BancoBase_GIT",
+      "asignado": "Daniel Gonzalez",
+      "revisor": null,
+      "epic_id": 12056,
+      "fecha_creacion": "2026-10-07T16:39:41.933Z",
+      "fecha_objetivo": "2026-10-07T16:39:00Z",
+      "fecha_cambio_estado": "2026-10-07T19:17:28.07Z",
+      "dias_en_estado": 70,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/12055"
+    },
+    {
       "id": 12056,
       "titulo": "V.2.5.1",
       "tipo": "Epic",
@@ -23693,22 +23709,6 @@
       "dias_en_estado": 70,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/11989"
-    },
-    {
-      "id": 12055,
-      "titulo": "Error Instrucciones Exportar Deal: Carta Pactada PDF",
-      "tipo": "Bug",
-      "estado": "In Progress",
-      "proyecto_azure": "BancoBase_GIT",
-      "asignado": "Daniel Gonzalez",
-      "revisor": null,
-      "epic_id": 12056,
-      "fecha_creacion": "2026-10-07T16:39:41.933Z",
-      "fecha_objetivo": "2026-10-07T16:39:00Z",
-      "fecha_cambio_estado": "2026-10-07T19:17:28.07Z",
-      "dias_en_estado": 69,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/12055"
     },
     {
       "id": 12076,
@@ -24495,6 +24495,22 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12407"
     },
     {
+      "id": 12235,
+      "titulo": "SCISA_03484",
+      "tipo": "Epic",
+      "estado": "Done",
+      "proyecto_azure": "PLDNet Bancrea",
+      "asignado": "Jesury Garcia",
+      "revisor": "Raul Ponce",
+      "epic_id": null,
+      "fecha_creacion": "2026-10-27T15:03:36.773Z",
+      "fecha_objetivo": "2026-11-06T06:00:00Z",
+      "fecha_cambio_estado": "2026-11-13T19:25:07.49Z",
+      "dias_en_estado": 33,
+      "comentarios": null,
+      "url": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12235"
+    },
+    {
       "id": 12391,
       "titulo": "V.3.12.108: Integración y Resolución de Errores Críticos, Altos Postproducción",
       "tipo": "Epic",
@@ -24525,22 +24541,6 @@
       "dias_en_estado": 32,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12422"
-    },
-    {
-      "id": 12235,
-      "titulo": "SCISA_03484",
-      "tipo": "Epic",
-      "estado": "Done",
-      "proyecto_azure": "PLDNet Bancrea",
-      "asignado": "Jesury Garcia",
-      "revisor": "Raul Ponce",
-      "epic_id": null,
-      "fecha_creacion": "2026-10-27T15:03:36.773Z",
-      "fecha_objetivo": "2026-11-06T06:00:00Z",
-      "fecha_cambio_estado": "2026-11-13T19:25:07.49Z",
-      "dias_en_estado": 32,
-      "comentarios": null,
-      "url": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12235"
     },
     {
       "id": 12428,
@@ -25502,7 +25502,7 @@
       "fecha_creacion": "2026-05-21T18:18:32.173Z",
       "fecha_objetivo": null,
       "fecha_cambio_estado": "2026-12-02T19:16:37.207Z",
-      "dias_en_estado": 13,
+      "dias_en_estado": 14,
       "comentarios": null,
       "url": "https://scisa.visualstudio.com/SCISA_Utilities/_workitems/edit/11007"
     },
