@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:09:21.997Z",
+  "generated_at": "2026-12-16T19:14:26.352Z",
   "clickup_tasks": [
     {
       "id": "17tq1aefk7u",
@@ -28497,10 +28497,10 @@
     },
     {
       "empleado": "23",
-      "total_horas": 10380.5,
-      "num_registros": 5255,
-      "promedio_horas_registro": 1.98,
-      "pct_descripciones_unicas": 33.47,
+      "total_horas": 10381.25,
+      "num_registros": 5257,
+      "promedio_horas_registro": 1.97,
+      "pct_descripciones_unicas": 33.46,
       "top_descripciones_repetidas": [
         {
           "desc": "Preparando ambiente Virtual para Pruebas",
@@ -28560,7 +28560,7 @@
         "2025-08": 212,
         "2025-07": 232,
         "2026-06": 212.75,
-        "2026-12": 119.75,
+        "2026-12": 120.5,
         "2023-04": 203.5,
         "2026-01": 219.75,
         "2026-05": 212
@@ -29446,14 +29446,14 @@
     },
     {
       "empleado": "68",
-      "total_horas": 9850,
-      "num_registros": 2600,
-      "promedio_horas_registro": 3.79,
-      "pct_descripciones_unicas": 40.62,
+      "total_horas": 9853,
+      "num_registros": 2604,
+      "promedio_horas_registro": 3.78,
+      "pct_descripciones_unicas": 40.59,
       "top_descripciones_repetidas": [
         {
           "desc": "LLENADO DE REPORTE DE HORAS",
-          "count": 130
+          "count": 131
         },
         {
           "desc": "Vacaciones / Incapacidades",
@@ -29488,7 +29488,7 @@
         "2023-04": 200,
         "2026-08": 186,
         "2023-09": 217,
-        "2026-12": 91.25,
+        "2026-12": 94.25,
         "2024-01": 230,
         "2024-09": 211,
         "2025-04": 201.5,
@@ -31559,10 +31559,10 @@
     },
     {
       "empleado": "131",
-      "total_horas": 2514.75,
-      "num_registros": 1327,
+      "total_horas": 2523,
+      "num_registros": 1331,
       "promedio_horas_registro": 1.9,
-      "pct_descripciones_unicas": 50.11,
+      "pct_descripciones_unicas": 50.19,
       "top_descripciones_repetidas": [
         {
           "desc": "Meetup R&D",
@@ -31589,7 +31589,7 @@
         "2026-03": 176,
         "2026-06": 181,
         "2026-08": 168.08,
-        "2026-12": 98,
+        "2026-12": 106.25,
         "2026-01": 177.75,
         "2026-05": 173.75,
         "2025-10": 91
@@ -31993,17 +31993,17 @@
     },
     {
       "empleado": "E23",
-      "total_horas": 369.5,
-      "num_registros": 166,
-      "promedio_horas_registro": 2.23,
-      "pct_descripciones_unicas": 35.54,
+      "total_horas": 374.25,
+      "num_registros": 174,
+      "promedio_horas_registro": 2.15,
+      "pct_descripciones_unicas": 35.06,
       "top_descripciones_repetidas": [
         {
-          "desc": "Documentación del manual de usuario de la aplicación",
+          "desc": "#12598 | [Backend] Módulo OKR: objetivos, resultados clave, historial mensual, evidencias y estado calculado",
           "count": 11
         },
         {
-          "desc": "#12598 | [Backend] Módulo OKR: objetivos, resultados clave, historial mensual, evidencias y estado calculado",
+          "desc": "Documentación del manual de usuario de la aplicación",
           "count": 11
         },
         {
@@ -32014,7 +32014,7 @@
       "por_mes": {
         "2026-10": 120,
         "2026-11": 168,
-        "2026-12": 81.5
+        "2026-12": 86.25
       }
     },
     {
@@ -32045,10 +32045,10 @@
     },
     {
       "empleado": "E25",
-      "total_horas": 333.25,
-      "num_registros": 136,
-      "promedio_horas_registro": 2.45,
-      "pct_descripciones_unicas": 48.53,
+      "total_horas": 344.75,
+      "num_registros": 143,
+      "promedio_horas_registro": 2.41,
+      "pct_descripciones_unicas": 50.35,
       "top_descripciones_repetidas": [
         {
           "desc": "Daily meet",
@@ -32064,7 +32064,7 @@
         }
       ],
       "por_mes": {
-        "2026-12": 95,
+        "2026-12": 106.5,
         "2026-11": 190,
         "2026-10": 48.25
       }
@@ -32745,18 +32745,18 @@
     },
     {
       "empleado": "P42",
-      "total_horas": 183,
-      "num_registros": 50,
-      "promedio_horas_registro": 3.66,
-      "pct_descripciones_unicas": 16,
+      "total_horas": 203,
+      "num_registros": 55,
+      "promedio_horas_registro": 3.69,
+      "pct_descripciones_unicas": 14.55,
       "top_descripciones_repetidas": [
+        {
+          "desc": "Mejoras Multi Tenant",
+          "count": 19
+        },
         {
           "desc": "Tablero Planeacion Estrategica",
           "count": 18
-        },
-        {
-          "desc": "Mejoras Multi Tenant",
-          "count": 14
         },
         {
           "desc": "Daily meet",
@@ -32764,7 +32764,7 @@
         }
       ],
       "por_mes": {
-        "2026-12": 25,
+        "2026-12": 45,
         "2026-10": 69,
         "2026-11": 89
       }
@@ -33228,15 +33228,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2689",
-      "categoria": "ANL",
-      "horas": 0.25,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2922",
       "categoria": "SOP",
       "horas": 11,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2689",
+      "categoria": "ANL",
+      "horas": 0.25,
       "clickup_match": null
     },
     {
@@ -33702,15 +33702,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3017",
-      "categoria": "OTR",
-      "horas": 62.75,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3366",
       "categoria": "SOP",
       "horas": 15.5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3017",
+      "categoria": "OTR",
+      "horas": 62.75,
       "clickup_match": null
     },
     {
@@ -34404,15 +34404,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3117",
-      "categoria": "SOP",
-      "horas": 4.25,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2609",
       "categoria": "ADV",
       "horas": 1.5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3117",
+      "categoria": "SOP",
+      "horas": 4.25,
       "clickup_match": null
     },
     {
@@ -34646,7 +34646,7 @@
     {
       "id_proyecto": "3555",
       "categoria": "ANL",
-      "horas": 1,
+      "horas": 9.25,
       "clickup_match": null
     },
     {
@@ -35484,15 +35484,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2637",
-      "categoria": "DEV",
-      "horas": 1.25,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2437",
       "categoria": "DEV",
       "horas": 75.75,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2637",
+      "categoria": "DEV",
+      "horas": 1.25,
       "clickup_match": null
     },
     {
@@ -36174,15 +36174,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2552",
-      "categoria": "DEV",
-      "horas": 0.75,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2591",
       "categoria": "ADM",
       "horas": 2.25,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2552",
+      "categoria": "DEV",
+      "horas": 0.75,
       "clickup_match": null
     },
     {
@@ -36732,12 +36732,6 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2553",
-      "categoria": "DOC",
-      "horas": 1,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2570",
       "categoria": "SOP",
       "horas": 13.5,
@@ -36747,6 +36741,12 @@
       "id_proyecto": "2527",
       "categoria": "IMP",
       "horas": 11,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2553",
+      "categoria": "DOC",
+      "horas": 1,
       "clickup_match": null
     },
     {
@@ -37578,12 +37578,6 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3069",
-      "categoria": "OTR",
-      "horas": 4,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3546",
       "categoria": "ANL",
       "horas": 10.5,
@@ -37593,6 +37587,12 @@
       "id_proyecto": "2627",
       "categoria": "ADV",
       "horas": 10,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3069",
+      "categoria": "OTR",
+      "horas": 4,
       "clickup_match": null
     },
     {
@@ -38274,15 +38274,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2959",
-      "categoria": "ANL",
-      "horas": 83.75,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3373",
       "categoria": "ADM",
       "horas": 0.25,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2959",
+      "categoria": "ANL",
+      "horas": 83.75,
       "clickup_match": null
     },
     {
@@ -38370,15 +38370,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2952",
-      "categoria": "ADM",
-      "horas": 14.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "1471",
       "categoria": "OTR",
       "horas": 27.75,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2952",
+      "categoria": "ADM",
+      "horas": 14.5,
       "clickup_match": null
     },
     {
@@ -39084,15 +39084,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3005",
-      "categoria": "DOC",
-      "horas": 13.33,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2713",
       "categoria": "SOP",
       "horas": 46.25,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3005",
+      "categoria": "DOC",
+      "horas": 13.33,
       "clickup_match": null
     },
     {
@@ -39198,15 +39198,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3221",
-      "categoria": "SOP",
-      "horas": 85,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2665",
       "categoria": "TST",
       "horas": 1.75,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3221",
+      "categoria": "SOP",
+      "horas": 85,
       "clickup_match": null
     },
     {
@@ -40062,15 +40062,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3011",
-      "categoria": "No aplica",
-      "horas": 27.75,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3280",
       "categoria": "DOC",
       "horas": 0.75,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3011",
+      "categoria": "No aplica",
+      "horas": 27.75,
       "clickup_match": null
     },
     {
@@ -40932,15 +40932,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2955",
-      "categoria": "TST",
-      "horas": 21,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3541",
       "categoria": "ADV",
       "horas": 3,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2955",
+      "categoria": "TST",
+      "horas": 21,
       "clickup_match": null
     },
     {
@@ -40998,15 +40998,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3258",
-      "categoria": "No aplica",
-      "horas": 5.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2803",
       "categoria": "CCE",
       "horas": 1,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3258",
+      "categoria": "No aplica",
+      "horas": 5.5,
       "clickup_match": null
     },
     {
@@ -41412,15 +41412,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2878",
-      "categoria": "No aplica",
-      "horas": 4,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2639",
       "categoria": "ADM",
       "horas": 28.5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2878",
+      "categoria": "No aplica",
+      "horas": 4,
       "clickup_match": null
     },
     {
@@ -41604,15 +41604,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3175",
-      "categoria": "ANL",
-      "horas": 21.25,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3265",
       "categoria": "OTR",
       "horas": 1,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3175",
+      "categoria": "ANL",
+      "horas": 21.25,
       "clickup_match": null
     },
     {
@@ -41966,7 +41966,7 @@
     {
       "id_proyecto": "3454",
       "categoria": "ANL",
-      "horas": 86.5,
+      "horas": 96.25,
       "clickup_match": null
     },
     {
@@ -42138,15 +42138,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3137",
-      "categoria": "ANL",
-      "horas": 37.75,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2856",
       "categoria": "ADM",
       "horas": 12.47,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3137",
+      "categoria": "ANL",
+      "horas": 37.75,
       "clickup_match": null
     },
     {
@@ -42330,15 +42330,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2824",
-      "categoria": "DOC",
-      "horas": 13.83,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2945",
       "categoria": "ANL",
       "horas": 6.5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2824",
+      "categoria": "DOC",
+      "horas": 13.83,
       "clickup_match": null
     },
     {
@@ -42402,15 +42402,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3122",
-      "categoria": "ADM",
-      "horas": 5.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3047",
       "categoria": "DEV",
       "horas": 173,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3122",
+      "categoria": "ADM",
+      "horas": 5.5,
       "clickup_match": null
     },
     {
@@ -42642,15 +42642,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2869",
-      "categoria": "DOC",
-      "horas": 12,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3249",
       "categoria": "TST",
       "horas": 9.25,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2869",
+      "categoria": "DOC",
+      "horas": 12,
       "clickup_match": null
     },
     {
@@ -42756,15 +42756,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2864",
-      "categoria": "ANL",
-      "horas": 0.58,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2571",
       "categoria": "DEV",
       "horas": 30.25,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2864",
+      "categoria": "ANL",
+      "horas": 0.58,
       "clickup_match": null
     },
     {
@@ -43506,15 +43506,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2637",
-      "categoria": "IMP",
-      "horas": 0.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3077",
       "categoria": "ADM",
       "horas": 1.25,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2637",
+      "categoria": "IMP",
+      "horas": 0.5,
       "clickup_match": null
     },
     {
@@ -43526,7 +43526,7 @@
     {
       "id_proyecto": "3300",
       "categoria": "ADM",
-      "horas": 1127.57,
+      "horas": 1131.57,
       "clickup_match": null
     },
     {
@@ -44850,15 +44850,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2981",
-      "categoria": "ANL",
-      "horas": 6,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2663",
       "categoria": "OFI",
       "horas": 9,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2981",
+      "categoria": "ANL",
+      "horas": 6,
       "clickup_match": null
     },
     {
@@ -44898,15 +44898,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3000",
-      "categoria": "ADM",
-      "horas": 1.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2731",
       "categoria": "DOC",
       "horas": 77.67,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3000",
+      "categoria": "ADM",
+      "horas": 1.5,
       "clickup_match": null
     },
     {
@@ -45032,7 +45032,7 @@
     {
       "id_proyecto": "3302",
       "categoria": "OTR",
-      "horas": 370.5,
+      "horas": 371.75,
       "clickup_match": null
     },
     {
@@ -45360,15 +45360,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2955",
-      "categoria": "DOC",
-      "horas": 20.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2414",
       "categoria": "TST",
       "horas": 10,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2955",
+      "categoria": "DOC",
+      "horas": 20.5,
       "clickup_match": null
     },
     {
@@ -46260,15 +46260,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2858",
-      "categoria": "DEV",
-      "horas": 3.65,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2526",
       "categoria": "ADM",
       "horas": 664.5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2858",
+      "categoria": "DEV",
+      "horas": 3.65,
       "clickup_match": null
     },
     {
@@ -46416,15 +46416,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3090",
-      "categoria": "No aplica",
-      "horas": 1.75,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3360",
       "categoria": "PTC",
       "horas": 1,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3090",
+      "categoria": "No aplica",
+      "horas": 1.75,
       "clickup_match": null
     },
     {
@@ -46668,15 +46668,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2855",
-      "categoria": "TST",
-      "horas": 22.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2684",
       "categoria": "ANL",
       "horas": 1,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2855",
+      "categoria": "TST",
+      "horas": 22.5,
       "clickup_match": null
     },
     {
@@ -47244,12 +47244,6 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2981",
-      "categoria": "CCI",
-      "horas": 4,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3131",
       "categoria": "DEV",
       "horas": 3,
@@ -47259,6 +47253,12 @@
       "id_proyecto": "2556",
       "categoria": "ANL",
       "horas": 236.42,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2981",
+      "categoria": "CCI",
+      "horas": 4,
       "clickup_match": null
     },
     {
@@ -47718,15 +47718,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3299",
-      "categoria": "SOP",
-      "horas": 25,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2660",
       "categoria": "CCI",
       "horas": 4,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3299",
+      "categoria": "SOP",
+      "horas": 25,
       "clickup_match": null
     },
     {
@@ -48138,15 +48138,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2861",
-      "categoria": "IMP",
-      "horas": 0.58,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2650",
       "categoria": "ADM",
       "horas": 6.53,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2861",
+      "categoria": "IMP",
+      "horas": 0.58,
       "clickup_match": null
     },
     {
@@ -48186,15 +48186,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2553",
-      "categoria": "IMP",
-      "horas": 0.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2307",
       "categoria": "TST",
       "horas": 4.25,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2553",
+      "categoria": "IMP",
+      "horas": 0.5,
       "clickup_match": null
     },
     {
@@ -48324,15 +48324,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3040",
-      "categoria": "OTR",
-      "horas": 20.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2478",
       "categoria": "ADM",
       "horas": 3,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3040",
+      "categoria": "OTR",
+      "horas": 20.5,
       "clickup_match": null
     },
     {
@@ -48420,15 +48420,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3126",
-      "categoria": "ANL",
-      "horas": 7.75,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2819",
       "categoria": "ANL",
       "horas": 105.92,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3126",
+      "categoria": "ANL",
+      "horas": 7.75,
       "clickup_match": null
     },
     {
@@ -48974,7 +48974,7 @@
     {
       "id_proyecto": "3313",
       "categoria": "ADM",
-      "horas": 405.98,
+      "horas": 407.23,
       "clickup_match": null
     },
     {
@@ -49020,14 +49020,14 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3065",
-      "categoria": "IMP",
+      "id_proyecto": "2425",
+      "categoria": "ANL",
       "horas": 15.5,
       "clickup_match": null
     },
     {
-      "id_proyecto": "2425",
-      "categoria": "ANL",
+      "id_proyecto": "3065",
+      "categoria": "IMP",
       "horas": 15.5,
       "clickup_match": null
     },
@@ -49590,15 +49590,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3108",
-      "categoria": "IMP",
-      "horas": 4.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2438",
       "categoria": "IMP",
       "horas": 2.5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3108",
+      "categoria": "IMP",
+      "horas": 4.5,
       "clickup_match": null
     },
     {
@@ -49692,15 +49692,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2993",
-      "categoria": "IMP",
-      "horas": 4,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2794",
       "categoria": "ADM",
       "horas": 26.3,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2993",
+      "categoria": "IMP",
+      "horas": 4,
       "clickup_match": null
     },
     {
@@ -49872,15 +49872,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2717",
-      "categoria": "SOP",
-      "horas": 122.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "1810",
       "categoria": "DEV",
       "horas": 26,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2717",
+      "categoria": "SOP",
+      "horas": 122.5,
       "clickup_match": null
     },
     {
@@ -49908,15 +49908,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2943",
-      "categoria": "OTR",
-      "horas": 7.75,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2538",
       "categoria": "ANL",
       "horas": 10.5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2943",
+      "categoria": "OTR",
+      "horas": 7.75,
       "clickup_match": null
     },
     {
@@ -50058,12 +50058,6 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3113",
-      "categoria": "SOP",
-      "horas": 0.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2681",
       "categoria": "No aplica",
       "horas": 1.5,
@@ -50072,6 +50066,12 @@
     {
       "id_proyecto": "2167",
       "categoria": "OTR",
+      "horas": 0.5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3113",
+      "categoria": "SOP",
       "horas": 0.5,
       "clickup_match": null
     },
@@ -50196,15 +50196,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3052",
-      "categoria": "ANL",
-      "horas": 14.58,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2695",
       "categoria": "ANL",
       "horas": 18.33,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3052",
+      "categoria": "ANL",
+      "horas": 14.58,
       "clickup_match": null
     },
     {
@@ -50228,7 +50228,7 @@
     {
       "id_proyecto": "3300",
       "categoria": "CCI",
-      "horas": 64.25,
+      "horas": 66.25,
       "clickup_match": null
     },
     {
@@ -50994,15 +50994,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3035",
-      "categoria": "ADM",
-      "horas": 3.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3147",
       "categoria": "IMP",
       "horas": 3,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3035",
+      "categoria": "ADM",
+      "horas": 3.5,
       "clickup_match": null
     },
     {
@@ -51030,15 +51030,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3150",
-      "categoria": "ADM",
-      "horas": 11.25,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2552",
       "categoria": "OTR",
       "horas": 1,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3150",
+      "categoria": "ADM",
+      "horas": 11.25,
       "clickup_match": null
     },
     {
@@ -51078,15 +51078,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3156",
-      "categoria": "TST",
-      "horas": 36.25,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2722",
       "categoria": "No aplica",
       "horas": 270,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3156",
+      "categoria": "TST",
+      "horas": 36.25,
       "clickup_match": null
     },
     {
@@ -51954,15 +51954,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3011",
-      "categoria": "DEV",
-      "horas": 91.62,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2949",
       "categoria": "SOP",
       "horas": 3.25,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3011",
+      "categoria": "DEV",
+      "horas": 91.62,
       "clickup_match": null
     },
     {
@@ -52512,15 +52512,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3040",
-      "categoria": "DOC",
-      "horas": 2.25,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2708",
       "categoria": "TST",
       "horas": 11,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3040",
+      "categoria": "DOC",
+      "horas": 2.25,
       "clickup_match": null
     },
     {
@@ -53094,15 +53094,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3033",
-      "categoria": "TST",
-      "horas": 217.58,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2603",
       "categoria": "ANL",
       "horas": 251.67,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3033",
+      "categoria": "TST",
+      "horas": 217.58,
       "clickup_match": null
     },
     {
@@ -53136,15 +53136,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2904",
-      "categoria": "SOP",
-      "horas": 4.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2522",
       "categoria": "IMP",
       "horas": 5.5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2904",
+      "categoria": "SOP",
+      "horas": 4.5,
       "clickup_match": null
     },
     {
@@ -53304,15 +53304,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2599",
-      "categoria": "ANL",
-      "horas": 0.25,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3332",
       "categoria": "OFI",
       "horas": 1,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2599",
+      "categoria": "ANL",
+      "horas": 0.25,
       "clickup_match": null
     },
     {
@@ -54816,15 +54816,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2923",
-      "categoria": "ANL",
-      "horas": 6.67,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2618",
       "categoria": "CCI",
       "horas": 3,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2923",
+      "categoria": "ANL",
+      "horas": 6.67,
       "clickup_match": null
     },
     {
@@ -55086,15 +55086,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2553",
-      "categoria": "ANL",
-      "horas": 1,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3222",
       "categoria": "ACO",
       "horas": 9.25,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2553",
+      "categoria": "ANL",
+      "horas": 1,
       "clickup_match": null
     },
     {
@@ -55188,15 +55188,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3035",
-      "categoria": "ANL",
-      "horas": 3.75,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3322",
       "categoria": "ANL",
       "horas": 10.58,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3035",
+      "categoria": "ANL",
+      "horas": 3.75,
       "clickup_match": null
     },
     {
@@ -56256,21 +56256,21 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3015",
-      "categoria": "TST",
-      "horas": 72.75,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2488",
       "categoria": "OFI",
       "horas": 5,
       "clickup_match": null
     },
     {
+      "id_proyecto": "3015",
+      "categoria": "TST",
+      "horas": 72.75,
+      "clickup_match": null
+    },
+    {
       "id_proyecto": "3454",
       "categoria": "No aplica",
-      "horas": 52.25,
+      "horas": 54,
       "clickup_match": null
     },
     {
@@ -57606,6 +57606,12 @@
       "clickup_match": null
     },
     {
+      "id_proyecto": "2935",
+      "categoria": "DOC",
+      "horas": 5.75,
+      "clickup_match": null
+    },
+    {
       "id_proyecto": "2599",
       "categoria": "DEV",
       "horas": 0.5,
@@ -57615,12 +57621,6 @@
       "id_proyecto": "2998",
       "categoria": "No aplica",
       "horas": 3.25,
-      "clickup_match": null
-    },
-    {
-      "id_proyecto": "2935",
-      "categoria": "DOC",
-      "horas": 5.75,
       "clickup_match": null
     },
     {
@@ -57680,7 +57680,7 @@
     {
       "id_proyecto": "3519",
       "categoria": "DOC",
-      "horas": 56,
+      "horas": 76,
       "clickup_match": null
     },
     {
@@ -59496,15 +59496,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3046",
-      "categoria": "IMP",
-      "horas": 8,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2836",
       "categoria": "No aplica",
       "horas": 8.75,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3046",
+      "categoria": "IMP",
+      "horas": 8,
       "clickup_match": null
     },
     {
@@ -59964,15 +59964,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2484",
-      "categoria": "TST",
-      "horas": 0.33,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3403",
       "categoria": "DEV",
       "horas": 64.75,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2484",
+      "categoria": "TST",
+      "horas": 0.33,
       "clickup_match": null
     },
     {
@@ -60036,15 +60036,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3158",
-      "categoria": "OTR",
-      "horas": 12.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2710",
       "categoria": "ANL",
       "horas": 20.42,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3158",
+      "categoria": "OTR",
+      "horas": 12.5,
       "clickup_match": null
     },
     {
@@ -60552,15 +60552,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2533",
-      "categoria": "DOC",
-      "horas": 0.25,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2478",
       "categoria": "DOC",
       "horas": 5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2533",
+      "categoria": "DOC",
+      "horas": 0.25,
       "clickup_match": null
     },
     {
@@ -63924,7 +63924,7 @@
     },
     {
       "cliente": "SCISA",
-      "total_horas": 115588.87,
+      "total_horas": 115637.12,
       "por_mes": {
         "2023-01": 1920.97,
         "2023-02": 1508.77,
@@ -63973,7 +63973,7 @@
         "2026-09": 2738.07,
         "2026-10": 2264.43,
         "2026-11": 3147.52,
-        "2026-12": 2013.7
+        "2026-12": 2061.95
       }
     },
     {
@@ -69759,23 +69759,23 @@
     },
     {
       "fecha": "2026-12-07",
-      "horas": 402.17
+      "horas": 406.17
     },
     {
       "fecha": "2026-12-08",
-      "horas": 419.6
+      "horas": 423.6
     },
     {
       "fecha": "2026-12-09",
-      "horas": 413.5
+      "horas": 417.5
     },
     {
       "fecha": "2026-12-10",
-      "horas": 415.78
+      "horas": 419.78
     },
     {
       "fecha": "2026-12-11",
-      "horas": 405.42
+      "horas": 409.42
     },
     {
       "fecha": "2026-12-12",
@@ -69783,23 +69783,23 @@
     },
     {
       "fecha": "2026-12-14",
-      "horas": 66.75
+      "horas": 77
     },
     {
       "fecha": "2026-12-15",
-      "horas": 65.08
+      "horas": 75.58
     },
     {
       "fecha": "2026-12-16",
-      "horas": 15.25
+      "horas": 20.5
     },
     {
       "fecha": "2026-12-17",
-      "horas": 5.75
+      "horas": 6.5
     },
     {
       "fecha": "2026-12-18",
-      "horas": 9.75
+      "horas": 11.25
     },
     {
       "fecha": "2026-12-25",
@@ -69928,14 +69928,14 @@
       "horas": 41.25
     },
     {
-      "empleado": "114",
-      "semana": "2025-W50",
-      "horas": 47.75
-    },
-    {
       "empleado": "29",
       "semana": "2025-W18",
       "horas": 30.48
+    },
+    {
+      "empleado": "114",
+      "semana": "2025-W50",
+      "horas": 47.75
     },
     {
       "empleado": "66",
@@ -71093,14 +71093,14 @@
       "horas": 46.75
     },
     {
-      "empleado": "33",
-      "semana": "2025-W46",
-      "horas": 54.75
-    },
-    {
       "empleado": "23",
       "semana": "2025-W40",
       "horas": 50.25
+    },
+    {
+      "empleado": "33",
+      "semana": "2025-W46",
+      "horas": 54.75
     },
     {
       "empleado": "114",
@@ -71418,14 +71418,14 @@
       "horas": 27.75
     },
     {
-      "empleado": "9",
-      "semana": "2026-W38",
-      "horas": 9
-    },
-    {
       "empleado": "70",
       "semana": "2026-W16",
       "horas": 44.5
+    },
+    {
+      "empleado": "9",
+      "semana": "2026-W38",
+      "horas": 9
     },
     {
       "empleado": "29",
@@ -71563,14 +71563,14 @@
       "horas": 49
     },
     {
-      "empleado": "70",
-      "semana": "2026-W07",
-      "horas": 50
-    },
-    {
       "empleado": "112",
       "semana": "2025-W52",
       "horas": 9
+    },
+    {
+      "empleado": "70",
+      "semana": "2026-W07",
+      "horas": 50
     },
     {
       "empleado": "116",
@@ -72048,14 +72048,14 @@
       "horas": 45.5
     },
     {
-      "empleado": "110",
-      "semana": "2025-W48",
-      "horas": 40.5
-    },
-    {
       "empleado": "47",
       "semana": "2023-W47",
       "horas": 44.25
+    },
+    {
+      "empleado": "110",
+      "semana": "2025-W48",
+      "horas": 40.5
     },
     {
       "empleado": "19",
@@ -72163,14 +72163,14 @@
       "horas": 45.25
     },
     {
-      "empleado": "P31",
-      "semana": "2025-W47",
-      "horas": 31.08
-    },
-    {
       "empleado": "26",
       "semana": "2025-W37",
       "horas": 25.42
+    },
+    {
+      "empleado": "P31",
+      "semana": "2025-W47",
+      "horas": 31.08
     },
     {
       "empleado": "81",
@@ -72833,13 +72833,13 @@
       "horas": 45.25
     },
     {
-      "empleado": "119",
-      "semana": "2026-W38",
+      "empleado": "112",
+      "semana": "2025-W47",
       "horas": 9
     },
     {
-      "empleado": "112",
-      "semana": "2025-W47",
+      "empleado": "119",
+      "semana": "2026-W38",
       "horas": 9
     },
     {
@@ -72848,14 +72848,14 @@
       "horas": 50
     },
     {
-      "empleado": "P29",
-      "semana": "2026-W07",
-      "horas": 30
-    },
-    {
       "empleado": "112",
       "semana": "2024-W51",
       "horas": 32.25
+    },
+    {
+      "empleado": "P29",
+      "semana": "2026-W07",
+      "horas": 30
     },
     {
       "empleado": "124",
@@ -73248,14 +73248,14 @@
       "horas": 16
     },
     {
-      "empleado": "131",
-      "semana": "2025-W49",
-      "horas": 44
-    },
-    {
       "empleado": "50",
       "semana": "2024-W21",
       "horas": 39.88
+    },
+    {
+      "empleado": "131",
+      "semana": "2025-W49",
+      "horas": 44
     },
     {
       "empleado": "30",
@@ -73473,14 +73473,14 @@
       "horas": 46.5
     },
     {
-      "empleado": "P35",
-      "semana": "2026-W09",
-      "horas": 14
-    },
-    {
       "empleado": "95",
       "semana": "2023-W23",
       "horas": 45
+    },
+    {
+      "empleado": "P35",
+      "semana": "2026-W09",
+      "horas": 14
     },
     {
       "empleado": "19",
@@ -73748,14 +73748,14 @@
       "horas": 43.5
     },
     {
-      "empleado": "E15",
-      "semana": "2026-W38",
-      "horas": 9
-    },
-    {
       "empleado": "111",
       "semana": "2025-W24",
       "horas": 41.5
+    },
+    {
+      "empleado": "E15",
+      "semana": "2026-W38",
+      "horas": 9
     },
     {
       "empleado": "36",
@@ -74433,14 +74433,14 @@
       "horas": 45
     },
     {
-      "empleado": "22",
-      "semana": "2025-W51",
-      "horas": 36.5
-    },
-    {
       "empleado": "47",
       "semana": "2026-W25",
       "horas": 59.08
+    },
+    {
+      "empleado": "22",
+      "semana": "2025-W51",
+      "horas": 36.5
     },
     {
       "empleado": "127",
@@ -74518,14 +74518,14 @@
       "horas": 41.25
     },
     {
-      "empleado": "14",
-      "semana": "2023-W31",
-      "horas": 10.75
-    },
-    {
       "empleado": "110",
       "semana": "2023-W35",
       "horas": 39.75
+    },
+    {
+      "empleado": "14",
+      "semana": "2023-W31",
+      "horas": 10.75
     },
     {
       "empleado": "68",
@@ -74713,14 +74713,14 @@
       "horas": 9
     },
     {
-      "empleado": "29",
-      "semana": "2026-W47",
-      "horas": 42
-    },
-    {
       "empleado": "108",
       "semana": "2024-W39",
       "horas": 47
+    },
+    {
+      "empleado": "29",
+      "semana": "2026-W47",
+      "horas": 42
     },
     {
       "empleado": "100",
@@ -74928,11 +74928,6 @@
       "horas": 26.5
     },
     {
-      "empleado": "114",
-      "semana": "2025-W45",
-      "horas": 45
-    },
-    {
       "empleado": "69",
       "semana": "2025-W22",
       "horas": 46.92
@@ -74941,6 +74936,11 @@
       "empleado": "94",
       "semana": "2024-W18",
       "horas": 24.5
+    },
+    {
+      "empleado": "114",
+      "semana": "2025-W45",
+      "horas": 45
     },
     {
       "empleado": "E13",
@@ -74953,14 +74953,14 @@
       "horas": 46.75
     },
     {
-      "empleado": "68",
-      "semana": "2026-W52",
-      "horas": 9
-    },
-    {
       "empleado": "100",
       "semana": "2026-W36",
       "horas": 50
+    },
+    {
+      "empleado": "68",
+      "semana": "2026-W52",
+      "horas": 9
     },
     {
       "empleado": "66",
@@ -75268,11 +75268,6 @@
       "horas": 30
     },
     {
-      "empleado": "33",
-      "semana": "2026-W52",
-      "horas": 9
-    },
-    {
       "empleado": "69",
       "semana": "2025-W38",
       "horas": 49
@@ -75281,6 +75276,11 @@
       "empleado": "29",
       "semana": "2023-W15",
       "horas": 5.5
+    },
+    {
+      "empleado": "33",
+      "semana": "2026-W52",
+      "horas": 9
     },
     {
       "empleado": "108",
@@ -76018,14 +76018,14 @@
       "horas": 40
     },
     {
-      "empleado": "E12",
-      "semana": "2026-W09",
-      "horas": 35.25
-    },
-    {
       "empleado": "27",
       "semana": "2024-W12",
       "horas": 25.5
+    },
+    {
+      "empleado": "E12",
+      "semana": "2026-W09",
+      "horas": 35.25
     },
     {
       "empleado": "91",
@@ -77203,14 +77203,14 @@
       "horas": 46.5
     },
     {
-      "empleado": "P35",
-      "semana": "2026-W10",
-      "horas": 15.5
-    },
-    {
       "empleado": "103",
       "semana": "2023-W16",
       "horas": 45
+    },
+    {
+      "empleado": "P35",
+      "semana": "2026-W10",
+      "horas": 15.5
     },
     {
       "empleado": "20",
@@ -77363,14 +77363,14 @@
       "horas": 52.25
     },
     {
-      "empleado": "93",
-      "semana": "2026-W38",
-      "horas": 9
-    },
-    {
       "empleado": "19",
       "semana": "2024-W05",
       "horas": 37.5
+    },
+    {
+      "empleado": "93",
+      "semana": "2026-W38",
+      "horas": 9
     },
     {
       "empleado": "47",
@@ -77478,14 +77478,14 @@
       "horas": 44
     },
     {
-      "empleado": "67",
-      "semana": "2025-W47",
-      "horas": 38.25
-    },
-    {
       "empleado": "68",
       "semana": "2024-W40",
       "horas": 50
+    },
+    {
+      "empleado": "67",
+      "semana": "2025-W47",
+      "horas": 38.25
     },
     {
       "empleado": "23",
@@ -77724,13 +77724,13 @@
     },
     {
       "empleado": "123",
-      "semana": "2026-W14",
-      "horas": 45
+      "semana": "2026-W04",
+      "horas": 45.5
     },
     {
       "empleado": "123",
-      "semana": "2026-W04",
-      "horas": 45.5
+      "semana": "2026-W14",
+      "horas": 45
     },
     {
       "empleado": "29",
@@ -77823,14 +77823,14 @@
       "horas": 40
     },
     {
-      "empleado": "29",
-      "semana": "2026-W07",
-      "horas": 23.5
-    },
-    {
       "empleado": "67",
       "semana": "2024-W06",
       "horas": 33.25
+    },
+    {
+      "empleado": "29",
+      "semana": "2026-W07",
+      "horas": 23.5
     },
     {
       "empleado": "91",
@@ -77998,14 +77998,14 @@
       "horas": 46.5
     },
     {
-      "empleado": "P35",
-      "semana": "2026-W52",
-      "horas": 9
-    },
-    {
       "empleado": "70",
       "semana": "2024-W51",
       "horas": 50
+    },
+    {
+      "empleado": "P35",
+      "semana": "2026-W52",
+      "horas": 9
     },
     {
       "empleado": "132",
@@ -78268,14 +78268,14 @@
       "horas": 45.5
     },
     {
-      "empleado": "112",
-      "semana": "2026-W08",
-      "horas": 43.5
-    },
-    {
       "empleado": "125",
       "semana": "2025-W09",
       "horas": 4.92
+    },
+    {
+      "empleado": "112",
+      "semana": "2026-W08",
+      "horas": 43.5
     },
     {
       "empleado": "54",
@@ -79038,14 +79038,14 @@
       "horas": 24
     },
     {
-      "empleado": "100",
-      "semana": "2026-W07",
-      "horas": 46
-    },
-    {
       "empleado": "22",
       "semana": "2026-W29",
       "horas": 50
+    },
+    {
+      "empleado": "100",
+      "semana": "2026-W07",
+      "horas": 46
     },
     {
       "empleado": "54",
@@ -79348,14 +79348,14 @@
       "horas": 49.5
     },
     {
-      "empleado": "P29",
-      "semana": "2025-W45",
-      "horas": 30
-    },
-    {
       "empleado": "33",
       "semana": "2024-W47",
       "horas": 46
+    },
+    {
+      "empleado": "P29",
+      "semana": "2025-W45",
+      "horas": 30
     },
     {
       "empleado": "29",
@@ -80159,13 +80159,13 @@
     },
     {
       "empleado": "30",
-      "semana": "2025-W50",
-      "horas": 33.5
+      "semana": "2023-W50",
+      "horas": 30
     },
     {
       "empleado": "30",
-      "semana": "2023-W50",
-      "horas": 30
+      "semana": "2025-W50",
+      "horas": 33.5
     },
     {
       "empleado": "67",
@@ -80509,13 +80509,13 @@
     },
     {
       "empleado": "111",
-      "semana": "2025-W46",
-      "horas": 40.5
+      "semana": "2023-W40",
+      "horas": 42.25
     },
     {
       "empleado": "111",
-      "semana": "2023-W40",
-      "horas": 42.25
+      "semana": "2025-W46",
+      "horas": 40.5
     },
     {
       "empleado": "124",
@@ -81058,14 +81058,14 @@
       "horas": 9
     },
     {
-      "empleado": "100",
-      "semana": "2025-W48",
-      "horas": 45
-    },
-    {
       "empleado": "95",
       "semana": "2023-W42",
       "horas": 46.5
+    },
+    {
+      "empleado": "100",
+      "semana": "2025-W48",
+      "horas": 45
     },
     {
       "empleado": "105",
@@ -81098,14 +81098,14 @@
       "horas": 45
     },
     {
-      "empleado": "130",
-      "semana": "2025-W47",
-      "horas": 48.5
-    },
-    {
       "empleado": "80",
       "semana": "2023-W22",
       "horas": 46.25
+    },
+    {
+      "empleado": "130",
+      "semana": "2025-W47",
+      "horas": 48.5
     },
     {
       "empleado": "118",
@@ -81723,14 +81723,14 @@
       "horas": 50
     },
     {
-      "empleado": "80",
-      "semana": "2026-W04",
-      "horas": 50
-    },
-    {
       "empleado": "110",
       "semana": "2024-W46",
       "horas": 43
+    },
+    {
+      "empleado": "80",
+      "semana": "2026-W04",
+      "horas": 50
     },
     {
       "empleado": "123",
@@ -82283,11 +82283,6 @@
       "horas": 31
     },
     {
-      "empleado": "27",
-      "semana": "2026-W38",
-      "horas": 9
-    },
-    {
       "empleado": "26",
       "semana": "2025-W31",
       "horas": 37.25
@@ -82296,6 +82291,11 @@
       "empleado": "50",
       "semana": "2023-W08",
       "horas": 45.25
+    },
+    {
+      "empleado": "27",
+      "semana": "2026-W38",
+      "horas": 9
     },
     {
       "empleado": "P27",
@@ -82408,14 +82408,14 @@
       "horas": 31.5
     },
     {
-      "empleado": "33",
-      "semana": "2026-W08",
-      "horas": 53
-    },
-    {
       "empleado": "47",
       "semana": "2023-W02",
       "horas": 48.25
+    },
+    {
+      "empleado": "33",
+      "semana": "2026-W08",
+      "horas": 53
     },
     {
       "empleado": "50",
@@ -82963,14 +82963,14 @@
       "horas": 9
     },
     {
-      "empleado": "14",
-      "semana": "2023-W48",
-      "horas": 7.92
-    },
-    {
       "empleado": "57",
       "semana": "2023-W42",
       "horas": 2.5
+    },
+    {
+      "empleado": "14",
+      "semana": "2023-W48",
+      "horas": 7.92
     },
     {
       "empleado": "93",
@@ -83028,14 +83028,14 @@
       "horas": 9
     },
     {
-      "empleado": "P30",
-      "semana": "2026-W08",
-      "horas": 9.5
-    },
-    {
       "empleado": "P36",
       "semana": "2026-W33",
       "horas": 18
+    },
+    {
+      "empleado": "P30",
+      "semana": "2026-W08",
+      "horas": 9.5
     },
     {
       "empleado": "70",
@@ -83088,14 +83088,14 @@
       "horas": 41.65
     },
     {
-      "empleado": "P31",
-      "semana": "2025-W50",
-      "horas": 36.67
-    },
-    {
       "empleado": "105",
       "semana": "2025-W02",
       "horas": 45
+    },
+    {
+      "empleado": "P31",
+      "semana": "2025-W50",
+      "horas": 36.67
     },
     {
       "empleado": "47",
@@ -83398,11 +83398,6 @@
       "horas": 45.22
     },
     {
-      "empleado": "14",
-      "semana": "2024-W20",
-      "horas": 14.42
-    },
-    {
       "empleado": "3",
       "semana": "2023-W08",
       "horas": 47
@@ -83411,6 +83406,11 @@
       "empleado": "E12",
       "semana": "2026-W10",
       "horas": 15.5
+    },
+    {
+      "empleado": "14",
+      "semana": "2024-W20",
+      "horas": 14.42
     },
     {
       "empleado": "80",
@@ -83948,14 +83948,14 @@
       "horas": 44.45
     },
     {
-      "empleado": "50",
-      "semana": "2025-W47",
-      "horas": 44.92
-    },
-    {
       "empleado": "121",
       "semana": "2025-W50",
       "horas": 36.75
+    },
+    {
+      "empleado": "50",
+      "semana": "2025-W47",
+      "horas": 44.92
     },
     {
       "empleado": "117",
@@ -84393,14 +84393,14 @@
       "horas": 45.5
     },
     {
-      "empleado": "123",
-      "semana": "2025-W46",
-      "horas": 50
-    },
-    {
       "empleado": "56",
       "semana": "2026-W21",
       "horas": 43
+    },
+    {
+      "empleado": "123",
+      "semana": "2025-W46",
+      "horas": 50
     },
     {
       "empleado": "110",
@@ -84743,14 +84743,14 @@
       "horas": 50
     },
     {
-      "empleado": "114",
-      "semana": "2025-W51",
-      "horas": 45.25
-    },
-    {
       "empleado": "99",
       "semana": "2024-W15",
       "horas": 47.5
+    },
+    {
+      "empleado": "114",
+      "semana": "2025-W51",
+      "horas": 45.25
     },
     {
       "empleado": "112",
@@ -84783,12 +84783,12 @@
       "horas": 36.5
     },
     {
-      "empleado": "27",
+      "empleado": "91",
       "semana": "2026-W52",
       "horas": 9
     },
     {
-      "empleado": "91",
+      "empleado": "27",
       "semana": "2026-W52",
       "horas": 9
     },
@@ -84803,14 +84803,14 @@
       "horas": 50
     },
     {
-      "empleado": "56",
-      "semana": "2025-W51",
-      "horas": 44.18
-    },
-    {
       "empleado": "69",
       "semana": "2023-W34",
       "horas": 49
+    },
+    {
+      "empleado": "56",
+      "semana": "2025-W51",
+      "horas": 44.18
     },
     {
       "empleado": "120",
@@ -85503,14 +85503,14 @@
       "horas": 50
     },
     {
-      "empleado": "120",
-      "semana": "2026-W08",
-      "horas": 46
-    },
-    {
       "empleado": "14",
       "semana": "2024-W24",
       "horas": 14.33
+    },
+    {
+      "empleado": "120",
+      "semana": "2026-W08",
+      "horas": 46
     },
     {
       "empleado": "93",
@@ -85633,14 +85633,14 @@
       "horas": 0.75
     },
     {
-      "empleado": "130",
-      "semana": "2025-W45",
-      "horas": 45.33
-    },
-    {
       "empleado": "6",
       "semana": "2023-W32",
       "horas": 11.25
+    },
+    {
+      "empleado": "130",
+      "semana": "2025-W45",
+      "horas": 45.33
     },
     {
       "empleado": "100",
@@ -86323,14 +86323,14 @@
       "horas": 45.5
     },
     {
-      "empleado": "56",
-      "semana": "2026-W14",
-      "horas": 36.25
-    },
-    {
       "empleado": "30",
       "semana": "2024-W20",
       "horas": 24.5
+    },
+    {
+      "empleado": "56",
+      "semana": "2026-W14",
+      "horas": 36.25
     },
     {
       "empleado": "128",
@@ -86603,14 +86603,14 @@
       "horas": 44.5
     },
     {
-      "empleado": "91",
-      "semana": "2025-W47",
-      "horas": 50
-    },
-    {
       "empleado": "26",
       "semana": "2023-W46",
       "horas": 47.43
+    },
+    {
+      "empleado": "91",
+      "semana": "2025-W47",
+      "horas": 50
     },
     {
       "empleado": "93",
@@ -86673,14 +86673,14 @@
       "horas": 45
     },
     {
-      "empleado": "122",
-      "semana": "2025-W51",
-      "horas": 45
-    },
-    {
       "empleado": "68",
       "semana": "2026-W20",
       "horas": 45.5
+    },
+    {
+      "empleado": "122",
+      "semana": "2025-W51",
+      "horas": 45
     },
     {
       "empleado": "30",
@@ -86708,11 +86708,6 @@
       "horas": 41
     },
     {
-      "empleado": "128",
-      "semana": "2026-W14",
-      "horas": 45
-    },
-    {
       "empleado": "91",
       "semana": "2026-W01",
       "horas": 35.92
@@ -86721,6 +86716,11 @@
       "empleado": "P31",
       "semana": "2026-W26",
       "horas": 27.33
+    },
+    {
+      "empleado": "128",
+      "semana": "2026-W14",
+      "horas": 45
     },
     {
       "empleado": "50",
@@ -86963,13 +86963,13 @@
       "horas": 10.25
     },
     {
-      "empleado": "114",
-      "semana": "2025-W49",
+      "empleado": "36",
+      "semana": "2023-W11",
       "horas": 45
     },
     {
-      "empleado": "36",
-      "semana": "2023-W11",
+      "empleado": "114",
+      "semana": "2025-W49",
       "horas": 45
     },
     {
@@ -87013,11 +87013,6 @@
       "horas": 12.02
     },
     {
-      "empleado": "80",
-      "semana": "2026-W14",
-      "horas": 42.5
-    },
-    {
       "empleado": "68",
       "semana": "2024-W34",
       "horas": 50
@@ -87031,6 +87026,11 @@
       "empleado": "50",
       "semana": "2023-W41",
       "horas": 43.45
+    },
+    {
+      "empleado": "80",
+      "semana": "2026-W14",
+      "horas": 42.5
     },
     {
       "empleado": "105",
@@ -87068,14 +87068,14 @@
       "horas": 16.5
     },
     {
-      "empleado": "110",
-      "semana": "2025-W46",
-      "horas": 40.25
-    },
-    {
       "empleado": "112",
       "semana": "2025-W13",
       "horas": 41.25
+    },
+    {
+      "empleado": "110",
+      "semana": "2025-W46",
+      "horas": 40.25
     },
     {
       "empleado": "66",
@@ -87748,14 +87748,14 @@
       "horas": 46
     },
     {
-      "empleado": "22",
-      "semana": "2025-W48",
-      "horas": 34.75
-    },
-    {
       "empleado": "99",
       "semana": "2024-W49",
       "horas": 50
+    },
+    {
+      "empleado": "22",
+      "semana": "2025-W48",
+      "horas": 34.75
     },
     {
       "empleado": "95",
@@ -88448,14 +88448,14 @@
       "horas": 40.5
     },
     {
-      "empleado": "124",
-      "semana": "2025-W48",
-      "horas": 45
-    },
-    {
       "empleado": "100",
       "semana": "2025-W20",
       "horas": 55
+    },
+    {
+      "empleado": "124",
+      "semana": "2025-W48",
+      "horas": 45
     },
     {
       "empleado": "108",
@@ -88503,14 +88503,14 @@
       "horas": 28.75
     },
     {
-      "empleado": "19",
-      "semana": "2026-W07",
-      "horas": 32.02
-    },
-    {
       "empleado": "27",
       "semana": "2024-W15",
       "horas": 40.5
+    },
+    {
+      "empleado": "19",
+      "semana": "2026-W07",
+      "horas": 32.02
     },
     {
       "empleado": "70",
@@ -88983,14 +88983,14 @@
       "horas": 38.75
     },
     {
-      "empleado": "117",
-      "semana": "2026-W09",
-      "horas": 45
-    },
-    {
       "empleado": "23",
       "semana": "2024-W10",
       "horas": 47.25
+    },
+    {
+      "empleado": "117",
+      "semana": "2026-W09",
+      "horas": 45
     },
     {
       "empleado": "54",
@@ -89153,14 +89153,14 @@
       "horas": 36
     },
     {
-      "empleado": "29",
-      "semana": "2025-W47",
-      "horas": 41.33
-    },
-    {
       "empleado": "95",
       "semana": "2024-W28",
       "horas": 48
+    },
+    {
+      "empleado": "29",
+      "semana": "2025-W47",
+      "horas": 41.33
     },
     {
       "empleado": "50",
@@ -89383,14 +89383,14 @@
       "horas": 45
     },
     {
-      "empleado": "20",
-      "semana": "2025-W45",
-      "horas": 41.5
-    },
-    {
       "empleado": "3",
       "semana": "2023-W31",
       "horas": 46
+    },
+    {
+      "empleado": "20",
+      "semana": "2025-W45",
+      "horas": 41.5
     },
     {
       "empleado": "105",
@@ -89948,14 +89948,14 @@
       "horas": 52
     },
     {
-      "empleado": "124",
-      "semana": "2026-W52",
-      "horas": 9
-    },
-    {
       "empleado": "111",
       "semana": "2024-W52",
       "horas": 43.25
+    },
+    {
+      "empleado": "124",
+      "semana": "2026-W52",
+      "horas": 9
     },
     {
       "empleado": "114",
@@ -89978,14 +89978,14 @@
       "horas": 50
     },
     {
-      "empleado": "47",
-      "semana": "2025-W49",
-      "horas": 59.25
-    },
-    {
       "empleado": "87",
       "semana": "2024-W44",
       "horas": 41
+    },
+    {
+      "empleado": "47",
+      "semana": "2025-W49",
+      "horas": 59.25
     },
     {
       "empleado": "50",
@@ -90418,9 +90418,9 @@
       "horas": 40.5
     },
     {
-      "empleado": "67",
-      "semana": "2026-W07",
-      "horas": 39.25
+      "empleado": "30",
+      "semana": "2024-W34",
+      "horas": 39
     },
     {
       "empleado": "128",
@@ -90428,9 +90428,9 @@
       "horas": 47.25
     },
     {
-      "empleado": "30",
-      "semana": "2024-W34",
-      "horas": 39
+      "empleado": "67",
+      "semana": "2026-W07",
+      "horas": 39.25
     },
     {
       "empleado": "119",
@@ -90993,14 +90993,14 @@
       "horas": 27
     },
     {
-      "empleado": "112",
-      "semana": "2026-W06",
-      "horas": 44.75
-    },
-    {
       "empleado": "111",
       "semana": "2025-W04",
       "horas": 42.75
+    },
+    {
+      "empleado": "112",
+      "semana": "2026-W06",
+      "horas": 44.75
     },
     {
       "empleado": "100",
@@ -91111,6 +91111,11 @@
       "empleado": "67",
       "semana": "2024-W19",
       "horas": 45.5
+    },
+    {
+      "empleado": "E23",
+      "semana": "2026-W51",
+      "horas": 4.75
     },
     {
       "empleado": "91",
@@ -91348,14 +91353,14 @@
       "horas": 10.35
     },
     {
-      "empleado": "80",
-      "semana": "2026-W05",
-      "horas": 50
-    },
-    {
       "empleado": "120",
       "semana": "2025-W51",
       "horas": 46
+    },
+    {
+      "empleado": "80",
+      "semana": "2026-W05",
+      "horas": 50
     },
     {
       "empleado": "112",
@@ -91923,14 +91928,14 @@
       "horas": 49.75
     },
     {
-      "empleado": "95",
-      "semana": "2025-W46",
-      "horas": 45.5
-    },
-    {
       "empleado": "33",
       "semana": "2026-W37",
       "horas": 45
+    },
+    {
+      "empleado": "95",
+      "semana": "2025-W46",
+      "horas": 45.5
     },
     {
       "empleado": "94",
@@ -92853,14 +92858,14 @@
       "horas": 45
     },
     {
-      "empleado": "80",
-      "semana": "2026-W09",
-      "horas": 50
-    },
-    {
       "empleado": "136",
       "semana": "2026-W37",
       "horas": 37.5
+    },
+    {
+      "empleado": "80",
+      "semana": "2026-W09",
+      "horas": 50
     },
     {
       "empleado": "30",
@@ -93300,7 +93305,7 @@
     {
       "empleado": "E25",
       "semana": "2026-W51",
-      "horas": 5
+      "horas": 16.5
     },
     {
       "empleado": "69",
@@ -93693,14 +93698,14 @@
       "horas": 45
     },
     {
-      "empleado": "30",
-      "semana": "2026-W07",
-      "horas": 31.5
-    },
-    {
       "empleado": "23",
       "semana": "2025-W21",
       "horas": 50
+    },
+    {
+      "empleado": "30",
+      "semana": "2026-W07",
+      "horas": 31.5
     },
     {
       "empleado": "30",
@@ -93903,14 +93908,14 @@
       "horas": 33
     },
     {
-      "empleado": "22",
-      "semana": "2025-W49",
-      "horas": 39.25
-    },
-    {
       "empleado": "33",
       "semana": "2026-W11",
       "horas": 50
+    },
+    {
+      "empleado": "22",
+      "semana": "2025-W49",
+      "horas": 39.25
     },
     {
       "empleado": "22",
@@ -94198,14 +94203,14 @@
       "horas": 41.1
     },
     {
-      "empleado": "113",
-      "semana": "2026-W38",
-      "horas": 9
-    },
-    {
       "empleado": "27",
       "semana": "2024-W44",
       "horas": 33.25
+    },
+    {
+      "empleado": "113",
+      "semana": "2026-W38",
+      "horas": 9
     },
     {
       "empleado": "54",
@@ -94478,14 +94483,14 @@
       "horas": 48.75
     },
     {
-      "empleado": "67",
-      "semana": "2026-W52",
-      "horas": 9
-    },
-    {
       "empleado": "99",
       "semana": "2025-W26",
       "horas": 47
+    },
+    {
+      "empleado": "67",
+      "semana": "2026-W52",
+      "horas": 9
     },
     {
       "empleado": "105",
@@ -94933,14 +94938,14 @@
       "horas": 45
     },
     {
-      "empleado": "14",
-      "semana": "2024-W08",
-      "horas": 18.75
-    },
-    {
       "empleado": "66",
       "semana": "2023-W15",
       "horas": 45
+    },
+    {
+      "empleado": "14",
+      "semana": "2024-W08",
+      "horas": 18.75
     },
     {
       "empleado": "19",
@@ -95550,7 +95555,7 @@
     {
       "empleado": "131",
       "semana": "2026-W51",
-      "horas": 6
+      "horas": 14.25
     },
     {
       "empleado": "117",
@@ -96508,14 +96513,14 @@
       "horas": 21
     },
     {
-      "empleado": "127",
-      "semana": "2026-W09",
-      "horas": 45.25
-    },
-    {
       "empleado": "136",
       "semana": "2026-W22",
       "horas": 24.83
+    },
+    {
+      "empleado": "127",
+      "semana": "2026-W09",
+      "horas": 45.25
     },
     {
       "empleado": "100",
@@ -96573,14 +96578,14 @@
       "horas": 42.5
     },
     {
-      "empleado": "14",
-      "semana": "2024-W17",
-      "horas": 19.5
-    },
-    {
       "empleado": "47",
       "semana": "2023-W10",
       "horas": 53
+    },
+    {
+      "empleado": "14",
+      "semana": "2024-W17",
+      "horas": 19.5
     },
     {
       "empleado": "93",
@@ -96713,14 +96718,14 @@
       "horas": 35.68
     },
     {
-      "empleado": "127",
-      "semana": "2026-W08",
-      "horas": 45.5
-    },
-    {
       "empleado": "91",
       "semana": "2025-W51",
       "horas": 50.42
+    },
+    {
+      "empleado": "127",
+      "semana": "2026-W08",
+      "horas": 45.5
     },
     {
       "empleado": "27",
@@ -96743,9 +96748,9 @@
       "horas": 43.83
     },
     {
-      "empleado": "66",
-      "semana": "2025-W47",
-      "horas": 44.25
+      "empleado": "103",
+      "semana": "2023-W22",
+      "horas": 44.9
     },
     {
       "empleado": "20",
@@ -96753,9 +96758,9 @@
       "horas": 41.37
     },
     {
-      "empleado": "103",
-      "semana": "2023-W22",
-      "horas": 44.9
+      "empleado": "66",
+      "semana": "2025-W47",
+      "horas": 44.25
     },
     {
       "empleado": "95",
@@ -96833,14 +96838,14 @@
       "horas": 45
     },
     {
-      "empleado": "126",
-      "semana": "2025-W46",
-      "horas": 53.75
-    },
-    {
       "empleado": "87",
       "semana": "2025-W23",
       "horas": 44.5
+    },
+    {
+      "empleado": "126",
+      "semana": "2025-W46",
+      "horas": 53.75
     },
     {
       "empleado": "93",
@@ -97398,14 +97403,14 @@
       "horas": 44
     },
     {
-      "empleado": "15",
-      "semana": "2026-W38",
-      "horas": 9
-    },
-    {
       "empleado": "29",
       "semana": "2024-W17",
       "horas": 39.78
+    },
+    {
+      "empleado": "15",
+      "semana": "2026-W38",
+      "horas": 9
     },
     {
       "empleado": "124",
@@ -98323,14 +98328,14 @@
       "horas": 44
     },
     {
-      "empleado": "91",
-      "semana": "2025-W49",
-      "horas": 52.25
-    },
-    {
       "empleado": "26",
       "semana": "2023-W10",
       "horas": 44.95
+    },
+    {
+      "empleado": "91",
+      "semana": "2025-W49",
+      "horas": 52.25
     },
     {
       "empleado": "110",
@@ -98530,7 +98535,7 @@
     {
       "empleado": "68",
       "semana": "2026-W51",
-      "horas": 1.25
+      "horas": 4.25
     },
     {
       "empleado": "26",
@@ -98638,14 +98643,14 @@
       "horas": 50
     },
     {
-      "empleado": "130",
-      "semana": "2025-W48",
-      "horas": 47.5
-    },
-    {
       "empleado": "118",
       "semana": "2025-W02",
       "horas": 41.25
+    },
+    {
+      "empleado": "130",
+      "semana": "2025-W48",
+      "horas": 47.5
     },
     {
       "empleado": "20",
@@ -98808,11 +98813,6 @@
       "horas": 0.5
     },
     {
-      "empleado": "23",
-      "semana": "2025-W46",
-      "horas": 48.5
-    },
-    {
       "empleado": "91",
       "semana": "2025-W16",
       "horas": 29.08
@@ -98826,6 +98826,11 @@
       "empleado": "19",
       "semana": "2024-W14",
       "horas": 34.25
+    },
+    {
+      "empleado": "23",
+      "semana": "2025-W46",
+      "horas": 48.5
     },
     {
       "empleado": "111",
@@ -98883,14 +98888,14 @@
       "horas": 44.75
     },
     {
-      "empleado": "50",
-      "semana": "2026-W07",
-      "horas": 44.25
-    },
-    {
       "empleado": "100",
       "semana": "2024-W14",
       "horas": 45
+    },
+    {
+      "empleado": "50",
+      "semana": "2026-W07",
+      "horas": 44.25
     },
     {
       "empleado": "68",
@@ -98903,14 +98908,14 @@
       "horas": 45.48
     },
     {
-      "empleado": "54",
-      "semana": "2025-W45",
-      "horas": 45.75
-    },
-    {
       "empleado": "P31",
       "semana": "2026-W23",
       "horas": 18
+    },
+    {
+      "empleado": "54",
+      "semana": "2025-W45",
+      "horas": 45.75
     },
     {
       "empleado": "95",
@@ -99123,14 +99128,14 @@
       "horas": 41.75
     },
     {
-      "empleado": "130",
-      "semana": "2026-W47",
-      "horas": 44.5
-    },
-    {
       "empleado": "27",
       "semana": "2023-W28",
       "horas": 43.5
+    },
+    {
+      "empleado": "130",
+      "semana": "2026-W47",
+      "horas": 44.5
     },
     {
       "empleado": "33",
@@ -99423,14 +99428,14 @@
       "horas": 43.75
     },
     {
-      "empleado": "127",
-      "semana": "2025-W47",
-      "horas": 41
-    },
-    {
       "empleado": "129",
       "semana": "2026-W11",
       "horas": 43.25
+    },
+    {
+      "empleado": "127",
+      "semana": "2025-W47",
+      "horas": 41
     },
     {
       "empleado": "6",
@@ -99458,14 +99463,14 @@
       "horas": 40.75
     },
     {
-      "empleado": "33",
-      "semana": "2025-W51",
-      "horas": 48
-    },
-    {
       "empleado": "103",
       "semana": "2023-W21",
       "horas": 43
+    },
+    {
+      "empleado": "33",
+      "semana": "2025-W51",
+      "horas": 48
     },
     {
       "empleado": "47",
@@ -99648,14 +99653,14 @@
       "horas": 45
     },
     {
-      "empleado": "120",
-      "semana": "2025-W46",
-      "horas": 45
-    },
-    {
       "empleado": "30",
       "semana": "2023-W13",
       "horas": 14
+    },
+    {
+      "empleado": "120",
+      "semana": "2025-W46",
+      "horas": 45
     },
     {
       "empleado": "54",
@@ -100213,14 +100218,14 @@
       "horas": 37
     },
     {
-      "empleado": "57",
-      "semana": "2026-W38",
-      "horas": 9
-    },
-    {
       "empleado": "111",
       "semana": "2026-W38",
       "horas": 41.25
+    },
+    {
+      "empleado": "57",
+      "semana": "2026-W38",
+      "horas": 9
     },
     {
       "empleado": "66",
@@ -101243,14 +101248,14 @@
       "horas": 44.25
     },
     {
-      "empleado": "105",
-      "semana": "2026-W52",
-      "horas": 9
-    },
-    {
       "empleado": "50",
       "semana": "2026-W06",
       "horas": 45.92
+    },
+    {
+      "empleado": "105",
+      "semana": "2026-W52",
+      "horas": 9
     },
     {
       "empleado": "20",
@@ -101398,14 +101403,14 @@
       "horas": 45.5
     },
     {
-      "empleado": "23",
-      "semana": "2026-W14",
-      "horas": 50
-    },
-    {
       "empleado": "117",
       "semana": "2025-W36",
       "horas": 45
+    },
+    {
+      "empleado": "23",
+      "semana": "2026-W14",
+      "horas": 50
     },
     {
       "empleado": "70",
@@ -101603,14 +101608,14 @@
       "horas": 10.75
     },
     {
-      "empleado": "126",
-      "semana": "2025-W50",
-      "horas": 57.5
-    },
-    {
       "empleado": "57",
       "semana": "2025-W02",
       "horas": 0.25
+    },
+    {
+      "empleado": "126",
+      "semana": "2025-W50",
+      "horas": 57.5
     },
     {
       "empleado": "66",
@@ -102538,14 +102543,14 @@
       "horas": 33.5
     },
     {
-      "empleado": "129",
-      "semana": "2026-W52",
-      "horas": 9
-    },
-    {
       "empleado": "50",
       "semana": "2023-W15",
       "horas": 51
+    },
+    {
+      "empleado": "129",
+      "semana": "2026-W52",
+      "horas": 9
     },
     {
       "empleado": "6",
@@ -102613,14 +102618,14 @@
       "horas": 19.5
     },
     {
-      "empleado": "56",
-      "semana": "2025-W48",
-      "horas": 45
-    },
-    {
       "empleado": "108",
       "semana": "2025-W26",
       "horas": 37.75
+    },
+    {
+      "empleado": "56",
+      "semana": "2025-W48",
+      "horas": 45
     },
     {
       "empleado": "130",
@@ -103133,14 +103138,14 @@
       "horas": 49.5
     },
     {
-      "empleado": "129",
-      "semana": "2025-W46",
-      "horas": 46
-    },
-    {
       "empleado": "P16",
       "semana": "2024-W30",
       "horas": 45.5
+    },
+    {
+      "empleado": "129",
+      "semana": "2025-W46",
+      "horas": 46
     },
     {
       "empleado": "29",
@@ -103493,14 +103498,14 @@
       "horas": 50.25
     },
     {
-      "empleado": "54",
-      "semana": "2026-W07",
-      "horas": 44.5
-    },
-    {
       "empleado": "125",
       "semana": "2024-W43",
       "horas": 7.52
+    },
+    {
+      "empleado": "54",
+      "semana": "2026-W07",
+      "horas": 44.5
     },
     {
       "empleado": "94",
@@ -104613,14 +104618,14 @@
       "horas": 49.25
     },
     {
-      "empleado": "126",
-      "semana": "2025-W49",
-      "horas": 56.25
-    },
-    {
       "empleado": "110",
       "semana": "2024-W23",
       "horas": 40
+    },
+    {
+      "empleado": "126",
+      "semana": "2025-W49",
+      "horas": 56.25
     },
     {
       "empleado": "E24",
@@ -104678,14 +104683,14 @@
       "horas": 50
     },
     {
-      "empleado": "22",
-      "semana": "2025-W45",
-      "horas": 43.75
-    },
-    {
       "empleado": "103",
       "semana": "2025-W05",
       "horas": 45
+    },
+    {
+      "empleado": "22",
+      "semana": "2025-W45",
+      "horas": 43.75
     },
     {
       "empleado": "111",
@@ -105163,14 +105168,14 @@
       "horas": 38.75
     },
     {
-      "empleado": "56",
-      "semana": "2026-W47",
-      "horas": 41.5
-    },
-    {
       "empleado": "103",
       "semana": "2024-W24",
       "horas": 45
+    },
+    {
+      "empleado": "56",
+      "semana": "2026-W47",
+      "horas": 41.5
     },
     {
       "empleado": "93",
@@ -105188,14 +105193,14 @@
       "horas": 51
     },
     {
-      "empleado": "14",
-      "semana": "2026-W07",
-      "horas": 15.17
-    },
-    {
       "empleado": "110",
       "semana": "2025-W31",
       "horas": 41
+    },
+    {
+      "empleado": "14",
+      "semana": "2026-W07",
+      "horas": 15.17
     },
     {
       "empleado": "110",
@@ -105888,14 +105893,14 @@
       "horas": 46
     },
     {
-      "empleado": "122",
-      "semana": "2025-W50",
-      "horas": 45
-    },
-    {
       "empleado": "23",
       "semana": "2023-W32",
       "horas": 49
+    },
+    {
+      "empleado": "122",
+      "semana": "2025-W50",
+      "horas": 45
     },
     {
       "empleado": "119",
@@ -105928,14 +105933,14 @@
       "horas": 45
     },
     {
-      "empleado": "P29",
-      "semana": "2025-W48",
-      "horas": 30
-    },
-    {
       "empleado": "47",
       "semana": "2024-W46",
       "horas": 52
+    },
+    {
+      "empleado": "P29",
+      "semana": "2025-W48",
+      "horas": 30
     },
     {
       "empleado": "117",
@@ -106323,14 +106328,14 @@
       "horas": 46.25
     },
     {
-      "empleado": "124",
-      "semana": "2026-W09",
-      "horas": 44
-    },
-    {
       "empleado": "P29",
       "semana": "2025-W25",
       "horas": 34.25
+    },
+    {
+      "empleado": "124",
+      "semana": "2026-W09",
+      "horas": 44
     },
     {
       "empleado": "100",
@@ -106533,14 +106538,14 @@
       "horas": 45
     },
     {
-      "empleado": "26",
-      "semana": "2026-W52",
-      "horas": 9
-    },
-    {
       "empleado": "94",
       "semana": "2023-W20",
       "horas": 24.25
+    },
+    {
+      "empleado": "26",
+      "semana": "2026-W52",
+      "horas": 9
     },
     {
       "empleado": "136",
@@ -107398,14 +107403,14 @@
       "horas": 27.5
     },
     {
-      "empleado": "91",
-      "semana": "2026-W09",
-      "horas": 47.25
-    },
-    {
       "empleado": "67",
       "semana": "2023-W49",
       "horas": 48.25
+    },
+    {
+      "empleado": "91",
+      "semana": "2026-W09",
+      "horas": 47.25
     },
     {
       "empleado": "105",
@@ -107528,14 +107533,14 @@
       "horas": 5.75
     },
     {
-      "empleado": "23",
-      "semana": "2026-W07",
-      "horas": 49.25
-    },
-    {
       "empleado": "108",
       "semana": "2023-W37",
       "horas": 41
+    },
+    {
+      "empleado": "23",
+      "semana": "2026-W07",
+      "horas": 49.25
     },
     {
       "empleado": "93",
@@ -107873,14 +107878,14 @@
       "horas": 20.5
     },
     {
-      "empleado": "120",
-      "semana": "2026-W09",
-      "horas": 47.5
-    },
-    {
       "empleado": "47",
       "semana": "2023-W43",
       "horas": 55.75
+    },
+    {
+      "empleado": "120",
+      "semana": "2026-W09",
+      "horas": 47.5
     },
     {
       "empleado": "22",
@@ -108023,14 +108028,14 @@
       "horas": 47
     },
     {
-      "empleado": "29",
-      "semana": "2026-W09",
-      "horas": 50
-    },
-    {
       "empleado": "95",
       "semana": "2023-W37",
       "horas": 46
+    },
+    {
+      "empleado": "29",
+      "semana": "2026-W09",
+      "horas": 50
     },
     {
       "empleado": "103",
@@ -108813,14 +108818,14 @@
       "horas": 50
     },
     {
-      "empleado": "20",
-      "semana": "2025-W48",
-      "horas": 46.25
-    },
-    {
       "empleado": "129",
       "semana": "2026-W22",
       "horas": 43
+    },
+    {
+      "empleado": "20",
+      "semana": "2025-W48",
+      "horas": 46.25
     },
     {
       "empleado": "112",
@@ -109023,14 +109028,14 @@
       "horas": 45.33
     },
     {
-      "empleado": "117",
-      "semana": "2025-W50",
-      "horas": 45
-    },
-    {
       "empleado": "54",
       "semana": "2024-W46",
       "horas": 47.5
+    },
+    {
+      "empleado": "117",
+      "semana": "2025-W50",
+      "horas": 45
     },
     {
       "empleado": "20",
@@ -109338,14 +109343,14 @@
       "horas": 45
     },
     {
-      "empleado": "30",
-      "semana": "2025-W51",
-      "horas": 35
-    },
-    {
       "empleado": "114",
       "semana": "2023-W30",
       "horas": 32.5
+    },
+    {
+      "empleado": "30",
+      "semana": "2025-W51",
+      "horas": 35
     },
     {
       "empleado": "93",
@@ -109363,11 +109368,6 @@
       "horas": 47.5
     },
     {
-      "empleado": "113",
-      "semana": "2025-W47",
-      "horas": 9
-    },
-    {
       "empleado": "19",
       "semana": "2025-W05",
       "horas": 41.75
@@ -109376,6 +109376,11 @@
       "empleado": "36",
       "semana": "2024-W46",
       "horas": 45
+    },
+    {
+      "empleado": "113",
+      "semana": "2025-W47",
+      "horas": 9
     },
     {
       "empleado": "99",
@@ -109473,14 +109478,14 @@
       "horas": 43.75
     },
     {
-      "empleado": "54",
-      "semana": "2025-W49",
-      "horas": 40.75
-    },
-    {
       "empleado": "19",
       "semana": "2025-W20",
       "horas": 44.5
+    },
+    {
+      "empleado": "54",
+      "semana": "2025-W49",
+      "horas": 40.75
     },
     {
       "empleado": "3",
@@ -110713,16 +110718,6 @@
       "horas": 36
     },
     {
-      "empleado": "P32",
-      "semana": "2025-W52",
-      "horas": 9
-    },
-    {
-      "empleado": "54",
-      "semana": "2026-W08",
-      "horas": 42.75
-    },
-    {
       "empleado": "9",
       "semana": "2025-W47",
       "horas": 9
@@ -110731,6 +110726,16 @@
       "empleado": "P11",
       "semana": "2023-W48",
       "horas": 33
+    },
+    {
+      "empleado": "54",
+      "semana": "2026-W08",
+      "horas": 42.75
+    },
+    {
+      "empleado": "P32",
+      "semana": "2025-W52",
+      "horas": 9
     },
     {
       "empleado": "33",
@@ -110793,14 +110798,14 @@
       "horas": 45
     },
     {
-      "empleado": "125",
-      "semana": "2026-W07",
-      "horas": 24
-    },
-    {
       "empleado": "108",
       "semana": "2024-W32",
       "horas": 40.75
+    },
+    {
+      "empleado": "125",
+      "semana": "2026-W07",
+      "horas": 24
     },
     {
       "empleado": "124",
@@ -110833,14 +110838,14 @@
       "horas": 44.5
     },
     {
-      "empleado": "122",
-      "semana": "2026-W08",
-      "horas": 45
-    },
-    {
       "empleado": "66",
       "semana": "2025-W22",
       "horas": 37.5
+    },
+    {
+      "empleado": "122",
+      "semana": "2026-W08",
+      "horas": 45
     },
     {
       "empleado": "27",
@@ -110968,14 +110973,14 @@
       "horas": 56
     },
     {
-      "empleado": "83",
-      "semana": "2026-W08",
-      "horas": 7
-    },
-    {
       "empleado": "19",
       "semana": "2023-W25",
       "horas": 4.25
+    },
+    {
+      "empleado": "83",
+      "semana": "2026-W08",
+      "horas": 7
     },
     {
       "empleado": "95",
@@ -111288,14 +111293,14 @@
       "horas": 0.75
     },
     {
-      "empleado": "80",
-      "semana": "2026-W06",
-      "horas": 50
-    },
-    {
       "empleado": "19",
       "semana": "2026-W28",
       "horas": 41.35
+    },
+    {
+      "empleado": "80",
+      "semana": "2026-W06",
+      "horas": 50
     },
     {
       "empleado": "103",
@@ -111618,14 +111623,14 @@
       "horas": 55.25
     },
     {
-      "empleado": "P37",
-      "semana": "2026-W14",
-      "horas": 18
-    },
-    {
       "empleado": "122",
       "semana": "2026-W36",
       "horas": 45
+    },
+    {
+      "empleado": "P37",
+      "semana": "2026-W14",
+      "horas": 18
     },
     {
       "empleado": "91",
@@ -111843,14 +111848,14 @@
       "horas": 1.08
     },
     {
-      "empleado": "47",
-      "semana": "2026-W38",
-      "horas": 46.5
-    },
-    {
       "empleado": "22",
       "semana": "2024-W07",
       "horas": 34.75
+    },
+    {
+      "empleado": "47",
+      "semana": "2026-W38",
+      "horas": 46.5
     },
     {
       "empleado": "47",
@@ -112175,7 +112180,7 @@
     {
       "empleado": "23",
       "semana": "2026-W51",
-      "horas": 19.25
+      "horas": 20
     },
     {
       "empleado": "132",
@@ -112403,14 +112408,14 @@
       "horas": 45
     },
     {
-      "empleado": "67",
-      "semana": "2025-W49",
-      "horas": 39.75
-    },
-    {
       "empleado": "33",
       "semana": "2024-W18",
       "horas": 43
+    },
+    {
+      "empleado": "67",
+      "semana": "2025-W49",
+      "horas": 39.75
     },
     {
       "empleado": "125",
@@ -112578,14 +112583,14 @@
       "horas": 48
     },
     {
-      "empleado": "93",
-      "semana": "2025-W50",
-      "horas": 9.5
-    },
-    {
       "empleado": "117",
       "semana": "2025-W11",
       "horas": 46.5
+    },
+    {
+      "empleado": "93",
+      "semana": "2025-W50",
+      "horas": 9.5
     },
     {
       "empleado": "E14",
@@ -112758,14 +112763,14 @@
       "horas": 10.08
     },
     {
-      "empleado": "14",
-      "semana": "2026-W09",
-      "horas": 9.08
-    },
-    {
       "empleado": "110",
       "semana": "2026-W25",
       "horas": 42
+    },
+    {
+      "empleado": "14",
+      "semana": "2026-W09",
+      "horas": 9.08
     },
     {
       "empleado": "20",
@@ -112818,14 +112823,14 @@
       "horas": 40
     },
     {
-      "empleado": "93",
-      "semana": "2025-W47",
-      "horas": 15
-    },
-    {
       "empleado": "6",
       "semana": "2023-W38",
       "horas": 14
+    },
+    {
+      "empleado": "93",
+      "semana": "2025-W47",
+      "horas": 15
     },
     {
       "empleado": "108",
@@ -113818,6 +113823,11 @@
       "horas": 41
     },
     {
+      "empleado": "P42",
+      "semana": "2026-W50",
+      "horas": 20
+    },
+    {
       "empleado": "E13",
       "semana": "2026-W37",
       "horas": 45
@@ -113988,14 +113998,14 @@
       "horas": 53.5
     },
     {
-      "empleado": "26",
-      "semana": "2025-W45",
-      "horas": 46
-    },
-    {
       "empleado": "20",
       "semana": "2026-W05",
       "horas": 44
+    },
+    {
+      "empleado": "26",
+      "semana": "2025-W45",
+      "horas": 46
     },
     {
       "empleado": "70",
@@ -114043,11 +114053,6 @@
       "horas": 45
     },
     {
-      "empleado": "125",
-      "semana": "2026-W38",
-      "horas": 42.33
-    },
-    {
       "empleado": "30",
       "semana": "2026-W25",
       "horas": 26.33
@@ -114061,6 +114066,11 @@
       "empleado": "20",
       "semana": "2024-W30",
       "horas": 38
+    },
+    {
+      "empleado": "125",
+      "semana": "2026-W38",
+      "horas": 42.33
     },
     {
       "empleado": "111",
@@ -137090,12 +137100,12 @@
       "nombre": "SCISA_03300_Operaciones - Sesiones Seguimiento - DevHub",
       "cliente": "SCISA",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 1262.57,
-      "desviacion": -1262.57,
+      "horas_trabajadas": 1268.57,
+      "desviacion": -1268.57,
       "pct_desviacion": null,
       "categorias_horas": {
-        "ADM": 1127.57,
-        "CCI": 64.25,
+        "ADM": 1131.57,
+        "CCI": 66.25,
         "OTR": 25.25,
         "ACO": 6.75,
         "PTC": 0.75,
@@ -137105,15 +137115,15 @@
         "OFI": 29
       },
       "categorias_pct": {
-        "ADM": 89.31,
-        "CCI": 5.09,
-        "OTR": 2,
+        "ADM": 89.2,
+        "CCI": 5.22,
+        "OTR": 1.99,
         "ACO": 0.53,
         "PTC": 0.06,
         "ANL": 0.34,
-        "No aplica": 0.36,
+        "No aplica": 0.35,
         "DOC": 0.02,
-        "OFI": 2.3
+        "OFI": 2.29
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -137148,12 +137158,12 @@
       "nombre": "SCISA_03302_Operaciones - Planeación de Actividades",
       "cliente": "SCISA",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 946.42,
-      "desviacion": -946.42,
+      "horas_trabajadas": 947.67,
+      "desviacion": -947.67,
       "pct_desviacion": null,
       "categorias_horas": {
         "SOP": 11.67,
-        "OTR": 370.5,
+        "OTR": 371.75,
         "ADM": 544.5,
         "DOC": 2.5,
         "CCI": 1.75,
@@ -137166,8 +137176,8 @@
       },
       "categorias_pct": {
         "SOP": 1.23,
-        "OTR": 39.15,
-        "ADM": 57.53,
+        "OTR": 39.23,
+        "ADM": 57.46,
         "DOC": 0.26,
         "CCI": 0.18,
         "OFI": 0.63,
@@ -137435,12 +137445,12 @@
       "nombre": "SCISA_03313_Mejoras de Procesos",
       "cliente": "SCISA",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 854.73,
-      "desviacion": -854.73,
+      "horas_trabajadas": 855.98,
+      "desviacion": -855.98,
       "pct_desviacion": null,
       "categorias_horas": {
         "PTC": 19.25,
-        "ADM": 405.98,
+        "ADM": 407.23,
         "ANL": 18.5,
         "CCI": 87.75,
         "No aplica": 2,
@@ -137451,13 +137461,13 @@
       },
       "categorias_pct": {
         "PTC": 2.25,
-        "ADM": 47.5,
+        "ADM": 47.57,
         "ANL": 2.16,
-        "CCI": 10.27,
+        "CCI": 10.25,
         "No aplica": 0.23,
-        "DOC": 9.42,
+        "DOC": 9.4,
         "SOP": 0.26,
-        "OTR": 26.91,
+        "OTR": 26.87,
         "IMP": 0.99
       },
       "status_clickup": null,
@@ -139627,24 +139637,24 @@
       "nombre": "SCISA_03454_SCISA Tenant Hub Manager",
       "cliente": "SCISA",
       "horas_presupuestadas": 100,
-      "horas_trabajadas": 173.75,
-      "desviacion": -73.75,
-      "pct_desviacion": -73.75,
+      "horas_trabajadas": 185.25,
+      "desviacion": -85.25,
+      "pct_desviacion": -85.25,
       "categorias_horas": {
         "CCI": 0.25,
         "SOP": 8,
         "ADM": 1,
         "IMP": 25.75,
-        "No aplica": 52.25,
-        "ANL": 86.5
+        "No aplica": 54,
+        "ANL": 96.25
       },
       "categorias_pct": {
-        "CCI": 0.14,
-        "SOP": 4.6,
-        "ADM": 0.58,
-        "IMP": 14.82,
-        "No aplica": 30.07,
-        "ANL": 49.78
+        "CCI": 0.13,
+        "SOP": 4.32,
+        "ADM": 0.54,
+        "IMP": 13.9,
+        "No aplica": 29.15,
+        "ANL": 51.96
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -141071,24 +141081,24 @@
       "nombre": "SCISA_03519_mejoras-multi-tenant",
       "cliente": "SCISA",
       "horas_presupuestadas": 172,
-      "horas_trabajadas": 84.75,
-      "desviacion": 87.25,
-      "pct_desviacion": 50.73,
+      "horas_trabajadas": 104.75,
+      "desviacion": 67.25,
+      "pct_desviacion": 39.1,
       "categorias_horas": {
         "IMP": 4,
-        "DOC": 56,
+        "DOC": 76,
         "TST": 0.75,
         "DEV": 1,
         "ANL": 3,
         "No aplica": 20
       },
       "categorias_pct": {
-        "IMP": 4.72,
-        "DOC": 66.08,
-        "TST": 0.88,
-        "DEV": 1.18,
-        "ANL": 3.54,
-        "No aplica": 23.6
+        "IMP": 3.82,
+        "DOC": 72.55,
+        "TST": 0.72,
+        "DEV": 0.95,
+        "ANL": 2.86,
+        "No aplica": 19.09
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -141627,11 +141637,11 @@
       "nombre": "SCISA_03555_Tarjetas de servicios o crédito para actividades vulnerables",
       "cliente": "SCISA",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 1,
-      "desviacion": -1,
+      "horas_trabajadas": 9.25,
+      "desviacion": -9.25,
       "pct_desviacion": null,
       "categorias_horas": {
-        "ANL": 1
+        "ANL": 9.25
       },
       "categorias_pct": {
         "ANL": 100
@@ -145632,12 +145642,12 @@
     {
       "proj_code": "SCISA_03300",
       "nombre": "SCISA_03300_Operaciones - Sesiones Seguimiento - DevHub",
-      "horas_trabajadas": 1262.57,
+      "horas_trabajadas": 1268.57,
       "categorias_horas": {
-        "ADM": 1127.56,
+        "ADM": 1131.56,
         "OTR": 25.25,
         "No aplica": 4.5,
-        "CCI": 64.25,
+        "CCI": 66.25,
         "DOC": 0.25,
         "ANL": 4.25,
         "OFI": 29,
@@ -145645,13 +145655,13 @@
         "ACO": 6.75
       },
       "categorias_pct": {
-        "ADM": 89.31,
-        "OTR": 2,
-        "No aplica": 0.36,
-        "CCI": 5.09,
+        "ADM": 89.2,
+        "OTR": 1.99,
+        "No aplica": 0.35,
+        "CCI": 5.22,
         "DOC": 0.02,
         "ANL": 0.34,
-        "OFI": 2.3,
+        "OFI": 2.29,
         "PTC": 0.06,
         "ACO": 0.53
       },
@@ -145732,12 +145742,12 @@
         },
         {
           "empleado": "Raúl Ernesto Ponce Escamilla",
-          "horas": 50.75,
+          "horas": 51.25,
           "por_mes": {
             "2026-11": 7.25,
             "2026-09": 8.25,
             "2026-10": 6.25,
-            "2026-12": 2.75,
+            "2026-12": 3.25,
             "2026-08": 12.5,
             "2026-06": 0.75,
             "2026-07": 13
@@ -145794,6 +145804,18 @@
           }
         },
         {
+          "empleado": "José Carlos Valdez Márquez",
+          "horas": 45.25,
+          "por_mes": {
+            "2026-11": 8,
+            "2026-08": 13.25,
+            "2026-07": 6.25,
+            "2026-10": 5.75,
+            "2026-09": 5.75,
+            "2026-12": 6.25
+          }
+        },
+        {
           "empleado": "Carlos Arturo Saldivar Morales",
           "horas": 44,
           "por_mes": {
@@ -145811,18 +145833,6 @@
           "por_mes": {
             "2026-07": 40.75,
             "2026-09": 3.25
-          }
-        },
-        {
-          "empleado": "José Carlos Valdez Márquez",
-          "horas": 43.25,
-          "por_mes": {
-            "2026-11": 8,
-            "2026-08": 13.25,
-            "2026-07": 6.25,
-            "2026-10": 5.75,
-            "2026-09": 5.75,
-            "2026-12": 4.25
           }
         },
         {
@@ -145948,6 +145958,15 @@
           }
         },
         {
+          "empleado": "Enrique Andrés Chávez Martínez",
+          "horas": 17.25,
+          "por_mes": {
+            "2026-11": 6,
+            "2026-12": 7.5,
+            "2026-10": 3.75
+          }
+        },
+        {
           "empleado": "Alfredo Alejandro Rodríguez Coronado",
           "horas": 17,
           "por_mes": {
@@ -145966,15 +145985,6 @@
             "2026-10": 3,
             "2026-11": 2.5,
             "2026-07": 2
-          }
-        },
-        {
-          "empleado": "Enrique Andrés Chávez Martínez",
-          "horas": 13.75,
-          "por_mes": {
-            "2026-11": 6,
-            "2026-12": 4,
-            "2026-10": 3.75
           }
         },
         {
@@ -146085,9 +146095,9 @@
     {
       "proj_code": "SCISA_03302",
       "nombre": "SCISA_03302_Operaciones - Planeación de Actividades",
-      "horas_trabajadas": 946.42,
+      "horas_trabajadas": 947.67,
       "categorias_horas": {
-        "OTR": 370.5,
+        "OTR": 371.75,
         "PTC": 1,
         "ADM": 544.49,
         "SOP": 11.67,
@@ -146100,9 +146110,9 @@
         "CCE": 0.5
       },
       "categorias_pct": {
-        "OTR": 39.15,
+        "OTR": 39.23,
         "PTC": 0.11,
-        "ADM": 57.53,
+        "ADM": 57.46,
         "SOP": 1.23,
         "No aplica": 0.13,
         "CCI": 0.18,
@@ -146175,12 +146185,12 @@
         },
         {
           "empleado": "Raúl Ernesto Ponce Escamilla",
-          "horas": 45,
+          "horas": 45.25,
           "por_mes": {
             "2026-07": 17.75,
             "2026-10": 2,
             "2026-06": 5,
-            "2026-12": 1.5,
+            "2026-12": 1.75,
             "2026-11": 4.75,
             "2026-09": 3.5,
             "2026-08": 10.5
@@ -146264,6 +146274,15 @@
           }
         },
         {
+          "empleado": "José Carlos Valdez Márquez",
+          "horas": 12,
+          "por_mes": {
+            "2026-07": 6.5,
+            "2026-11": 3.5,
+            "2026-12": 2
+          }
+        },
+        {
           "empleado": "José Andrés Hernández Luna",
           "horas": 11.17,
           "por_mes": {
@@ -146273,15 +146292,6 @@
             "2026-11": 2.5,
             "2026-12": 2.17,
             "2026-09": 1
-          }
-        },
-        {
-          "empleado": "José Carlos Valdez Márquez",
-          "horas": 11,
-          "por_mes": {
-            "2026-07": 6.5,
-            "2026-11": 3.5,
-            "2026-12": 1
           }
         },
         {
@@ -146447,9 +146457,9 @@
     {
       "proj_code": "SCISA_03313",
       "nombre": "SCISA_03313_Mejoras de Procesos",
-      "horas_trabajadas": 854.73,
+      "horas_trabajadas": 855.98,
       "categorias_horas": {
-        "ADM": 406,
+        "ADM": 407.25,
         "No aplica": 2,
         "CCI": 87.75,
         "OTR": 230,
@@ -146460,15 +146470,15 @@
         "DOC": 80.5
       },
       "categorias_pct": {
-        "ADM": 47.5,
+        "ADM": 47.58,
         "No aplica": 0.23,
-        "CCI": 10.27,
-        "OTR": 26.91,
+        "CCI": 10.25,
+        "OTR": 26.87,
         "ANL": 2.16,
         "IMP": 0.99,
         "PTC": 2.25,
         "SOP": 0.26,
-        "DOC": 9.42
+        "DOC": 9.4
       },
       "por_empleado": [
         {
@@ -146679,6 +146689,14 @@
           }
         },
         {
+          "empleado": "Enrique Andrés Chávez Martínez",
+          "horas": 9,
+          "por_mes": {
+            "2026-12": 4.75,
+            "2026-11": 4.25
+          }
+        },
+        {
           "empleado": "Jesury Guadalupe García Gómez",
           "horas": 9,
           "por_mes": {
@@ -146697,14 +146715,6 @@
             "2026-08": 2.5,
             "2026-12": 2,
             "2026-09": 1
-          }
-        },
-        {
-          "empleado": "Enrique Andrés Chávez Martínez",
-          "horas": 7.75,
-          "por_mes": {
-            "2026-12": 3.5,
-            "2026-11": 4.25
           }
         },
         {
