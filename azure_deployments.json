@@ -1,6 +1,72 @@
 {
-  "generated_at": "2026-12-16T15:12:48.793Z",
+  "generated_at": "2026-12-16T19:25:54.086Z",
   "entregas": [
+    {
+      "proyecto_azure": "PLDNet Bancrea",
+      "pipeline": "PLD_Release",
+      "build_id": 6450,
+      "build_number": "20261216.1",
+      "fecha": "2026-12-16T19:02:37.454378Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Mauricio Gonzalez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "PLDNet Bancrea",
+      "pipeline": "CodeReviewer",
+      "build_id": 6444,
+      "build_number": "20261216.4",
+      "fecha": "2026-12-16T18:24:59.2168338Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Brandon Ruiz",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "PLDNet Bancrea",
+      "pipeline": "CodeReviewer",
+      "build_id": 6443,
+      "build_number": "20261216.3",
+      "fecha": "2026-12-16T18:23:57.7392642Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Brandon Ruiz",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "PLDNet Bancrea",
+      "pipeline": "PLDNet_Bancrea_METRICS",
+      "build_id": 6441,
+      "build_number": "20261216.1",
+      "fecha": "2026-12-16T18:15:46.4122533Z",
+      "estado": "failed",
+      "ambiente": null,
+      "disparado_por": "Brandon Ruiz",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "PLDNet Bancrea",
+      "pipeline": "CodeReviewer",
+      "build_id": 6434,
+      "build_number": "20261216.2",
+      "fecha": "2026-12-16T16:15:49.8154981Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Jesury Garcia",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "PLDNet Bancrea",
+      "pipeline": "CodeReviewer",
+      "build_id": 6433,
+      "build_number": "20261216.1",
+      "fecha": "2026-12-16T16:15:00.5467392Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Jesury Garcia",
+      "artifacts": []
+    },
     {
       "proyecto_azure": "PLDNet Bancrea",
       "pipeline": "PLD_Release",
@@ -554,6 +620,17 @@
     {
       "proyecto_azure": "AFIRME_GIT",
       "pipeline": "Code Reviewer",
+      "build_id": 6438,
+      "build_number": "20261216.1",
+      "fecha": "2026-12-16T16:53:35.3980434Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Ibrahim Esparza",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "AFIRME_GIT",
+      "pipeline": "Code Reviewer",
       "build_id": 6420,
       "build_number": "20261215.4",
       "fecha": "2026-12-16T01:01:54.0735006Z",
@@ -1088,6 +1165,160 @@
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Samuel Galindo",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6454,
+      "build_number": "20261216.12",
+      "fecha": "2026-12-16T19:11:14.569031Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Enrique Chávez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6453,
+      "build_number": "20261216.11",
+      "fecha": "2026-12-16T19:10:16.5496047Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Enrique Chávez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6449,
+      "build_number": "20261216.10",
+      "fecha": "2026-12-16T19:01:25.015395Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Mauricio Gonzalez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6448,
+      "build_number": "20261216.9",
+      "fecha": "2026-12-16T19:00:26.8407202Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Mauricio Gonzalez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6447,
+      "build_number": "20261216.8",
+      "fecha": "2026-12-16T18:39:18.463341Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Enrique Chávez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "PLD_Release",
+      "build_id": 6445,
+      "build_number": "20261216.1",
+      "fecha": "2026-12-16T18:27:36.9857783Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Raul Gonzalez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "PLD_PUI",
+      "build_id": 6440,
+      "build_number": "20261216.1",
+      "fecha": "2026-12-16T18:06:47.4926673Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Gerardo Rendon",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6439,
+      "build_number": "20261216.7",
+      "fecha": "2026-12-16T17:58:25.7140318Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Diego Lara",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6436,
+      "build_number": "20261216.6",
+      "fecha": "2026-12-16T16:51:18.6550702Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Enrique Chávez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6435,
+      "build_number": "20261216.5",
+      "fecha": "2026-12-16T16:49:58.6547089Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Enrique Chávez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6432,
+      "build_number": "20261216.4",
+      "fecha": "2026-12-16T16:11:33.2200384Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Enrique Chávez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6431,
+      "build_number": "20261216.3",
+      "fecha": "2026-12-16T16:06:14.3919039Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Enrique Chávez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6430,
+      "build_number": "20261216.2",
+      "fecha": "2026-12-16T16:05:15.7659592Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Enrique Chávez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6429,
+      "build_number": "20261216.1",
+      "fecha": "2026-12-16T16:04:02.6203956Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Enrique Chávez",
       "artifacts": []
     },
     {
@@ -2017,34 +2248,12 @@
     {
       "proyecto_azure": "SCISA SIGLO PLDNet",
       "pipeline": "PLD_Release",
-      "build_id": 5258,
-      "build_number": "20261110.1",
-      "fecha": "2026-11-10T18:01:39.7337811Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Carlos Arturo Saldivar Morales",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "SCISA SIGLO PLDNet",
-      "pipeline": "PLD_Release",
       "build_id": 5150,
       "build_number": "20261102.1",
       "fecha": "2026-11-02T23:44:46.8899388Z",
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Carlos Arturo Saldivar Morales",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "SCISA SIGLO PLDNet",
-      "pipeline": "PLD_Release",
-      "build_id": 4984,
-      "build_number": "20261020.1",
-      "fecha": "2026-10-20T14:12:23.9642413Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Mauricio Gonzalez",
       "artifacts": []
     },
     {
@@ -2430,6 +2639,28 @@
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Mauricio Gonzalez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BANBAJIO_GIT",
+      "pipeline": "CodeReviewer",
+      "build_id": 6452,
+      "build_number": "20261216.2",
+      "fecha": "2026-12-16T19:08:35.9294712Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Isaid Arena",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BANBAJIO_GIT",
+      "pipeline": "CodeReviewer",
+      "build_id": 6437,
+      "build_number": "20261216.1",
+      "fecha": "2026-12-16T16:52:07.880385Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Isaid Arena",
       "artifacts": []
     },
     {
@@ -3204,7 +3435,7 @@
     }
   ],
   "resumen_global": {
-    "total_entregas": 291
+    "total_entregas": 312
   },
   "notas": [
     "Builds de los ultimos 90 dias (>= 2026-08-20). Generado por script."
