@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-16T19:25:54.086Z",
+  "generated_at": "2026-12-16T22:03:59.317Z",
   "entregas": [
+    {
+      "proyecto_azure": "PLDNet Bancrea",
+      "pipeline": "PLD_Release",
+      "build_id": 6459,
+      "build_number": "20261216.2",
+      "fecha": "2026-12-16T20:36:14.9878541Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Mauricio Gonzalez",
+      "artifacts": []
+    },
     {
       "proyecto_azure": "PLDNet Bancrea",
       "pipeline": "PLD_Release",
@@ -2644,6 +2655,17 @@
     {
       "proyecto_azure": "BANBAJIO_GIT",
       "pipeline": "CodeReviewer",
+      "build_id": 6460,
+      "build_number": "20261216.3",
+      "fecha": "2026-12-16T21:11:21.3720855Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Isaid Arena",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BANBAJIO_GIT",
+      "pipeline": "CodeReviewer",
       "build_id": 6452,
       "build_number": "20261216.2",
       "fecha": "2026-12-16T19:08:35.9294712Z",
@@ -3435,7 +3457,7 @@
     }
   ],
   "resumen_global": {
-    "total_entregas": 312
+    "total_entregas": 314
   },
   "notas": [
     "Builds de los ultimos 90 dias (>= 2026-08-20). Generado por script."
