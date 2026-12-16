@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:25:54.086Z",
+  "generated_at": "2026-12-16T22:03:59.317Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -5117,7 +5117,7 @@
           "id": 12816,
           "titulo": "[FEAT-SIGLONET-3.12.112] - Reportes - Deal: debe mostrar la Fecha de Liquidación Real",
           "tipo": "Feature",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-16",
           "fecha_fin": "2026-12-16",
           "fecha_objetivo": "2026-12-21",
@@ -5130,9 +5130,9 @@
           "id": 12817,
           "titulo": "[FEAT-SIGLONET-3.12.112] - Reportes - ACLME Sección VII: el subconcepto debe calcularse con la Fecha de Liquidación Real",
           "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-12-15",
-          "fecha_fin": null,
+          "estado": "Done",
+          "fecha_inicio": "2026-12-16",
+          "fecha_fin": "2026-12-16",
           "fecha_objetivo": "2026-12-21",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12817",
@@ -5143,9 +5143,9 @@
           "id": 12818,
           "titulo": "[FEAT-SIGLONET-3.12.112] - Liquidación - Preliquidación de Operaciones: el grupo CCY con Fecha de Liquidación Real debe incluir fecha valor igual a la de operación y solo pendientes de preliquidar",
           "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-12-15",
-          "fecha_fin": null,
+          "estado": "Committed",
+          "fecha_inicio": "2026-12-16",
+          "fecha_fin": "2026-12-16",
           "fecha_objetivo": "2026-12-21",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12818",
@@ -9120,7 +9120,7 @@
           "asignado": "Astrid Ovalle",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12107",
           "total_hijos": 1,
-          "hijos_cerrados": 0
+          "hijos_cerrados": 1
         },
         {
           "id": 12108,
@@ -9185,12 +9185,23 @@
           "id": 12822,
           "titulo": "TRANSFINT: columna 6 \"Tipo de transferencia\" (1 = Nacional, 2 = Internacional)",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Done",
+          "fecha_inicio": "2026-12-16",
+          "fecha_fin": "2026-12-16",
+          "fecha_objetivo": "2026-12-16",
+          "asignado": "Andy Roberto Mesta Gonzalez",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12822"
+        },
+        {
+          "id": 12836,
+          "titulo": "Reporte TIF: quitar el campo correo_electronico del XML",
+          "tipo": "Bug",
+          "estado": "New",
           "fecha_inicio": "2026-12-16",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-16",
           "asignado": "Andy Roberto Mesta Gonzalez",
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12822"
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12836"
         }
       ]
     },
@@ -9299,8 +9310,8 @@
           "id": 12489,
           "titulo": "[RF-04] - Mapeo de Referencia de Pago hacia el Beneficiario (Columna 39)",
           "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-12-03",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-16",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-04",
           "asignado": "Astrid Ovalle",
@@ -14962,8 +14973,8 @@
           "fecha_objetivo": "2026-07-31",
           "asignado": "Johsua Antonio Santoy Martínez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11331",
-          "total_hijos": 0,
-          "hijos_cerrados": 0
+          "total_hijos": 1,
+          "hijos_cerrados": 1
         },
         {
           "id": 11332,
@@ -15014,17 +15025,6 @@
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12603",
           "total_hijos": 0,
           "hijos_cerrados": 0
-        },
-        {
-          "id": 12651,
-          "titulo": "Carga de personas bloqueadas PLD",
-          "tipo": "Bug",
-          "estado": "Done",
-          "fecha_inicio": "2026-12-08",
-          "fecha_fin": "2026-12-11",
-          "fecha_objetivo": "2026-12-09",
-          "asignado": "Carlos Arturo Saldivar Morales",
-          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12651"
         }
       ]
     },
@@ -15500,8 +15500,21 @@
           "fecha_objetivo": "2026-12-04",
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12510",
-          "total_hijos": 9,
+          "total_hijos": 8,
           "hijos_cerrados": 6
+        },
+        {
+          "id": 12837,
+          "titulo": "V.4.0.8",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-16",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-25",
+          "asignado": "Raul Gonzalez",
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12837",
+          "total_hijos": 1,
+          "hijos_cerrados": 0
         }
       ]
     },
@@ -15886,9 +15899,9 @@
           "id": 12835,
           "titulo": "Modificar correos default pipeline",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-16",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-16",
           "fecha_objetivo": "2026-12-18",
           "asignado": "Mauricio Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12835",
