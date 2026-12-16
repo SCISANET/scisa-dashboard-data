@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:05:22",
+  "generated_at": "2026-12-16T15:10:31",
   "fuente": "https://scisa.visualstudio.com/SCISA_Common_IA/_git/SCISA_Metricas?path=/auditorias",
   "catalogo_errores": [
     {
@@ -119,30 +119,30 @@
     }
   ],
   "resumen": {
-    "total_hallazgos": 636,
-    "total_prs_analizados": 106,
-    "total_autores": 23,
-    "calificacion_promedio_global": 91.9,
+    "total_hallazgos": 659,
+    "total_prs_analizados": 111,
+    "total_autores": 24,
+    "calificacion_promedio_global": 92.3,
     "autores_necesitan_atencion": 22,
     "resueltos_sin_corregir": 126
   },
   "por_categoria": {
-    "sql": 33,
-    "bug_logico": 158,
+    "sql": 34,
+    "bug_logico": 166,
     "concurrencia": 2,
     "sin_categoria": 1,
     "magic_values": 15,
     "excepciones": 3,
     "estandar": 3,
-    "otro": 212,
+    "otro": 216,
     "async": 3,
     "no_changelog_summary": 23,
-    "changelog_sin_ticket": 35,
-    "changelog_version": 11,
-    "null_sin_validar": 11,
+    "changelog_sin_ticket": 36,
+    "changelog_version": 13,
+    "null_sin_validar": 12,
     "sql_sin_parametrizar": 2,
     "limites": 20,
-    "posible_null_object": 7,
+    "posible_null_object": 8,
     "mala_gramatica": 5,
     "transaccion_incompleta": 8,
     "credenciales_hardcoded": 4,
@@ -150,27 +150,27 @@
     "try_catch_faltante": 22,
     "dry": 7,
     "no_lock": 10,
-    "dependencias": 10,
+    "dependencias": 11,
     "magic_number": 8,
     "validacion_parametros": 4,
     "codigo_muerto": 4,
     "catch_vacio": 2,
-    "codigo_duplicado": 6,
+    "codigo_duplicado": 9,
     "sin_paginacion": 1,
-    "catch_generico": 1,
+    "catch_generico": 2,
     "sin_prueba": 1
   },
   "por_repo": {
-    "AFIRME_GIT": 94,
+    "AFIRME_GIT": 101,
     "SIGLONET_Development": 5,
     "Scisa.Identity.Server": 21,
     "BANCREA_GIT": 19,
     "PLDNET_Actinver": 2,
-    "SIGLONET_Bankaool": 127,
+    "SIGLONET_Bankaool": 133,
     "FIX_Engine_BaseLine": 4,
-    "SCISA_SIGLO_PLDNet": 181,
+    "SCISA_SIGLO_PLDNet": 188,
     "SIA_FRONT": 34,
-    "SIGLONET": 17,
+    "SIGLONET": 20,
     "SIGLO_BANK_WS": 4,
     "PLDNet_Bancrea": 83,
     "SIA_API": 25,
@@ -366,38 +366,38 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 9
+      "percentil_peor_equipo": 8
     },
     {
       "autor": "Astrid Ovalle",
       "email": "astrid.ovalle@scisa.com.mx",
-      "hallazgos": 75,
+      "hallazgos": 78,
       "bugs": 10,
-      "posibles_bugs": 28,
-      "estandar": 22,
+      "posibles_bugs": 29,
+      "estandar": 24,
       "sugerencias": 15,
-      "prs_revisados": 8,
-      "promedio_hallazgos_por_pr": 9.4,
+      "prs_revisados": 9,
+      "promedio_hallazgos_por_pr": 8.7,
       "promedio_iteraciones_por_pr": 2,
       "resueltos_sin_corregir": 5,
       "ultima_fecha_pr": "2026-12-15",
-      "calificacion": 84,
-      "creditos_mes_actual": 69,
+      "calificacion": 85,
+      "creditos_mes_actual": 66,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "otro",
         "bug_logico"
       ],
-      "calificacion_bot_promedio": 77,
+      "calificacion_bot_promedio": 79.6,
       "complejidad_predominante": "Alta",
-      "lineas_agregadas": 1860,
-      "lineas_eliminadas": 301,
-      "archivos_tocados": 78,
+      "lineas_agregadas": 1996,
+      "lineas_eliminadas": 320,
+      "archivos_tocados": 87,
       "categoria_mas_frecuente": "otro",
       "categoria_racha_meses": 1,
       "categorias": {
         "bug_logico": 21,
-        "otro": 23,
+        "otro": 24,
         "magic_values": 4,
         "posible_null_object": 1,
         "changelog_version": 1,
@@ -407,7 +407,8 @@
         "try_catch_faltante": 1,
         "transaccion_incompleta": 1,
         "limites": 2,
-        "codigo_duplicado": 1
+        "codigo_duplicado": 2,
+        "catch_generico": 1
       },
       "repos": [
         "SIGLONET_Bankaool"
@@ -420,11 +421,11 @@
       "serie_mensual": [
         {
           "mes": "2026-12",
-          "hallazgos": 75,
-          "prs": 8,
-          "calificacion_mes": 84,
+          "hallazgos": 78,
+          "prs": 9,
+          "calificacion_mes": 85,
           "categoria_top": "otro",
-          "creditos_mes": 69,
+          "creditos_mes": 66,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "otro",
@@ -477,9 +478,9 @@
         },
         {
           "fecha": "2026-12-15",
-          "hallazgos": 2,
-          "prs": 1,
-          "calificacion_dia": 100,
+          "hallazgos": 5,
+          "prs": 2,
+          "calificacion_dia": 97,
           "categoria_top": "bug_logico"
         }
       ],
@@ -634,7 +635,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 22
+      "percentil_peor_equipo": 21
     },
     {
       "autor": "Axel Miguel Arcos Guerrero",
@@ -745,7 +746,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 26
+      "percentil_peor_equipo": 25
     },
     {
       "autor": "Ariadna Carreon",
@@ -868,7 +869,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 30
+      "percentil_peor_equipo": 29
     },
     {
       "autor": "Gael Flores",
@@ -942,7 +943,7 @@
           "categoria_top": "dependencias"
         }
       ],
-      "percentil_peor_equipo": 35
+      "percentil_peor_equipo": 33
     },
     {
       "autor": "Ibrahim Esparza",
@@ -1032,23 +1033,23 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 39
+      "percentil_peor_equipo": 38
     },
     {
       "autor": "Andy Roberto Mesta Gonzalez",
       "email": "andy.mesta@scisa.com.mx",
-      "hallazgos": 47,
+      "hallazgos": 50,
       "bugs": 9,
-      "posibles_bugs": 19,
-      "estandar": 9,
+      "posibles_bugs": 21,
+      "estandar": 10,
       "sugerencias": 10,
       "prs_revisados": 13,
-      "promedio_hallazgos_por_pr": 3.6,
+      "promedio_hallazgos_por_pr": 3.8,
       "promedio_iteraciones_por_pr": 2.2,
-      "resueltos_sin_corregir": 1,
+      "resueltos_sin_corregir": 0,
       "ultima_fecha_pr": "2026-12-15",
       "calificacion": 92,
-      "creditos_mes_actual": 80,
+      "creditos_mes_actual": 78,
       "propenso": true,
       "categorias_propensas_mes_actual": [
         "bug_logico",
@@ -1057,13 +1058,13 @@
       ],
       "calificacion_bot_promedio": 90.9,
       "complejidad_predominante": "Alta",
-      "lineas_agregadas": 5106,
+      "lineas_agregadas": 5108,
       "lineas_eliminadas": 683,
       "archivos_tocados": 191,
       "categoria_mas_frecuente": "bug_logico",
       "categoria_racha_meses": 2,
       "categorias": {
-        "bug_logico": 17,
+        "bug_logico": 19,
         "sql": 4,
         "otro": 7,
         "concurrencia": 1,
@@ -1075,15 +1076,15 @@
         "null_sin_validar": 1,
         "magic_values": 1,
         "no_lock": 1,
-        "codigo_duplicado": 3
+        "codigo_duplicado": 4
       },
       "repos": [
         "SIGLONET_Bankaool"
       ],
       "atencion": "critico",
       "tendencia": "mejorando",
-      "riesgo_score": 42,
-      "riesgo_nivel": "medio",
+      "riesgo_score": 22,
+      "riesgo_nivel": "bajo",
       "recomendacion": "Repaso de lógica de negocio: validar condicionales y flujos completos antes de integrar.",
       "serie_mensual": [
         {
@@ -1098,11 +1099,11 @@
         },
         {
           "mes": "2026-12",
-          "hallazgos": 43,
+          "hallazgos": 46,
           "prs": 13,
           "calificacion_mes": 94,
           "categoria_top": "bug_logico",
-          "creditos_mes": 80,
+          "creditos_mes": 78,
           "propenso_mes": true,
           "categorias_propensas_mes": [
             "bug_logico",
@@ -1149,182 +1150,13 @@
         },
         {
           "fecha": "2026-12-15",
-          "hallazgos": 12,
+          "hallazgos": 15,
           "prs": 2,
-          "calificacion_dia": 92,
+          "calificacion_dia": 90,
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 43
-    },
-    {
-      "autor": "Michelle Ramirez",
-      "email": "michelle.ramirez@scisa.com.mx",
-      "hallazgos": 32,
-      "bugs": 1,
-      "posibles_bugs": 29,
-      "estandar": 2,
-      "sugerencias": 0,
-      "prs_revisados": 7,
-      "promedio_hallazgos_por_pr": 4.6,
-      "promedio_iteraciones_por_pr": 1.6,
-      "resueltos_sin_corregir": 8,
-      "ultima_fecha_pr": "2026-12-10",
-      "calificacion": 94,
-      "creditos_mes_actual": 89,
-      "propenso": true,
-      "categorias_propensas_mes_actual": [
-        "bug_logico"
-      ],
-      "calificacion_bot_promedio": 82.9,
-      "complejidad_predominante": "Alta",
-      "lineas_agregadas": 1921,
-      "lineas_eliminadas": 1673,
-      "archivos_tocados": 72,
-      "categoria_mas_frecuente": "bug_logico",
-      "categoria_racha_meses": 1,
-      "categorias": {
-        "otro": 8,
-        "bug_logico": 17,
-        "posible_null_object": 1,
-        "dependencias": 1,
-        "try_catch_faltante": 3,
-        "async": 2
-      },
-      "repos": [
-        "AFIRME_GIT"
-      ],
-      "atencion": "critico",
-      "tendencia": "estable",
-      "riesgo_score": 52,
-      "riesgo_nivel": "medio",
-      "recomendacion": "Repaso de lógica de negocio: validar condicionales y flujos completos antes de integrar.",
-      "serie_mensual": [
-        {
-          "mes": "2026-12",
-          "hallazgos": 32,
-          "prs": 7,
-          "calificacion_mes": 94,
-          "categoria_top": "bug_logico",
-          "creditos_mes": 89,
-          "propenso_mes": true,
-          "categorias_propensas_mes": [
-            "bug_logico"
-          ]
-        }
-      ],
-      "serie_diaria": [
-        {
-          "fecha": "2026-12-01",
-          "hallazgos": 1,
-          "prs": 2,
-          "calificacion_dia": 99,
-          "categoria_top": "otro"
-        },
-        {
-          "fecha": "2026-12-07",
-          "hallazgos": 8,
-          "prs": 1,
-          "calificacion_dia": 92,
-          "categoria_top": "bug_logico"
-        },
-        {
-          "fecha": "2026-12-08",
-          "hallazgos": 2,
-          "prs": 1,
-          "calificacion_dia": 100,
-          "categoria_top": "otro"
-        },
-        {
-          "fecha": "2026-12-09",
-          "hallazgos": 5,
-          "prs": 1,
-          "calificacion_dia": 95,
-          "categoria_top": "otro"
-        },
-        {
-          "fecha": "2026-12-10",
-          "hallazgos": 16,
-          "prs": 2,
-          "calificacion_dia": 86,
-          "categoria_top": "bug_logico"
-        }
-      ],
-      "percentil_peor_equipo": 48
-    },
-    {
-      "autor": "Isaid Arena",
-      "email": "isaid.arena@scisa.com.mx",
-      "hallazgos": 24,
-      "bugs": 0,
-      "posibles_bugs": 17,
-      "estandar": 4,
-      "sugerencias": 3,
-      "prs_revisados": 3,
-      "promedio_hallazgos_por_pr": 8,
-      "promedio_iteraciones_por_pr": 2,
-      "resueltos_sin_corregir": 10,
-      "ultima_fecha_pr": "2026-12-08",
-      "calificacion": 94,
-      "creditos_mes_actual": 93,
-      "propenso": true,
-      "categorias_propensas_mes_actual": [
-        "otro"
-      ],
-      "calificacion_bot_promedio": 86.7,
-      "complejidad_predominante": "Alta",
-      "lineas_agregadas": 251,
-      "lineas_eliminadas": 54,
-      "archivos_tocados": 29,
-      "categoria_mas_frecuente": "otro",
-      "categoria_racha_meses": 1,
-      "categorias": {
-        "otro": 11,
-        "changelog_sin_ticket": 3,
-        "bug_logico": 8,
-        "transaccion_incompleta": 1,
-        "magic_values": 1
-      },
-      "repos": [
-        "SIGLONET",
-        "MesaElectronica"
-      ],
-      "atencion": "critico",
-      "tendencia": "estable",
-      "riesgo_score": 58,
-      "riesgo_nivel": "alto",
-      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
-      "serie_mensual": [
-        {
-          "mes": "2026-12",
-          "hallazgos": 24,
-          "prs": 3,
-          "calificacion_mes": 94,
-          "categoria_top": "otro",
-          "creditos_mes": 93,
-          "propenso_mes": true,
-          "categorias_propensas_mes": [
-            "otro"
-          ]
-        }
-      ],
-      "serie_diaria": [
-        {
-          "fecha": "2026-12-04",
-          "hallazgos": 7,
-          "prs": 1,
-          "calificacion_dia": 91,
-          "categoria_top": "otro"
-        },
-        {
-          "fecha": "2026-12-08",
-          "hallazgos": 17,
-          "prs": 2,
-          "calificacion_dia": 96,
-          "categoria_top": "otro"
-        }
-      ],
-      "percentil_peor_equipo": 52
+      "percentil_peor_equipo": 42
     },
     {
       "autor": "Andrés Alejandro Parra",
@@ -1409,7 +1241,7 @@
           "categoria_top": "dependencias"
         }
       ],
-      "percentil_peor_equipo": 57
+      "percentil_peor_equipo": 46
     },
     {
       "autor": "José Celestino",
@@ -1531,7 +1363,111 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 61
+      "percentil_peor_equipo": 50
+    },
+    {
+      "autor": "Michelle Ramirez",
+      "email": "michelle.ramirez@scisa.com.mx",
+      "hallazgos": 39,
+      "bugs": 1,
+      "posibles_bugs": 35,
+      "estandar": 3,
+      "sugerencias": 0,
+      "prs_revisados": 8,
+      "promedio_hallazgos_por_pr": 4.9,
+      "promedio_iteraciones_por_pr": 1.6,
+      "resueltos_sin_corregir": 8,
+      "ultima_fecha_pr": "2026-12-15",
+      "calificacion": 95,
+      "creditos_mes_actual": 89,
+      "propenso": true,
+      "categorias_propensas_mes_actual": [
+        "bug_logico"
+      ],
+      "calificacion_bot_promedio": 84,
+      "complejidad_predominante": "Media",
+      "lineas_agregadas": 2037,
+      "lineas_eliminadas": 1713,
+      "archivos_tocados": 88,
+      "categoria_mas_frecuente": "bug_logico",
+      "categoria_racha_meses": 1,
+      "categorias": {
+        "otro": 9,
+        "bug_logico": 19,
+        "posible_null_object": 2,
+        "dependencias": 2,
+        "try_catch_faltante": 3,
+        "async": 2,
+        "sql": 1,
+        "null_sin_validar": 1
+      },
+      "repos": [
+        "AFIRME_GIT"
+      ],
+      "atencion": "critico",
+      "tendencia": "estable",
+      "riesgo_score": 52,
+      "riesgo_nivel": "medio",
+      "recomendacion": "Repaso de lógica de negocio: validar condicionales y flujos completos antes de integrar.",
+      "serie_mensual": [
+        {
+          "mes": "2026-12",
+          "hallazgos": 39,
+          "prs": 8,
+          "calificacion_mes": 95,
+          "categoria_top": "bug_logico",
+          "creditos_mes": 89,
+          "propenso_mes": true,
+          "categorias_propensas_mes": [
+            "bug_logico"
+          ]
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-12-01",
+          "hallazgos": 1,
+          "prs": 2,
+          "calificacion_dia": 99,
+          "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-07",
+          "hallazgos": 8,
+          "prs": 1,
+          "calificacion_dia": 92,
+          "categoria_top": "bug_logico"
+        },
+        {
+          "fecha": "2026-12-08",
+          "hallazgos": 2,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-09",
+          "hallazgos": 5,
+          "prs": 1,
+          "calificacion_dia": 95,
+          "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-10",
+          "hallazgos": 16,
+          "prs": 2,
+          "calificacion_dia": 86,
+          "categoria_top": "bug_logico"
+        },
+        {
+          "fecha": "2026-12-15",
+          "hallazgos": 7,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "bug_logico"
+        }
+      ],
+      "percentil_peor_equipo": 54
     },
     {
       "autor": "Samuel Galindo",
@@ -1610,7 +1546,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 65
+      "percentil_peor_equipo": 58
     },
     {
       "autor": "Jonathan Gael Mendoza Martinez",
@@ -1708,7 +1644,7 @@
           "categoria_top": "null_sin_validar"
         }
       ],
-      "percentil_peor_equipo": 70
+      "percentil_peor_equipo": 63
     },
     {
       "autor": "Mauricio Gonzalez",
@@ -1822,20 +1758,101 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 74
+      "percentil_peor_equipo": 67
+    },
+    {
+      "autor": "Isaid Arena",
+      "email": "isaid.arena@scisa.com.mx",
+      "hallazgos": 27,
+      "bugs": 0,
+      "posibles_bugs": 19,
+      "estandar": 4,
+      "sugerencias": 4,
+      "prs_revisados": 4,
+      "promedio_hallazgos_por_pr": 6.8,
+      "promedio_iteraciones_por_pr": 1.8,
+      "resueltos_sin_corregir": 12,
+      "ultima_fecha_pr": "2026-12-15",
+      "calificacion": 96,
+      "creditos_mes_actual": 93,
+      "propenso": true,
+      "categorias_propensas_mes_actual": [
+        "otro"
+      ],
+      "calificacion_bot_promedio": 88,
+      "complejidad_predominante": "Alta",
+      "lineas_agregadas": 282,
+      "lineas_eliminadas": 65,
+      "archivos_tocados": 34,
+      "categoria_mas_frecuente": "otro",
+      "categoria_racha_meses": 1,
+      "categorias": {
+        "otro": 11,
+        "changelog_sin_ticket": 4,
+        "bug_logico": 10,
+        "transaccion_incompleta": 1,
+        "magic_values": 1
+      },
+      "repos": [
+        "SIGLONET",
+        "MesaElectronica"
+      ],
+      "atencion": "critico",
+      "tendencia": "estable",
+      "riesgo_score": 54,
+      "riesgo_nivel": "medio",
+      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
+      "serie_mensual": [
+        {
+          "mes": "2026-12",
+          "hallazgos": 27,
+          "prs": 4,
+          "calificacion_mes": 96,
+          "categoria_top": "otro",
+          "creditos_mes": 93,
+          "propenso_mes": true,
+          "categorias_propensas_mes": [
+            "otro"
+          ]
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-12-04",
+          "hallazgos": 7,
+          "prs": 1,
+          "calificacion_dia": 91,
+          "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-08",
+          "hallazgos": 17,
+          "prs": 2,
+          "calificacion_dia": 96,
+          "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-15",
+          "hallazgos": 3,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "bug_logico"
+        }
+      ],
+      "percentil_peor_equipo": 71
     },
     {
       "autor": "Michael Albertini González González",
       "email": "michael.gonzalez@scisa.com.mx",
-      "hallazgos": 19,
+      "hallazgos": 21,
       "bugs": 2,
       "posibles_bugs": 12,
       "estandar": 1,
-      "sugerencias": 4,
+      "sugerencias": 6,
       "prs_revisados": 4,
-      "promedio_hallazgos_por_pr": 4.8,
-      "promedio_iteraciones_por_pr": 1,
-      "resueltos_sin_corregir": 6,
+      "promedio_hallazgos_por_pr": 5.3,
+      "promedio_iteraciones_por_pr": 1.3,
+      "resueltos_sin_corregir": 5,
       "ultima_fecha_pr": "2026-12-15",
       "calificacion": 96,
       "creditos_mes_actual": 96,
@@ -1845,15 +1862,15 @@
       ],
       "calificacion_bot_promedio": 86.3,
       "complejidad_predominante": "Alta",
-      "lineas_agregadas": 3838,
-      "lineas_eliminadas": 9,
+      "lineas_agregadas": 3835,
+      "lineas_eliminadas": 14,
       "archivos_tocados": 72,
       "categoria_mas_frecuente": "bug_logico",
       "categoria_racha_meses": 1,
       "categorias": {
         "bug_logico": 6,
         "otro": 3,
-        "changelog_version": 4,
+        "changelog_version": 6,
         "sql": 1,
         "no_lock": 2,
         "limites": 2,
@@ -1864,13 +1881,13 @@
       ],
       "atencion": "critico",
       "tendencia": "estable",
-      "riesgo_score": 42,
+      "riesgo_score": 47,
       "riesgo_nivel": "medio",
       "recomendacion": "Repaso de lógica de negocio: validar condicionales y flujos completos antes de integrar.",
       "serie_mensual": [
         {
           "mes": "2026-12",
-          "hallazgos": 19,
+          "hallazgos": 21,
           "prs": 4,
           "calificacion_mes": 96,
           "categoria_top": "bug_logico",
@@ -1905,13 +1922,13 @@
         },
         {
           "fecha": "2026-12-15",
-          "hallazgos": 1,
+          "hallazgos": 3,
           "prs": 1,
           "calificacion_dia": 100,
-          "categoria_top": "try_catch_faltante"
+          "categoria_top": "changelog_version"
         }
       ],
-      "percentil_peor_equipo": 78
+      "percentil_peor_equipo": 75
     },
     {
       "autor": "Diego Lara",
@@ -1997,7 +2014,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 83
+      "percentil_peor_equipo": 79
     },
     {
       "autor": "Gerardo Rendon",
@@ -2076,7 +2093,65 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 87
+      "percentil_peor_equipo": 83
+    },
+    {
+      "autor": "Enrique Chávez",
+      "email": "enrique.chavez@scisa.com.mx",
+      "hallazgos": 1,
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandar": 1,
+      "sugerencias": 0,
+      "prs_revisados": 1,
+      "promedio_hallazgos_por_pr": 1,
+      "promedio_iteraciones_por_pr": 1,
+      "resueltos_sin_corregir": 0,
+      "ultima_fecha_pr": "2026-12-15",
+      "calificacion": 97,
+      "creditos_mes_actual": 98,
+      "propenso": false,
+      "categorias_propensas_mes_actual": [],
+      "calificacion_bot_promedio": 85,
+      "complejidad_predominante": "Baja",
+      "lineas_agregadas": 19,
+      "lineas_eliminadas": 17,
+      "archivos_tocados": 4,
+      "categoria_mas_frecuente": "codigo_duplicado",
+      "categoria_racha_meses": 1,
+      "categorias": {
+        "codigo_duplicado": 1
+      },
+      "repos": [
+        "SCISA_SIGLO_PLDNet"
+      ],
+      "atencion": "ok",
+      "tendencia": "estable",
+      "riesgo_score": 2,
+      "riesgo_nivel": "bajo",
+      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
+      "serie_mensual": [
+        {
+          "mes": "2026-12",
+          "hallazgos": 1,
+          "prs": 1,
+          "calificacion_mes": 97,
+          "categoria_top": "codigo_duplicado",
+          "creditos_mes": 98,
+          "propenso_mes": false,
+          "categorias_propensas_mes": []
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-12-15",
+          "hallazgos": 1,
+          "prs": 1,
+          "calificacion_dia": 97,
+          "categoria_top": "codigo_duplicado"
+        }
+      ],
+      "percentil_peor_equipo": 88
     },
     {
       "autor": "Antonio Pequeño",
@@ -2134,7 +2209,7 @@
           "categoria_top": "sin_categoria"
         }
       ],
-      "percentil_peor_equipo": 91
+      "percentil_peor_equipo": 92
     },
     {
       "autor": "Orlando Ruben De la Rosa Garcia",
@@ -2197,32 +2272,34 @@
     {
       "autor": "Neidy Hernandez",
       "email": "neidy.hernandez@scisa.com.mx",
-      "hallazgos": 1,
+      "hallazgos": 5,
       "bugs": 0,
-      "posibles_bugs": 1,
+      "posibles_bugs": 5,
       "estandar": 0,
       "sugerencias": 0,
-      "prs_revisados": 1,
-      "promedio_hallazgos_por_pr": 1,
+      "prs_revisados": 2,
+      "promedio_hallazgos_por_pr": 2.5,
       "promedio_iteraciones_por_pr": 2,
       "resueltos_sin_corregir": 1,
-      "ultima_fecha_pr": "2026-12-11",
+      "ultima_fecha_pr": "2026-12-15",
       "calificacion": 100,
       "creditos_mes_actual": 100,
       "propenso": false,
       "categorias_propensas_mes_actual": [],
-      "calificacion_bot_promedio": 90,
+      "calificacion_bot_promedio": 91,
       "complejidad_predominante": "Media",
-      "lineas_agregadas": 20,
-      "lineas_eliminadas": 2,
-      "archivos_tocados": 3,
+      "lineas_agregadas": 21,
+      "lineas_eliminadas": 3,
+      "archivos_tocados": 4,
       "categoria_mas_frecuente": "otro",
       "categoria_racha_meses": 1,
       "categorias": {
-        "otro": 1
+        "otro": 3,
+        "bug_logico": 2
       },
       "repos": [
-        "BURSAMETRICA_GIT"
+        "BURSAMETRICA_GIT",
+        "SCISA_SIGLO_PLDNet"
       ],
       "atencion": "critico",
       "tendencia": "estable",
@@ -2232,8 +2309,8 @@
       "serie_mensual": [
         {
           "mes": "2026-12",
-          "hallazgos": 1,
-          "prs": 1,
+          "hallazgos": 5,
+          "prs": 2,
           "calificacion_mes": 100,
           "categoria_top": "otro",
           "creditos_mes": 100,
@@ -2248,6 +2325,13 @@
           "prs": 1,
           "calificacion_dia": 100,
           "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-15",
+          "hallazgos": 4,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "bug_logico"
         }
       ],
       "percentil_peor_equipo": 100
@@ -4442,17 +4526,17 @@
       "repo": "SIGLONET_Bankaool",
       "pr": "8243",
       "mes": "2026-12",
-      "fecha": "2026-12-15 12:12",
+      "fecha": "2026-12-15 16:52",
       "autor": "Andy Roberto Mesta Gonzalez",
       "autor_email": "andy.mesta@scisa.com.mx",
-      "iteracion": 1,
+      "iteracion": 2,
       "calificacion_bot": 90,
       "complejidad": "Alta",
       "bugs": 0,
       "posibles_bugs": 0,
       "estandares": 1,
       "archivos": 17,
-      "lineas_agregadas": 282,
+      "lineas_agregadas": 284,
       "lineas_eliminadas": 21,
       "tickets": "12487",
       "epic_ok": "si",
@@ -4463,19 +4547,124 @@
       "repo": "SCISA_SIGLO_PLDNet",
       "pr": "8247",
       "mes": "2026-12",
-      "fecha": "2026-12-15 14:42",
+      "fecha": "2026-12-15 16:54",
       "autor": "Michael Albertini González González",
       "autor_email": "michael.gonzalez@scisa.com.mx",
-      "iteracion": 1,
+      "iteracion": 2,
       "calificacion_bot": 92,
       "complejidad": "Baja",
       "bugs": 0,
       "posibles_bugs": 0,
       "estandares": 0,
       "archivos": 3,
-      "lineas_agregadas": 16,
-      "lineas_eliminadas": 3,
+      "lineas_agregadas": 13,
+      "lineas_eliminadas": 8,
       "tickets": "12636",
+      "epic_ok": "si",
+      "concordancia": "Parcial",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8253",
+      "mes": "2026-12",
+      "fecha": "2026-12-15 17:49",
+      "autor": "Neidy Hernandez",
+      "autor_email": "neidy.hernandez@scisa.com.mx",
+      "iteracion": 2,
+      "calificacion_bot": 92,
+      "complejidad": "Baja",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 0,
+      "archivos": 1,
+      "lineas_agregadas": 1,
+      "lineas_eliminadas": 1,
+      "tickets": "12745",
+      "epic_ok": "si",
+      "concordancia": "Parcial",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8255",
+      "mes": "2026-12",
+      "fecha": "2026-12-15 18:19",
+      "autor": "Astrid Ovalle",
+      "autor_email": "astrid.ovalle@scisa.com.mx",
+      "iteracion": 2,
+      "calificacion_bot": 100,
+      "complejidad": "Alta",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 0,
+      "archivos": 9,
+      "lineas_agregadas": 136,
+      "lineas_eliminadas": 19,
+      "tickets": "12488 12491",
+      "epic_ok": "si",
+      "concordancia": "Sí",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8256",
+      "mes": "2026-12",
+      "fecha": "2026-12-15 17:57",
+      "autor": "Enrique Chávez",
+      "autor_email": "enrique.chavez@scisa.com.mx",
+      "iteracion": 1,
+      "calificacion_bot": 85,
+      "complejidad": "Baja",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 1,
+      "archivos": 4,
+      "lineas_agregadas": 19,
+      "lineas_eliminadas": 17,
+      "tickets": "12693",
+      "epic_ok": "si",
+      "concordancia": "Parcial",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "AFIRME_GIT",
+      "pr": "8257",
+      "mes": "2026-12",
+      "fecha": "2026-12-15 19:02",
+      "autor": "Michelle Ramirez",
+      "autor_email": "michelle.ramirez@scisa.com.mx",
+      "iteracion": 2,
+      "calificacion_bot": 92,
+      "complejidad": "Media",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 0,
+      "archivos": 16,
+      "lineas_agregadas": 116,
+      "lineas_eliminadas": 40,
+      "tickets": "12805 12806 12807 12808 12809",
+      "epic_ok": "si",
+      "concordancia": "Parcial",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SIGLONET",
+      "pr": "8258",
+      "mes": "2026-12",
+      "fecha": "2026-12-15 19:13",
+      "autor": "Isaid Arena",
+      "autor_email": "isaid.arena@scisa.com.mx",
+      "iteracion": 1,
+      "calificacion_bot": 92,
+      "complejidad": "Alta",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 0,
+      "archivos": 5,
+      "lineas_agregadas": 31,
+      "lineas_eliminadas": 11,
+      "tickets": "12812",
       "epic_ok": "si",
       "concordancia": "Parcial",
       "modelo": "claude-haiku-5-5"
@@ -15874,7 +16063,7 @@
       "linea": "61",
       "mensaje": "Estás dejando vacío el SWIFT del intermediario cuando su tipo de cuenta no es SWIFT, así que un intermediario capturado con otro tipo de cuenta se pierde del archivo batch en lugar de trasladarse. Corrección: Si el requisito es trasladar íntegramente el dato, conserva FPI.IntermediaryBankAccount sin condicionar por tipo de cuenta. Si el filtro es intencional para no enviar un ABA en la columna SWIFT, condiciónalo a un caso explícito y documenta en el ticket qué pasa con los intermediarios de otros tipos.",
       "estado_comentario": "wontFix",
-      "resuelto_sin_corregir": true
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-15 12:12",
@@ -15891,7 +16080,7 @@
       "archivo": "Services/SIGLONET/Data/Scisa.Focys.Data/BatchCorpayRepository.cs",
       "linea": "157",
       "mensaje": "Estás uniendo el tipo de cuenta del beneficiario con FPI.BankAccountTypeKey, mientras que la validación de C# usa BeneficiaryBankAccountTypeId; si son columnas distintas, la consulta y la validación no evalúan el mismo dato. Corrección: Confirma en el esquema de TraForeignBankPaymentInstruct que BankAccountTypeKey es la misma información que BeneficiaryBankAccountTypeId (y lo mismo con InterAccountTypeKey frente a IntermediaryBankAccountTypeId). Si no lo son, cambia el join a la columna correcta. Verifícalo con una consulta de solo lectura sobre algunos registros de cada tipo.",
-      "estado_comentario": "active",
+      "estado_comentario": "wontFix",
       "resuelto_sin_corregir": false
     },
     {
@@ -15910,7 +16099,7 @@
       "linea": "101",
       "mensaje": "Llamas a GetClassifier() directamente en Application_Start sin try/catch en esta línea; la descripción del PR dice que la carga corre en un hilo aparte con su propio try/catch, pero ese manejo no aparece en el diff. Corrección: Confirma en el código de ErrorMessageCatalogMvcComposition.GetClassifier() que no lanza excepciones síncronas durante la creación del objeto. Si puede lanzarlas, envuelve la llamada en try/catch con log, siguiendo el patrón de arranque de Global.asax.cs.",
       "estado_comentario": "wontFix",
-      "resuelto_sin_corregir": true
+      "resuelto_sin_corregir": false
     },
     {
       "fecha": "2026-12-15 15:10",
@@ -15929,6 +16118,420 @@
       "mensaje": "La condición solo valida searchResult.IsSuccess. Si Response puede venir nulo con IsSuccess en verdadero, esta línea lanza NullReferenceException antes de procesar las personas encontradas. Corrección: Confirma si searchResult.Response puede ser nulo cuando IsSuccess es verdadero (revisa el tipo que devuelve el proveedor). Si puede serlo, valida Response antes de leer Warnings.",
       "estado_comentario": "wontFix",
       "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-15 16:46",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8247",
+      "iteracion": "2",
+      "autor": "Michael Albertini González González",
+      "tipo": "changelog",
+      "categoria": "changelog_version",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "CHANGELOG.md",
+      "linea": "",
+      "mensaje": "Error de CHANGELOG: changelog_version",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 16:52",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8243",
+      "iteracion": "2",
+      "autor": "Andy Roberto Mesta Gonzalez",
+      "tipo": "estandar",
+      "categoria": "codigo_duplicado",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Front/Scisa.Focys.Presentation.WPF/ViewModels/PayeeViewModel.cs",
+      "linea": "2281",
+      "mensaje": "La misma regla de ABA/SWIFT/intermediario se escribe dos veces, en esta VM y en ValidateForeignBankCodes del servicio, con sus propios códigos de error. Corrección: Mueve la regla a una clase compartida en Scisa.Focys.Business.Entities junto a ValidationPatterns, sin dependencias de datos, y úsala desde la pantalla y el servicio. Si la pantalla necesita el país, pásalo como parámetro.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 16:52",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8243",
+      "iteracion": "2",
+      "autor": "Andy Roberto Mesta Gonzalez",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Services/SIGLONET/Business/Scisa.Focys.Business.Components/BatchCorpayComponent.cs",
+      "linea": "213",
+      "mensaje": "En el batch solo compruebas que el ABA no esté vacío; no compruebas que tenga 9 dígitos numéricos como exige el ticket. Corrección: Valida el formato en GetValidationErrors usando ValidationPatterns.Aba sobre transaction.RoutingCode, o confirma y documenta en la descripción del PR que los datos previos al cambio se corrigen por otra vía.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 16:52",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8243",
+      "iteracion": "2",
+      "autor": "Andy Roberto Mesta Gonzalez",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Focys.Presentation.WPF/ViewModels/PayeeViewModel.cs",
+      "linea": "2284",
+      "mensaje": "Solo validas el SWIFT y el intermediario cuando la moneda es USD, pero el BDD del ticket exige SWIFT para cualquier beneficiario con país distinto de EE.UU., sin mencionar moneda. Corrección: Confirma con el analista si la regla de SWIFT aplica a todas las monedas o solo a USD. Si es todas, quita el filtro de moneda en la pantalla y en el servicio; si es solo USD, cita la regla del ticket que lo dice en la descripción del PR.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 16:54",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8247",
+      "iteracion": "2",
+      "autor": "Michael Albertini González González",
+      "tipo": "changelog",
+      "categoria": "changelog_version",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "CHANGELOG.md",
+      "linea": "",
+      "mensaje": "Error de CHANGELOG: changelog_version",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 17:27",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8253",
+      "iteracion": "1",
+      "autor": "Neidy Hernandez",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "CHANGELOG.md",
+      "linea": "13",
+      "mensaje": "Usas la entrada de CHANGELOG bajo '### Changed', pero el alta de un registro de configuración que faltaba corrige un dato ausente, lo que suele clasificarse como 'Added' o 'Fixed' según la convención del archivo. Corrección: Verifica la convención de categorías usada en las entradas previas del CHANGELOG y muévela a la sección que corresponda. No hay evidencia suficiente en el diff para afirmar que esté mal.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 17:27",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8253",
+      "iteracion": "1",
+      "autor": "Neidy Hernandez",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "CHANGELOG.md",
+      "linea": "13",
+      "mensaje": "La entrada usa '#12745' como referencia, mientras que el resto de las entradas de esta sección usan el formato [SOPORTE / <ticket>] o [SCISA_XXXXX / RFxx]; el PR y el ticket son Bug 12745. Corrección: Confirma con las entradas vecinas del CHANGELOG el formato de referencia al ticket y ajústalo si difiere.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 17:28",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8253",
+      "iteracion": "1",
+      "autor": "Neidy Hernandez",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "CHANGELOG.md",
+      "linea": "13",
+      "mensaje": "Usas la entrada de CHANGELOG bajo '### Changed', pero el alta de un registro de configuración que faltaba corrige un dato ausente, lo que suele clasificarse como 'Added' o 'Fixed' según la convención del archivo. Corrección: Verifica la convención de categorías usada en las entradas previas del CHANGELOG y muévela a la sección que corresponda. No hay evidencia suficiente en el diff para afirmar que esté mal.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 17:28",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8253",
+      "iteracion": "1",
+      "autor": "Neidy Hernandez",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "CHANGELOG.md",
+      "linea": "13",
+      "mensaje": "La entrada usa '#12745' como referencia, mientras que el resto de las entradas de esta sección usan el formato [SOPORTE / <ticket>] o [SCISA_XXXXX / RFxx]; el PR y el ticket son Bug 12745. Corrección: Confirma con las entradas vecinas del CHANGELOG el formato de referencia al ticket y ajústalo si difiere.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 17:51",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8255",
+      "iteracion": "1",
+      "autor": "Astrid Ovalle",
+      "tipo": "estandar",
+      "categoria": "codigo_duplicado",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Front/Scisa.Focys.Presentation.WPF/ViewModels/BatchCorpayViewModel.cs",
+      "linea": "65",
+      "mensaje": "Defines en el ViewModel un límite de 20 líneas de detalle que ya existe en el componente de negocio como maxFoliosEnMensaje, con el mismo valor y propósito. Corrección: Si el servicio ya limita el número de folios en el DTO, deja que el ViewModel use solo ese límite. Si no, mantén una sola fuente del valor (por ejemplo, exponerlo en el DTO de respuesta o en una constante compartida).",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 17:51",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8255",
+      "iteracion": "1",
+      "autor": "Astrid Ovalle",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Services/SIGLONET/Data/Scisa.Focys.Data/BatchCorpayRepository.cs",
+      "linea": "128",
+      "mensaje": "Aplicas LTRIM/RTRIM dos veces sobre ADDR.Street y el resultado concatenado; el interior ya está recortado, así que el recorte externo solo sirve para quitar el espacio final cuando el número exterior está vacío. Corrección: Simplifica la expresión: calcula una vez LTRIM(RTRIM(ADDR.Street)) y recorta solo el resultado final con un único LTRIM/RTRIM, o usa una columna calculada intermedia. Mantén el mismo resultado para los casos de calle vacía y número nulo.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 17:51",
+      "mes": "2026-12",
+      "repo": "SIGLONET_Bankaool",
+      "pr": "8255",
+      "iteracion": "1",
+      "autor": "Astrid Ovalle",
+      "tipo": "posible_bug",
+      "categoria": "catch_generico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Services/SIGLONET/Business/Scisa.Focys.Business.Components/BatchCorpayComponent.cs",
+      "linea": "123",
+      "mensaje": "Aquí agregas la validación de propósito de pago dentro del try de GenerateBatch, pero el bloque termina en catch (Exception ex), que no se ve en el diff y podría envolver la SCISAException 10009 en una excepción genérica. Corrección: Verifica el cuerpo del catch de GenerateBatch: si envuelve todas las excepciones, agrega un catch previo para SCISAException que la relance con throw; o mueve ValidatePurposeOfPayment antes del try. Confirma el comportamiento con el caso de propósito de pago faltante.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 17:57",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8256",
+      "iteracion": "1",
+      "autor": "Enrique Chávez",
+      "tipo": "estandar",
+      "categoria": "codigo_duplicado",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Views/AlarmSearch/Assignment.cshtml",
+      "linea": "1397",
+      "mensaje": "Copias la misma conversión de yyyy-MM-dd a dd/MM/yyyy en esta vista y en MyWork.cshtml, y ya existe en Index.cshtml; si el formato del servidor cambia, tendrás que corregir tres lugares. Corrección: Mueve la conversión a una función JavaScript compartida (por ejemplo, en un archivo de utilidades de AlarmSearch) y úsala desde las tres vistas. Si no quieres tocar Index en este PR, al menos deja la función lista para reutilizarla.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 18:33",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8257",
+      "iteracion": "1",
+      "autor": "Michelle Ramirez",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Focys.Presentation.WPF/Views/InvoiceComponentView.xaml.cs",
+      "linea": "317",
+      "mensaje": "Actualizas el binding de txtFolio después de asignar Concept, pero no hay evidencia en el diff de que el campo Concepto esté ligado a txtFolio; si el control de Concepto tiene otro binding, nunca se refresca. Corrección: Confirma en el XAML qué control muestra Concepto y llama UpdateTarget sobre el binding de ese control (o usa notificación de cambio en el ViewModel). Si el binding de txtFolio no tiene relación con Concepto, quita esa línea.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 18:33",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8257",
+      "iteracion": "1",
+      "autor": "Michelle Ramirez",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Focys.Presentation.WPF/Reports/TransactionOperationDate.rdlc",
+      "linea": "2512",
+      "mensaje": "Vacías esta celda y le quitas la regla de tachado condicional por Cancelada, que es la que mostraba el detalle cancelado; no hay forma de verificar en el diff que esta celda sea de totales y no de detalle. Corrección: Confirma en el rdlc que esta celda pertenece al renglón de grupo de totales. Si es detalle, restaura su Value y su TextDecoration y limpia solo las celdas de totales.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 18:33",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8257",
+      "iteracion": "1",
+      "autor": "Michelle Ramirez",
+      "tipo": "posible_bug",
+      "categoria": "sql",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Services/SIGLONET/Business/Scisa.Focys.Entities/Transaction/OperationUniqueKeyFormatter.cs",
+      "linea": "46",
+      "mensaje": "Devuelves la clave envuelta como fórmula =\"...\", lo cual solo funciona si el exportador escribe la celda como fórmula; si la escribe como texto, la celda muestra el signo igual y las comillas. Corrección: Verifica cómo escribe el Excel la librería de exportación. Si escribe texto, marca la celda con formato de texto (\"@\") en lugar de envolver el valor en una fórmula. Si mantienes la fórmula, escapa las comillas dobles del valor.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 18:33",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8257",
+      "iteracion": "1",
+      "autor": "Michelle Ramirez",
+      "tipo": "posible_bug",
+      "categoria": "posible_null_object",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Focys.Presentation.WPF/Views/ConfirmTransactionReportView.xaml.cs",
+      "linea": "421",
+      "mensaje": "Llamas a GetOperationUniqueKeyDisplay, que llama proxy.GetById, por cada elemento del listado que convierte MapStandardToCustomLetter. Corrección: Carga las claves en una sola consulta antes del ciclo (por ejemplo, un método por lote con los ForexTransactionId del reporte) o usa el dato que ya trae CompleteTransactionDTO si lo incluye, y evita la consulta por fila.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 18:33",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8257",
+      "iteracion": "1",
+      "autor": "Michelle Ramirez",
+      "tipo": "posible_bug",
+      "categoria": "dependencias",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Focys.Presentation.WPF/Reports/ProfitReportByPromoter.rdlc",
+      "linea": "1747",
+      "mensaje": "Eliminas el EmbeddedImage logoMifel del rdlc; el diff no permite verificar que ningún otro reporte del proyecto siga referenciando ese recurso. Corrección: Busca 'logoMifel' en todo el proyecto (rdlc, resx y código) antes de hacer el cambio. Si no hay otra referencia, documenta la búsqueda en la descripción del PR.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 18:33",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8257",
+      "iteracion": "1",
+      "autor": "Michelle Ramirez",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Focys.Presentation.WPF/ViewModels/TransactionOperationDateReportViewModel.cs",
+      "linea": "694",
+      "mensaje": "Asignas ClaveUnicaOperacion a 'result', pero en el diff no aparece ningún DTO de Operaciones por Fecha de Operación que tenga esa propiedad; solo se agregó a otros tres DTOs de reportes. Corrección: Verifica el tipo de 'result' en este método y confirma que es el mismo DTO que serializa el Excel de la casilla para Operaciones por Fecha de Operación. Si no lo es, agrega la propiedad en ese DTO.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 18:33",
+      "mes": "2026-12",
+      "repo": "AFIRME_GIT",
+      "pr": "8257",
+      "iteracion": "1",
+      "autor": "Michelle Ramirez",
+      "tipo": "estandar",
+      "categoria": "null_sin_validar",
+      "confianza": "alta",
+      "preexistente": "si",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Focys.Presentation.WPF/Views/InvoiceComponentView.xaml.cs",
+      "linea": "321",
+      "mensaje": "Usas response?.ReportOutput?.Detail en el bloque nuevo, pero esta línea siguiente accede a response.ReportOutput sin el mismo cuidado. Corrección: Usa una validación única al inicio (si response o ReportOutput son nulos, sale con el mismo mensaje de error) y úsala tanto para Concept como para ReportInvoiceDTO.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": false
+    },
+    {
+      "fecha": "2026-12-15 19:13",
+      "mes": "2026-12",
+      "repo": "SIGLONET",
+      "pr": "8258",
+      "iteracion": "1",
+      "autor": "Isaid Arena",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Front/Scisa.Focys.Presentation.WPF/ViewModels/InterbankCaptureViewModel.cs",
+      "linea": "483",
+      "mensaje": "Para parejas MXN la Fecha Liquidación se iguala a TermDate solo al guardar, pero el DatePicker (deshabilitado por IsLiqDateEditable) sigue mostrando el LiqTermDate anterior si ya tenía otro valor cargado. Así, lo que ve el usuario no es lo que se guarda. Corrección: Iguala LiqTermDate a TermDate también al cambiar el plazo o la pareja (o al cargar la operación), no solo al guardar, para que la fecha mostrada sea la que se persiste. Confirma en la pantalla con una pareja MXN que ya tenga Fecha Liquidación distinta de la Fecha Valor.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-15 19:13",
+      "mes": "2026-12",
+      "repo": "SIGLONET",
+      "pr": "8258",
+      "iteracion": "1",
+      "autor": "Isaid Arena",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "Services/SIGLONET/Business/Scisa.Focys.Business.Components/CreationOperations/CreationOperationsComponent.cs",
+      "linea": "625",
+      "mensaje": "En el camino no CCY (IsCCY == false) antes la fecha real era siempre igual a Valuedate. Ahora se pasa ValueRealDate.Date, y el diff no muestra dónde se asigna esa variable para este flujo. Si no se inicializa aquí, la operación en divisa/pesos se guarda con una fecha real incorrecta. Corrección: Verifica dónde se asigna ValueRealDate (cerca de la línea 464) para el camino no CCY. Si no tiene un valor confiable, pasa Valuedate en esta llamada, como antes del cambio. Confírmalo con una operación en divisa/pesos en día hábil.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": true
+    },
+    {
+      "fecha": "2026-12-15 19:13",
+      "mes": "2026-12",
+      "repo": "SIGLONET",
+      "pr": "8258",
+      "iteracion": "1",
+      "autor": "Isaid Arena",
+      "tipo": "changelog",
+      "categoria": "changelog_sin_ticket",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "CHANGELOG.md",
+      "linea": "",
+      "mensaje": "Error de CHANGELOG: changelog_sin_ticket",
+      "estado_comentario": null,
+      "resuelto_sin_corregir": null
     }
   ]
 }
