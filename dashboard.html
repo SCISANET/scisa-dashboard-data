@@ -414,7 +414,20 @@ th[data-k="nombre"]{min-width:200px;}
 // Versión del Artifact publicado — se actualiza a mano en cada publish para poder confirmar,
 // a simple vista, si lo que alguien está viendo ya es la última versión o una vieja en caché.
 const DASH_VERSION = 'v295';
-const DATA_URL = 'scisa_dashboard_data.json';
+const DATA_URL = 'scisa_dashboard_view.json';
+// scisa_dashboard_view.json es un indice {partes:N}; los datos van en dash_view_1..N.json (cada uno
+// <= 90 KB para poder publicarlo). Las tablas partidas por filas se concatenan en orden.
+async function fetchDashData(){
+  const idx = await fetchJSON(DATA_URL);
+  if(!idx || !idx.partes) return idx;
+  const partes = await Promise.all(Array.from({length: idx.partes}, (_, i) => fetchJSON('dash_view_' + (i+1) + '.json')));
+  const r = {};
+  for(const o of partes) for(const k in o){
+    if(r[k] && r[k].__c && o[k] && o[k].__r && !o[k].__c) r[k].__r = r[k].__r.concat(o[k].__r);
+    else r[k] = o[k];
+  }
+  return r;
+}
 let DATA = null;
 let ddAnio = null, ddMes = null;
 const PALETTE = ['s1','s2','s3','s4','s5','s6','s7'].map(v=>getComputedStyle(document.documentElement).getPropertyValue('--'+v).trim());
@@ -493,7 +506,31 @@ async function exportXLSX(filename, sheets){
 // (regla fija de la plataforma, no un CORS que se pueda sortear) — por eso siempre revienta con
 // "Failed to fetch". No reintentar esta vía: los datos solo se actualizan en el Artifact
 // publicando sus archivos (ver [[project-refresh-pipeline-broken]] en memoria).
+// JSON grandes publicados en version compacta (build_dashboard_view.js): indice {prefijo, partes:N}
+// + partes <=90 KB. fetchJSON('<original>') los carga, une y expande, y regresa lo mismo que el original.
+const VISTAS_COMPACTAS = {
+  'metricas_codigo_data.json': 'metricas_view.json',
+  'azure_epics_data.json': 'az_epics_view.json',
+  'azure_epic_children.json': 'az_children_view.json',
+  'azure_tickets_view.json': 'az_tickets_view.json',
+  'azure_deployments.json': 'az_deploy_view.json',
+  'azure_epic_reviewers.json': 'az_reviewers_view.json',
+  'azure_error_detected.json': 'az_errors_view.json',
+};
 async function fetchJSON(url){
+  if(VISTAS_COMPACTAS[url]){
+    const idx = await fetchJSONCrudo(VISTAS_COMPACTAS[url]);
+    const partes = await Promise.all(Array.from({length: idx.partes}, (_, i) => fetchJSONCrudo(idx.prefijo + (i+1) + '.json')));
+    const r = {};
+    for(const o of partes) for(const k in o){
+      if(r[k] && r[k].__c && o[k] && o[k].__r && !o[k].__c) r[k].__r = r[k].__r.concat(o[k].__r);
+      else r[k] = o[k];
+    }
+    return expandirTablas(r);
+  }
+  return fetchJSONCrudo(url);
+}
+async function fetchJSONCrudo(url){
   const res = await fetch(url + (url.includes('?') ? '&' : '?') + '_=' + Date.now(), {cache:'no-store'});
   if(!res.ok) throw new Error('HTTP ' + res.status);
   return res.json();
@@ -635,7 +672,32 @@ let CLICKUP_STATUS_RAW = {};
 // del allowlist) salía como "sin líder" en Vista Proyectos aunque sí tenía asignado en
 // ClickUp, mismo patrón que el bug de SCISA_03541 con el estatus (ver CLICKUP_STATUS_RAW).
 let CLICKUP_ASSIGNEES_RAW = {};
+// scisa_dashboard_view.json (lo genera build_dashboard_view.js) guarda cada arreglo de objetos como
+// tabla {__c: columnas, __k: catalogos, __r: filas, __m: llaves ausentes}; esto lo deja igual que
+// scisa_dashboard_data.json (sin horas_por_proyecto_categoria, que la pagina no usa).
+function expandirTablas(v){
+  if(Array.isArray(v)) return v.map(expandirTablas);
+  if(!v || typeof v !== 'object') return v;
+  if(v.__c){
+    const falta = new Set((v.__m||[]).map(([i,j])=>i+','+j));
+    return v.__r.map((row,i)=>{
+      const o = {};
+      v.__c.forEach((c,j)=>{
+        if(falta.has(i+','+j)) return;
+        let x = row[j];
+        if(c==='url' && x===0) x = 'https://app.clickup.com/t/' + o.id;
+        else if(v.__k && v.__k[c] && typeof x==='number') x = v.__k[c][x];
+        else if(v.__k && v.__k[c] && x && typeof x==='object' && 'v' in x) x = x.v;
+        else x = expandirTablas(x);
+        o[c] = x;
+      });
+      return o;
+    });
+  }
+  const o = {}; for(const k in v) o[k] = expandirTablas(v[k]); return o;
+}
 function applyExclusions(d){
+  d = expandirTablas(d);
   CLICKUP_STATUS_RAW = {};
   (d.clickup_tasks||[]).forEach(t=>{ if(t.proj_code) CLICKUP_STATUS_RAW[t.proj_code] = (t.status||'').trim().toLowerCase(); });
 
@@ -815,7 +877,7 @@ async function boot(){
   // el fetch muerto que antes fallaba siempre y bloqueaba el arranque de forma secuencial.)
   initClickUpMcp();
   const [dataJson] = await Promise.all([
-    fetchJSON(DATA_URL),
+    fetchDashData(),
     loadOpProyectos(),
     // Se carga aquí también (no solo en loadEpics/loadCarga) para que la barra de estado
     // pueda mostrar la fecha de Azure desde el arranque, sin depender de que alguien
@@ -869,7 +931,7 @@ function renderLastUpdated(){
 async function refreshOperativa(btn){
   if(btn){ btn.disabled = true; btn.textContent = 'Actualizando…'; }
   try{
-    const [dataJson] = await Promise.all([ fetchJSON(DATA_URL), loadOpProyectos() ]);
+    const [dataJson] = await Promise.all([ fetchDashData(), loadOpProyectos() ]);
     DATA = applyExclusions(dataJson);
     await mergeLiveClickUp();
     render();
@@ -1884,6 +1946,28 @@ let soDdAnio = null, soDdMes = null;
 const TIPOS_SOPORTE = ['Epic', 'Feature', 'Bug', 'Task'];
 const ESTADOS_SOPORTE = ['New', 'To Do', 'In Progress', 'On Hold'];
 
+function expandirSoporteView(v){
+  const de = (arr, i) => (i == null || i < 0) ? null : arr[i];
+  return {
+    generated_at: v.generated_at,
+    tickets: v.t.map(r => {
+      const proyecto = v.proyectos[r[2]];
+      return {
+        id: r[0], titulo: r[1], proyecto_azure: proyecto,
+        tipo: de(v.tipos, r[3]), estado: de(v.estados, r[4]), asignado: de(v.asignados, r[5]),
+        fecha_creacion: r[6] ? r[6] + 'T12:00:00Z' : null,
+        dias_en_estado: r[7],
+        comentarios: r[8] >= 0 ? {autor: v.autores[r[8]], texto: r[9]} : null,
+        revisor: de(v.asignados, r[10]),
+        epic_id: r[11] == null ? null : r[11],
+        fecha_objetivo: r[12] || null,
+        fecha_cambio_estado: r[13] || null,
+        url: (v.u && v.u[r[0]]) || (v.org + encodeURIComponent(proyecto) + '/_workitems/edit/' + r[0]),
+      };
+    }),
+  };
+}
+
 async function loadEntregas(force){
   ENTREGAS_LOADED = true;
   try{
@@ -1891,7 +1975,9 @@ async function loadEntregas(force){
     // por System.Parent las veces que haga falta — la jerarquía real no siempre es Epic ->
     // Feature/Bug/Task directo, puede ser Epic -> Bug -> Bug hijo, etc. — hasta topar con un
     // Epic o quedarse sin padre), así que ya no hace falta cruzar con azure_epic_children.json.
-    TICKETS_SOPORTE = await fetchJSON('azure_tickets_soporte.json');
+    // Lee soporte_view.json (version compacta, ~200 KB, la misma que usa el Artifact Soporte CD/PLD;
+    // la genera build_soporte_view.js) y la expande al formato de azure_tickets_soporte.json.
+    TICKETS_SOPORTE = expandirSoporteView(await fetchJSON('soporte_view.json'));
     if(TICKETS_SOPORTE && Array.isArray(TICKETS_SOPORTE.tickets)){
       TICKETS_SOPORTE.tickets = TICKETS_SOPORTE.tickets.filter(t=> !isRaulGonzalez(t.asignado));
     }
@@ -2851,7 +2937,7 @@ async function loadCarga(){
   try{
     // Independientes entre si: en paralelo en vez de uno tras otro.
     await Promise.all([
-      !DATA ? fetchJSON(DATA_URL).then(d=>{ DATA = applyExclusions(d); }).catch(errD=>console.error('scisa_dashboard_data.json no disponible en Vista Carga', errD)) : null,
+      !DATA ? fetchDashData().then(d=>{ DATA = applyExclusions(d); }).catch(errD=>console.error('scisa_dashboard_data.json no disponible en Vista Carga', errD)) : null,
       !EPICS_LOADED ? loadEpics() : null,
       !TICKETS_LOADED ? loadTicketsView() : null,
       !TICKETS_HUERFANOS ? fetchJSON('azure_tickets_huerfanos.json').then(d=>{ TICKETS_HUERFANOS = d; }).catch(errH=>console.warn('azure_tickets_huerfanos.json no disponible', errH)) : null,
@@ -2868,7 +2954,7 @@ async function refreshCarga(btn){
   if(btn){ btn.disabled = true; btn.textContent = 'Actualizando…'; }
   try{
     await Promise.all([
-      fetchJSON(DATA_URL).then(d=>{ DATA = applyExclusions(d); }).catch(errD=>console.error('scisa_dashboard_data.json no disponible en Vista Carga', errD)),
+      fetchDashData().then(d=>{ DATA = applyExclusions(d); }).catch(errD=>console.error('scisa_dashboard_data.json no disponible en Vista Carga', errD)),
       fetchJSON('azure_tickets_huerfanos.json').then(d=>{ TICKETS_HUERFANOS = d; }).catch(errH=>console.warn('azure_tickets_huerfanos.json no disponible', errH)),
       loadEpics(true),
       loadTicketsView(),
