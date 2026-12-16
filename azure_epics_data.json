@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:12:48.793Z",
+  "generated_at": "2026-12-16T19:25:54.086Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -450,7 +450,7 @@
         {
           "id": 12596,
           "titulo": "SCISA_03313_Creación de Pipelines",
-          "estado": "In Progress",
+          "estado": "On Hold",
           "fecha_inicio": "2026-12-02",
           "fecha_objetivo": "2026-12-04",
           "asignado": "Mauricio Gonzalez",
@@ -921,8 +921,8 @@
           "asignado": "Isaid Arena",
           "revisado_por": "Isaid Arena <isaid.arena@scisa.com.mx>",
           "total_hijos": 12,
-          "hijos_cerrados": 4,
-          "pct_progreso": 33,
+          "hijos_cerrados": 7,
+          "pct_progreso": 58,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12725"
         }
       ]
@@ -1388,7 +1388,7 @@
         {
           "id": 12748,
           "titulo": "SCISA_03546",
-          "estado": "In Progress",
+          "estado": "On Hold",
           "fecha_inicio": "2026-12-11",
           "fecha_objetivo": "2026-12-18",
           "asignado": "Mauricio Gonzalez",
@@ -1913,14 +1913,14 @@
         {
           "id": 12670,
           "titulo": "SCISA_03313_Creación de Pipelines",
-          "estado": "On Hold",
+          "estado": "Done",
           "fecha_inicio": "2026-12-07",
           "fecha_objetivo": "2026-12-11",
           "asignado": "Mauricio Gonzalez",
           "revisado_por": "Brandon Ruiz <brandon.ruiz@scisa.com.mx>",
-          "total_hijos": 3,
+          "total_hijos": 1,
           "hijos_cerrados": 1,
-          "pct_progreso": 33,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12670"
         },
         {
@@ -2131,9 +2131,9 @@
           "fecha_objetivo": "2026-11-25",
           "asignado": "Astrid Ovalle",
           "revisado_por": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
-          "total_hijos": 15,
-          "hijos_cerrados": 15,
-          "pct_progreso": 100,
+          "total_hijos": 17,
+          "hijos_cerrados": 16,
+          "pct_progreso": 94,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/11997"
         },
         {
@@ -2308,7 +2308,7 @@
         },
         {
           "id": 12820,
-          "titulo": "V.1.1.10",
+          "titulo": "V.1.1.5.Fixes",
           "estado": "New",
           "fecha_inicio": "2026-12-15",
           "fecha_objetivo": "2026-12-18",
@@ -3384,8 +3384,8 @@
         {
           "id": 12396,
           "titulo": "SCISA_03313_Creación de Pipelines",
-          "estado": "On Hold",
-          "fecha_inicio": "2026-12-03",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-16",
           "fecha_objetivo": "2026-12-11",
           "asignado": "Mauricio Gonzalez",
           "revisado_por": "Mauricio Gonzalez <mauricio.gonzalez@scisa.com.mx>",
@@ -3727,14 +3727,14 @@
         {
           "id": 12442,
           "titulo": "SCISA_03313_Creación de Pipelines",
-          "estado": "On Hold",
+          "estado": "Done",
           "fecha_inicio": "2026-12-02",
           "fecha_objetivo": "2026-12-04",
           "asignado": "Mauricio Gonzalez",
           "revisado_por": "Brandon Ruiz <brandon.ruiz@scisa.com.mx>",
-          "total_hijos": 2,
+          "total_hijos": 1,
           "hijos_cerrados": 1,
-          "pct_progreso": 50,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12442"
         },
         {
@@ -4042,8 +4042,8 @@
           "asignado": "Raul Gonzalez",
           "revisado_por": "Brandon Ruiz <brandon.ruiz@scisa.com.mx>",
           "total_hijos": 3,
-          "hijos_cerrados": 1,
-          "pct_progreso": 33,
+          "hijos_cerrados": 2,
+          "pct_progreso": 67,
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12049"
         },
         {
@@ -4097,6 +4097,19 @@
           "hijos_cerrados": 3,
           "pct_progreso": 25,
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12632"
+        },
+        {
+          "id": 12834,
+          "titulo": "SCISA_03313_Creación de Pipelines",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-16",
+          "fecha_objetivo": "2026-12-18",
+          "asignado": "Mauricio Gonzalez",
+          "revisado_por": "Brandon Ruiz <brandon.ruiz@scisa.com.mx>",
+          "total_hijos": 2,
+          "hijos_cerrados": 1,
+          "pct_progreso": 50,
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12834"
         }
       ]
     },
@@ -4555,6 +4568,19 @@
           "hijos_cerrados": 1,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/Monitor_Prices/_workitems/edit/12448"
+        },
+        {
+          "id": 12830,
+          "titulo": "SCISA_03313_Creación de Pipelines",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-16",
+          "fecha_objetivo": "2026-12-18",
+          "asignado": "Mauricio Gonzalez",
+          "revisado_por": "Brandon Ruiz <brandon.ruiz@scisa.com.mx>",
+          "total_hijos": 1,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/Monitor_Prices/_workitems/edit/12830"
         }
       ]
     },
@@ -5909,7 +5935,7 @@
         {
           "id": 11005,
           "titulo": "SCISA_02838",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": null,
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
@@ -5918,6 +5944,19 @@
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/11005"
+        },
+        {
+          "id": 12823,
+          "titulo": "V.1.1.0",
+          "estado": "New",
+          "fecha_inicio": null,
+          "fecha_objetivo": null,
+          "asignado": null,
+          "revisado_por": null,
+          "total_hijos": 5,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/12823"
         }
       ]
     },
@@ -6144,7 +6183,7 @@
   ],
   "resumen_global": {
     "total_proyectos": 42,
-    "total_epics": 456
+    "total_epics": 459
   },
   "notas": [
     "Generado por script (REST API de Azure DevOps), sin LLM.",
