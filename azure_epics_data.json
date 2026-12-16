@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:04:10.675Z",
+  "generated_at": "2026-12-16T15:09:04.945Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -539,8 +539,8 @@
           "asignado": "Michelle Ramirez",
           "revisado_por": "Nayeli Hernandez <nayeli.hernandez@scisa.com.mx>",
           "total_hijos": 29,
-          "hijos_cerrados": 23,
-          "pct_progreso": 79,
+          "hijos_cerrados": 28,
+          "pct_progreso": 97,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12224"
         },
         {
@@ -578,8 +578,8 @@
           "asignado": "Alejandro Martinez",
           "revisado_por": "Monica Barajas <monica.barajas@scisa.com.mx>",
           "total_hijos": 10,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "hijos_cerrados": 1,
+          "pct_progreso": 10,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12573"
         }
       ]
@@ -921,8 +921,8 @@
           "asignado": "Isaid Arena",
           "revisado_por": "Isaid Arena <isaid.arena@scisa.com.mx>",
           "total_hijos": 12,
-          "hijos_cerrados": 2,
-          "pct_progreso": 17,
+          "hijos_cerrados": 4,
+          "pct_progreso": 33,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12725"
         }
       ]
@@ -2126,13 +2126,13 @@
         {
           "id": 11997,
           "titulo": "SCISA_03456",
-          "estado": "Done",
-          "fecha_inicio": "2026-12-03",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-15",
           "fecha_objetivo": "2026-11-25",
           "asignado": "Astrid Ovalle",
           "revisado_por": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
-          "total_hijos": 13,
-          "hijos_cerrados": 13,
+          "total_hijos": 15,
+          "hijos_cerrados": 15,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/11997"
         },
@@ -2158,8 +2158,8 @@
           "asignado": "Astrid Ovalle",
           "revisado_por": "Andy Roberto Mesta Gonzalez <andy.mesta@scisa.com.mx>",
           "total_hijos": 13,
-          "hijos_cerrados": 8,
-          "pct_progreso": 62,
+          "hijos_cerrados": 9,
+          "pct_progreso": 69,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12255"
         },
         {
@@ -2263,8 +2263,8 @@
           "asignado": "Andy Roberto Mesta Gonzalez",
           "revisado_por": "Misael Sebastián Sarmiento <misael.sarmiento@scisa.com.mx>",
           "total_hijos": 4,
-          "hijos_cerrados": 4,
-          "pct_progreso": 100,
+          "hijos_cerrados": 3,
+          "pct_progreso": 75,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12536"
         },
         {
