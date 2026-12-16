@@ -1962,6 +1962,7 @@ function expandirSoporteView(v){
         epic_id: r[11] == null ? null : r[11],
         fecha_objetivo: r[12] || null,
         fecha_cambio_estado: r[13] || null,
+        parent_id: r[14] == null ? null : r[14],
         url: (v.u && v.u[r[0]]) || (v.org + encodeURIComponent(proyecto) + '/_workitems/edit/' + r[0]),
       };
     }),
@@ -2115,6 +2116,7 @@ function renderSoporteEpics(){
     if(q && !(String(t.id).includes(q) || (t.titulo||'').toLowerCase().includes(q))) return false;
     return true;
   }).map(t=>t.epic_id).filter(Boolean));
+  const epicIdsDeTicketsEnVista = new Set(tickets.map(t=>t.epic_id).filter(Boolean));
   const epicsProduccion = (EPICS_DATA ? allVersionEpicsFlat(true) : [])
     .map(e=>({...e, lider: revisorPorEpic.get(e.id) || null}))
     .filter(e=>{
@@ -2126,6 +2128,10 @@ function renderSoporteEpics(){
         if(!epicMatchQ && !epicIdsConTickets.has(e.id)) return false;
       }
       if(!aniosSel.length && !mesesSel.length) return true;
+      // Si alguno de sus tickets pasa todos los filtros (Año/Mes de creación incluidos), el Epic se
+      // muestra aunque su fecha Objetivo no caiga en el periodo (o no tenga): si no, el ticket se
+      // contaba en "Tickets en vista" pero no aparecía en ninguna tabla.
+      if(epicIdsDeTicketsEnVista.has(e.id)) return true;
       if(!e.fecha_objetivo) return false;
       const y = e.fecha_objetivo.slice(0,4), m = e.fecha_objetivo.slice(5,7);
       if(aniosSel.length && !aniosSel.includes(y)) return false;
@@ -2182,6 +2188,7 @@ function renderSoporteEpics(){
 }
 
 let soporteEpicSort = {k:'estado', dir:1};
+const SOPORTE_JERARQUIA = new Set(['SCISA SIGLO PLDNet']);
 
 function fillSoporteEpicsTable(epics){
   const tbody = document.querySelector('#tblSoporteEpics tbody');
@@ -2202,19 +2209,29 @@ function fillSoporteEpicsTable(epics){
       const hijosData = EPIC_CHILDREN_MAP[e.id];
       const hijos = e.total_hijos===null ? '<span class="muted">n/d</span>' : `${e.hijos_cerrados??0}/${e.total_hijos}`;
       const expanded = soporteEpicsExpanded.has(e.id);
-      const canExpand = hijosData && hijosData.length>0;
+      // (2026-12-16) En proyectos de SOPORTE_JERARQUIA, "+" muestra también los nietos (Epic → Feature
+      // → Bug/Task) abiertos de los datos de Soporte, anidados bajo su padre por parent_id.
+      const conJerarquia = SOPORTE_JERARQUIA.has(e.proyecto_azure);
+      const idsDirectos = new Set((hijosData||[]).map(c=>c.id));
+      const nietos = conJerarquia ? ((TICKETS_SOPORTE && TICKETS_SOPORTE.tickets) || [])
+        .filter(t=>t.epic_id===e.id && t.tipo!=='Epic' && !idsDirectos.has(t.id)) : [];
+      const canExpand = (hijosData && hijosData.length>0) || nietos.length>0;
       let detailRow = '';
       if(expanded){
-        const childRows = (hijosData||[]).map(c=>{
-          return `<tr>
+        const fila = (c, nivel)=>`<tr>
             <td class="muted">#${c.id}</td>
-            <td><a href="${c.url}" target="_blank" rel="noopener">${c.titulo}</a></td>
+            <td style="padding-left:${nivel*18}px">${nivel?'<span class="muted">↳ </span>':''}${c.tipo?`<span class="muted">${c.tipo}</span> `:''}<a href="${c.url}" target="_blank" rel="noopener">${c.titulo}</a></td>
             <td>${c.estado||'—'}</td>
-            <td>${c.fecha_inicio||'<span class="muted">—</span>'}</td>
-            <td>${c.fecha_objetivo||'<span class="muted">—</span>'}</td>
+            <td>${c.fecha_inicio||(c.fecha_creacion?c.fecha_creacion.slice(0,10):'')||'<span class="muted">—</span>'}</td>
+            <td>${(c.fecha_objetivo||'').slice(0,10)||'<span class="muted">—</span>'}</td>
             <td>${c.asignado||'<span class="muted">sin asignar</span>'}</td>
           </tr>`;
-        }).join('') || '<tr><td colspan=9 class="empty">Sin tickets hijos registrados</td></tr>';
+        const usados = new Set();
+        const rama = (c, nivel)=> fila(c, nivel) + nietos.filter(n=>n.parent_id===c.id && !usados.has(n.id))
+          .map(n=>{ usados.add(n.id); return rama(n, nivel+1); }).join('');
+        let childRows = (hijosData||[]).map(c=>rama(c,0)).join('');
+        childRows += nietos.filter(n=>!usados.has(n.id) && !nietos.some(p=>p.id===n.parent_id)).map(n=>{ usados.add(n.id); return rama(n, n.parent_id===e.id?0:1); }).join('');
+        childRows = childRows || '<tr><td colspan=9 class="empty">Sin tickets hijos registrados</td></tr>';
         detailRow = `<tr class="epic-detail-row"><td colspan="11" style="background:var(--surface-2); padding:10px 14px;">
           <table style="width:100%; font-size:12px;"><thead><tr>
             <th>ID</th><th>Ticket</th><th>Estado</th><th>Inicio</th><th>Objetivo (Target Date)</th><th>Asignado</th>
@@ -4064,9 +4081,11 @@ function isGerardoRendon(autor){
   const n = normalize(autor);
   return n.includes('gerardo') && n.includes('rendon');
 }
+// Excluidos a petición del usuario (2026-12-16): cada entrada = palabras que deben estar en el autor.
+const METRICAS_EXCLUIDOS = [['ariadna','carreon'],['ibrahim','esparza'],['andres','parra'],['samuel','galindo'],['jonathan','mendoza'],['jose','contreras']];
 function excluirMetricasAutor(d){
   if(!d) return d;
-  const excluido = a => isBrandonRuiz(a) || isGerardoRendon(a);
+  const excluido = a => isBrandonRuiz(a) || isGerardoRendon(a) || METRICAS_EXCLUIDOS.some(ps => { const n = normalize(a); return ps.every(p => n.includes(p)); });
   if(Array.isArray(d.hallazgos)) d.hallazgos = d.hallazgos.filter(h=>!excluido(h.autor));
   if(Array.isArray(d.prs)) d.prs = d.prs.filter(p=>!excluido(p.autor));
   if(Array.isArray(d.autores)) d.autores = d.autores.filter(a=>!excluido(a.autor));
