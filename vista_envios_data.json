@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:00:14.746Z",
+  "generated_at": "2026-12-16T19:21:59.114Z",
   "envios": [
     {
       "cliente": "PLD SCISA",
@@ -90,6 +90,18 @@
       "ambiente_cliente": "LTS",
       "version": "3.21.28-202612152104",
       "fecha_envio": "2026-12-15",
+      "producto": null,
+      "ruta_artifact": "Versión",
+      "backlog": null,
+      "pipe": "true",
+      "justificacion": "",
+      "proyecto_azure": ""
+    },
+    {
+      "cliente": "PLD SCISA",
+      "ambiente_cliente": "Desarrollo",
+      "version": "4.0.8-202612161836",
+      "fecha_envio": "2026-12-16",
       "producto": null,
       "ruta_artifact": "Versión",
       "backlog": null,
@@ -4232,7 +4244,7 @@
       "fecha_envio": "2026-09-22",
       "producto": null,
       "ruta_artifact": null,
-      "backlog": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12432",
+      "backlog": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12433/",
       "pipe": "false",
       "justificacion": "",
       "proyecto_azure": "BANCREA_GIT"
