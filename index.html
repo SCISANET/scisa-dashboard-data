@@ -3397,7 +3397,7 @@ function fillCargaLibreTable(personas){
   }).join('') || '<tr><td colspan=5 class="empty">Sin datos</td></tr>';
 }
 
-const ENVIOS_LIVE_URL = 'https://script.google.com/macros/s/AKfycbzo8pg9yfKvSP1Xg6uCyv4varVkcv-jDwjmYulWFBofaiWrUMFT6uGKfYLhEWy1WUacFg/exec';
+const ENVIOS_LIVE_URL = 'https://script.google.com/macros/s/AKfycbzckSpYNontP0XxVmhIYvA2d0sv-RL_LpZw4ggcpYys0yYpFuiddAKDtLj5KRoxWMGggg/exec';
 let ENVIOS_LOADED = false, ENVIOS_DATA = null;
 let enviosBuscar = '';
 const hoyEnvios = new Date();
@@ -3460,20 +3460,29 @@ async function loadEnvios(){
 // distinto según su acceso). Justificación/Proyecto Azure no están en el Sheet (los pone
 // refresh_live.js desde Azure), se conservan del JSON por cliente|ambiente|versión|fecha.
 const ENVIOS_SHEET_ID = '1wCvp7TjKPijZMTdLzj-HxV6zxZFoMVy3ZRQyZLm6nFE';
-const ENVIOS_SHEET_TABS = ['Banco BASE','Actinver PLD','Bancrea PLD','Bancrea Siglo','Actinver Siglo','Bajio','MIFEL','Bankaool','KLU','PLD','TRB','Bursametrica','BOFA','KVELLCHI','BanSi','Gestor','Raise'];
+const ENVIOS_SHEET_TABS = ['Banco BASE','Actinver PLD','Bancrea PLD','Bancrea Siglo','Actinver Siglo','Bajio Siglo','MIFEL Siglo','Bankaool Siglo','KLU','PLD','TRB','Bursametrica Siglo','BOFA','KVELLCHI','BanSi','Gestor','Raise'];
 async function leerEnviosSheet_(){
   const mcp = await claude.use('mcp');
   if(!mcp) throw new Error('Conector no disponible en este visor');
   const norm = s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim();
   const vacio = v=> (v===undefined || v===null || String(v).trim()==='') ? null : String(v);
   const envios = [];
-  const res = await Promise.all(ENVIOS_SHEET_TABS.map(tab=>
+  // (2026-12-17) Lee TODAS las pestañas que existan hoy en el Excel (así una pestaña nueva o
+  // renombrada no se pierde), menos BD_Versiones. Si no se puede listar, usa la lista fija.
+  let tabs = ENVIOS_SHEET_TABS;
+  try{
+    const meta = await mcp.callTool('Google Sheets','get_spreadsheet',{spreadsheetId:ENVIOS_SHEET_ID, fields:['sheets.properties.title']});
+    const m = (meta && (meta.payload || meta.content)) || meta || {};
+    const t = ((m.content || m).sheets || []).map(s=>s.properties && s.properties.title).filter(Boolean).filter(x=>!/^bd_versiones$/i.test(x.trim()));
+    if(t.length) tabs = t;
+  }catch(e){ console.warn('Envíos: no se pudo listar pestañas, uso lista fija', e); }
+  const res = await Promise.all(tabs.map(tab=>
     mcp.callTool('Google Sheets','get_values',{spreadsheetId:ENVIOS_SHEET_ID, range:"'"+tab+"'!A1:Z"})
       .then(r=>((r&&r.payload)||r||{}).values||[]).catch(e=>{ console.warn('Envíos: pestaña',tab,e); return null; })));
   let ok = 0;
   res.forEach((values, ti)=>{
     if(!values || !values.length) return; ok++;
-    const tab = ENVIOS_SHEET_TABS[ti];
+    const tab = tabs[ti];
     const h = values[0].map(norm);
     const col = (...names)=>{ for(const n of names){ const i=h.findIndex(x=>x.startsWith(n)); if(i>=0) return i; } return -1; };
     const c = { cli:col('cliente'), amb:col('ambiente'), ver:col('version'), fe:col('fecha envio'), prod:col('aplicacion','producto'), ruta:col('ruta'), back:col('backlog'), pipe:col('pipe') };
@@ -3503,7 +3512,7 @@ async function refreshEnviosSheet(btn){
   }catch(e){
     console.error('Actualizar envíos', e);
     if(msg()) msg().textContent = 'No se pudo leer el Excel (' + (e && (e.code||e.message) || 'error') + '). Revisa que tengas Google Sheets conectado en Claude.';
-  }finally{ if(btn){ btn.disabled = false; btn.textContent = '↻ Actualizar envíos'; } }
+  }finally{ if(btn){ btn.disabled = false; btn.textContent = '↻ Actualizar datos'; } }
 }
 
 async function refreshEnvios(btn){
@@ -3537,7 +3546,7 @@ function initEnviosFilters(){
       <div class="field"><label>Año</label><div id="enAnio" class="cbx-dd"></div></div>
       <button class="btn" id="enBtnBuscar" style="font-weight:600;">Buscar</button>
       <button class="btn" id="enBtnReset">Limpiar</button>
-      <button class="btn" onclick="refreshEnviosSheet(this)" title="Vuelve a leer el Excel de envíos con tu cuenta de Google conectada">↻ Actualizar envíos</button>
+      <button class="btn" onclick="refreshEnviosSheet(this)" title="Vuelve a leer TODAS las pestañas del Excel de envíos (menos BD_Versiones) con tu cuenta de Google conectada">↻ Actualizar datos</button>
       <span id="enSheetMsg" class="muted" style="font-size:12px;"></span>
     </div>
     <div id="appEnviosBody"></div>
