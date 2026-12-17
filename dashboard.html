@@ -562,8 +562,11 @@ const ALLOWED_RAW = [
   'Nayeli Hernandez','Neidy Citlali Hernández de la Cruz','Orlando Ruben De la Rosa Garcia',
   'Raul Ponce','Rosa López'
 ];
+// Alias: nombres con que Azure/ClickUp muestran a alguien distinto a la allowlist.
+const NAME_ALIASES = { 'alejandro martinez': 'alexandro abbad martinez sandoval' };
 function normalize(s){
-  return (s||'').toString().normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim();
+  const n = (s||'').toString().normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim();
+  return NAME_ALIASES[n] || n;
 }
 const ALLOWED = ALLOWED_RAW.map(normalize);
 function isAllowedName(name){
@@ -3468,18 +3471,19 @@ async function leerEnviosSheet_(){
     mcp.callTool('Google Sheets','get_values',{spreadsheetId:ENVIOS_SHEET_ID, range:"'"+tab+"'!A1:Z"})
       .then(r=>((r&&r.payload)||r||{}).values||[]).catch(e=>{ console.warn('Envíos: pestaña',tab,e); return null; })));
   let ok = 0;
-  res.forEach(values=>{
+  res.forEach((values, ti)=>{
     if(!values || !values.length) return; ok++;
+    const tab = ENVIOS_SHEET_TABS[ti];
     const h = values[0].map(norm);
     const col = (...names)=>{ for(const n of names){ const i=h.findIndex(x=>x.startsWith(n)); if(i>=0) return i; } return -1; };
-    const c = { cli:col('cliente'), amb:col('ambiente'), ver:col('version'), fe:col('fecha envio'), prod:col('producto'), ruta:col('ruta'), back:col('backlog'), pipe:col('pipe') };
+    const c = { cli:col('cliente'), amb:col('ambiente'), ver:col('version'), fe:col('fecha envio'), prod:col('aplicacion','producto'), ruta:col('ruta'), back:col('backlog'), pipe:col('pipe') };
     values.slice(1).forEach(row=>{
       const g = i=> i>=0 ? row[i] : undefined;
       if(!vacio(g(c.cli)) || !vacio(g(c.fe))) return;
       const pipe = vacio(g(c.pipe));
       envios.push({ cliente:String(g(c.cli)).trim(), ambiente_cliente:vacio(g(c.amb)), version:vacio(g(c.ver)) ? String(g(c.ver)).trim() : null,
         fecha_envio:String(g(c.fe)).slice(0,10), producto:vacio(g(c.prod)), ruta_artifact:vacio(g(c.ruta)), backlog:vacio(g(c.back)),
-        pipe: pipe ? pipe.toLowerCase() : null, justificacion:'', proyecto_azure:'' });
+        pipe: pipe ? pipe.toLowerCase() : null, justificacion:'', proyecto_azure:'', pestana: tab });
     });
   });
   if(!ok) throw new Error('No se pudo leer ninguna pestaña del Sheet');
@@ -3700,8 +3704,41 @@ function calcReincidencias(rows){
       vistos.add(version);
     });
   });
+  // (2026-12-16) También es reincidencia si algún ticket de su Epic/Feature de versión tiene
+  // "Related Work" en Azure (liga Related a otro ticket) o es un Bug colgado de una Feature.
+  rows.forEach(r=>{
+    let ids = [];
+    try{ ids = relatedWorkReincidencia(matchEpicParaEnvio(r)); }catch(e){}
+    if(ids.length){ reincidentes.add(r); REINCIDENCIA_RELATED.set(r, ids); }
+  });
   return reincidentes;
 }
+const REINCIDENCIA_RELATED = new WeakMap();
+// Recorre el árbol del Epic (hijos, y Epics hijos vía EPIC_CHILDREN_MAP) y regresa los IDs de
+// tickets con Related Work (campo related) o Bugs de Feature (bugs_reincidencia).
+function relatedWorkReincidencia(epic){
+  if(!epic) return [];
+  const out = new Set(), visto = new Set();
+  const recorrer = (nodo, prof)=>{
+    if(!nodo || visto.has(nodo.id) || prof>4) return;
+    visto.add(nodo.id);
+    (nodo.bugs_reincidencia||[]).forEach(id=>out.add(id));
+    const hijos = (nodo.hijos && nodo.hijos.length ? nodo.hijos : (EPIC_CHILDREN_MAP[nodo.id] || []));
+    hijos.forEach(h=>{
+      if(h.estado==='Removed') return;
+      if(h.related && h.related.length) out.add(h.id);
+      (h.bugs_reincidencia||[]).forEach(id=>out.add(id));
+      if(h.tipo==='Epic') recorrer(h, prof+1);
+    });
+  };
+  recorrer(epic, 0);
+  return [...out];
+}
+const pillReincidencia = (si, envios)=>{
+  if(!si) return '<span class="pill ok">No</span>';
+  const ids = [...new Set(envios.flatMap(e=>REINCIDENCIA_RELATED.get(e)||[]))];
+  return `<span class="pill crit"${ids.length ? ` title="Related Work: #${ids.join(', #')}"` : ''}>Sí</span>`;
+};
 
 
 // Agrupa envíos de un mismo cliente en "familias de versión": una versión raíz (ej. "3.12.108")
@@ -3755,7 +3792,8 @@ function renderEnvios(){
     // Pipeline — no es un envío real nuevo y no debe contarse como patch de la familia ni
     // sumarse a Tickets (confirmado 2026-12-09: ACTINVER 2.14.0 salía con Tickets en "—"
     // porque el envío más reciente de la familia era justo una de estas filas, sin Backlog).
-    r.pipe!=='true' && r.pipe!==true &&
+    // (2026-12-16) Desde diciembre 2026 cuentan las filas con Pipe marcado y sin marcar; antes, solo sin marcar.
+    (r.fecha_envio >= '2026-12-01' || (r.pipe!=='true' && r.pipe!==true)) &&
     (enviosCliente==='__all__' || r.cliente===enviosCliente) &&
     (enviosProducto==='__all__' || (enviosProducto==='__none__' ? !productoEnvio(r) : productoEnvio(r)===enviosProducto)) &&
     (!q || [r.cliente, r.version, r.ambiente_cliente].some(v=>(v||'').toLowerCase().includes(q)))
@@ -3804,8 +3842,8 @@ function renderEnvios(){
       <p class="hint">"Real" = captura manual del Excel (una fila por versión raíz; sus patches, ej. 3.12.108.1/.2 sobre 3.12.108, se cuentan como envíos de esa misma versión — clic en "+" para el detalle). <!-- Grid "Pipeline" (archivos generados por la automatización en Integraciones) quitado por ahora a petición del usuario (2026-11-27); pipelineFilas/renderEnviosPipeline se dejan calculados/definidos para no tener que rehacerlos cuando se reactive. --> ${fmtGenAt(ENVIOS_DATA) ? 'Actualizado ' + fmtGenAt(ENVIOS_DATA) : ''} · Esta información sale de <a href="https://docs.google.com/spreadsheets/d/1wCvp7TjKPijZMTdLzj-HxV6zxZFoMVy3ZRQyZLm6nFE/edit" target="_blank" rel="noopener">este Excel (Google Sheets)</a> · ${fmtN((all||[]).length)} fila(s) crudas del Sheet</p>
       <div class="card table-wrap">
         <table id="tblEnvios"><thead><tr>
-          <th></th><th>Cliente</th><th>Producto</th><th>Ambiente</th><th>Versión</th><th>Último envío</th>
-          <th class="num">Envíos</th><th class="num">Tickets</th><th>Reincidencia</th><th>Justificación</th>
+          <th></th><th class="sortable" data-k="cliente">Cliente</th><th class="sortable" data-k="producto">Producto</th><th class="sortable" data-k="ambiente">Ambiente</th><th class="sortable" data-k="version">Versión</th><th class="sortable" data-k="fecha">Último envío</th>
+          <th class="sortable num" data-k="envios">Envíos</th><th class="sortable num" data-k="tickets">Tickets</th><th class="sortable" data-k="reincidencia">Reincidencia</th><th class="sortable" data-k="justificacion">Justificación</th>
         </tr></thead><tbody></tbody></table>
       </div>
     </section>
@@ -3853,9 +3891,18 @@ function renderEnvios(){
 // Producto (2026-12-10): de la columna "Aplicacion" del Excel (SIGLONET -> Siglonet, SigloPLD -> PLD);
 // si el Apps Script no la manda, se infiere del proyecto Azure del ticket de Backlog.
 function productoEnvio(r){
+  // Pestaña "PLD" del Excel: siempre producto PLD.
+  if(r.pestana && /pld/i.test(r.pestana)) return 'PLD';
+  // Pestaña con "Siglo" (Actinver Siglo, Bancrea Siglo): siempre producto Siglonet.
+  if(r.pestana && /siglo/i.test(r.pestana)) return 'Siglonet';
   const a = (r.aplicacion || r.producto || '').trim();
   if(a){ if(/pld/i.test(a)) return 'PLD'; if(/siglo\s*net/i.test(a)) return 'Siglonet'; return a; }
-  const p = r.proyecto_azure || '';
+  // Pestaña "PLD" del Excel (TRANSFER DIRECT, PLD SCISA...): todo es producto PLD.
+  if(r.pestana && /pld/i.test(r.pestana)) return 'PLD';
+  if(/^(transfers*direct|plds*scisa)$/i.test((r.cliente||'').trim())) return 'PLD';
+  // Proyecto Azure: del ticket, o del link (backlog/ruta) "scisa.visualstudio.com/<PROYECTO>/..."
+  const urlProj = s=>{ const m=/visualstudio.com/([^/]+)/i.exec(s||''); return m ? decodeURIComponent(m[1]) : ''; };
+  const p = r.proyecto_azure || urlProj(r.backlog) || urlProj(r.ruta_artifact);
   if(/pld/i.test(p)) return 'PLD';
   if(/_GIT$|siglo/i.test(p)) return 'Siglonet';
   return '';
@@ -3865,8 +3912,38 @@ function justificacionEnvio(r){ return (r.justificacion || '').trim(); }
 function escapeHtmlEnv(s){ return String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 function envioKey(cliente, version){ return normalize(cliente||'')+'|'+normalize(version||'').replace(/^v\.?\s*/i,''); }
 
+// Orden del grid Envíos (2026-12-16): clic en el encabezado ordena; otro clic invierte.
+let enviosSort = { k:null, dir:1 };
+function enviosSortValor(fam, k, reincidentes){
+  const u = fam.envios[0];
+  switch(k){
+    case 'cliente': return (fam.cliente||'').toLowerCase();
+    case 'producto': return (productoEnvio(u)||'').toLowerCase();
+    case 'ambiente': return (u.ambiente_cliente||'').toLowerCase();
+    case 'version': return String(fam.root||'').split(/[.-]/).map(p=> /^[0-9]+$/.test(p) ? p.padStart(12,'0') : p.toLowerCase()).join('.');
+    case 'fecha': return u.fecha_envio||'';
+    case 'envios': return fam.envios.length;
+    case 'tickets': { const t = ticketsFamiliaInfo(fam).total; return (t===null||t===undefined) ? -1 : t; }
+    case 'reincidencia': return fam.envios.some(e=>reincidentes.has(e)) ? 1 : 0;
+    case 'justificacion': return (justificacionEnvio(u)||'').toLowerCase();
+  }
+  return '';
+}
 function fillEnviosRealTable(families, pipeKeySet, reincidentes){
   const tbody = document.querySelector('#tblEnvios tbody');
+  if(enviosSort.k){
+    const k = enviosSort.k, d = enviosSort.dir;
+    families = families.slice().sort((a,b)=>{ const x=enviosSortValor(a,k,reincidentes), y=enviosSortValor(b,k,reincidentes); return (x<y?-1:x>y?1:0)*d; });
+  }
+  document.querySelectorAll('#tblEnvios thead th.sortable').forEach(th=>{
+    const base = th.dataset.label || (th.dataset.label = th.textContent);
+    th.textContent = base + (enviosSort.k===th.dataset.k ? (enviosSort.dir>0 ? ' ▲' : ' ▼') : '');
+    th.style.cursor = 'pointer';
+    th.onclick = ()=>{
+      if(enviosSort.k===th.dataset.k) enviosSort.dir = -enviosSort.dir; else enviosSort = { k:th.dataset.k, dir:1 };
+      fillEnviosRealTable(families, pipeKeySet, reincidentes);
+    };
+  });
   tbody.innerHTML = families.map(fam=>{
     const key = fam.cliente+'|'+fam.root;
     const ultimo = fam.envios[0];
@@ -3881,7 +3958,7 @@ function fillEnviosRealTable(families, pipeKeySet, reincidentes){
         <td>${e.ambiente_cliente || '<span class="muted">—</span>'}</td>
         <td>${e.fecha_envio || '<span class="muted">—</span>'}</td>
         <td class="num">${(()=>{ const t=ticketsParaEnvio(e); if(t===null||t===undefined) return '<span class="muted">—</span>'; const tipo=ticketsTipoParaEnvio(e); return fmtN(t) + (tipo ? `<div class="muted" style="font-size:11px; font-weight:400;">${tipo}</div>` : ''); })()}</td>
-        <td>${reincidentes.has(e) ? '<span class="pill crit">Sí</span>' : '<span class="pill ok">No</span>'}</td>
+        <td>${pillReincidencia(reincidentes.has(e), [e])}</td>
         <td>${escapeHtmlEnv(justificacionEnvio(e))}</td>
       </tr>`).join('');
       detailRow = `<tr class="epic-detail-row"><td colspan="10" style="background:var(--surface-2); padding:10px 14px;">
@@ -3903,7 +3980,7 @@ function fillEnviosRealTable(families, pipeKeySet, reincidentes){
       <td>${ultimo.fecha_envio || '<span class="muted">—</span>'}</td>
       <td class="num">${fmtN(fam.envios.length)}</td>
       <td class="num">${(()=>{ const {total,tipo}=ticketsFamiliaInfo(fam); if(total===null||total===undefined) return '<span class="muted">—</span>'; return fmtN(total) + (tipo ? `<div class="muted" style="font-size:11px; font-weight:400;">${tipo}</div>` : ''); })()}</td>
-      <td>${familiaReincidente ? '<span class="pill crit">Sí</span>' : '<span class="pill ok">No</span>'}</td>
+      <td>${pillReincidencia(familiaReincidente, fam.envios)}</td>
       <td>${escapeHtmlEnv(justificacionEnvio(ultimo))}</td>
     </tr>${detailRow}`;
   }).join('') || '<tr><td colspan=10 class="empty">Sin envíos para este filtro</td></tr>';
