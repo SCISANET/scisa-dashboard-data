@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:04:22.514Z",
+  "generated_at": "2026-12-17T15:12:22.819Z",
   "clickup_tasks": [
     {
       "id": "17tq1aefk7u",
@@ -179,7 +179,7 @@
       "due_date_ms": 1797505200000,
       "date_updated_ms": 1794913200000,
       "dias_sin_actualizar": 0,
-      "atrasada": false,
+      "atrasada": true,
       "url": "https://app.clickup.com/t/17tq1aefbtf",
       "desarrollador_real": null
     },
@@ -383,12 +383,13 @@
       "status": "propuesta",
       "priority": "normal",
       "assignees": [
-        "Raul Ponce"
+        "Raul Ponce",
+        "Juan Carlos Dominguez Jimenez"
       ],
       "due_date_ms": 1797501600000,
       "date_updated_ms": 1796378400000,
-      "dias_sin_actualizar": 1,
-      "atrasada": false,
+      "dias_sin_actualizar": 0,
+      "atrasada": true,
       "url": "https://app.clickup.com/t/17tq1aee9e8",
       "desarrollador_real": null
     },
@@ -1385,12 +1386,13 @@
       "status": "propuesta",
       "priority": "normal",
       "assignees": [
-        "Raul Ponce"
+        "Raul Ponce",
+        "Juan Carlos Dominguez Jimenez"
       ],
       "due_date_ms": 1797505200000,
       "date_updated_ms": 1795687200000,
-      "dias_sin_actualizar": 1,
-      "atrasada": false,
+      "dias_sin_actualizar": 0,
+      "atrasada": true,
       "url": "https://app.clickup.com/t/17tq1aed05y",
       "desarrollador_real": null
     },
@@ -1644,7 +1646,7 @@
       ],
       "due_date_ms": 1795687200000,
       "date_updated_ms": 1794218400000,
-      "dias_sin_actualizar": 20,
+      "dias_sin_actualizar": 21,
       "atrasada": true,
       "url": "https://app.clickup.com/t/17tq1aeb1ud",
       "desarrollador_real": null
@@ -1721,7 +1723,7 @@
       ],
       "due_date_ms": 1795687200000,
       "date_updated_ms": 1794218400000,
-      "dias_sin_actualizar": 20,
+      "dias_sin_actualizar": 21,
       "atrasada": true,
       "url": "https://app.clickup.com/t/17tq1aeb161",
       "desarrollador_real": null
@@ -1912,7 +1914,7 @@
       ],
       "due_date_ms": 1794996000000,
       "date_updated_ms": 1794218400000,
-      "dias_sin_actualizar": 28,
+      "dias_sin_actualizar": 29,
       "atrasada": true,
       "url": "https://app.clickup.com/t/17tq1aea5tz",
       "desarrollador_real": null
@@ -2153,7 +2155,7 @@
       ],
       "due_date_ms": 1794996000000,
       "date_updated_ms": 1793008800000,
-      "dias_sin_actualizar": 28,
+      "dias_sin_actualizar": 29,
       "atrasada": true,
       "url": "https://app.clickup.com/t/17tq1aea2jw",
       "desarrollador_real": null
@@ -2802,7 +2804,7 @@
       ],
       "due_date_ms": 1795514400000,
       "date_updated_ms": 1794218400000,
-      "dias_sin_actualizar": 22,
+      "dias_sin_actualizar": 23,
       "atrasada": true,
       "url": "https://app.clickup.com/t/17tq1ae8fc1",
       "desarrollador_real": null
@@ -3746,7 +3748,7 @@
       ],
       "due_date_ms": 1796983200000,
       "date_updated_ms": 1795514400000,
-      "dias_sin_actualizar": 6,
+      "dias_sin_actualizar": 7,
       "atrasada": true,
       "url": "https://app.clickup.com/t/17tq1ae3qpn",
       "desarrollador_real": "Jesury Guadalupe García Gómez"
@@ -5979,7 +5981,7 @@
       "due_date_ms": 1797501600000,
       "date_updated_ms": 1793703600000,
       "dias_sin_actualizar": 0,
-      "atrasada": false,
+      "atrasada": true,
       "url": "https://app.clickup.com/t/86ake6yqd",
       "desarrollador_real": null
     },
@@ -6534,7 +6536,7 @@
       ],
       "due_date_ms": 1788775200000,
       "date_updated_ms": 1786701600000,
-      "dias_sin_actualizar": 100,
+      "dias_sin_actualizar": 101,
       "atrasada": true,
       "url": "https://app.clickup.com/t/86ak1qr8j",
       "desarrollador_real": null
@@ -7493,7 +7495,7 @@
       ],
       "due_date_ms": 1795773600000,
       "date_updated_ms": 1785751200000,
-      "dias_sin_actualizar": 19,
+      "dias_sin_actualizar": 20,
       "atrasada": true,
       "url": "https://app.clickup.com/t/86ajt7nkt",
       "desarrollador_real": null
@@ -7540,7 +7542,7 @@
       ],
       "due_date_ms": 1786701600000,
       "date_updated_ms": 1785751200000,
-      "dias_sin_actualizar": 68,
+      "dias_sin_actualizar": 69,
       "atrasada": true,
       "url": "https://app.clickup.com/t/86ajrwe12",
       "desarrollador_real": null
@@ -8104,7 +8106,7 @@
       ],
       "due_date_ms": 1799056800000,
       "date_updated_ms": 1790244000000,
-      "dias_sin_actualizar": 32,
+      "dias_sin_actualizar": 33,
       "atrasada": false,
       "url": "https://app.clickup.com/t/86aj7ym59",
       "desarrollador_real": "Orlando Ruben De La Rosa"
@@ -8846,7 +8848,7 @@
       ],
       "due_date_ms": 1780048800000,
       "date_updated_ms": 1779444000000,
-      "dias_sin_actualizar": 201,
+      "dias_sin_actualizar": 202,
       "atrasada": true,
       "url": "https://app.clickup.com/t/86ahm2rtp",
       "desarrollador_real": null
@@ -17716,7 +17718,7 @@
       "status": "en desarrollo",
       "priority": "normal",
       "assignees": [
-        "Brandon Alonso Ruiz Fernandez"
+        "Brandon Ruiz"
       ],
       "due_date_ms": 1799402400000,
       "date_updated_ms": 1796637600000,
@@ -17748,7 +17750,7 @@
       "status": "en desarrollo",
       "priority": "normal",
       "assignees": [
-        "Brandon Alonso Ruiz Fernandez"
+        "Brandon Ruiz"
       ],
       "due_date_ms": 1797328800000,
       "date_updated_ms": 1796292000000,
@@ -17780,7 +17782,7 @@
       "status": "en desarrollo",
       "priority": "normal",
       "assignees": [
-        "Brandon Alonso Ruiz Fernandez"
+        "Brandon Ruiz"
       ],
       "due_date_ms": 1798020000000,
       "date_updated_ms": 1796292000000,
@@ -17881,7 +17883,7 @@
       ],
       "due_date_ms": 1797588000000,
       "date_updated_ms": 1797328800000,
-      "dias_sin_actualizar": 0,
+      "dias_sin_actualizar": 1,
       "atrasada": false,
       "url": "https://app.clickup.com/t/17tq1af2bqj",
       "desarrollador_real": null
@@ -17893,7 +17895,7 @@
       "status": "pre análisis",
       "priority": "normal",
       "assignees": [
-        "Brandon Alonso Ruiz Fernandez"
+        "Brandon Ruiz"
       ],
       "due_date_ms": 1797415200000,
       "date_updated_ms": 1796810400000,
@@ -17941,11 +17943,11 @@
       "status": "pre análisis",
       "priority": "normal",
       "assignees": [
-        "Brandon Alonso Ruiz Fernandez"
+        "Brandon Ruiz"
       ],
       "due_date_ms": 1797588000000,
       "date_updated_ms": 1796637600000,
-      "dias_sin_actualizar": 0,
+      "dias_sin_actualizar": 1,
       "atrasada": false,
       "url": "https://app.clickup.com/t/17tq1af4kr3",
       "desarrollador_real": "Angel Daniel Doria"
@@ -28201,10 +28203,10 @@
     },
     {
       "empleado": "14",
-      "total_horas": 3029.56,
-      "num_registros": 5855,
+      "total_horas": 3030.4,
+      "num_registros": 5858,
       "promedio_horas_registro": 0.52,
-      "pct_descripciones_unicas": 89.77,
+      "pct_descripciones_unicas": 89.76,
       "top_descripciones_repetidas": [
         {
           "desc": "Generar licencia y registrar - Asesoft",
@@ -28216,7 +28218,7 @@
         },
         {
           "desc": "Generar licencia y registrarla - Asesosft",
-          "count": 58
+          "count": 59
         }
       ],
       "por_mes": {
@@ -28228,7 +28230,7 @@
         "2025-06": 75.75,
         "2026-01": 61.75,
         "2026-11": 77.38,
-        "2026-12": 46.08,
+        "2026-12": 46.92,
         "2024-06": 39.1,
         "2023-06": 67,
         "2026-03": 75.25,
@@ -28512,8 +28514,8 @@
     },
     {
       "empleado": "23",
-      "total_horas": 10387.5,
-      "num_registros": 5262,
+      "total_horas": 10388.75,
+      "num_registros": 5265,
       "promedio_horas_registro": 1.97,
       "pct_descripciones_unicas": 33.47,
       "top_descripciones_repetidas": [
@@ -28575,7 +28577,7 @@
         "2025-08": 212,
         "2025-07": 232,
         "2026-06": 212.75,
-        "2026-12": 126.75,
+        "2026-12": 128,
         "2023-04": 203.5,
         "2026-01": 219.75,
         "2026-05": 212
@@ -31165,10 +31167,10 @@
     },
     {
       "empleado": "122",
-      "total_horas": 5196.25,
-      "num_registros": 1725,
+      "total_horas": 5204.25,
+      "num_registros": 1728,
       "promedio_horas_registro": 3.01,
-      "pct_descripciones_unicas": 55.94,
+      "pct_descripciones_unicas": 56.02,
       "top_descripciones_repetidas": [
         {
           "desc": "Meetup R&D",
@@ -31201,7 +31203,7 @@
         "2026-11": 189.75,
         "2025-03": 210,
         "2026-03": 198,
-        "2026-12": 111,
+        "2026-12": 119,
         "2024-11": 200,
         "2025-01": 220,
         "2025-06": 210,
@@ -32060,7 +32062,7 @@
     },
     {
       "empleado": "E25",
-      "total_horas": 357.75,
+      "total_horas": 358,
       "num_registros": 149,
       "promedio_horas_registro": 2.4,
       "pct_descripciones_unicas": 52.35,
@@ -32079,7 +32081,7 @@
         }
       ],
       "por_mes": {
-        "2026-12": 119.5,
+        "2026-12": 119.75,
         "2026-11": 190,
         "2026-10": 48.25
       }
@@ -39875,7 +39877,7 @@
     {
       "id_proyecto": "3537",
       "categoria": "ANL",
-      "horas": 37.75,
+      "horas": 38.5,
       "clickup_match": null
     },
     {
@@ -41981,7 +41983,7 @@
     {
       "id_proyecto": "3454",
       "categoria": "ANL",
-      "horas": 100.25,
+      "horas": 100.5,
       "clickup_match": null
     },
     {
@@ -45017,7 +45019,7 @@
     {
       "id_proyecto": "3496",
       "categoria": "ANL",
-      "horas": 60.5,
+      "horas": 60.75,
       "clickup_match": null
     },
     {
@@ -46781,7 +46783,7 @@
     {
       "id_proyecto": "3368",
       "categoria": "ANL",
-      "horas": 1,
+      "horas": 3.5,
       "clickup_match": null
     },
     {
@@ -48029,7 +48031,7 @@
     {
       "id_proyecto": "3483",
       "categoria": "ANL",
-      "horas": 174.5,
+      "horas": 174.75,
       "clickup_match": null
     },
     {
@@ -54653,7 +54655,7 @@
     {
       "id_proyecto": "No aplica",
       "categoria": "CCI",
-      "horas": 6169.9,
+      "horas": 6171.4,
       "clickup_match": null
     },
     {
@@ -56807,7 +56809,7 @@
     {
       "id_proyecto": "3368",
       "categoria": "SOP",
-      "horas": 17,
+      "horas": 21,
       "clickup_match": null
     },
     {
@@ -58913,7 +58915,7 @@
     {
       "id_proyecto": "3321",
       "categoria": "ADM",
-      "horas": 102.92,
+      "horas": 103.5,
       "clickup_match": null
     },
     {
@@ -60005,7 +60007,7 @@
     {
       "id_proyecto": "No aplica",
       "categoria": "SOP",
-      "horas": 48461.22,
+      "horas": 48461.47,
       "clickup_match": null
     },
     {
@@ -61083,7 +61085,7 @@
     },
     {
       "cliente": "BANCO BANCREA",
-      "total_horas": 29685.65,
+      "total_horas": 29685.9,
       "por_mes": {
         "2023-01": 417.48,
         "2023-02": 302.5,
@@ -61132,12 +61134,12 @@
         "2026-09": 734.38,
         "2026-10": 749.9,
         "2026-11": 686.98,
-        "2026-12": 298.48
+        "2026-12": 298.73
       }
     },
     {
       "cliente": "BANCO BASE",
-      "total_horas": 27540.88,
+      "total_horas": 27541.63,
       "por_mes": {
         "2023-01": 437.77,
         "2023-02": 408.43,
@@ -61186,7 +61188,7 @@
         "2026-09": 952.67,
         "2026-10": 887.8,
         "2026-11": 631.75,
-        "2026-12": 274.75
+        "2026-12": 275.5
       }
     },
     {
@@ -61296,7 +61298,7 @@
     },
     {
       "cliente": "Bankaool",
-      "total_horas": 8196.83,
+      "total_horas": 8197.08,
       "por_mes": {
         "2023-11": 2.75,
         "2023-12": 15.5,
@@ -61335,7 +61337,7 @@
         "2026-09": 675.83,
         "2026-10": 638.32,
         "2026-11": 554.25,
-        "2026-12": 383.92
+        "2026-12": 384.17
       }
     },
     {
@@ -62236,7 +62238,7 @@
     },
     {
       "cliente": "DIMEX CAPITAL",
-      "total_horas": 2219.58,
+      "total_horas": 2226.08,
       "por_mes": {
         "2023-06": 5.75,
         "2023-07": 18.05,
@@ -62279,7 +62281,7 @@
         "2026-09": 124,
         "2026-10": 92.15,
         "2026-11": 82.75,
-        "2026-12": 52.75
+        "2026-12": 59.25
       }
     },
     {
@@ -63665,7 +63667,7 @@
     },
     {
       "cliente": "PRODUCTO PLD",
-      "total_horas": 6083.93,
+      "total_horas": 6085.43,
       "por_mes": {
         "2023-07": 14.72,
         "2023-10": 39.02,
@@ -63706,7 +63708,7 @@
         "2026-09": 478.25,
         "2026-10": 292.25,
         "2026-11": 206,
-        "2026-12": 49.58
+        "2026-12": 51.08
       }
     },
     {
@@ -63813,7 +63815,7 @@
     },
     {
       "cliente": "QUIMICA Y FARMACIA",
-      "total_horas": 139.3,
+      "total_horas": 139.55,
       "por_mes": {
         "2023-01": 2.75,
         "2023-02": 0.5,
@@ -63856,7 +63858,7 @@
         "2026-09": 3.08,
         "2026-10": 3.17,
         "2026-11": 0.75,
-        "2026-12": 0.92
+        "2026-12": 1.17
       }
     },
     {
@@ -63939,7 +63941,7 @@
     },
     {
       "cliente": "SCISA",
-      "total_horas": 115656.12,
+      "total_horas": 115656.95,
       "por_mes": {
         "2023-01": 1920.97,
         "2023-02": 1508.77,
@@ -63988,7 +63990,7 @@
         "2026-09": 2738.07,
         "2026-10": 2264.43,
         "2026-11": 3147.52,
-        "2026-12": 2080.95
+        "2026-12": 2081.78
       }
     },
     {
@@ -69806,7 +69808,7 @@
     },
     {
       "fecha": "2026-12-16",
-      "horas": 34.75
+      "horas": 45.08
     },
     {
       "fecha": "2026-12-17",
@@ -85010,7 +85012,7 @@
     {
       "empleado": "122",
       "semana": "2026-W51",
-      "horas": 21
+      "horas": 29
     },
     {
       "empleado": "93",
@@ -93325,7 +93327,7 @@
     {
       "empleado": "E25",
       "semana": "2026-W51",
-      "horas": 29.5
+      "horas": 29.75
     },
     {
       "empleado": "69",
@@ -97485,7 +97487,7 @@
     {
       "empleado": "14",
       "semana": "2026-W51",
-      "horas": 3
+      "horas": 3.83
     },
     {
       "empleado": "117",
@@ -112200,7 +112202,7 @@
     {
       "empleado": "23",
       "semana": "2026-W51",
-      "horas": 26.25
+      "horas": 27.5
     },
     {
       "empleado": "132",
@@ -137596,13 +137598,13 @@
       "nombre": "SCISA_03321_Actividades Administrativas eFact",
       "cliente": "SCISA",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 103.67,
-      "desviacion": -103.67,
+      "horas_trabajadas": 104.25,
+      "desviacion": -104.25,
       "pct_desviacion": null,
       "categorias_horas": {
         "OTR": 0.5,
         "ANL": 0.25,
-        "ADM": 102.92
+        "ADM": 103.5
       },
       "categorias_pct": {
         "OTR": 0.48,
@@ -138757,12 +138759,12 @@
       "nombre": "SCISA_03368_Implementación SIGLO PLD PUI",
       "cliente": "DIMEX CAPITAL",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 66.5,
-      "desviacion": -66.5,
+      "horas_trabajadas": 73,
+      "desviacion": -73,
       "pct_desviacion": null,
       "categorias_horas": {
-        "SOP": 17,
-        "ANL": 1,
+        "SOP": 21,
+        "ANL": 3.5,
         "DOC": 4,
         "PTC": 1,
         "No aplica": 19.5,
@@ -138771,14 +138773,14 @@
         "IMP": 14
       },
       "categorias_pct": {
-        "SOP": 25.56,
-        "ANL": 1.5,
-        "DOC": 6.02,
-        "PTC": 1.5,
-        "No aplica": 29.32,
-        "CCE": 3.76,
-        "ADM": 11.28,
-        "IMP": 21.05
+        "SOP": 28.77,
+        "ANL": 4.79,
+        "DOC": 5.48,
+        "PTC": 1.37,
+        "No aplica": 26.71,
+        "CCE": 3.42,
+        "ADM": 10.27,
+        "IMP": 19.18
       },
       "status_clickup": "por calendarizar",
       "due_date_ms": null,
@@ -139657,24 +139659,24 @@
       "nombre": "SCISA_03454_SCISA Tenant Hub Manager",
       "cliente": "SCISA",
       "horas_presupuestadas": 100,
-      "horas_trabajadas": 195.25,
-      "desviacion": -95.25,
-      "pct_desviacion": -95.25,
+      "horas_trabajadas": 195.5,
+      "desviacion": -95.5,
+      "pct_desviacion": -95.5,
       "categorias_horas": {
         "CCI": 0.25,
         "SOP": 8,
         "ADM": 1,
         "IMP": 25.75,
         "No aplica": 60,
-        "ANL": 100.25
+        "ANL": 100.5
       },
       "categorias_pct": {
         "CCI": 0.13,
-        "SOP": 4.1,
+        "SOP": 4.09,
         "ADM": 0.51,
-        "IMP": 13.19,
-        "No aplica": 30.73,
-        "ANL": 51.34
+        "IMP": 13.17,
+        "No aplica": 30.69,
+        "ANL": 51.41
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -140350,12 +140352,12 @@
       "nombre": "SCISA_03483_[43267] - Transacciones en Regulatorios - Centralización de Catálogos",
       "cliente": "BANCO BANCREA",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 179,
-      "desviacion": -179,
+      "horas_trabajadas": 179.25,
+      "desviacion": -179.25,
       "pct_desviacion": null,
       "categorias_horas": {
         "ADM": 4.5,
-        "ANL": 174.5
+        "ANL": 174.75
       },
       "categorias_pct": {
         "ADM": 2.51,
@@ -140618,18 +140620,18 @@
       "nombre": "SCISA_03496_Interfaz de Corpay",
       "cliente": "Bankaool",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 204.75,
-      "desviacion": -204.75,
+      "horas_trabajadas": 205,
+      "desviacion": -205,
       "pct_desviacion": null,
       "categorias_horas": {
         "DEV": 132.75,
         "ADM": 11.5,
-        "ANL": 60.5
+        "ANL": 60.75
       },
       "categorias_pct": {
-        "DEV": 64.84,
-        "ADM": 5.62,
-        "ANL": 29.55
+        "DEV": 64.76,
+        "ADM": 5.61,
+        "ANL": 29.63
       },
       "status_clickup": "pre análisis",
       "due_date_ms": 1795168800000,
@@ -141353,16 +141355,16 @@
       "nombre": "SCISA_03537_Escenario BASE SE - Proveedor de Liquidez para Clientes en 360T - Cambio de Alcance",
       "cliente": "BANCO BASE",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 40.5,
-      "desviacion": -40.5,
+      "horas_trabajadas": 41.25,
+      "desviacion": -41.25,
       "pct_desviacion": null,
       "categorias_horas": {
         "ADM": 2.75,
-        "ANL": 37.75
+        "ANL": 38.5
       },
       "categorias_pct": {
-        "ADM": 6.79,
-        "ANL": 93.21
+        "ADM": 6.67,
+        "ANL": 93.33
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -144680,15 +144682,15 @@
       "nombre": null,
       "cliente": "PRODUCTO PLD",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 1222.58,
-      "desviacion": -1222.58,
+      "horas_trabajadas": 1224.08,
+      "desviacion": -1224.08,
       "pct_desviacion": null,
       "categorias_horas": {
         "ADM": 115.42,
         "ADV": 11,
         "ANL": 98.5,
         "CCE": 1.5,
-        "CCI": 23.75,
+        "CCI": 25.25,
         "DEV": 403.08,
         "DOC": 70,
         "IMP": 19.25,
@@ -144699,19 +144701,19 @@
         "TST": 49.75
       },
       "categorias_pct": {
-        "ADM": 9.44,
+        "ADM": 9.43,
         "ADV": 0.9,
-        "ANL": 8.06,
+        "ANL": 8.05,
         "CCE": 0.12,
-        "CCI": 1.94,
-        "DEV": 32.97,
-        "DOC": 5.73,
+        "CCI": 2.06,
+        "DEV": 32.93,
+        "DOC": 5.72,
         "IMP": 1.57,
-        "No aplica": 6.67,
+        "No aplica": 6.66,
         "OTR": 1.59,
         "PTC": 0.92,
-        "SOP": 26.02,
-        "TST": 4.07
+        "SOP": 25.99,
+        "TST": 4.06
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -144805,20 +144807,20 @@
       "nombre": null,
       "cliente": "QUIMICA Y FARMACIA",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 122.63,
-      "desviacion": -122.63,
+      "horas_trabajadas": 122.88,
+      "desviacion": -122.88,
       "pct_desviacion": null,
       "categorias_horas": {
         "DOC": 0.5,
         "No aplica": 9.25,
         "OTR": 6.92,
-        "SOP": 105.97
+        "SOP": 106.22
       },
       "categorias_pct": {
         "DOC": 0.41,
-        "No aplica": 7.54,
-        "OTR": 5.64,
-        "SOP": 86.41
+        "No aplica": 7.53,
+        "OTR": 5.63,
+        "SOP": 86.44
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -148685,10 +148687,10 @@
     {
       "proj_code": "SCISA_03321",
       "nombre": "SCISA_03321_Actividades Administrativas eFact",
-      "horas_trabajadas": 103.67,
+      "horas_trabajadas": 104.25,
       "categorias_horas": {
         "OTR": 0.5,
-        "ADM": 102.92,
+        "ADM": 103.5,
         "ANL": 0.25
       },
       "categorias_pct": {
@@ -148699,11 +148701,11 @@
       "por_empleado": [
         {
           "empleado": "Jessica Bernarda Rodríguez López",
-          "horas": 103.67,
+          "horas": 104.25,
           "por_mes": {
             "2026-11": 27.58,
             "2026-10": 22.42,
-            "2026-12": 10.92,
+            "2026-12": 11.5,
             "2026-07": 14.25,
             "2026-08": 12.83,
             "2026-09": 15.67
