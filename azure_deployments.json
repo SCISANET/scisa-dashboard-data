@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:14:37.961Z",
+  "generated_at": "2026-12-17T22:05:37.905Z",
   "entregas": [
     {
       "proyecto_azure": "PLDNet Bancrea",
@@ -664,6 +664,17 @@
     {
       "proyecto_azure": "AFIRME_GIT",
       "pipeline": "Code Reviewer",
+      "build_id": 6523,
+      "build_number": "20261217.1",
+      "fecha": "2026-12-17T17:30:57.8149552Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Ibrahim Esparza",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "AFIRME_GIT",
+      "pipeline": "Code Reviewer",
       "build_id": 6470,
       "build_number": "20261216.3",
       "fecha": "2026-12-16T22:18:25.8492308Z",
@@ -904,14 +915,47 @@
       "artifacts": []
     },
     {
-      "proyecto_azure": "AFIRME_GIT",
-      "pipeline": "Code Reviewer",
-      "build_id": 6042,
-      "build_number": "20261207.1",
-      "fecha": "2026-12-07T14:52:10.8242106Z",
-      "estado": "partiallySucceeded",
+      "proyecto_azure": "BANCREA_GIT",
+      "pipeline": "CodeReviewer",
+      "build_id": 6537,
+      "build_number": "20261217.4",
+      "fecha": "2026-12-17T21:49:21.2657364Z",
+      "estado": "succeeded",
       "ambiente": null,
-      "disparado_por": "José Celestino",
+      "disparado_por": "Hervey Moreno",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BANCREA_GIT",
+      "pipeline": "CodeReviewer",
+      "build_id": 6536,
+      "build_number": "20261217.3",
+      "fecha": "2026-12-17T21:40:00.3601932Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Hervey Moreno",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BANCREA_GIT",
+      "pipeline": "CodeReviewer",
+      "build_id": 6535,
+      "build_number": "20261217.2",
+      "fecha": "2026-12-17T20:57:18.9389775Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Hervey Moreno",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BANCREA_GIT",
+      "pipeline": "CodeReviewer",
+      "build_id": 6534,
+      "build_number": "20261217.1",
+      "fecha": "2026-12-17T20:52:45.1145973Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Hervey Moreno",
       "artifacts": []
     },
     {
@@ -1228,6 +1272,28 @@
       "build_id": 4892,
       "build_number": "20261012.1",
       "fecha": "2026-10-12T18:58:18.1449892Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Samuel Galindo",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "PLD_PUI",
+      "build_id": 6539,
+      "build_number": "20261217.2",
+      "fecha": "2026-12-17T21:59:24.455988Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Gerardo Rendon",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "PLD_PUI",
+      "build_id": 6533,
+      "build_number": "20261217.1",
+      "fecha": "2026-12-17T20:32:37.0502665Z",
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Samuel Galindo",
@@ -2302,17 +2368,6 @@
     },
     {
       "proyecto_azure": "SCISA SIGLO PLDNet",
-      "pipeline": "CodeReviewer",
-      "build_id": 6053,
-      "build_number": "20261207.1",
-      "fecha": "2026-12-07T17:26:15.3956485Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Jonathan Gael Mendoza Martinez",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "SCISA SIGLO PLDNet",
       "pipeline": "PLD_PUI",
       "build_id": 6047,
       "build_number": "20261207.1",
@@ -2460,17 +2515,6 @@
       "build_id": 4921,
       "build_number": "20261013.3",
       "fecha": "2026-10-13T18:39:05.128691Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Gerardo Rendon",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "SCISA SIGLO PLDNet",
-      "pipeline": "PLD_PUI_APP",
-      "build_id": 4918,
-      "build_number": "20261013.1",
-      "fecha": "2026-10-13T15:25:55.3400005Z",
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Gerardo Rendon",
@@ -2797,28 +2841,6 @@
     },
     {
       "proyecto_azure": "BancoBase_GIT",
-      "pipeline": "SigloServices_Release",
-      "build_id": 5399,
-      "build_number": "20261117.1",
-      "fecha": "2026-11-17T18:48:07.6575893Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Mauricio Gonzalez",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "BancoBase_GIT",
-      "pipeline": "CommonServices_Release",
-      "build_id": 5398,
-      "build_number": "20261117.1",
-      "fecha": "2026-11-17T18:39:59.5173004Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Mauricio Gonzalez",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "BancoBase_GIT",
       "pipeline": "Scisa.FxEngine.App (195)",
       "build_id": 5057,
       "build_number": "20261022.4",
@@ -2837,6 +2859,17 @@
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Mauricio Gonzalez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BANBAJIO_GIT",
+      "pipeline": "CodeReviewer",
+      "build_id": 6530,
+      "build_number": "20261217.1",
+      "fecha": "2026-12-17T20:05:43.5391251Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Isaid Arena",
       "artifacts": []
     },
     {
@@ -3120,39 +3153,6 @@
       "build_id": 5481,
       "build_number": "20261118.1",
       "fecha": "2026-11-18T22:35:02.6566035Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Mauricio Gonzalez",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "BANBAJIO_GIT",
-      "pipeline": "BBFX_Release",
-      "build_id": 5395,
-      "build_number": "20261117.3",
-      "fecha": "2026-11-17T18:23:04.7180809Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Mauricio Gonzalez",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "BANBAJIO_GIT",
-      "pipeline": "BBFX_Release",
-      "build_id": 5388,
-      "build_number": "20261117.2",
-      "fecha": "2026-11-17T17:39:43.8540304Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Mauricio Gonzalez",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "BANBAJIO_GIT",
-      "pipeline": "BBFX_Release",
-      "build_id": 5380,
-      "build_number": "20261117.1",
-      "fecha": "2026-11-17T16:22:21.4397034Z",
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Mauricio Gonzalez",
