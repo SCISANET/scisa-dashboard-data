@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:03:59.317Z",
+  "generated_at": "2026-12-17T15:11:55.539Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -884,6 +884,12 @@
       "lider_email": "vicente.baxin@scisa.com.mx"
     },
     {
+      "epic_id": 12842,
+      "proyecto_azure": "BANCREA_GIT",
+      "lider_nombre": "Hervey Moreno",
+      "lider_email": "hervey.moreno@scisa.com.mx"
+    },
+    {
       "epic_id": 9948,
       "proyecto_azure": "BANKAOOL_GIT",
       "lider_nombre": "Andy Roberto Mesta Gonzalez",
@@ -1092,6 +1098,12 @@
       "proyecto_azure": "BURSAMETRICA_GIT",
       "lider_nombre": null,
       "lider_email": null
+    },
+    {
+      "epic_id": 12839,
+      "proyecto_azure": "BURSAMETRICA_GIT",
+      "lider_nombre": "Antonio Pequeño",
+      "lider_email": "antonio.pequeno@scisa.com.mx"
     },
     {
       "epic_id": 9838,
@@ -1434,6 +1446,12 @@
       "proyecto_azure": "MIFEL_GIT",
       "lider_nombre": "Brandon Ruiz",
       "lider_email": "brandon.ruiz@scisa.com.mx"
+    },
+    {
+      "epic_id": 12840,
+      "proyecto_azure": "MIFEL_GIT",
+      "lider_nombre": "Antonio Pequeño",
+      "lider_email": "antonio.pequeno@scisa.com.mx"
     },
     {
       "epic_id": 8232,
