@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:14:37.961Z",
+  "generated_at": "2026-12-17T22:05:37.905Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -422,6 +422,12 @@
       "lider_email": "isaid.arena@scisa.com.mx"
     },
     {
+      "epic_id": 12849,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "lider_nombre": "Isaid Arena",
+      "lider_email": "isaid.arena@scisa.com.mx"
+    },
+    {
       "epic_id": 9626,
       "proyecto_azure": "BancoBase_GIT",
       "lider_nombre": null,
@@ -682,8 +688,8 @@
     {
       "epic_id": 10258,
       "proyecto_azure": "BANCREA_GIT",
-      "lider_nombre": null,
-      "lider_email": null
+      "lider_nombre": "Vicente",
+      "lider_email": "vicente.baxin@scisa.com.mx"
     },
     {
       "epic_id": 10259,
@@ -736,8 +742,8 @@
     {
       "epic_id": 10275,
       "proyecto_azure": "BANCREA_GIT",
-      "lider_nombre": null,
-      "lider_email": null
+      "lider_nombre": "Rosa Lopez",
+      "lider_email": "rosa.lopez@scisa.com.mx"
     },
     {
       "epic_id": 10279,
@@ -1878,6 +1884,12 @@
       "proyecto_azure": "SCISA SIGLO PLDNet",
       "lider_nombre": "Brandon Ruiz",
       "lider_email": "brandon.ruiz@scisa.com.mx"
+    },
+    {
+      "epic_id": 12850,
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "lider_nombre": "Orlando Ruben De la Rosa Garcia",
+      "lider_email": "orlando.garcia@scisa.com.mx"
     },
     {
       "epic_id": 3742,
