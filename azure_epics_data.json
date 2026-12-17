@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:00:07.288Z",
+  "generated_at": "2026-12-17T22:05:37.905Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -914,7 +914,7 @@
         },
         {
           "id": 12725,
-          "titulo": "V.3.12.112 - Soporte Postproducción 2026 - SIGLONET | V.2.4.15 - Soporte Postproducción 2026 - BBFX|",
+          "titulo": "V.3.12.112 - Soporte Postproducción 2026 - SIGLONET",
           "estado": "In Progress",
           "fecha_inicio": "2026-12-10",
           "fecha_objetivo": "2027-01-08",
@@ -924,6 +924,19 @@
           "hijos_cerrados": 9,
           "pct_progreso": 69,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12725"
+        },
+        {
+          "id": 12849,
+          "titulo": "V.2.4.15 - Soporte Postproducción 2026 - BBFX|",
+          "estado": "New",
+          "fecha_inicio": "2026-12-17",
+          "fecha_objetivo": "2026-12-22",
+          "asignado": null,
+          "revisado_por": "Isaid Arena <isaid.arena@scisa.com.mx>",
+          "total_hijos": 1,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
+          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12849"
         }
       ]
     },
@@ -1501,7 +1514,7 @@
           "fecha_inicio": "2026-03-18",
           "fecha_objetivo": null,
           "asignado": "Hervey Moreno",
-          "revisado_por": null,
+          "revisado_por": "Vicente <vicente.baxin@scisa.com.mx>",
           "total_hijos": 1,
           "hijos_cerrados": 1,
           "pct_progreso": 100,
@@ -1618,7 +1631,7 @@
           "fecha_inicio": "2026-03-19",
           "fecha_objetivo": null,
           "asignado": "Hervey Moreno",
-          "revisado_por": null,
+          "revisado_por": "Rosa Lopez <rosa.lopez@scisa.com.mx>",
           "total_hijos": 4,
           "hijos_cerrados": 4,
           "pct_progreso": 100,
@@ -1905,8 +1918,8 @@
           "fecha_objetivo": "2026-11-30",
           "asignado": "Hervey Moreno",
           "revisado_por": "Hervey Moreno <hervey.moreno@scisa.com.mx>",
-          "total_hijos": 1,
-          "hijos_cerrados": 1,
+          "total_hijos": 2,
+          "hijos_cerrados": 2,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12577"
         },
@@ -2132,8 +2145,8 @@
           "asignado": "Astrid Ovalle",
           "revisado_por": "Misael Sebastián Sarmiento <misael.sarmiento@scisa.com.mx>",
           "total_hijos": 5,
-          "hijos_cerrados": 4,
-          "pct_progreso": 80,
+          "hijos_cerrados": 5,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/11989"
         },
         {
@@ -2145,8 +2158,8 @@
           "asignado": "Astrid Ovalle",
           "revisado_por": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
           "total_hijos": 20,
-          "hijos_cerrados": 19,
-          "pct_progreso": 95,
+          "hijos_cerrados": 20,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/11997"
         },
         {
@@ -2171,8 +2184,8 @@
           "asignado": "Astrid Ovalle",
           "revisado_por": "Andy Roberto Mesta Gonzalez <andy.mesta@scisa.com.mx>",
           "total_hijos": 13,
-          "hijos_cerrados": 9,
-          "pct_progreso": 69,
+          "hijos_cerrados": 11,
+          "pct_progreso": 85,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12255"
         },
         {
@@ -2322,8 +2335,8 @@
         {
           "id": 12820,
           "titulo": "V.1.1.5.Fixes",
-          "estado": "New",
-          "fecha_inicio": "2026-12-15",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-17",
           "fecha_objetivo": "2026-12-18",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "revisado_por": "Misael Sebastián Sarmiento <misael.sarmiento@scisa.com.mx>",
@@ -2432,13 +2445,13 @@
         {
           "id": 12839,
           "titulo": "V.2.9.21",
-          "estado": "New",
+          "estado": "Done",
           "fecha_inicio": "2026-12-16",
           "fecha_objetivo": "2026-12-16",
           "asignado": "Neidy Hernandez",
           "revisado_por": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
-          "total_hijos": 1,
-          "hijos_cerrados": 1,
+          "total_hijos": 2,
+          "hijos_cerrados": 2,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BURSAMETRICA_GIT/_workitems/edit/12839"
         }
@@ -3798,8 +3811,8 @@
           "asignado": "Jairo Jahir Chavarria Maldonado",
           "revisado_por": "Orlando Ruben De la Rosa Garcia <orlando.garcia@scisa.com.mx>",
           "total_hijos": 4,
-          "hijos_cerrados": 3,
-          "pct_progreso": 75,
+          "hijos_cerrados": 4,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12629"
         }
       ]
@@ -4149,6 +4162,19 @@
           "hijos_cerrados": 2,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12834"
+        },
+        {
+          "id": 12850,
+          "titulo": "SCISA_03507",
+          "estado": "New",
+          "fecha_inicio": "2026-12-21",
+          "fecha_objetivo": "2027-01-15",
+          "asignado": "Carlos Arturo Saldivar Morales",
+          "revisado_por": "Orlando Ruben De la Rosa Garcia <orlando.garcia@scisa.com.mx>",
+          "total_hijos": 6,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12850"
         }
       ]
     },
@@ -6222,7 +6248,7 @@
   ],
   "resumen_global": {
     "total_proyectos": 42,
-    "total_epics": 462
+    "total_epics": 464
   },
   "notas": [
     "Generado por script (REST API de Azure DevOps), sin LLM.",
