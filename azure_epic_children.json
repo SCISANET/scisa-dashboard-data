@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:03:59.317Z",
+  "generated_at": "2026-12-17T15:11:55.539Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -29,7 +29,10 @@
           "fecha_fin": "2024-11-04",
           "fecha_objetivo": "2024-10-04",
           "asignado": "Nayeli Hernandez",
-          "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/7437"
+          "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/7437",
+          "related": [
+            7467
+          ]
         },
         {
           "id": 7467,
@@ -41,6 +44,9 @@
           "fecha_objetivo": null,
           "asignado": "Nayeli Hernandez",
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/7467",
+          "related": [
+            7437
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         }
@@ -78,7 +84,10 @@
           "fecha_fin": "2024-11-04",
           "fecha_objetivo": "2024-10-04",
           "asignado": "Nayeli Hernandez",
-          "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/7433"
+          "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/7433",
+          "related": [
+            7390
+          ]
         },
         {
           "id": 7446,
@@ -160,7 +169,11 @@
           "fecha_fin": "2024-11-04",
           "fecha_objetivo": "2024-10-16",
           "asignado": "Fabiola Castillo",
-          "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/7511"
+          "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/7511",
+          "related": [
+            7518,
+            7517
+          ]
         },
         {
           "id": 7512,
@@ -171,7 +184,10 @@
           "fecha_fin": "2024-10-22",
           "fecha_objetivo": "2024-10-18",
           "asignado": "Ibrahim Esparza",
-          "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/7512"
+          "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/7512",
+          "related": [
+            7534
+          ]
         },
         {
           "id": 7513,
@@ -206,7 +222,13 @@
           "fecha_fin": "2024-10-18",
           "fecha_objetivo": null,
           "asignado": "Nayeli Hernandez",
-          "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/7545"
+          "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/7545",
+          "related": [
+            7551,
+            7554,
+            7553,
+            7552
+          ]
         },
         {
           "id": 7546,
@@ -325,7 +347,23 @@
           "fecha_fin": "2024-11-04",
           "fecha_objetivo": null,
           "asignado": "Nayeli Hernandez",
-          "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/7508"
+          "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/7508",
+          "related": [
+            7550,
+            7513,
+            7512,
+            7549,
+            7546,
+            7510,
+            7509,
+            7547,
+            7545,
+            7555,
+            7556,
+            7511,
+            7557,
+            7548
+          ]
         }
       ]
     },
@@ -593,6 +631,9 @@
           "fecha_objetivo": "2026-03-04",
           "asignado": "José Carlos Valdez",
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/10088",
+          "bugs_reincidencia": [
+            10075
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         }
@@ -1354,6 +1395,9 @@
           "fecha_objetivo": "2026-08-19",
           "asignado": "José Carlos Valdez",
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/11529",
+          "bugs_reincidencia": [
+            11876
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         }
@@ -2160,6 +2204,13 @@
           "fecha_objetivo": "2026-09-25",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/11903",
+          "related": [
+            12582,
+            12586,
+            12584,
+            12585,
+            12583
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -2173,6 +2224,9 @@
           "fecha_objetivo": "2026-09-29",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/11969",
+          "related": [
+            12653
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 0
         },
@@ -2199,6 +2253,12 @@
           "fecha_objetivo": "2026-09-30",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/11971",
+          "related": [
+            12656
+          ],
+          "bugs_reincidencia": [
+            12656
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -2238,6 +2298,15 @@
           "fecha_objetivo": "2026-10-02",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/11974",
+          "related": [
+            12652,
+            12655,
+            12584
+          ],
+          "bugs_reincidencia": [
+            12652,
+            12655
+          ],
           "total_hijos": 3,
           "hijos_cerrados": 2
         },
@@ -2276,7 +2345,10 @@
           "fecha_fin": "2026-12-01",
           "fecha_objetivo": "2026-12-02",
           "asignado": "Michelle Ramirez",
-          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12582"
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12582",
+          "related": [
+            11903
+          ]
         },
         {
           "id": 12583,
@@ -2287,7 +2359,10 @@
           "fecha_fin": "2026-12-01",
           "fecha_objetivo": "2026-12-02",
           "asignado": "Michelle Ramirez",
-          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12583"
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12583",
+          "related": [
+            11903
+          ]
         },
         {
           "id": 12652,
@@ -2298,7 +2373,10 @@
           "fecha_fin": "2026-12-08",
           "fecha_objetivo": "2026-12-10",
           "asignado": "Michelle Ramirez",
-          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12652"
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12652",
+          "related": [
+            11974
+          ]
         },
         {
           "id": 12653,
@@ -2309,7 +2387,10 @@
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-10",
           "asignado": "Michelle Ramirez",
-          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12653"
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12653",
+          "related": [
+            11969
+          ]
         },
         {
           "id": 12654,
@@ -2320,7 +2401,10 @@
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-08",
           "asignado": "Monica Barajas",
-          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12654"
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12654",
+          "related": [
+            12660
+          ]
         },
         {
           "id": 12655,
@@ -2331,7 +2415,10 @@
           "fecha_fin": "2026-12-07",
           "fecha_objetivo": "2026-12-10",
           "asignado": "Michelle Ramirez",
-          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12655"
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12655",
+          "related": [
+            11974
+          ]
         },
         {
           "id": 12656,
@@ -2342,7 +2429,10 @@
           "fecha_fin": "2026-12-11",
           "fecha_objetivo": "2026-12-10",
           "asignado": "Michelle Ramirez",
-          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12656"
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12656",
+          "related": [
+            11971
+          ]
         },
         {
           "id": 12658,
@@ -2364,7 +2454,10 @@
           "fecha_fin": "2026-12-10",
           "fecha_objetivo": "2026-12-10",
           "asignado": "Michelle Ramirez",
-          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12684"
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12684",
+          "related": [
+            12661
+          ]
         }
       ]
     },
@@ -2425,6 +2518,9 @@
           "fecha_objetivo": "2026-10-27",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12225",
+          "related": [
+            12455
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -2541,7 +2637,11 @@
           "fecha_fin": "2026-11-25",
           "fecha_objetivo": "2026-11-14",
           "asignado": "José Celestino",
-          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12280"
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12280",
+          "related": [
+            12808,
+            12809
+          ]
         },
         {
           "id": 12282,
@@ -2563,7 +2663,10 @@
           "fecha_fin": "2026-11-06",
           "fecha_objetivo": "2026-11-06",
           "asignado": "Michelle Ramirez",
-          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12319"
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12319",
+          "related": [
+            12455
+          ]
         },
         {
           "id": 12334,
@@ -2641,6 +2744,10 @@
           "fecha_objetivo": "2026-11-25",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12455",
+          "related": [
+            12319,
+            12225
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -2741,7 +2848,10 @@
           "fecha_fin": "2026-12-16",
           "fecha_objetivo": "2026-12-16",
           "asignado": "Michelle Ramirez",
-          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12808"
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12808",
+          "related": [
+            12280
+          ]
         },
         {
           "id": 12809,
@@ -2752,7 +2862,10 @@
           "fecha_fin": "2026-12-16",
           "fecha_objetivo": "2026-12-16",
           "asignado": "Michelle Ramirez",
-          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12809"
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12809",
+          "related": [
+            12280
+          ]
         }
       ]
     },
@@ -3079,6 +3192,21 @@
           "fecha_objetivo": null,
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/9561",
+          "bugs_reincidencia": [
+            9538,
+            9539,
+            9540,
+            9542,
+            9573,
+            9577,
+            9578,
+            9580,
+            9581,
+            9582,
+            9640,
+            9642,
+            9644
+          ],
           "total_hijos": 15,
           "hijos_cerrados": 15
         },
@@ -3092,6 +3220,15 @@
           "fecha_objetivo": "2026-01-22",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/9669",
+          "bugs_reincidencia": [
+            9670,
+            9672,
+            9674,
+            9677,
+            9683,
+            9684,
+            9700
+          ],
           "total_hijos": 9,
           "hijos_cerrados": 9
         },
@@ -3105,6 +3242,14 @@
           "fecha_objetivo": "2026-01-27",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/9741",
+          "bugs_reincidencia": [
+            9745,
+            9747,
+            9756,
+            9760,
+            9761,
+            9764
+          ],
           "total_hijos": 8,
           "hijos_cerrados": 8
         },
@@ -3118,6 +3263,14 @@
           "fecha_objetivo": "2026-02-19",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/9827",
+          "bugs_reincidencia": [
+            9828,
+            9829,
+            9830,
+            9853,
+            9870,
+            9949
+          ],
           "total_hijos": 9,
           "hijos_cerrados": 9
         },
@@ -3131,6 +3284,19 @@
           "fecha_objetivo": "2026-03-03",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10033",
+          "bugs_reincidencia": [
+            10034,
+            10035,
+            10036,
+            10037,
+            10038,
+            10090,
+            10091,
+            10092,
+            10095,
+            10114,
+            10115
+          ],
           "total_hijos": 13,
           "hijos_cerrados": 13
         },
@@ -3144,6 +3310,11 @@
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10082",
+          "bugs_reincidencia": [
+            10145,
+            10146,
+            10147
+          ],
           "total_hijos": 3,
           "hijos_cerrados": 3
         },
@@ -3157,6 +3328,9 @@
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10148",
+          "bugs_reincidencia": [
+            10158
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -3170,6 +3344,9 @@
           "fecha_objetivo": "2026-03-10",
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10169",
+          "bugs_reincidencia": [
+            10171
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -3183,6 +3360,15 @@
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10170",
+          "bugs_reincidencia": [
+            10149,
+            10150,
+            10172,
+            10200,
+            10212,
+            10235,
+            10236
+          ],
           "total_hijos": 7,
           "hijos_cerrados": 7
         },
@@ -3196,6 +3382,10 @@
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10199",
+          "bugs_reincidencia": [
+            10191,
+            10206
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -3209,6 +3399,9 @@
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10207",
+          "bugs_reincidencia": [
+            10240
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -3222,6 +3415,19 @@
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10247",
+          "bugs_reincidencia": [
+            10039,
+            10201,
+            10202,
+            10208,
+            10211,
+            10221,
+            10227,
+            10229,
+            10233,
+            10234,
+            10271
+          ],
           "total_hijos": 11,
           "hijos_cerrados": 11
         },
@@ -3235,6 +3441,11 @@
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10292",
+          "bugs_reincidencia": [
+            10228,
+            10270,
+            10272
+          ],
           "total_hijos": 3,
           "hijos_cerrados": 3
         },
@@ -3248,6 +3459,10 @@
           "fecha_objetivo": null,
           "asignado": null,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10310",
+          "bugs_reincidencia": [
+            10237,
+            10335
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -3261,6 +3476,10 @@
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10314",
+          "bugs_reincidencia": [
+            10238,
+            10337
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -3274,6 +3493,10 @@
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10388",
+          "bugs_reincidencia": [
+            10336,
+            10346
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -3287,6 +3510,9 @@
           "fecha_objetivo": null,
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10390",
+          "bugs_reincidencia": [
+            10391
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -3300,6 +3526,19 @@
           "fecha_objetivo": null,
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10401",
+          "bugs_reincidencia": [
+            10402,
+            10404,
+            10407,
+            10412,
+            10414,
+            10416,
+            10417,
+            10418,
+            10419,
+            10423,
+            10444
+          ],
           "total_hijos": 11,
           "hijos_cerrados": 10
         },
@@ -3313,6 +3552,15 @@
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10447",
+          "bugs_reincidencia": [
+            10422,
+            10428,
+            10429,
+            10448,
+            10449,
+            10479,
+            10628
+          ],
           "total_hijos": 7,
           "hijos_cerrados": 6
         },
@@ -3326,6 +3574,9 @@
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10533",
+          "bugs_reincidencia": [
+            10608
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -3339,6 +3590,13 @@
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10615",
+          "bugs_reincidencia": [
+            10609,
+            10610,
+            10611,
+            10627,
+            10646
+          ],
           "total_hijos": 5,
           "hijos_cerrados": 5
         },
@@ -3365,6 +3623,9 @@
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10648",
+          "bugs_reincidencia": [
+            10709
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -3378,6 +3639,13 @@
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10658",
+          "bugs_reincidencia": [
+            10450,
+            10493,
+            10579,
+            10603,
+            10660
+          ],
           "total_hijos": 5,
           "hijos_cerrados": 1
         },
@@ -3391,6 +3659,23 @@
           "fecha_objetivo": null,
           "asignado": null,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10700",
+          "related": [
+            10720
+          ],
+          "bugs_reincidencia": [
+            10652,
+            10653,
+            10655,
+            10659,
+            10666,
+            10667,
+            10696,
+            10697,
+            10701,
+            10713,
+            10717,
+            10718
+          ],
           "total_hijos": 12,
           "hijos_cerrados": 12
         },
@@ -3404,6 +3689,12 @@
           "fecha_objetivo": "2026-05-04",
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10722",
+          "bugs_reincidencia": [
+            10230,
+            10712,
+            10739,
+            10742
+          ],
           "total_hijos": 4,
           "hijos_cerrados": 4
         },
@@ -3417,6 +3708,11 @@
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10723",
+          "bugs_reincidencia": [
+            10714,
+            10733,
+            10736
+          ],
           "total_hijos": 3,
           "hijos_cerrados": 3
         },
@@ -3430,6 +3726,14 @@
           "fecha_objetivo": "2026-04-30",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10793",
+          "bugs_reincidencia": [
+            10789,
+            10794,
+            10795,
+            10805,
+            10808,
+            10861
+          ],
           "total_hijos": 6,
           "hijos_cerrados": 6
         },
@@ -3443,6 +3747,9 @@
           "fecha_objetivo": "2026-04-30",
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10803",
+          "bugs_reincidencia": [
+            10804
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -3456,6 +3763,10 @@
           "fecha_objetivo": "2026-05-06",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10853",
+          "bugs_reincidencia": [
+            10852,
+            11032
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -3469,6 +3780,10 @@
           "fecha_objetivo": "2026-05-08",
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/10875",
+          "bugs_reincidencia": [
+            10807,
+            10892
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -3482,6 +3797,9 @@
           "fecha_objetivo": "2026-05-27",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11050",
+          "bugs_reincidencia": [
+            11051
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -3495,6 +3813,9 @@
           "fecha_objetivo": "2026-05-29",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11067",
+          "bugs_reincidencia": [
+            11068
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -3508,6 +3829,9 @@
           "fecha_objetivo": "2026-06-03",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11093",
+          "bugs_reincidencia": [
+            11105
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -3521,6 +3845,31 @@
           "fecha_objetivo": "2026-06-29",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11141",
+          "bugs_reincidencia": [
+            11104,
+            11145,
+            11146,
+            11197,
+            11236,
+            11237,
+            11238,
+            11239,
+            11240,
+            11241,
+            11243,
+            11244,
+            11250,
+            11254,
+            11255,
+            11256,
+            11257,
+            11270,
+            11271,
+            11272,
+            11280,
+            11285,
+            11289
+          ],
           "total_hijos": 26,
           "hijos_cerrados": 26
         },
@@ -3534,6 +3883,10 @@
           "fecha_objetivo": "2026-06-30",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11242",
+          "bugs_reincidencia": [
+            11213,
+            11268
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -3547,6 +3900,15 @@
           "fecha_objetivo": "2026-07-02",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11313",
+          "bugs_reincidencia": [
+            11269,
+            11290,
+            11314,
+            11320,
+            11322,
+            11323,
+            11340
+          ],
           "total_hijos": 7,
           "hijos_cerrados": 6
         },
@@ -3560,6 +3922,14 @@
           "fecha_objetivo": "2026-07-07",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11422",
+          "related": [
+            11439
+          ],
+          "bugs_reincidencia": [
+            11037,
+            11341,
+            11423
+          ],
           "total_hijos": 4,
           "hijos_cerrados": 4
         },
@@ -3666,6 +4036,10 @@
           "fecha_objetivo": "2026-09-03",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/9843",
+          "bugs_reincidencia": [
+            9746,
+            9748
+          ],
           "total_hijos": 4,
           "hijos_cerrados": 4
         },
@@ -3679,6 +4053,9 @@
           "fecha_objetivo": "2026-09-03",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/9846",
+          "bugs_reincidencia": [
+            9655
+          ],
           "total_hijos": 4,
           "hijos_cerrados": 4
         }
@@ -3848,6 +4225,11 @@
           "fecha_objetivo": "2026-07-27",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11514",
+          "bugs_reincidencia": [
+            11517,
+            11518,
+            11519
+          ],
           "total_hijos": 3,
           "hijos_cerrados": 2
         },
@@ -3861,6 +4243,16 @@
           "fecha_objetivo": "2026-08-07",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11515",
+          "related": [
+            11518,
+            11520,
+            11517
+          ],
+          "bugs_reincidencia": [
+            11517,
+            11518,
+            11520
+          ],
           "total_hijos": 3,
           "hijos_cerrados": 3
         },
@@ -3874,6 +4266,9 @@
           "fecha_objetivo": "2026-08-07",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11516",
+          "bugs_reincidencia": [
+            11520
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -3887,6 +4282,13 @@
           "fecha_objetivo": "2026-08-04",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11557",
+          "bugs_reincidencia": [
+            11552,
+            11555,
+            11556,
+            11564,
+            11566
+          ],
           "total_hijos": 5,
           "hijos_cerrados": 5
         },
@@ -3900,6 +4302,12 @@
           "fecha_objetivo": "2026-07-30",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11558",
+          "bugs_reincidencia": [
+            11563,
+            11565,
+            11577,
+            11582
+          ],
           "total_hijos": 4,
           "hijos_cerrados": 2
         },
@@ -3913,6 +4321,9 @@
           "fecha_objetivo": "2026-07-30",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11559",
+          "bugs_reincidencia": [
+            11560
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 0
         },
@@ -3926,6 +4337,9 @@
           "fecha_objetivo": "2026-08-03",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11575",
+          "bugs_reincidencia": [
+            11576
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -3939,6 +4353,9 @@
           "fecha_objetivo": "2026-08-02",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11578",
+          "bugs_reincidencia": [
+            11579
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -3952,6 +4369,17 @@
           "fecha_objetivo": "2026-08-10",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11611",
+          "bugs_reincidencia": [
+            11597,
+            11616,
+            11617,
+            11618,
+            11619,
+            11644,
+            11651,
+            11654,
+            11655
+          ],
           "total_hijos": 9,
           "hijos_cerrados": 9
         },
@@ -3965,6 +4393,10 @@
           "fecha_objetivo": "2026-08-10",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11612",
+          "bugs_reincidencia": [
+            11614,
+            11649
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -3978,6 +4410,9 @@
           "fecha_objetivo": "2026-08-10",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11613",
+          "bugs_reincidencia": [
+            11615
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -3991,6 +4426,9 @@
           "fecha_objetivo": "2026-08-11",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11666",
+          "bugs_reincidencia": [
+            11673
+          ],
           "total_hijos": 3,
           "hijos_cerrados": 3
         },
@@ -4004,6 +4442,14 @@
           "fecha_objetivo": "2026-08-14",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11700",
+          "bugs_reincidencia": [
+            11667,
+            11712,
+            11713,
+            11714,
+            11715,
+            11716
+          ],
           "total_hijos": 6,
           "hijos_cerrados": 6
         },
@@ -4017,6 +4463,9 @@
           "fecha_objetivo": "2026-08-10",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11717",
+          "bugs_reincidencia": [
+            11718
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -4030,6 +4479,9 @@
           "fecha_objetivo": "2026-08-17",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11719",
+          "bugs_reincidencia": [
+            11720
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -4043,6 +4495,10 @@
           "fecha_objetivo": "2026-08-21",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11738",
+          "bugs_reincidencia": [
+            11739,
+            11758
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -4056,6 +4512,10 @@
           "fecha_objetivo": "2026-08-26",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11765",
+          "bugs_reincidencia": [
+            11766,
+            11767
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -4069,6 +4529,9 @@
           "fecha_objetivo": "2026-08-26",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11768",
+          "bugs_reincidencia": [
+            11769
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -4082,6 +4545,9 @@
           "fecha_objetivo": "2026-08-27",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11774",
+          "bugs_reincidencia": [
+            11775
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -4095,6 +4561,11 @@
           "fecha_objetivo": "2026-09-02",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11816",
+          "bugs_reincidencia": [
+            11817,
+            11818,
+            11832
+          ],
           "total_hijos": 3,
           "hijos_cerrados": 2
         },
@@ -4108,6 +4579,9 @@
           "fecha_objetivo": "2026-09-05",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11851",
+          "bugs_reincidencia": [
+            11852
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         }
@@ -4144,6 +4618,10 @@
           "fecha_objetivo": "2026-09-28",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/11981",
+          "bugs_reincidencia": [
+            11978,
+            11979
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         }
@@ -4662,7 +5140,10 @@
           "fecha_fin": "2026-11-06",
           "fecha_objetivo": "2026-11-18",
           "asignado": "Gael Flores",
-          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12347"
+          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12347",
+          "related": [
+            12349
+          ]
         },
         {
           "id": 12349,
@@ -4673,7 +5154,10 @@
           "fecha_fin": "2026-11-06",
           "fecha_objetivo": "2026-11-18",
           "asignado": "Gael Flores",
-          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12349"
+          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12349",
+          "related": [
+            12347
+          ]
         },
         {
           "id": 12383,
@@ -5143,7 +5627,7 @@
           "id": 12818,
           "titulo": "[FEAT-SIGLONET-3.12.112] - Liquidación - Preliquidación de Operaciones: el grupo CCY con Fecha de Liquidación Real debe incluir fecha valor igual a la de operación y solo pendientes de preliquidar",
           "tipo": "Feature",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-16",
           "fecha_fin": "2026-12-16",
           "fecha_objetivo": "2026-12-21",
@@ -5156,8 +5640,8 @@
           "id": 12819,
           "titulo": "[FEAT-SIGLONET-3.12.112] - Deal Tracker - Bitácora: los rechazos deben registrar la fecha valor solicitada",
           "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-12-15",
+          "estado": "Removed",
+          "fecha_inicio": "2026-12-16",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-21",
           "asignado": "Isaid Arena",
@@ -5177,6 +5661,19 @@
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12821",
           "total_hijos": 0,
           "hijos_cerrados": 0
+        },
+        {
+          "id": 12841,
+          "titulo": "[FEAT-SIGLONET-3.12.112] - Contabilidad - FAH: generar la póliza de Fecha de Liquidación Real (evento 021)",
+          "tipo": "Feature",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-16",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-22",
+          "asignado": "Isaid Arena",
+          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12841",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
         }
       ]
     },
@@ -5194,6 +5691,10 @@
           "fecha_objetivo": "2026-02-06",
           "asignado": "Eduar Hernandez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/9889",
+          "bugs_reincidencia": [
+            9890,
+            9891
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -5207,6 +5708,16 @@
           "fecha_objetivo": "2026-02-14",
           "asignado": "Eduar Hernandez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/9892",
+          "bugs_reincidencia": [
+            9893,
+            9900,
+            9919,
+            9932,
+            9933,
+            9940,
+            9942,
+            9950
+          ],
           "total_hijos": 9,
           "hijos_cerrados": 9
         },
@@ -5220,6 +5731,9 @@
           "fecha_objetivo": "2026-01-27",
           "asignado": "Mauricio Gonzalez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/9901",
+          "bugs_reincidencia": [
+            9902
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -5233,6 +5747,9 @@
           "fecha_objetivo": "2026-02-18",
           "asignado": "Eduar Hernandez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/9903",
+          "bugs_reincidencia": [
+            9904
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -5246,6 +5763,18 @@
           "fecha_objetivo": "2026-02-14",
           "asignado": "Mauricio Gonzalez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/9905",
+          "bugs_reincidencia": [
+            9907,
+            9908,
+            9909,
+            9913,
+            9914,
+            9916,
+            9936,
+            9937,
+            9938,
+            9939
+          ],
           "total_hijos": 10,
           "hijos_cerrados": 10
         },
@@ -5259,6 +5788,9 @@
           "fecha_objetivo": "2026-02-18",
           "asignado": "Mauricio Gonzalez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/9917",
+          "bugs_reincidencia": [
+            9918
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -5272,6 +5804,10 @@
           "fecha_objetivo": "2026-01-28",
           "asignado": "Mauricio Gonzalez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/9920",
+          "bugs_reincidencia": [
+            9921,
+            9934
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -5285,6 +5821,9 @@
           "fecha_objetivo": "2026-03-14",
           "asignado": null,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/9935",
+          "bugs_reincidencia": [
+            9915
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -5330,6 +5869,9 @@
           "fecha_objetivo": "2026-02-11",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/9926",
+          "bugs_reincidencia": [
+            9771
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -5343,6 +5885,9 @@
           "fecha_objetivo": "2026-02-23",
           "asignado": "Eduar Hernandez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/9992",
+          "bugs_reincidencia": [
+            10219
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         }
@@ -5362,6 +5907,10 @@
           "fecha_objetivo": "2026-06-12",
           "asignado": "Michelle Ramirez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/10104",
+          "bugs_reincidencia": [
+            10156,
+            10291
+          ],
           "total_hijos": 4,
           "hijos_cerrados": 4
         }
@@ -5381,6 +5930,10 @@
           "fecha_objetivo": "2026-05-19",
           "asignado": "Eduar Hernandez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/10992",
+          "bugs_reincidencia": [
+            9579,
+            10017
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         }
@@ -5413,6 +5966,9 @@
           "fecha_objetivo": null,
           "asignado": "Claudia Loya",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/10166",
+          "bugs_reincidencia": [
+            10866
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -5504,6 +6060,9 @@
           "fecha_objetivo": null,
           "asignado": "Claudia Loya",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/10177",
+          "bugs_reincidencia": [
+            11070
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -5562,6 +6121,10 @@
           "fecha_objetivo": "2026-03-21",
           "asignado": "Eduar Hernandez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/10223",
+          "bugs_reincidencia": [
+            10308,
+            10309
+          ],
           "total_hijos": 3,
           "hijos_cerrados": 3
         },
@@ -5575,6 +6138,9 @@
           "fecha_objetivo": "2026-03-24",
           "asignado": "Mauricio Gonzalez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/10224",
+          "bugs_reincidencia": [
+            10323
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -5781,6 +6347,12 @@
           "fecha_objetivo": "2026-05-14",
           "asignado": "José Carlos Valdez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/10896",
+          "related": [
+            11553
+          ],
+          "bugs_reincidencia": [
+            11191
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -6028,6 +6600,9 @@
           "fecha_objetivo": "2026-05-14",
           "asignado": "José Carlos Valdez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/10896",
+          "bugs_reincidencia": [
+            11191
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -6173,6 +6748,9 @@
           "fecha_objetivo": "2026-08-20",
           "asignado": "Mauricio Gonzalez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/11600",
+          "bugs_reincidencia": [
+            11833
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -6268,6 +6846,10 @@
           "fecha_objetivo": "2026-10-02",
           "asignado": "Mauricio Gonzalez",
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/11841",
+          "bugs_reincidencia": [
+            12246,
+            12271
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -6681,6 +7263,18 @@
           "fecha_objetivo": null,
           "asignado": "Hervey Moreno",
           "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/9825",
+          "bugs_reincidencia": [
+            8791,
+            8829,
+            8964,
+            9149,
+            9338,
+            9434,
+            9541,
+            9558,
+            9617,
+            9832
+          ],
           "total_hijos": 10,
           "hijos_cerrados": 10
         },
@@ -6694,6 +7288,10 @@
           "fecha_objetivo": "2026-09-11",
           "asignado": "Hervey Moreno",
           "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/9826",
+          "bugs_reincidencia": [
+            9727,
+            9774
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         }
@@ -6791,6 +7389,14 @@
           "fecha_objetivo": "2026-08-17",
           "asignado": "Hervey Moreno",
           "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/9953",
+          "bugs_reincidencia": [
+            9765,
+            9862,
+            9864,
+            9886,
+            10008,
+            10157
+          ],
           "total_hijos": 6,
           "hijos_cerrados": 6
         }
@@ -7094,6 +7700,10 @@
           "fecha_objetivo": "2025-12-22",
           "asignado": "Edgar Paredes",
           "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/9514",
+          "bugs_reincidencia": [
+            9442,
+            9517
+          ],
           "total_hijos": 5,
           "hijos_cerrados": 5
         }
@@ -8016,6 +8626,10 @@
           "fecha_objetivo": "2024-11-28",
           "asignado": "Ibrahim Esparza",
           "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/7450",
+          "related": [
+            7438,
+            7696
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -8284,7 +8898,7 @@
           "id": 12747,
           "titulo": "Entity Framework Code First Migrations",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "On Hold",
           "fecha_inicio": "2026-12-15",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-17",
@@ -8292,6 +8906,23 @@
           "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12747",
           "total_hijos": 0,
           "hijos_cerrados": 0
+        }
+      ]
+    },
+    {
+      "epic_id": 12842,
+      "proyecto_azure": "BANCREA_GIT",
+      "hijos": [
+        {
+          "id": 12495,
+          "titulo": "SCISA_03039",
+          "tipo": "Epic",
+          "estado": "Done",
+          "fecha_inicio": "2026-11-25",
+          "fecha_fin": "2026-12-07",
+          "fecha_objetivo": "2026-11-30",
+          "asignado": "Hervey Moreno",
+          "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12495"
         }
       ]
     },
@@ -8659,6 +9290,9 @@
           "fecha_objetivo": "2026-08-07",
           "asignado": "Astrid Ovalle",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/11545",
+          "bugs_reincidencia": [
+            11730
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -9002,6 +9636,12 @@
           "fecha_objetivo": "2026-10-07",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/11995",
+          "related": [
+            12784
+          ],
+          "bugs_reincidencia": [
+            12784
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -9041,6 +9681,12 @@
           "fecha_objetivo": "2026-10-22",
           "asignado": "Astrid Ovalle",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12100",
+          "related": [
+            12783
+          ],
+          "bugs_reincidencia": [
+            12783
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -9119,6 +9765,12 @@
           "fecha_objetivo": "2026-11-09",
           "asignado": "Astrid Ovalle",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12107",
+          "related": [
+            12822
+          ],
+          "bugs_reincidencia": [
+            12822
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -9157,7 +9809,10 @@
           "fecha_fin": "2026-12-16",
           "fecha_objetivo": "2026-12-14",
           "asignado": "Andy Roberto Mesta Gonzalez",
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12783"
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12783",
+          "related": [
+            12100
+          ]
         },
         {
           "id": 12784,
@@ -9168,7 +9823,10 @@
           "fecha_fin": "2026-12-16",
           "fecha_objetivo": "2026-12-15",
           "asignado": "Andy Roberto Mesta Gonzalez",
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12784"
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12784",
+          "related": [
+            11995
+          ]
         },
         {
           "id": 12804,
@@ -9190,18 +9848,43 @@
           "fecha_fin": "2026-12-16",
           "fecha_objetivo": "2026-12-16",
           "asignado": "Andy Roberto Mesta Gonzalez",
-          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12822"
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12822",
+          "related": [
+            12107
+          ]
         },
         {
           "id": 12836,
           "titulo": "Reporte TIF: quitar el campo correo_electronico del XML",
           "tipo": "Bug",
-          "estado": "New",
+          "estado": "Committed",
           "fecha_inicio": "2026-12-16",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-17",
           "fecha_objetivo": "2026-12-16",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12836"
+        },
+        {
+          "id": 12843,
+          "titulo": "Reporte TIF (ventas): corregir mapeo de bic_aba y operacion_destino",
+          "tipo": "Bug",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-17",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-17",
+          "asignado": "Andy Roberto Mesta Gonzalez",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12843"
+        },
+        {
+          "id": 12845,
+          "titulo": "TRANSFINT: la columna 40 (Fondeo de la transferencia) se genera vacía en todos los registros",
+          "tipo": "Bug",
+          "estado": "Done",
+          "fecha_inicio": "2026-12-17",
+          "fecha_fin": "2026-12-17",
+          "fecha_objetivo": "2026-12-17",
+          "asignado": "Andy Roberto Mesta Gonzalez",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12845"
         }
       ]
     },
@@ -10298,9 +10981,22 @@
           "estado": "In Progress",
           "fecha_inicio": "2026-12-15",
           "fecha_fin": null,
-          "fecha_objetivo": "2026-12-16",
+          "fecha_objetivo": "2026-12-17",
           "asignado": "Axel Miguel Arcos Guerrero",
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12798"
+        },
+        {
+          "id": 12844,
+          "titulo": "Optimizacion Liquidacion de Operaciones",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-17",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-21",
+          "asignado": "Axel Miguel Arcos Guerrero",
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12844",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
         }
       ]
     },
@@ -10545,6 +11241,23 @@
       ]
     },
     {
+      "epic_id": 12839,
+      "proyecto_azure": "BURSAMETRICA_GIT",
+      "hijos": [
+        {
+          "id": 12685,
+          "titulo": "Actualizar el monto de la instrucción de pago en divisa débil al cambiar el TC pactado",
+          "tipo": "Bug",
+          "estado": "Done",
+          "fecha_inicio": "2026-12-11",
+          "fecha_fin": "2026-12-11",
+          "fecha_objetivo": "2026-12-12",
+          "asignado": "Neidy Hernandez",
+          "url": "https://dev.azure.com/scisa/BURSAMETRICA_GIT/_workitems/edit/12685"
+        }
+      ]
+    },
+    {
       "epic_id": 9838,
       "proyecto_azure": "KLU-Deployments-GIT",
       "hijos": [
@@ -10622,6 +11335,28 @@
           "fecha_objetivo": "2026-06-26",
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/KLU-Deployments-GIT/_workitems/edit/11096",
+          "bugs_reincidencia": [
+            11021,
+            11022,
+            11023,
+            11024,
+            11025,
+            11029,
+            11039,
+            11057,
+            11058,
+            11059,
+            11081,
+            11083,
+            11089,
+            11090,
+            11144,
+            11225,
+            11231,
+            11232,
+            11234,
+            11245
+          ],
           "total_hijos": 27,
           "hijos_cerrados": 27
         }
@@ -10683,6 +11418,10 @@
           "fecha_objetivo": null,
           "asignado": "Alfredo Rodriguez",
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/8809",
+          "bugs_reincidencia": [
+            8813,
+            8870
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -10696,6 +11435,9 @@
           "fecha_objetivo": null,
           "asignado": null,
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/8824",
+          "bugs_reincidencia": [
+            8825
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         }
@@ -10831,6 +11573,9 @@
           "fecha_objetivo": null,
           "asignado": "Monica Barajas",
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/7911",
+          "bugs_reincidencia": [
+            9848
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         }
@@ -10850,6 +11595,9 @@
           "fecha_objetivo": "2025-11-21",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/9421",
+          "bugs_reincidencia": [
+            9313
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         }
@@ -10980,7 +11728,10 @@
           "fecha_fin": "2026-03-27",
           "fecha_objetivo": "2026-03-02",
           "asignado": "Alfredo Rodriguez",
-          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/10093"
+          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/10093",
+          "related": [
+            10395
+          ]
         }
       ]
     },
@@ -11348,7 +12099,10 @@
           "fecha_fin": "2026-03-27",
           "fecha_objetivo": "2026-08-15",
           "asignado": "Alfredo Rodriguez",
-          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/10395"
+          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/10395",
+          "related": [
+            10093
+          ]
         }
       ]
     },
@@ -11456,6 +12210,9 @@
           "fecha_objetivo": "2026-05-14",
           "asignado": "Carlos Arturo Saldivar Morales",
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/10500",
+          "related": [
+            10501
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -11469,6 +12226,9 @@
           "fecha_objetivo": "2026-05-06",
           "asignado": "Carlos Arturo Saldivar Morales",
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/10501",
+          "related": [
+            10500
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -11482,6 +12242,10 @@
           "fecha_objetivo": "2026-05-12",
           "asignado": "Carlos Arturo Saldivar Morales",
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/10502",
+          "related": [
+            11278,
+            11562
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -11508,6 +12272,9 @@
           "fecha_objetivo": "2026-05-12",
           "asignado": "Carlos Arturo Saldivar Morales",
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/10511",
+          "related": [
+            10575
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         }
@@ -12064,6 +12831,9 @@
           "fecha_objetivo": "2026-09-25",
           "asignado": "Angel Doria Moncada",
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/11894",
+          "related": [
+            11896
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -12090,6 +12860,9 @@
           "fecha_objetivo": "2026-09-30",
           "asignado": "Angel Doria Moncada",
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/11896",
+          "related": [
+            11894
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -12346,7 +13119,10 @@
           "fecha_fin": "2026-11-05",
           "fecha_objetivo": "2026-11-06",
           "asignado": "Angel Doria Moncada",
-          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12346"
+          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12346",
+          "related": [
+            11728
+          ]
         }
       ]
     },
@@ -12396,7 +13172,10 @@
           "fecha_fin": "2026-07-31",
           "fecha_objetivo": "2026-08-06",
           "asignado": "Alfredo Rodriguez",
-          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/11562"
+          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/11562",
+          "related": [
+            10502
+          ]
         },
         {
           "id": 11569,
@@ -12561,7 +13340,10 @@
           "fecha_fin": "2026-08-18",
           "fecha_objetivo": "2026-08-19",
           "asignado": "Alfredo Rodriguez",
-          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/11728"
+          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/11728",
+          "related": [
+            12346
+          ]
         },
         {
           "id": 11737,
@@ -12624,7 +13406,10 @@
           "fecha_fin": null,
           "fecha_objetivo": "2026-11-23",
           "asignado": "Angel Doria Moncada",
-          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12457"
+          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12457",
+          "related": [
+            12525
+          ]
         },
         {
           "id": 12458,
@@ -12657,7 +13442,10 @@
           "fecha_fin": "2026-11-26",
           "fecha_objetivo": "2026-11-27",
           "asignado": "Angel Doria Moncada",
-          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12525"
+          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12525",
+          "related": [
+            12457
+          ]
         },
         {
           "id": 12571,
@@ -12701,6 +13489,23 @@
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12697",
           "total_hijos": 0,
           "hijos_cerrados": 0
+        }
+      ]
+    },
+    {
+      "epic_id": 12840,
+      "proyecto_azure": "MIFEL_GIT",
+      "hijos": [
+        {
+          "id": 12111,
+          "titulo": "7862 - Mostrar nombre completo de promotores en reporte Utilidad por Promotor (Con Contacto)",
+          "tipo": "Bug",
+          "estado": "On Hold",
+          "fecha_inicio": "2026-10-23",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-10-20",
+          "asignado": "Enrique Chávez",
+          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12111"
         }
       ]
     },
@@ -12787,6 +13592,9 @@
           "fecha_objetivo": "2026-09-11",
           "asignado": "Nancy Altamirano",
           "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/10289",
+          "bugs_reincidencia": [
+            10290
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         }
@@ -12806,6 +13614,15 @@
           "fecha_objetivo": "2026-06-24",
           "asignado": "Uriel Peralta Lopez",
           "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/10348",
+          "bugs_reincidencia": [
+            10349,
+            10350,
+            10351,
+            10352,
+            10353,
+            10354,
+            10355
+          ],
           "total_hijos": 7,
           "hijos_cerrados": 7
         }
@@ -12844,6 +13661,9 @@
           "fecha_objetivo": "2026-08-07",
           "asignado": "Angel Doria Moncada",
           "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/10488",
+          "bugs_reincidencia": [
+            11605
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -12857,6 +13677,12 @@
           "fecha_objetivo": "2026-04-13",
           "asignado": "Angel Doria Moncada",
           "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/10489",
+          "related": [
+            11701
+          ],
+          "bugs_reincidencia": [
+            11701
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         }
@@ -13520,6 +14346,9 @@
           "fecha_objetivo": null,
           "asignado": "Uriel Peralta Lopez",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/9865",
+          "bugs_reincidencia": [
+            9866
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -13650,6 +14479,9 @@
           "fecha_objetivo": null,
           "asignado": "Orlando Ruben De la Rosa Garcia",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/10294",
+          "bugs_reincidencia": [
+            10293
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -13689,6 +14521,9 @@
           "fecha_objetivo": "2026-04-30",
           "asignado": "Orlando Ruben De la Rosa Garcia",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/10626",
+          "bugs_reincidencia": [
+            10787
+          ],
           "total_hijos": 3,
           "hijos_cerrados": 3
         },
@@ -13728,6 +14563,9 @@
           "fecha_objetivo": "2026-05-20",
           "asignado": "Orlando Ruben De la Rosa Garcia",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/10950",
+          "bugs_reincidencia": [
+            11001
+          ],
           "total_hijos": 3,
           "hijos_cerrados": 3
         },
@@ -13741,6 +14579,9 @@
           "fecha_objetivo": "2026-05-29",
           "asignado": "Uriel Peralta Lopez",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/11151",
+          "related": [
+            10997
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -13754,6 +14595,9 @@
           "fecha_objetivo": "2026-06-12",
           "asignado": "Orlando Ruben De la Rosa Garcia",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/11183",
+          "bugs_reincidencia": [
+            11088
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -13767,6 +14611,9 @@
           "fecha_objetivo": "2026-08-14",
           "asignado": "Orlando Ruben De la Rosa Garcia",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12436",
+          "bugs_reincidencia": [
+            11663
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         }
@@ -13786,6 +14633,9 @@
           "fecha_objetivo": "2026-05-11",
           "asignado": "Johsua Antonio Santoy Martínez",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/10829",
+          "bugs_reincidencia": [
+            11951
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -13799,6 +14649,9 @@
           "fecha_objetivo": "2026-05-05",
           "asignado": "Uriel Peralta Lopez",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/10830",
+          "bugs_reincidencia": [
+            11952
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -13838,6 +14691,9 @@
           "fecha_objetivo": "2026-05-05",
           "asignado": "Johsua Antonio Santoy Martínez",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/10833",
+          "bugs_reincidencia": [
+            11953
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -13851,6 +14707,9 @@
           "fecha_objetivo": "2026-05-05",
           "asignado": "Johsua Antonio Santoy Martínez",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/10834",
+          "bugs_reincidencia": [
+            11954
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -13864,6 +14723,9 @@
           "fecha_objetivo": "2026-05-05",
           "asignado": "Johsua Antonio Santoy Martínez",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/10835",
+          "bugs_reincidencia": [
+            11955
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -13877,6 +14739,9 @@
           "fecha_objetivo": "2026-05-05",
           "asignado": "Uriel Peralta Lopez",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/10836",
+          "bugs_reincidencia": [
+            11956
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -13909,6 +14774,9 @@
           "fecha_objetivo": "2026-05-22",
           "asignado": "Uriel Peralta Lopez",
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/10997",
+          "related": [
+            11151
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -14280,7 +15148,10 @@
           "fecha_fin": "2026-11-30",
           "fecha_objetivo": "2026-11-27",
           "asignado": "Orlando Ruben De la Rosa Garcia",
-          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12499"
+          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12499",
+          "related": [
+            12786
+          ]
         },
         {
           "id": 12500,
@@ -14313,7 +15184,10 @@
           "fecha_fin": "2026-12-03",
           "fecha_objetivo": "2026-11-30",
           "asignado": "Jairo Jahir Chavarria Maldonado",
-          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12559"
+          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12559",
+          "related": [
+            12648
+          ]
         }
       ]
     },
@@ -14341,7 +15215,11 @@
           "fecha_fin": "2026-12-10",
           "fecha_objetivo": "2026-12-09",
           "asignado": "Orlando Ruben De la Rosa Garcia",
-          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12648"
+          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12648",
+          "related": [
+            12559,
+            12667
+          ]
         },
         {
           "id": 12667,
@@ -14352,18 +15230,24 @@
           "fecha_fin": "2026-12-11",
           "fecha_objetivo": "2026-12-09",
           "asignado": "Jairo Jahir Chavarria Maldonado",
-          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12667"
+          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12667",
+          "related": [
+            12648
+          ]
         },
         {
           "id": 12786,
           "titulo": "[RF-05] Alarma Pago de Crédito en Efectivo genera el detalle incompleto en QA: omite los pagos de crédito",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Pending Review",
           "fecha_inicio": "2026-12-14",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-16",
           "asignado": "Jairo Jahir Chavarria Maldonado",
-          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12786"
+          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12786",
+          "related": [
+            12499
+          ]
         }
       ]
     },
@@ -14455,6 +15339,10 @@
           "fecha_objetivo": null,
           "asignado": "Nancy Altamirano",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/9873",
+          "bugs_reincidencia": [
+            10046,
+            10047
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -14500,6 +15388,12 @@
           "fecha_objetivo": "2026-05-11",
           "asignado": "Claudia Loya",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/10685",
+          "related": [
+            12159
+          ],
+          "bugs_reincidencia": [
+            12159
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -14662,6 +15556,11 @@
           "fecha_objetivo": "2026-04-29",
           "asignado": "Uriel Peralta Lopez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/10710",
+          "bugs_reincidencia": [
+            8630,
+            10703,
+            10706
+          ],
           "total_hijos": 3,
           "hijos_cerrados": 3
         },
@@ -14688,6 +15587,15 @@
           "fecha_objetivo": "2026-05-06",
           "asignado": "Astrid Ovalle",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/10786",
+          "bugs_reincidencia": [
+            10662,
+            10783,
+            10784,
+            10806,
+            10841,
+            10859,
+            10894
+          ],
           "total_hijos": 7,
           "hijos_cerrados": 6
         },
@@ -14701,6 +15609,13 @@
           "fecha_objetivo": "2026-05-21",
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/10943",
+          "related": [
+            10937
+          ],
+          "bugs_reincidencia": [
+            10942,
+            10994
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -14714,6 +15629,15 @@
           "fecha_objetivo": "2026-05-27",
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11016",
+          "bugs_reincidencia": [
+            10840,
+            10934,
+            10948,
+            11002,
+            11034,
+            11061,
+            11074
+          ],
           "total_hijos": 8,
           "hijos_cerrados": 8
         },
@@ -14727,6 +15651,9 @@
           "fecha_objetivo": "2026-05-21",
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11017",
+          "bugs_reincidencia": [
+            10576
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -14740,6 +15667,11 @@
           "fecha_objetivo": "2026-06-03",
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11087",
+          "bugs_reincidencia": [
+            11085,
+            11091,
+            11097
+          ],
           "total_hijos": 3,
           "hijos_cerrados": 3
         },
@@ -14753,6 +15685,14 @@
           "fecha_objetivo": "2026-06-09",
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11102",
+          "bugs_reincidencia": [
+            10878,
+            11084,
+            11184,
+            11195,
+            11202,
+            11262
+          ],
           "total_hijos": 6,
           "hijos_cerrados": 6
         },
@@ -14766,6 +15706,10 @@
           "fecha_objetivo": "2026-06-19",
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11185",
+          "bugs_reincidencia": [
+            11201,
+            11261
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -14779,6 +15723,10 @@
           "fecha_objetivo": "2026-07-31",
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11550",
+          "bugs_reincidencia": [
+            11500,
+            11537
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -14792,6 +15740,13 @@
           "fecha_objetivo": "2026-08-14",
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11639",
+          "bugs_reincidencia": [
+            11606,
+            11607,
+            11622,
+            11630,
+            11691
+          ],
           "total_hijos": 5,
           "hijos_cerrados": 5
         },
@@ -14805,6 +15760,9 @@
           "fecha_objetivo": "2026-08-21",
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11694",
+          "bugs_reincidencia": [
+            11686
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -14818,6 +15776,16 @@
           "fecha_objetivo": "2026-08-31",
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11732",
+          "bugs_reincidencia": [
+            11658,
+            11733,
+            11740,
+            11762,
+            11778,
+            11815,
+            11853,
+            11862
+          ],
           "total_hijos": 8,
           "hijos_cerrados": 7
         },
@@ -14831,6 +15799,12 @@
           "fecha_objetivo": "2026-10-13",
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12048",
+          "bugs_reincidencia": [
+            11988,
+            12087,
+            12147,
+            12177
+          ],
           "total_hijos": 4,
           "hijos_cerrados": 4
         },
@@ -14844,6 +15818,11 @@
           "fecha_objetivo": "2026-10-30",
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12274",
+          "bugs_reincidencia": [
+            12272,
+            12513,
+            12646
+          ],
           "total_hijos": 3,
           "hijos_cerrados": 2
         }
@@ -14973,6 +15952,9 @@
           "fecha_objetivo": "2026-07-31",
           "asignado": "Johsua Antonio Santoy Martínez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11331",
+          "bugs_reincidencia": [
+            12651
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -15474,6 +16456,11 @@
           "fecha_objetivo": "2026-10-13",
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12050",
+          "bugs_reincidencia": [
+            11986,
+            12085,
+            12167
+          ],
           "total_hijos": 3,
           "hijos_cerrados": 3
         },
@@ -15487,6 +16474,15 @@
           "fecha_objetivo": "2026-10-30",
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12275",
+          "bugs_reincidencia": [
+            12245,
+            12278,
+            12322,
+            12323,
+            12350,
+            12439,
+            12544
+          ],
           "total_hijos": 7,
           "hijos_cerrados": 7
         },
@@ -15500,6 +16496,16 @@
           "fecha_objetivo": "2026-12-04",
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12510",
+          "bugs_reincidencia": [
+            12506,
+            12509,
+            12512,
+            12560,
+            12624,
+            12683,
+            12693,
+            12734
+          ],
           "total_hijos": 8,
           "hijos_cerrados": 6
         },
@@ -15513,6 +16519,9 @@
           "fecha_objetivo": "2026-12-25",
           "asignado": "Raul Gonzalez",
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12837",
+          "bugs_reincidencia": [
+            12736
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 0
         }
@@ -15934,6 +16943,9 @@
           "fecha_objetivo": "2026-09-03",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/TRB_GIT/_workitems/edit/9981",
+          "bugs_reincidencia": [
+            9611
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         }
@@ -15953,6 +16965,10 @@
           "fecha_objetivo": "2026-09-03",
           "asignado": "Isaid Arena",
           "url": "https://dev.azure.com/scisa/TRB_GIT/_workitems/edit/9983",
+          "bugs_reincidencia": [
+            8591,
+            8593
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         }
@@ -16017,6 +17033,9 @@
           "fecha_objetivo": null,
           "asignado": "José Dionicio Villegas",
           "url": "https://dev.azure.com/scisa/ACTINVERBanco%20Desarrollo/_workitems/edit/2802",
+          "related": [
+            2805
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 0
         },
@@ -16632,6 +17651,9 @@
           "fecha_objetivo": "2023-10-13",
           "asignado": "Carlos Torres",
           "url": "https://dev.azure.com/scisa/SCISA_OKRs/_workitems/edit/5816",
+          "related": [
+            5899
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 1
         },
@@ -16768,7 +17790,11 @@
           "fecha_fin": null,
           "fecha_objetivo": "2023-11-24",
           "asignado": "Jorge Arce",
-          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5298"
+          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5298",
+          "related": [
+            5302,
+            5154
+          ]
         }
       ]
     },
@@ -16796,6 +17822,11 @@
           "fecha_objetivo": "2022-09-30",
           "asignado": "Alejandro Martinez",
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/3862",
+          "related": [
+            3863,
+            3866,
+            3865
+          ],
           "total_hijos": 4,
           "hijos_cerrados": 4
         }
@@ -16815,6 +17846,14 @@
           "fecha_objetivo": "2023-02-10",
           "asignado": "Luis Rayas",
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/4361",
+          "related": [
+            4463,
+            4462
+          ],
+          "bugs_reincidencia": [
+            4462,
+            4463
+          ],
           "total_hijos": 3,
           "hijos_cerrados": 3
         },
@@ -16867,6 +17906,9 @@
           "fecha_objetivo": null,
           "asignado": "Alejandro Martinez",
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/4387",
+          "related": [
+            4982
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 1
         },
@@ -16880,6 +17922,9 @@
           "fecha_objetivo": "2023-02-24",
           "asignado": "Alejandro Martinez",
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/4388",
+          "related": [
+            4404
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -16982,6 +18027,9 @@
           "fecha_objetivo": "2023-02-24",
           "asignado": "Alejandro Martinez",
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/4406",
+          "related": [
+            5172
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -17086,6 +18134,9 @@
           "fecha_objetivo": null,
           "asignado": "Luis Rayas",
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/4492",
+          "related": [
+            5737
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -17131,6 +18182,9 @@
           "fecha_objetivo": "2023-03-24",
           "asignado": "Alejandro Martinez",
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/4592",
+          "related": [
+            4664
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 1
         },
@@ -17183,6 +18237,9 @@
           "fecha_objetivo": "2023-03-24",
           "asignado": "Gerardo Rendon",
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/4596",
+          "related": [
+            4597
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 0
         },
@@ -17267,6 +18324,9 @@
           "fecha_objetivo": "2023-11-24",
           "asignado": "Carlos Torres",
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/4917",
+          "related": [
+            5970
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         }
@@ -17414,6 +18474,9 @@
           "fecha_objetivo": "2023-04-21",
           "asignado": "Ibrahim Esparza",
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/4771",
+          "related": [
+            4992
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         }
@@ -17510,6 +18573,9 @@
           "fecha_objetivo": "2023-07-14",
           "asignado": "Jorge Arce",
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/4901",
+          "related": [
+            5346
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         },
@@ -17536,6 +18602,14 @@
           "fecha_objetivo": "2023-09-26",
           "asignado": "Noel Alejandro",
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5115",
+          "related": [
+            5786,
+            5785
+          ],
+          "bugs_reincidencia": [
+            5785,
+            5786
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         },
@@ -17829,6 +18903,14 @@
           "fecha_objetivo": null,
           "asignado": "Carlos Torres",
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5121",
+          "related": [
+            6132,
+            6104
+          ],
+          "bugs_reincidencia": [
+            6104,
+            6132
+          ],
           "total_hijos": 2,
           "hijos_cerrados": 2
         }
@@ -17976,6 +19058,12 @@
           "fecha_objetivo": "2023-11-24",
           "asignado": "Noel Alejandro",
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5127",
+          "related": [
+            6135
+          ],
+          "bugs_reincidencia": [
+            6135
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         }
@@ -18059,6 +19147,12 @@
           "fecha_objetivo": "2023-11-24",
           "asignado": "Carlos Torres",
           "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5119",
+          "related": [
+            6239
+          ],
+          "bugs_reincidencia": [
+            6239
+          ],
           "total_hijos": 1,
           "hijos_cerrados": 1
         }
@@ -18166,7 +19260,10 @@
           "fecha_fin": "2023-08-23",
           "fecha_objetivo": null,
           "asignado": "Noel Alejandro",
-          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/4838"
+          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/4838",
+          "related": [
+            5291
+          ]
         },
         {
           "id": 5281,
@@ -18177,7 +19274,10 @@
           "fecha_fin": "2023-07-28",
           "fecha_objetivo": null,
           "asignado": "Nayeli Hernandez",
-          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5281"
+          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5281",
+          "related": [
+            5291
+          ]
         },
         {
           "id": 5291,
@@ -18188,7 +19288,11 @@
           "fecha_fin": "2023-08-04",
           "fecha_objetivo": null,
           "asignado": "Noel Alejandro",
-          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5291"
+          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5291",
+          "related": [
+            4838,
+            5281
+          ]
         }
       ]
     },
@@ -18234,7 +19338,10 @@
           "fecha_fin": "2023-07-26",
           "fecha_objetivo": null,
           "asignado": "Nayeli Hernandez",
-          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5204"
+          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5204",
+          "related": [
+            5301
+          ]
         },
         {
           "id": 5301,
@@ -18245,7 +19352,10 @@
           "fecha_fin": "2023-08-10",
           "fecha_objetivo": null,
           "asignado": "Noel Alejandro",
-          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5301"
+          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5301",
+          "related": [
+            5204
+          ]
         }
       ]
     },
@@ -18262,7 +19372,10 @@
           "fecha_fin": "2023-08-15",
           "fecha_objetivo": null,
           "asignado": "Jorge Arce",
-          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5106"
+          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5106",
+          "related": [
+            5107
+          ]
         },
         {
           "id": 5107,
@@ -18273,7 +19386,10 @@
           "fecha_fin": "2023-07-12",
           "fecha_objetivo": null,
           "asignado": "Nayeli Hernandez",
-          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5107"
+          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5107",
+          "related": [
+            5106
+          ]
         }
       ]
     },
@@ -18803,7 +19919,11 @@
           "fecha_fin": "2023-11-23",
           "fecha_objetivo": "2023-10-27",
           "asignado": "Carlos Torres",
-          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5846"
+          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5846",
+          "related": [
+            5971,
+            5972
+          ]
         },
         {
           "id": 5847,
@@ -18964,7 +20084,36 @@
           "fecha_fin": "2024-02-12",
           "fecha_objetivo": "2023-10-27",
           "asignado": "Gerardo Rendon",
-          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5787"
+          "url": "https://dev.azure.com/scisa/SCISA_SIGLONET_WEB/_workitems/edit/5787",
+          "related": [
+            5838,
+            5848,
+            5852,
+            5849,
+            5834,
+            5842,
+            5856,
+            5854,
+            5837,
+            5839,
+            5844,
+            5833,
+            5841,
+            5855,
+            5840,
+            5810,
+            5853,
+            5832,
+            5851,
+            5836,
+            5846,
+            5857,
+            5847,
+            5835,
+            5850,
+            5843,
+            5845
+          ]
         }
       ]
     },
@@ -19254,6 +20403,14 @@
           "fecha_objetivo": null,
           "asignado": null,
           "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/11006",
+          "bugs_reincidencia": [
+            12599,
+            12650,
+            12677,
+            12679,
+            12692,
+            12723
+          ],
           "total_hijos": 6,
           "hijos_cerrados": 6
         },
@@ -19267,6 +20424,14 @@
           "fecha_objetivo": null,
           "asignado": "Gael Flores",
           "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/11007",
+          "bugs_reincidencia": [
+            12598,
+            12649,
+            12676,
+            12678,
+            12691,
+            12722
+          ],
           "total_hijos": 6,
           "hijos_cerrados": 6
         }
