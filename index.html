@@ -3910,7 +3910,7 @@ function productoEnvio(r){
   if(r.pestana && /pld/i.test(r.pestana)) return 'PLD';
   if(/^(transfers*direct|plds*scisa)$/i.test((r.cliente||'').trim())) return 'PLD';
   // Proyecto Azure: del ticket, o del link (backlog/ruta) "scisa.visualstudio.com/<PROYECTO>/..."
-  const urlProj = s=>{ const m=/visualstudio.com/([^/]+)/i.exec(s||''); return m ? decodeURIComponent(m[1]) : ''; };
+  const urlProj = s=>{ const m=/visualstudio\.com\/([^\/]+)/i.exec(s||''); return m ? decodeURIComponent(m[1]) : ''; };
   const p = r.proyecto_azure || urlProj(r.backlog) || urlProj(r.ruta_artifact);
   if(/pld/i.test(p)) return 'PLD';
   if(/_GIT$|siglo/i.test(p)) return 'Siglonet';
@@ -4714,7 +4714,7 @@ setInterval(()=>location.reload(), 15*60*1000);
 // tiene). Puntualidad no se muestra: las fechas de cierre vienen de migraciones masivas de
 // estados en ClickUp, no de liberaciones reales.
 let IMPL_DATA = null, IMPL_LOADED = false;
-let implF = { meses:[], anios:[], clientes:[], asignados:[], estatus:[], buscar:'' };
+let implF = { meses:[], anios:[], clientes:[], asignados:[], estatus:[], complejidad:[], tipoImpl:[], buscar:'' };
 const implEsc = s=> String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const implPill = s=> s==='terminado'?'done' : s==='implementando'?'ahead' : s==='cancelado'?'' : 'progress';
 async function loadImpl(){
@@ -4731,6 +4731,8 @@ function initImplFilters(){
       <div class="field"><label>Cliente</label><div id="imCliente" class="cbx-dd"></div></div>
       <div class="field"><label>Asignado</label><div id="imAsig" class="cbx-dd"></div></div>
       <div class="field"><label>Estatus</label><div id="imEst" class="cbx-dd"></div></div>
+      <div class="field"><label>Complejidad</label><div id="imComp" class="cbx-dd"></div></div>
+      <div class="field"><label>Tipo de implementación</label><div id="imTipoImpl" class="cbx-dd"></div></div>
       <div class="field"><label for="imBuscar">Buscar</label><input type="text" id="imBuscar" placeholder="Código o proyecto…"></div>
       <button class="btn" id="imBtnReset">Limpiar</button>
     </div>
@@ -4744,11 +4746,13 @@ function initImplFilters(){
     clientes: makeCheckboxDropdown(document.getElementById('imCliente'), uniq(p=>p.cliente).map(opt), {onChange:v=>{implF.clientes=v; renderImpl();}}),
     asignados: makeCheckboxDropdown(document.getElementById('imAsig'), uniq(p=>p.implementador).map(opt), {onChange:v=>{implF.asignados=v; renderImpl();}}),
     estatus: makeCheckboxDropdown(document.getElementById('imEst'), uniq(p=>p.status).map(opt), {onChange:v=>{implF.estatus=v; renderImpl();}}),
+    complejidad: makeCheckboxDropdown(document.getElementById('imComp'), ['Alta','Media','Baja','Sin clasificar'].map(opt), {onChange:v=>{implF.complejidad=v; renderImpl();}}),
+    tipoImpl: makeCheckboxDropdown(document.getElementById('imTipoImpl'), ['Caja','Caja con Ajuste Menores','Personalizada','Sin clasificar'].map(opt), {onChange:v=>{implF.tipoImpl=v; renderImpl();}}),
   };
   const ib = document.getElementById('imBuscar');
   ib.addEventListener('input', ()=>{ implF.buscar = ib.value; renderImpl(); });
   document.getElementById('imBtnReset').addEventListener('click', ()=>{
-    implF = { meses:[], anios:[], clientes:[], asignados:[], estatus:[], buscar:'' }; ib.value='';
+    implF = { meses:[], anios:[], clientes:[], asignados:[], estatus:[], complejidad:[], tipoImpl:[], buscar:'' }; ib.value='';
     Object.values(dd).forEach(d=>d.setSelected([])); renderImpl();
   });
 }
@@ -4758,6 +4762,7 @@ function renderImpl(){
   const rows = IMPL_DATA.proyectos.filter(p=>
     inn(implF.meses,(p.fecha_ref||'').slice(5,7)) && inn(implF.anios,(p.fecha_ref||'').slice(0,4)) &&
     inn(implF.clientes,p.cliente) && inn(implF.asignados,p.implementador) && inn(implF.estatus,p.status) &&
+    inn(implF.complejidad,p.complejidad||'Sin clasificar') && inn(implF.tipoImpl,p.tipo_implementacion||'Sin clasificar') &&
     (!q || (p.codigo+' '+p.nombre+' '+p.cliente).toLowerCase().includes(q)));
   const cnt = f=> rows.filter(f).length;
   const activo = r=> r.status!=='terminado' && r.status!=='cancelado';
@@ -4776,6 +4781,32 @@ function renderImpl(){
     const bg = pct>=15 ? 'rgba(12,163,12,.22)' : pct>=0 ? 'rgba(250,178,25,.25)' : pct>=-20 ? 'rgba(236,131,90,.3)' : 'rgba(208,59,59,.3)';
     return `<span class="dev-cell" style="background:${bg}">${fmtN(d,1)}</span>`; };
   const personas = [...new Set(rows.map(r=>r.implementador))].sort();
+  // Tiempo: días calendario entre la primera y la última actividad en el SIA (activos: hasta hoy).
+  // Detalle ("+"): horas, días con actividad y fechas por categoría SIA, como Vista Operativa.
+  const fmtDias = n=> n==null ? '—' : fmtN(n,0)+' '+(Math.round(n)===1?'día':'días');
+  const tiempoCell = p=>{ if(p.dias_duracion==null) return '<span class="muted" title="Sin actividad registrada en el SIA">—</span>';
+    const tip = 'SIA: '+fmtD(p.inicio_sia)+' → '+(p.en_curso?'hoy':fmtD(p.fin_sia))+' · '+p.dias_trabajados+' días con actividad';
+    return '<span title="'+implEsc(tip)+'" style="cursor:help;white-space:nowrap">'+fmtDias(p.dias_duracion)+(p.en_curso?' <span class="muted">(en curso)</span>':'')+'</span>'; };
+  const promD = a=>{ const v=a.filter(x=>x!=null); return v.length? v.reduce((x,y)=>x+y,0)/v.length : null; };
+  // Tiempo (SIA) por valor de un campo de ClickUp; filas fijas aunque estén vacías + "Sin clasificar".
+  const tablaTiempo = (campo, valores)=> [...valores, 'Sin clasificar'].map(v=>{
+    const x=rows.filter(p=>(p[campo]||'Sin clasificar')===v), term=x.filter(p=>p.status==='terminado' && p.dias_duracion!=null), act=x.filter(p=>p.en_curso && p.dias_duracion!=null);
+    const d=term.map(p=>p.dias_duracion), sc=v==='Sin clasificar';
+    return '<tr'+(sc?' style="color:var(--ink-2)"':'')+'><td>'+(sc?'<i>Sin clasificar</i>':implEsc(v))+'</td><td class="num">'+x.length+'</td><td class="num">'+term.length+'</td>'
+      +'<td class="num"><b>'+fmtDias(promD(d))+'</b></td><td class="num">'+(d.length?fmtN(Math.min(...d),0)+' – '+fmtN(Math.max(...d),0):'—')+'</td>'
+      +'<td class="num">'+fmtDias(promD(term.map(p=>p.dias_trabajados)))+'</td><td class="num">'+(term.length?fmtN(promD(term.map(p=>p.horas_trabajadas||0)),1)+' h':'—')+'</td>'
+      +'<td class="num">'+act.length+(act.length?' · '+fmtDias(promD(act.map(p=>p.dias_duracion))):'')+'</td></tr>'; }).join('');
+  const detTiempo = p=>{ const C=p.categorias_sia||{}, PP=p.ppto_categorias||{};
+    const cats=[...CAT_ORDEN.filter(c=>C[c]||PP[c]), ...Object.keys(C).filter(c=>!CAT_ORDEN.includes(c)).sort((x,y)=>C[y].horas-C[x].horas), ...Object.keys(PP).filter(c=>!C[c]&&!CAT_ORDEN.includes(c)&&PP[c])];
+    const lin=(k,v)=>'<div style="font-size:12px;display:flex;justify-content:space-between;gap:10px;"><span class="muted">'+k+'</span><span>'+v+'</span></div>';
+    const cards=cats.map(c=>{ const x=C[c], pp=PP[c];
+      return '<div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:8px 10px;min-width:150px;">'
+        +'<div style="font-size:11px;font-weight:700;color:var(--ink-2);margin-bottom:4px;"><span style="display:inline-block;width:8px;height:8px;border-radius:2px;background:'+catColor(c)+';margin-right:5px;"></span>'+implEsc(c)+'</div>'
+        +lin('Horas', x?fmtN(x.horas,1):'—')+lin('PPTO', pp?fmtN(pp,1):'—')+lin('Días con actividad', x?fmtN(x.dias,0):'—')
+        +lin('Periodo', x?(fmtD(x.inicio)+(x.fin!==x.inicio?' → '+fmtD(x.fin):'')):'—')
+        +lin('Duración', x?fmtDias(Math.round((new Date(x.fin)-new Date(x.inicio))/864e5)+1):'—')+'</div>'; }).join('');
+    return '<p class="hint" style="margin:0 0 8px;"><b>Total SIA:</b> '+fmtDias(p.dias_duracion)+(p.en_curso?' (en curso)':'')+' · '+fmtDias(p.dias_trabajados)+' con actividad · '+fmtN(p.horas_trabajadas||0,1)+' h'+(p.inicio_sia?' · '+fmtD(p.inicio_sia)+' → '+(p.en_curso?'hoy':fmtD(p.fin_sia)):'')+'</p>'
+      +'<div style="display:flex;flex-wrap:wrap;gap:8px;">'+(cards||'<span class="muted">Sin horas por categoría en el SIA</span>')+'</div>'; };
   const sumH = x=> x.reduce((a,r)=>a+(r.horas_trabajadas||0),0);
   const avProm = x=>{ const v=x.filter(activo).map(avance).filter(a=>a!==null); return v.length ? Math.round(v.reduce((a,b)=>a+b,0)/v.length) : null; };
   document.getElementById('appImplBody').innerHTML = `
@@ -4788,36 +4819,35 @@ function renderImpl(){
       <div class="kpi"><div class="v">${avProm(rows)===null?'—':avProm(rows)+'%'}</div><div class="l">Avance promedio de activos</div></div>
     </div>
     <section>
-      <h2>Por implementador</h2>
-      <p class="hint">Mes y Año filtran por fecha límite del proyecto. Horas del SIA y PPTO del Plan de Trabajo, igual que Vista Operativa. Avance = subtareas terminadas / total. Los % de liberación salen del campo de subtarea <b>Liberación</b> en ClickUp. ${fmtGenAt(IMPL_DATA) ? 'Actualizado '+fmtGenAt(IMPL_DATA) : ''}</p>
-      <div class="card table-wrap"><table><thead><tr>
-        <th>Implementador</th><th class="num">Proyectos</th><th class="num">Terminados</th><th class="num">Implementando</th><th class="num">Otros activos</th><th class="num">Vencidos</th><th class="num">Cancelados</th><th class="num">Horas</th><th>Avance activos</th><th>Liberaciones</th>
-      </tr></thead><tbody>${personas.map(n=>{ const x=rows.filter(r=>r.implementador===n); const c=f=>x.filter(f).length; const lx=libs(x);
-        const seg = lx.length ? `<div style="display:flex;height:14px;border-radius:3px;overflow:hidden;min-width:140px;">${['Exitosa','Con error','Interrupción','Otro'].map(k=>{const v=lx.filter(z=>z===k).length;return v?`<span title="${k}: ${v}" style="width:${v/lx.length*100}%;background:${LIB_COL[k]||'var(--ink-2)'}"></span>`:''}).join('')}</div><div style="font-size:11px;" class="muted">${lx.length} liberación(es)</div>` : '<span class="muted">Sin captura</span>';
-        return `<tr><td>${implEsc(n)}</td><td class="num">${x.length}</td><td class="num">${c(r=>r.status==='terminado')}</td><td class="num">${c(r=>r.status==='implementando')}</td><td class="num">${c(r=>activo(r)&&r.status!=='implementando')}</td><td class="num">${c(r=>r.vencido)}</td><td class="num">${c(r=>r.status==='cancelado')}</td><td class="num">${fmtN(sumH(x),1)}</td><td>${avBar(avProm(x))}</td><td>${seg}</td></tr>`; }).join('') || vacio(10)}</tbody></table></div>
-      <p class="hint" style="margin-top:6px;"><span style="color:var(--good)">■</span> Exitosa · <span style="color:var(--crit)">■</span> Con error · <span style="color:var(--warn)">■</span> Interrupción</p>
+      <h2>Tiempo por Complejidad y Tipo de implementación</h2>
+      <p class="hint">Campos <b>Complejidad</b> y <b>Tipo de Implementación</b> de ClickUp, con el tiempo del <b>SIA</b>: duración = días calendario de la primera a la última actividad registrada; días con actividad = días en que alguien metió horas. Los promedios son de proyectos <b>terminados</b>; "En curso" = días transcurridos (promedio) de los activos. Respeta los filtros de arriba.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(520px,1fr));gap:14px;">
+        <div class="card table-wrap"><table><thead><tr>
+          <th>Complejidad</th><th class="num">Proyectos</th><th class="num">Terminados</th><th class="num">Tiempo promedio</th><th class="num">Rango</th><th class="num">Días con actividad</th><th class="num">Horas promedio</th><th class="num">Activos · en curso</th>
+        </tr></thead><tbody>${tablaTiempo('complejidad',['Alta','Media','Baja'])}</tbody></table></div>
+        <div class="card table-wrap"><table><thead><tr>
+          <th>Tipo de implementación</th><th class="num">Proyectos</th><th class="num">Terminados</th><th class="num">Tiempo promedio</th><th class="num">Rango</th><th class="num">Días con actividad</th><th class="num">Horas promedio</th><th class="num">Activos · en curso</th>
+        </tr></thead><tbody>${tablaTiempo('tipo_implementacion',['Caja','Caja con Ajuste Menores','Personalizada'])}</tbody></table></div>
+      </div>
     </section>
     <section>
       <h2>Proyectos</h2>
-      <p class="hint">Clic en "+" para ver las subtareas de ClickUp con su <b>Liberación</b>. Desviación = PPTO − horas trabajadas.</p>
+      <p class="hint">Tiempo = días calendario entre la primera y la última actividad del proyecto en el SIA. Clic en "+" para ver horas, días y periodo por categoría del SIA (como Vista Operativa). Desviación = PPTO − horas trabajadas.</p>
       <div class="card table-wrap"><table id="tblImpl"><thead><tr>
-        <th></th><th>Código</th><th>Proyecto</th><th>Cliente</th><th>Asignado</th><th>Estatus</th><th>Fecha límite</th><th>Avance</th><th class="num">PPTO</th><th class="num">Horas trabajadas</th><th class="num">Desviación</th><th class="num">Días en estatus</th>
-      </tr></thead><tbody>${rows.map(p=>{ const st=p.subtareas||[];
+        <th></th><th>Código</th><th>Proyecto</th><th>Cliente</th><th>Asignado</th><th>Estatus</th><th>Complejidad</th><th>Tipo impl.</th><th>Fecha límite</th><th>Tiempo</th><th>Avance</th><th class="num">PPTO</th><th class="num">Horas trabajadas</th><th class="num">Desviación</th><th class="num">Días en estatus</th>
+      </tr></thead><tbody>${rows.map(p=>{ const st=p.subtareas||[]; const tieneDet = p.dias_duracion!=null || !!p.ppto_categorias;
         return `<tr>
-        <td>${st.length?`<button class="btn" data-impl-tog="${implEsc(p.id)}" aria-expanded="false" style="padding:2px 8px;font-size:12px;">+</button>`:''}</td>
+        <td>${tieneDet?`<button class="btn" data-impl-tog="${implEsc(p.id)}" aria-expanded="false" style="padding:2px 8px;font-size:12px;">+</button>`:''}</td>
         <td style="white-space:nowrap"><a href="${implEsc(p.url)}" target="_blank" rel="noopener">${implEsc(p.codigo)}</a></td>
         <td>${implEsc(p.nombre.replace(/^SCISA_\d+_?/,''))}</td><td>${implEsc(p.cliente)}</td><td>${implEsc(p.implementador)}</td>
         <td><span class="pill ${implPill(p.status)}">${implEsc(p.status)}</span></td>
+        <td>${p.complejidad?implEsc(p.complejidad):'<span class="muted">—</span>'}</td><td>${p.tipo_implementacion?implEsc(p.tipo_implementacion):'<span class="muted">—</span>'}</td>
         <td style="white-space:nowrap">${fmtD(p.fecha_planeada)}${p.vencido?' <span class="pill crit">vencido</span>':''}</td>
+        <td>${tiempoCell(p)}</td>
         <td>${avBar(avance(p))}</td>
         <td class="num">${p.horas_ppto?fmtN(p.horas_ppto,1):'—'}</td><td class="num">${fmtN(p.horas_trabajadas||0,1)}</td><td class="num">${desvCell(p)}</td>
         <td class="num">${p.dias_en_status}</td></tr>
-        ${st.length?`<tr data-impl-det="${implEsc(p.id)}" hidden><td></td><td colspan="11" style="background:var(--surface-2);">
-          <table><thead><tr><th>Subtarea</th><th>Asignado</th><th>Estatus</th><th>Fecha límite</th><th>Liberación</th></tr></thead><tbody>
-          ${st.map(s=>`<tr><td><a href="${implEsc(s.url)}" target="_blank" rel="noopener">${implEsc(s.nombre)}</a></td><td>${implEsc(s.asignado||'—')}</td>
-            <td><span class="pill ${implPill(s.status)}">${implEsc(s.status)}</span></td><td style="white-space:nowrap">${fmtD(s.fecha_limite)}</td>
-            <td>${s.liberacion?`<span class="pill ${libCat(s.liberacion)==='Exitosa'?'ok':libCat(s.liberacion)==='Interrupción'?'warn':'crit'}">${implEsc(s.liberacion)}</span>`:'<span class="muted">—</span>'}</td></tr>`).join('')}
-          </tbody></table></td></tr>`:''}`; }).join('') || vacio(12)}</tbody></table></div>
+        ${tieneDet?`<tr data-impl-det="${implEsc(p.id)}" hidden><td></td><td colspan="14" style="background:var(--surface-2);">${detTiempo(p)}</td></tr>`:''}`; }).join('') || vacio(15)}</tbody></table></div>
     </section>`;
   document.querySelectorAll('#tblImpl [data-impl-tog]').forEach(b=>b.addEventListener('click',()=>{
     const det=document.querySelector(`#tblImpl [data-impl-det="${CSS.escape(b.dataset.implTog)}"]`); if(!det) return;
