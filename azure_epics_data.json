@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:00:07.292Z",
+  "generated_at": "2026-12-18T18:05:50.379Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -539,8 +539,8 @@
           "asignado": "Michelle Ramirez",
           "revisado_por": "Nayeli Hernandez <nayeli.hernandez@scisa.com.mx>",
           "total_hijos": 29,
-          "hijos_cerrados": 28,
-          "pct_progreso": 97,
+          "hijos_cerrados": 29,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12224"
         },
         {
@@ -572,14 +572,14 @@
         {
           "id": 12573,
           "titulo": "SCISA_03372 Integración con Cyberark para manejo de llaves de cifrado",
-          "estado": "New",
-          "fecha_inicio": "2026-11-30",
+          "estado": "Done",
+          "fecha_inicio": "2026-12-18",
           "fecha_objetivo": "2026-12-07",
           "asignado": "Alejandro Martinez",
           "revisado_por": "Monica Barajas <monica.barajas@scisa.com.mx>",
           "total_hijos": 9,
-          "hijos_cerrados": 1,
-          "pct_progreso": 11,
+          "hijos_cerrados": 9,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12573"
         }
       ]
@@ -920,18 +920,18 @@
           "fecha_objetivo": "2027-01-08",
           "asignado": "Isaid Arena",
           "revisado_por": "Isaid Arena <isaid.arena@scisa.com.mx>",
-          "total_hijos": 13,
-          "hijos_cerrados": 9,
-          "pct_progreso": 69,
+          "total_hijos": 14,
+          "hijos_cerrados": 11,
+          "pct_progreso": 79,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12725"
         },
         {
           "id": 12849,
           "titulo": "V.2.4.15 - Soporte Postproducción 2026 - BBFX|",
-          "estado": "New",
-          "fecha_inicio": "2026-12-17",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-18",
           "fecha_objetivo": "2026-12-22",
-          "asignado": null,
+          "asignado": "Isaid Arena",
           "revisado_por": "Isaid Arena <isaid.arena@scisa.com.mx>",
           "total_hijos": 1,
           "hijos_cerrados": 1,
@@ -1354,8 +1354,8 @@
           "fecha_objetivo": "2026-11-27",
           "asignado": "Eduar Hernandez",
           "revisado_por": "Raul Ponce <raul.ponce@scisa.com.mx>",
-          "total_hijos": 3,
-          "hijos_cerrados": 3,
+          "total_hijos": 4,
+          "hijos_cerrados": 4,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12412"
         },
@@ -2157,8 +2157,8 @@
           "fecha_objetivo": "2026-11-25",
           "asignado": "Astrid Ovalle",
           "revisado_por": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
-          "total_hijos": 20,
-          "hijos_cerrados": 20,
+          "total_hijos": 22,
+          "hijos_cerrados": 22,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/11997"
         },
