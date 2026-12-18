@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:00:26.476Z",
+  "generated_at": "2026-12-18T15:00:23.200Z",
   "envios": [
     {
       "cliente": "BASE",
@@ -4212,6 +4212,19 @@
       "pestana": "PLD",
       "justificacion": "",
       "proyecto_azure": "SCISA SIGLO PLDNet"
+    },
+    {
+      "cliente": "PLD SCISA",
+      "ambiente_cliente": "Desarrollo",
+      "version": "3.21.28-202612172248",
+      "fecha_envio": "2026-12-17",
+      "producto": "PLD NET",
+      "ruta_artifact": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_artifacts/feed/PLD_LTS/UPack/lts_3.21.z/overview/3.21.28-202612172248",
+      "backlog": null,
+      "pipe": "true",
+      "pestana": "PLD",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "TRB",
