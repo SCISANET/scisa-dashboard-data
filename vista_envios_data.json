@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:00:23.200Z",
+  "generated_at": "2026-12-18T18:00:29.012Z",
   "envios": [
     {
       "cliente": "BASE",
@@ -177,10 +177,10 @@
       "fecha_envio": "2026-12-11",
       "producto": "SigloServices",
       "ruta_artifact": "https://scisa.visualstudio.com/BancoBase_GIT/_artifacts/feed/SIGLO_DEV/UPack/sigloservices/overview/3.8.2-202612111745",
-      "backlog": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/12157\nhttps://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/12412/",
+      "backlog": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/12412",
       "pipe": "true",
       "pestana": "Banco BASE",
-      "justificacion": "🏭 Producción",
+      "justificacion": "",
       "proyecto_azure": "BancoBase_GIT"
     },
     {
@@ -4152,7 +4152,7 @@
       "cliente": "PLD SCISA",
       "ambiente_cliente": "LTS",
       "version": "3.21.28",
-      "fecha_envio": "2026-11-13",
+      "fecha_envio": "2026-12-17",
       "producto": "SigloPLD",
       "ruta_artifact": null,
       "backlog": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12274",
@@ -4168,7 +4168,7 @@
       "fecha_envio": "2026-11-25",
       "producto": "SigloPLD",
       "ruta_artifact": null,
-      "backlog": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12275",
+      "backlog": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12275/",
       "pipe": "true",
       "pestana": "PLD",
       "justificacion": "",
