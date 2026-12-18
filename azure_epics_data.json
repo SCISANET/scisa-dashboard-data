@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:05:37.905Z",
+  "generated_at": "2026-12-18T15:00:07.292Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -450,12 +450,12 @@
         {
           "id": 12596,
           "titulo": "SCISA_03313_Creación de Pipelines",
-          "estado": "On Hold",
-          "fecha_inicio": "2026-12-02",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-17",
           "fecha_objetivo": "2026-12-04",
           "asignado": "Mauricio Gonzalez",
           "revisado_por": "Brandon Ruiz <brandon.ruiz@scisa.com.mx>",
-          "total_hijos": 1,
+          "total_hijos": 5,
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12596"
@@ -577,9 +577,9 @@
           "fecha_objetivo": "2026-12-07",
           "asignado": "Alejandro Martinez",
           "revisado_por": "Monica Barajas <monica.barajas@scisa.com.mx>",
-          "total_hijos": 10,
+          "total_hijos": 9,
           "hijos_cerrados": 1,
-          "pct_progreso": 10,
+          "pct_progreso": 11,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12573"
         }
       ]
@@ -3442,8 +3442,8 @@
           "asignado": "Mauricio Gonzalez",
           "revisado_por": "Mauricio Gonzalez <mauricio.gonzalez@scisa.com.mx>",
           "total_hijos": 6,
-          "hijos_cerrados": 5,
-          "pct_progreso": 83,
+          "hijos_cerrados": 6,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12396"
         },
         {
