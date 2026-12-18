@@ -470,6 +470,13 @@ function makeColumnsResizable(table){
 }
 
 function fmtN(n, d=0){ return (n||0).toLocaleString('es-MX', {maximumFractionDigits:d, minimumFractionDigits:d}); }
+// Fila de total de Horas (Time Criticality) al pie del subgrid de tickets de un Epic.
+function filaTotalHoras(tickets){
+  const lista = (tickets||[]).filter(t=>t && t.horas!=null);
+  if(!lista.length) return '';
+  const total = lista.reduce((s,t)=>s+(Number(t.horas)||0),0);
+  return `<tr style="font-weight:700; border-top:2px solid var(--border, #ccc);"><td></td><td colspan="5">Total de horas (${lista.length} de ${(tickets||[]).length} tickets con horas)</td><td class="num">${fmtN(total,1)}</td></tr>`;
+}
 // Exporta un arreglo de objetos a un .csv (se abre directo en Excel; UTF-8 BOM para que acentos/ñ no salgan corruptos).
 // En el Artifact de claude.ai, el visor solo entrega archivos a la persona vía la capability
 // "downloads" (window.claude.downloads.save) — un <a download>/blob normal no hace nada ahí.
@@ -519,6 +526,13 @@ const VISTAS_COMPACTAS = {
 };
 async function fetchJSON(url){
   if(VISTAS_COMPACTAS[url]){
+    try{ return await fetchJSONCompacto(url); }
+    catch(e){ console.warn('Vista compacta falló para '+url+', usando archivo completo', e); }
+  }
+  return fetchJSONCrudo(url);
+}
+async function fetchJSONCompacto(url){
+  {
     const idx = await fetchJSONCrudo(VISTAS_COMPACTAS[url]);
     const partes = await Promise.all(Array.from({length: idx.partes}, (_, i) => fetchJSONCrudo(idx.prefijo + (i+1) + '.json')));
     const r = {};
@@ -530,10 +544,22 @@ async function fetchJSON(url){
   }
   return fetchJSONCrudo(url);
 }
+// Reintenta (hasta 3 veces) ante "Failed to fetch"/HTTP 5xx: fallos transitorios de red al abrir
+// el Artifact justo después de actualizarlo tumbaban Vista Proyectos completa.
 async function fetchJSONCrudo(url){
-  const res = await fetch(url + (url.includes('?') ? '&' : '?') + '_=' + Date.now(), {cache:'no-store'});
-  if(!res.ok) throw new Error('HTTP ' + res.status);
-  return res.json();
+  let ultimoError;
+  for(let intento=0; intento<3; intento++){
+    try{
+      const res = await fetch(url + (url.includes('?') ? '&' : '?') + '_=' + Date.now(), {cache:'no-store'});
+      if(!res.ok) throw new Error('HTTP ' + res.status);
+      return await res.json();
+    }catch(e){
+      ultimoError = e;
+      if(/HTTP 4dd/.test(e.message)) break;
+      await new Promise(r=>setTimeout(r, 500*(intento+1)));
+    }
+  }
+  throw ultimoError;
 }
 function fmtGenAt(d){
   if(!d || !d.generated_at) return '';
@@ -1444,7 +1470,7 @@ function estadoRank(estado){
 }
 let epicSort = {k:'estado', dir:1};
 let epicsExpanded = new Set();
-let epDdAnio = null, epDdMes = null, epDdAsignado = null;
+let epDdAnio = null, epDdMes = null, epDdAsignado = null, epDdDev = null;
 
 function ticketCodeFromTitulo(titulo){
   const m = (titulo||'').match(/SCISA[_\s]?0*(\d{3,6})/i);
@@ -1549,7 +1575,7 @@ function initEpicFilters(){
       </select></div>
       <div class="field"><label>Asignado</label><div id="epAsignado" style="min-width:180px;"></div></div>
       <div class="field"><label for="epLider">Líder (ClickUp)</label><select id="epLider"><option value="__all__">Todos</option></select></div>
-      <div class="field"><label for="epDev">Desarrollador</label><select id="epDev"><option value="__all__">Todos</option></select></div>
+      <div class="field"><label>Desarrollador</label><div id="epDev" style="min-width:180px;"></div></div>
       <div class="field"><label for="epBuscar">Buscar Epic</label><input type="text" id="epBuscar" placeholder="ID o título…"></div>
       <div class="field"><label>Año (fecha objetivo)</label><div id="epAnio" style="min-width:110px;"></div></div>
       <div class="field"><label>Mes (fecha objetivo)</label><div id="epMes" style="min-width:150px;"></div></div>
@@ -1570,8 +1596,7 @@ function initEpicFilters(){
   lideres.forEach(l=>{ const o=document.createElement('option'); o.value=l; o.textContent=l; selL.appendChild(o); });
   const asignados = [...new Set(allEpicsFlat().map(e=>e.asignado).filter(Boolean))].sort();
   epDdAsignado = makeCheckboxDropdown(document.getElementById('epAsignado'), asignados.map(a=>({value:a,label:a})), {onChange: renderEpics});
-  const selDev = document.getElementById('epDev');
-  asignados.forEach(a=>{ const o=document.createElement('option'); o.value=a; o.textContent=a; selDev.appendChild(o); });
+  epDdDev = makeCheckboxDropdown(document.getElementById('epDev'), asignados.map(a=>({value:a,label:a})), {onChange: renderEpics});
 
   const MESES_NOMBRES_EP = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
   const anios = [...new Set(allEpicsFlat().map(e=>(e.fecha_objetivo||'').slice(0,4)).filter(Boolean))].sort();
@@ -1580,11 +1605,11 @@ function initEpicFilters(){
   epDdMes = makeCheckboxDropdown(document.getElementById('epMes'), mesItemsEp, {onChange: renderEpics});
 
   const selECU = document.getElementById('epEstadoCU');
-  [selP, selE, selECU, selL, selDev].forEach(el=>el.addEventListener('change', renderEpics));
+  [selP, selE, selECU, selL].forEach(el=>el.addEventListener('change', renderEpics));
   document.getElementById('epBuscar').addEventListener('keydown', e=>{ if(e.key==='Enter') renderEpics(); });
   document.getElementById('epBtnBuscar').addEventListener('click', renderEpics);
   document.getElementById('epBtnReset').addEventListener('click', ()=>{
-    selP.value='__all__'; selE.value='__all__'; selECU.value='en_desarrollo'; selL.value='__all__'; selDev.value='__all__';
+    selP.value='__all__'; selE.value='__all__'; selECU.value='en_desarrollo'; selL.value='__all__'; epDdDev.setSelected([]);
     epDdAsignado.setSelected([]); document.getElementById('epBuscar').value='';
     epDdAnio.setSelected([]); epDdMes.setSelected([]);
     renderEpics();
@@ -1795,7 +1820,7 @@ function renderEpics(){
   const estadoCU = document.getElementById('epEstadoCU').value;
   const asignadosSel = epDdAsignado ? epDdAsignado.getSelected() : [];
   const lider = document.getElementById('epLider').value;
-  const dev = document.getElementById('epDev').value;
+  const devSel = epDdDev ? epDdDev.getSelected() : [];
   const q = document.getElementById('epBuscar').value.trim().toLowerCase();
   const selAnios = epDdAnio ? epDdAnio.getSelected() : [];
   const selMeses = epDdMes ? epDdMes.getSelected() : [];
@@ -1814,7 +1839,7 @@ function renderEpics(){
     if(estado!=='__all__' && e.estado!==estado) return false;
     if(asignadosSel.length && !asignadosSel.includes(e.asignado)) return false;
     if(lider!=='__all__' && e.lider!==lider) return false;
-    if(dev!=='__all__' && e.asignado!==dev) return false;
+    if(devSel.length && !devSel.includes(e.asignado)) return false;
     if(q && !(String(e.id).includes(q) || (e.titulo||'').toLowerCase().includes(q) || e.proyecto_azure.toLowerCase().includes(q))) return false;
     // Si hay texto en "Buscar Epic", se ignora el filtro de fecha: buscar un proyecto por
     // ID/título no debería depender de que su fecha objetivo caiga dentro del periodo elegido
@@ -1895,12 +1920,13 @@ function fillEpicsTable(epics){
             <td>${c.fecha_inicio||'<span class="muted">—</span>'}</td>
             <td>${c.fecha_objetivo||'<span class="muted">—</span>'}</td>
             <td>${c.asignado||'<span class="muted">sin asignar</span>'}</td>
+            <td class="num">${c.horas!=null ? fmtN(c.horas,1) : '<span class="muted">—</span>'}</td>
           </tr>`;
         }).join('') || '<tr><td colspan=9 class="empty">Sin tickets hijos registrados</td></tr>';
         detailRow = `<tr class="epic-detail-row"><td colspan="12" style="background:var(--surface-2); padding:10px 14px;">
           <table style="width:100%; font-size:12px;"><thead><tr>
-            <th>ID</th><th>Ticket</th><th>Estado</th><th>Inicio</th><th>Objetivo (Target Date)</th><th>Asignado</th>
-          </tr></thead><tbody>${childRows}</tbody></table>
+            <th>ID</th><th>Ticket</th><th>Estado</th><th>Inicio</th><th>Objetivo (Target Date)</th><th>Asignado</th><th class="num">Horas</th>
+          </tr></thead><tbody>${childRows}${filaTotalHoras(hijosData)}</tbody></table>
         </td></tr>`;
       }
       const tiempo = entregaTiempoStatus(e);
@@ -1940,7 +1966,7 @@ function fillEpicsTable(epics){
 
 let TICKETS_SOPORTE = null, ENTREGAS_LOADED = false;
 let soporteSort = {k:'dias_en_estado', dir:-1};
-let soDdAnio = null, soDdMes = null;
+let soDdAnio = null, soDdMes = null, soDdDev = null;
 // "Vista Soporte": work items (Epic/Feature/Bug/Task) abiertos en los mismos proyectos Azure
 // que monitorea Vista Carga, vía azure_tickets_soporte.json (refresh_tickets_soporte.js, API
 // REST directa con PAT, corre vía tarea programada sin necesitar sesión interactiva).
@@ -1966,6 +1992,7 @@ function expandirSoporteView(v){
         fecha_objetivo: r[12] || null,
         fecha_cambio_estado: r[13] || null,
         parent_id: r[14] == null ? null : r[14],
+        horas: r[15] == null ? null : r[15],
         url: (v.u && v.u[r[0]]) || (v.org + encodeURIComponent(proyecto) + '/_workitems/edit/' + r[0]),
       };
     }),
@@ -2019,7 +2046,7 @@ function initEntregasFilters(){
       <div class="field"><label for="soProy">Proyecto Azure</label><select id="soProy"><option value="__all__">Todos</option></select></div>
       <div class="field"><label for="soTipo">Tipo</label><select id="soTipo"><option value="__all__">Todos</option></select></div>
       <div class="field"><label for="soEstado">Estado</label><select id="soEstado"><option value="__all__">Todos</option></select></div>
-      <div class="field"><label for="soDev">Asignado</label><select id="soDev"><option value="__all__">Todos</option></select></div>
+      <div class="field"><label>Asignado</label><div id="soDev" style="min-width:180px;"></div></div>
       <div class="field"><label>Año (creación)</label><div id="soAnio" style="min-width:110px;"></div></div>
       <div class="field"><label>Mes (creación)</label><div id="soMes" style="min-width:150px;"></div></div>
       <div class="field"><label for="soBuscar">Buscar</label><input type="text" id="soBuscar" placeholder="ID o título…"></div>
@@ -2042,10 +2069,7 @@ function initEntregasFilters(){
   // interna), no de quien sea que Azure traiga: así siempre incluye a todo el equipo, tenga o
   // no un ticket abierto ahora mismo, en vez de solo a quien ya aparece en los datos de hoy.
   const asignadosPresentes = new Set(base.map(t=>canonicalAllowedNameOpInterna(t.asignado)).filter(Boolean));
-  const soDev = document.getElementById('soDev');
-  OP_INTERNA_ALLOWED_RAW.filter(n=>asignadosPresentes.has(n)).sort((a,b)=>a.localeCompare(b,'es')).forEach(a=>{
-    const o=document.createElement('option'); o.value=a; o.textContent=a; soDev.appendChild(o);
-  });
+  soDdDev = makeCheckboxDropdown(document.getElementById('soDev'), OP_INTERNA_ALLOWED_RAW.filter(n=>asignadosPresentes.has(n)).sort((a,b)=>a.localeCompare(b,'es')).map(a=>({value:a,label:a})), {onChange: renderSoporteEpics});
   const MESES_NOMBRES_SO = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
   const fechasCreacion = base.map(t=>t.fecha_creacion).filter(Boolean).map(f=>f.slice(0,10));
   const hoySo = new Date().toISOString().slice(0,10);
@@ -2057,12 +2081,12 @@ function initEntregasFilters(){
   soDdAnio = makeCheckboxDropdown(document.getElementById('soAnio'), anioItemsSo, {defaultSelected:[hoySo.slice(0,4)], onChange: renderSoporteEpics});
   soDdMes = makeCheckboxDropdown(document.getElementById('soMes'), mesItemsSo, {defaultSelected:[hoySo.slice(5,7)], onChange: renderSoporteEpics});
 
-  [soP, soTi, soE, soDev].forEach(el=>el.addEventListener('change', renderSoporteEpics));
+  [soP, soTi, soE].forEach(el=>el.addEventListener('change', renderSoporteEpics));
   document.getElementById('soBuscar').addEventListener('input', renderSoporteEpics);
   document.getElementById('soBuscar').addEventListener('keydown', e=>{ if(e.key==='Enter') renderSoporteEpics(); });
   document.getElementById('soBtnBuscar').addEventListener('click', renderSoporteEpics);
   document.getElementById('soBtnReset').addEventListener('click', ()=>{
-    soP.value='__all__'; soTi.value='__all__'; soE.value='__all__'; soDev.value='__all__';
+    soP.value='__all__'; soTi.value='__all__'; soE.value='__all__'; soDdDev.setSelected([]);
     document.getElementById('soBuscar').value='';
     soDdAnio.setSelected([hoySo.slice(0,4)]); soDdMes.setSelected([hoySo.slice(5,7)]);
     renderSoporteEpics();
@@ -2077,7 +2101,7 @@ function renderSoporteEpics(){
   const proy = document.getElementById('soProy').value;
   const tipo = document.getElementById('soTipo').value;
   const estado = document.getElementById('soEstado').value;
-  const dev = document.getElementById('soDev').value;
+  const devSel = soDdDev ? soDdDev.getSelected() : [];
   const q = document.getElementById('soBuscar').value.trim().toLowerCase();
   const aniosSel = soDdAnio.getSelected(), mesesSel = soDdMes.getSelected();
 
@@ -2085,7 +2109,7 @@ function renderSoporteEpics(){
     if(proy!=='__all__' && t.proyecto_azure!==proy) return false;
     if(tipo!=='__all__' && t.tipo!==tipo) return false;
     if(estado!=='__all__' && t.estado!==estado) return false;
-    if(dev!=='__all__' && canonicalAllowedNameOpInterna(t.asignado)!==dev) return false;
+    if(devSel.length && !devSel.includes(canonicalAllowedNameOpInterna(t.asignado))) return false;
     if(q && !(String(t.id).includes(q) || (t.titulo||'').toLowerCase().includes(q) || t.proyecto_azure.toLowerCase().includes(q))) return false;
     if(!q && (aniosSel.length || mesesSel.length)){
       if(!t.fecha_creacion) return false;
@@ -2115,7 +2139,7 @@ function renderSoporteEpics(){
   // Sin filtro de Año/Mes: ese aplica al Epic por su fecha objetivo, no a la creación del ticket.
   const epicIdsConTickets = new Set(soporteTicketsBase().filter(t=>{
     if(proy!=='__all__' && t.proyecto_azure!==proy) return false;
-    if(dev!=='__all__' && canonicalAllowedNameOpInterna(t.asignado)!==dev) return false;
+    if(devSel.length && !devSel.includes(canonicalAllowedNameOpInterna(t.asignado))) return false;
     if(q && !(String(t.id).includes(q) || (t.titulo||'').toLowerCase().includes(q))) return false;
     return true;
   }).map(t=>t.epic_id).filter(Boolean));
@@ -2126,7 +2150,7 @@ function renderSoporteEpics(){
       // Asignado / Proyecto / Buscar también filtran los Epics: se queda el Epic si alguno de sus
       // tickets (por epic_id, que ya resuelve nietos como Ticket→Feature "V.4.0.7"→Epic) cumple.
       if(proy!=='__all__' && e.proyecto_azure!==proy) return false;
-      if(dev!=='__all__' || q){
+      if(devSel.length || q){
         const epicMatchQ = q && (String(e.id).includes(q) || (e.titulo||'').toLowerCase().includes(q));
         if(!epicMatchQ && !epicIdsConTickets.has(e.id)) return false;
       }
@@ -2228,6 +2252,7 @@ function fillSoporteEpicsTable(epics){
             <td>${c.fecha_inicio||(c.fecha_creacion?c.fecha_creacion.slice(0,10):'')||'<span class="muted">—</span>'}</td>
             <td>${(c.fecha_objetivo||'').slice(0,10)||'<span class="muted">—</span>'}</td>
             <td>${c.asignado||'<span class="muted">sin asignar</span>'}</td>
+            <td class="num">${c.horas!=null ? fmtN(c.horas,1) : '<span class="muted">—</span>'}</td>
           </tr>`;
         const usados = new Set();
         const rama = (c, nivel)=> fila(c, nivel) + nietos.filter(n=>n.parent_id===c.id && !usados.has(n.id))
@@ -2237,8 +2262,8 @@ function fillSoporteEpicsTable(epics){
         childRows = childRows || '<tr><td colspan=9 class="empty">Sin tickets hijos registrados</td></tr>';
         detailRow = `<tr class="epic-detail-row"><td colspan="11" style="background:var(--surface-2); padding:10px 14px;">
           <table style="width:100%; font-size:12px;"><thead><tr>
-            <th>ID</th><th>Ticket</th><th>Estado</th><th>Inicio</th><th>Objetivo (Target Date)</th><th>Asignado</th>
-          </tr></thead><tbody>${childRows}</tbody></table>
+            <th>ID</th><th>Ticket</th><th>Estado</th><th>Inicio</th><th>Objetivo (Target Date)</th><th>Asignado</th><th class="num">Horas</th>
+          </tr></thead><tbody>${childRows}${filaTotalHoras([...(hijosData||[]), ...nietos])}</tbody></table>
         </td></tr>`;
       }
       const tiempo = entregaTiempoStatus(e);
