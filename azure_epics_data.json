@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:05:50.379Z",
+  "generated_at": "2026-12-21T15:05:10.134Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -450,14 +450,14 @@
         {
           "id": 12596,
           "titulo": "SCISA_03313_Creación de Pipelines",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-17",
           "fecha_objetivo": "2026-12-04",
           "asignado": "Mauricio Gonzalez",
           "revisado_por": "Brandon Ruiz <brandon.ruiz@scisa.com.mx>",
-          "total_hijos": 5,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 4,
+          "hijos_cerrados": 4,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12596"
         }
       ]
@@ -538,9 +538,9 @@
           "fecha_objetivo": "2026-12-04",
           "asignado": "Michelle Ramirez",
           "revisado_por": "Nayeli Hernandez <nayeli.hernandez@scisa.com.mx>",
-          "total_hijos": 29,
+          "total_hijos": 30,
           "hijos_cerrados": 29,
-          "pct_progreso": 100,
+          "pct_progreso": 97,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12224"
         },
         {
@@ -920,15 +920,15 @@
           "fecha_objetivo": "2027-01-08",
           "asignado": "Isaid Arena",
           "revisado_por": "Isaid Arena <isaid.arena@scisa.com.mx>",
-          "total_hijos": 14,
-          "hijos_cerrados": 11,
-          "pct_progreso": 79,
+          "total_hijos": 15,
+          "hijos_cerrados": 12,
+          "pct_progreso": 80,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12725"
         },
         {
           "id": 12849,
           "titulo": "V.2.4.15 - Soporte Postproducción 2026 - BBFX|",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-18",
           "fecha_objetivo": "2026-12-22",
           "asignado": "Isaid Arena",
@@ -2152,14 +2152,14 @@
         {
           "id": 11997,
           "titulo": "SCISA_03456",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-15",
           "fecha_objetivo": "2026-11-25",
           "asignado": "Astrid Ovalle",
           "revisado_por": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
-          "total_hijos": 22,
+          "total_hijos": 23,
           "hijos_cerrados": 22,
-          "pct_progreso": 100,
+          "pct_progreso": 96,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/11997"
         },
         {
@@ -2289,8 +2289,8 @@
           "asignado": "Andy Roberto Mesta Gonzalez",
           "revisado_por": "Misael Sebastián Sarmiento <misael.sarmiento@scisa.com.mx>",
           "total_hijos": 4,
-          "hijos_cerrados": 3,
-          "pct_progreso": 75,
+          "hijos_cerrados": 4,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12536"
         },
         {
@@ -4166,7 +4166,7 @@
         {
           "id": 12850,
           "titulo": "SCISA_03507",
-          "estado": "New",
+          "estado": "In Progress",
           "fecha_inicio": "2026-12-21",
           "fecha_objetivo": "2027-01-15",
           "asignado": "Carlos Arturo Saldivar Morales",
