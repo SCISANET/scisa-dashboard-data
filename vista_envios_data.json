@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:00:28.390Z",
+  "generated_at": "2026-12-21T18:01:31.402Z",
   "envios": [
     {
       "cliente": "BASE",
@@ -11,7 +11,7 @@
       "backlog": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/12412/",
       "pipe": "false",
       "pestana": "Banco BASE",
-      "justificacion": "",
+      "justificacion": "🏭 Producción",
       "proyecto_azure": "BancoBase_GIT"
     },
     {
@@ -141,7 +141,7 @@
       "backlog": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/11028",
       "pipe": "false",
       "pestana": "Banco BASE",
-      "justificacion": "",
+      "justificacion": "⚠️ Error Productivo,no versión | 🚨 Reincidencia",
       "proyecto_azure": "BancoBase_GIT"
     },
     {
@@ -180,7 +180,7 @@
       "backlog": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/12412",
       "pipe": "true",
       "pestana": "Banco BASE",
-      "justificacion": "",
+      "justificacion": "🏭 Producción",
       "proyecto_azure": "BancoBase_GIT"
     },
     {
@@ -194,6 +194,19 @@
       "pipe": "true",
       "pestana": "Banco BASE",
       "justificacion": "",
+      "proyecto_azure": "BancoBase_GIT"
+    },
+    {
+      "cliente": "BASE",
+      "ambiente_cliente": "QA",
+      "version": "2.5.0",
+      "fecha_envio": "2026-12-21",
+      "producto": "Siglo",
+      "ruta_artifact": null,
+      "backlog": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/11886",
+      "pipe": "false",
+      "pestana": "Banco BASE",
+      "justificacion": "❌ Error detectado por Cliente",
       "proyecto_azure": "BancoBase_GIT"
     },
     {
@@ -479,7 +492,7 @@
       "backlog": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/9814",
       "pipe": null,
       "pestana": "Actinver PLD",
-      "justificacion": "",
+      "justificacion": "🚨 Reincidencia",
       "proyecto_azure": "PLDNET_Actinver"
     },
     {
@@ -596,7 +609,7 @@
       "backlog": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/12537/",
       "pipe": "false",
       "pestana": "Actinver PLD",
-      "justificacion": "",
+      "justificacion": "❌ Error detectado por Cliente",
       "proyecto_azure": "PLDNET_Actinver"
     },
     {
@@ -609,7 +622,7 @@
       "backlog": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/12537/",
       "pipe": "false",
       "pestana": "Actinver PLD",
-      "justificacion": "",
+      "justificacion": "❌ Error detectado por Cliente",
       "proyecto_azure": "PLDNET_Actinver"
     },
     {
@@ -2338,7 +2351,7 @@
       "backlog": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12327",
       "pipe": "false",
       "pestana": "Actinver Siglo",
-      "justificacion": "",
+      "justificacion": "🟢 Sin incidencia",
       "proyecto_azure": "ACTINVER_GIT"
     },
     {
@@ -2351,7 +2364,7 @@
       "backlog": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12327",
       "pipe": "false",
       "pestana": "Actinver Siglo",
-      "justificacion": "",
+      "justificacion": "🟢 Sin incidencia",
       "proyecto_azure": "ACTINVER_GIT"
     },
     {
@@ -3092,7 +3105,7 @@
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12425",
       "pipe": null,
       "pestana": "Bajio Siglo",
-      "justificacion": "⚠️ Error Productivo, no versión",
+      "justificacion": "⚠️ Error Productivo, no versión | ❌ Error detectado por Cliente",
       "proyecto_azure": "BANBAJIO_GIT"
     },
     {
@@ -3105,7 +3118,7 @@
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12425",
       "pipe": null,
       "pestana": "Bajio Siglo",
-      "justificacion": "⚠️ Error Productivo, no versión",
+      "justificacion": "⚠️ Error Productivo, no versión | ❌ Error detectado por Cliente",
       "proyecto_azure": "BANBAJIO_GIT"
     },
     {
@@ -3144,7 +3157,7 @@
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12302",
       "pipe": "true",
       "pestana": "Bajio Siglo",
-      "justificacion": "⚠️ Error Productivo, no versión",
+      "justificacion": "⚠️ Error Productivo, no versión | ✅ Error detectado en SCISA",
       "proyecto_azure": "BANBAJIO_GIT"
     },
     {
@@ -3183,7 +3196,7 @@
       "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12425",
       "pipe": null,
       "pestana": "Bajio Siglo",
-      "justificacion": "⚠️ Error Productivo, no versión",
+      "justificacion": "⚠️ Error Productivo, no versión | ❌ Error detectado por Cliente",
       "proyecto_azure": "BANBAJIO_GIT"
     },
     {
@@ -3794,7 +3807,7 @@
       "backlog": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12301/",
       "pipe": null,
       "pestana": "MIFEL Siglo",
-      "justificacion": "",
+      "justificacion": "❌ Error detectado por Cliente",
       "proyecto_azure": "MIFEL_GIT"
     },
     {
@@ -3872,7 +3885,7 @@
       "backlog": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12223",
       "pipe": null,
       "pestana": "MIFEL Siglo",
-      "justificacion": "",
+      "justificacion": "✅ Error detectado en SCISA",
       "proyecto_azure": "MIFEL_GIT"
     },
     {
@@ -3963,7 +3976,7 @@
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12449",
       "pipe": "false",
       "pestana": "Bankaool Siglo",
-      "justificacion": "",
+      "justificacion": "🟢 Sin incidencia | 🏭 Producción",
       "proyecto_azure": "BANKAOOL_GIT"
     },
     {
@@ -3976,7 +3989,7 @@
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12450",
       "pipe": "false",
       "pestana": "Bankaool Siglo",
-      "justificacion": "",
+      "justificacion": "🟢 Sin incidencia",
       "proyecto_azure": "BANKAOOL_GIT"
     },
     {
@@ -4002,7 +4015,7 @@
       "backlog": "https://scisa.visualstudio.com/SCISA_Security_Console/_workitems/edit/12446",
       "pipe": "false",
       "pestana": "Bankaool Siglo",
-      "justificacion": "",
+      "justificacion": "🏭 Producción",
       "proyecto_azure": "SCISA_Security_Console"
     },
     {
@@ -4067,7 +4080,7 @@
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12343",
       "pipe": "false",
       "pestana": "Bankaool Siglo",
-      "justificacion": "",
+      "justificacion": "🟢 Sin incidencia",
       "proyecto_azure": "BANKAOOL_GIT"
     },
     {
@@ -4080,7 +4093,7 @@
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12337/",
       "pipe": "false",
       "pestana": "Bankaool Siglo",
-      "justificacion": "",
+      "justificacion": "⚠️ Error Productivo, no versión | ❌ Error detectado por Cliente | 🟢 Sin incidencia",
       "proyecto_azure": "BANKAOOL_GIT"
     },
     {
@@ -4093,7 +4106,7 @@
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12337",
       "pipe": "false",
       "pestana": "Bankaool Siglo",
-      "justificacion": "",
+      "justificacion": "⚠️ Error Productivo, no versión | ❌ Error detectado por Cliente | 🟢 Sin incidencia",
       "proyecto_azure": "BANKAOOL_GIT"
     },
     {
@@ -4106,7 +4119,7 @@
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12440",
       "pipe": "false",
       "pestana": "Bankaool Siglo",
-      "justificacion": "",
+      "justificacion": "✅ Error detectado en SCISA | 🟢 Sin incidencia | ❌ Error detectado por Cliente",
       "proyecto_azure": "BANKAOOL_GIT"
     },
     {
@@ -4119,7 +4132,7 @@
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12536/",
       "pipe": "false",
       "pestana": "Bankaool Siglo",
-      "justificacion": "",
+      "justificacion": "❌ Error detectado por Cliente | ✅ Error detectado en SCISA",
       "proyecto_azure": "BANKAOOL_GIT"
     },
     {
@@ -4262,7 +4275,7 @@
       "backlog": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12274",
       "pipe": "false",
       "pestana": "PLD",
-      "justificacion": "",
+      "justificacion": "❌ Error detectado por Cliente",
       "proyecto_azure": "SCISA SIGLO PLDNet"
     },
     {
@@ -4275,7 +4288,7 @@
       "backlog": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12275/",
       "pipe": "true",
       "pestana": "PLD",
-      "justificacion": "",
+      "justificacion": "✅ Error detectado en SCISA",
       "proyecto_azure": "SCISA SIGLO PLDNet"
     },
     {
@@ -4288,7 +4301,7 @@
       "backlog": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_backlogs/backlog/SCISA%20SIGLO%20PLDNet%20Team/Epics?workitem=11318",
       "pipe": "true",
       "pestana": "PLD",
-      "justificacion": "",
+      "justificacion": "❌ Error detectado por Cliente",
       "proyecto_azure": "SCISA SIGLO PLDNet"
     },
     {
@@ -4307,14 +4320,14 @@
     {
       "cliente": "Transfer Direct",
       "ambiente_cliente": "LTS",
-      "version": "3.11.2002",
-      "fecha_envio": "2026-12-11",
+      "version": "4.0.8",
+      "fecha_envio": "2026-12-18",
       "producto": "SigloPLD",
       "ruta_artifact": null,
       "backlog": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/11318/",
-      "pipe": "false",
+      "pipe": "true",
       "pestana": "PLD",
-      "justificacion": "",
+      "justificacion": "❌ Error detectado por Cliente",
       "proyecto_azure": "SCISA SIGLO PLDNet"
     },
     {
@@ -4418,7 +4431,7 @@
       "backlog": "https://scisa.visualstudio.com/BURSAMETRICA_GIT/_workitems/edit/12839",
       "pipe": null,
       "pestana": "Bursametrica Siglo",
-      "justificacion": "",
+      "justificacion": "🏭 Producción | ❌ Error detectado por Cliente",
       "proyecto_azure": "BURSAMETRICA_GIT"
     },
     {
