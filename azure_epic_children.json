@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:04:42.223Z",
+  "generated_at": "2026-12-21T22:04:52.553Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -2707,7 +2707,7 @@
           "id": 12687,
           "titulo": "Crear una presentacion de como funcionaria el Versionamiento",
           "tipo": "Task",
-          "estado": "In Progress",
+          "estado": "On Hold",
           "fecha_inicio": "2026-12-17",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-14",
@@ -5940,10 +5940,10 @@
         },
         {
           "id": 12810,
-          "titulo": "[BUG-SIGLONET-PENDIENTE DE DEFINICIÓN] - Liquidación SWIFT - pacs.008: la dirección del ordenante no incluye la clave ISO del país",
+          "titulo": "[BUG-SIGLONET-PENDIENTE DE DEFINICIÓN] - Liquidación SWIFT - pacs.008: la dirección del ordenante no incluye la clave del país",
           "tipo": "Bug",
-          "estado": "On Hold",
-          "fecha_inicio": "2026-12-16",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-21",
           "fecha_fin": "2026-12-18",
           "fecha_objetivo": "2026-12-17",
           "asignado": "Enrique Chávez",
@@ -7841,7 +7841,7 @@
           "id": 12878,
           "titulo": "Alinear la base de datos del cliente con el esquema de producción",
           "tipo": "Task",
-          "estado": "To Do",
+          "estado": "In Progress",
           "fecha_inicio": "2026-12-21",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-23",
@@ -8579,7 +8579,7 @@
             12848
           ],
           "total_hijos": 1,
-          "hijos_cerrados": 0
+          "hijos_cerrados": 1
         },
         {
           "id": 10307,
@@ -9653,7 +9653,7 @@
           "id": 12778,
           "titulo": "Inactivación de banco SPEI para asignar otro banco a un destino",
           "tipo": "Bug",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-16",
           "fecha_fin": "2026-12-17",
           "fecha_objetivo": "2026-12-18",
@@ -16596,7 +16596,7 @@
           "id": 12737,
           "titulo": "Optimizar consulta de búsqueda de personas relacionadas en carga masiva (alto consumo en BD)",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "On Hold",
           "fecha_inicio": "2026-12-18",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-21",
@@ -17408,6 +17408,18 @@
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12603",
           "total_hijos": 0,
           "hijos_cerrados": 0
+        },
+        {
+          "id": 12888,
+          "titulo": "Personas Bloqueadas: el campo \"Año LPB\" no permite capturar un año completo en Alta y Edición",
+          "tipo": "Bug",
+          "estado": "Done",
+          "fecha_inicio": "2026-12-21",
+          "fecha_fin": "2026-12-21",
+          "fecha_objetivo": "2026-12-21",
+          "asignado": "Carlos Arturo Saldivar Morales",
+          "horas": 2,
+          "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12888"
         }
       ]
     },
