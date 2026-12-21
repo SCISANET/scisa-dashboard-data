@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:05:59.057Z",
+  "generated_at": "2026-12-21T15:05:19.769Z",
   "tickets": [
     {
       "id": 4387,
@@ -338,18 +338,6 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12111"
     },
     {
-      "id": 10074,
-      "epic_id": 12337,
-      "proyecto_azure": "BANKAOOL_GIT",
-      "titulo": "No permitir cancelar operaciónes que ya esten parcialmente liquidadas",
-      "ultimo_comentario_autor": "Alejandro Martinez",
-      "ultimo_comentario_fecha": "2026-12-01",
-      "ultimo_comentario_texto": "Mentioned in !7980",
-      "asignado": "Andy Roberto Mesta Gonzalez",
-      "sin_respuesta": true,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/10074"
-    },
-    {
       "id": 10917,
       "epic_id": 12337,
       "proyecto_azure": "BANKAOOL_GIT",
@@ -362,16 +350,28 @@
       "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/10917"
     },
     {
-      "id": 11190,
+      "id": 10074,
       "epic_id": 12337,
       "proyecto_azure": "BANKAOOL_GIT",
-      "titulo": "Permitir guardado de clientes sin portafolios asignados",
+      "titulo": "No permitir cancelar operaciónes que ya esten parcialmente liquidadas",
       "ultimo_comentario_autor": "Alejandro Martinez",
       "ultimo_comentario_fecha": "2026-12-01",
       "ultimo_comentario_texto": "Mentioned in !7980",
       "asignado": "Andy Roberto Mesta Gonzalez",
       "sin_respuesta": true,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/11190"
+      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/10074"
+    },
+    {
+      "id": 11435,
+      "epic_id": 12337,
+      "proyecto_azure": "BANKAOOL_GIT",
+      "titulo": "Impedir que el promotor pueda visualizar el DEAL de una operación que se encuentra en estatus EN PROCESO DE PLD",
+      "ultimo_comentario_autor": "Alejandro Martinez",
+      "ultimo_comentario_fecha": "2026-12-01",
+      "ultimo_comentario_texto": "Mentioned in !7980",
+      "asignado": "Astrid Ovalle",
+      "sin_respuesta": true,
+      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/11435"
     },
     {
       "id": 12333,
@@ -386,16 +386,16 @@
       "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12333"
     },
     {
-      "id": 11435,
+      "id": 11190,
       "epic_id": 12337,
       "proyecto_azure": "BANKAOOL_GIT",
-      "titulo": "Impedir que el promotor pueda visualizar el DEAL de una operación que se encuentra en estatus EN PROCESO DE PLD",
+      "titulo": "Permitir guardado de clientes sin portafolios asignados",
       "ultimo_comentario_autor": "Alejandro Martinez",
       "ultimo_comentario_fecha": "2026-12-01",
       "ultimo_comentario_texto": "Mentioned in !7980",
-      "asignado": "Astrid Ovalle",
+      "asignado": "Andy Roberto Mesta Gonzalez",
       "sin_respuesta": true,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/11435"
+      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/11190"
     },
     {
       "id": 9948,
@@ -458,30 +458,6 @@
       "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/11142"
     },
     {
-      "id": 12416,
-      "epic_id": 12536,
-      "proyecto_azure": "BANKAOOL_GIT",
-      "titulo": "Manejo de países, ciudades y estados desactivados en direcciones",
-      "ultimo_comentario_autor": "Alejandro Martinez",
-      "ultimo_comentario_fecha": "2026-12-02",
-      "ultimo_comentario_texto": "Mentioned in !8004",
-      "asignado": "Andy Roberto Mesta Gonzalez",
-      "sin_respuesta": true,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12416"
-    },
-    {
-      "id": 12517,
-      "epic_id": 12536,
-      "proyecto_azure": "BANKAOOL_GIT",
-      "titulo": "Bloquear completar y liquidar operaciones de clientes con localidad desactivada (Bug SC-956)",
-      "ultimo_comentario_autor": "Alejandro Martinez",
-      "ultimo_comentario_fecha": "2026-12-02",
-      "ultimo_comentario_texto": "Mentioned in !8014",
-      "asignado": "Astrid Ovalle",
-      "sin_respuesta": true,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12517"
-    },
-    {
       "id": 12526,
       "epic_id": 12536,
       "proyecto_azure": "BANKAOOL_GIT",
@@ -492,6 +468,18 @@
       "asignado": "Andy Roberto Mesta Gonzalez",
       "sin_respuesta": true,
       "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12526"
+    },
+    {
+      "id": 12416,
+      "epic_id": 12536,
+      "proyecto_azure": "BANKAOOL_GIT",
+      "titulo": "Manejo de países, ciudades y estados desactivados en direcciones",
+      "ultimo_comentario_autor": "Alejandro Martinez",
+      "ultimo_comentario_fecha": "2026-12-02",
+      "ultimo_comentario_texto": "Mentioned in !8004",
+      "asignado": "Andy Roberto Mesta Gonzalez",
+      "sin_respuesta": true,
+      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12416"
     },
     {
       "id": 12787,
@@ -506,40 +494,112 @@
       "url": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12787"
     },
     {
-      "id": 10195,
-      "epic_id": 10245,
-      "proyecto_azure": "ACTINVER_GIT",
-      "titulo": "Re: ops bursanet inexistentes",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "José Carlos Valdez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/10195"
+      "id": 11991,
+      "epic_id": 11994,
+      "proyecto_azure": "BANCREA_GIT",
+      "titulo": "Revisión de corrección par de divisa.",
+      "ultimo_comentario_autor": "Alejandro Martinez",
+      "ultimo_comentario_fecha": "2026-12-17",
+      "ultimo_comentario_texto": "Mentioned in !8305",
+      "asignado": "Hervey Moreno",
+      "sin_respuesta": true,
+      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/11991"
     },
     {
-      "id": 9846,
-      "epic_id": 9842,
+      "id": 11780,
+      "epic_id": 12432,
+      "proyecto_azure": "BANCREA_GIT",
+      "titulo": "Quitar Caracteres especiales de algunos tags del reporte TIF",
+      "ultimo_comentario_autor": "Alejandro Martinez",
+      "ultimo_comentario_fecha": "2026-12-17",
+      "ultimo_comentario_texto": "Mentioned in !8305",
+      "asignado": "Hervey Moreno",
+      "sin_respuesta": true,
+      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/11780"
+    },
+    {
+      "id": 11532,
+      "epic_id": 12433,
+      "proyecto_azure": "BANCREA_GIT",
+      "titulo": "revision de posible sqlinyection",
+      "ultimo_comentario_autor": "Alejandro Martinez",
+      "ultimo_comentario_fecha": "2026-12-17",
+      "ultimo_comentario_texto": "Mentioned in !8305",
+      "asignado": "Hervey Moreno",
+      "sin_respuesta": true,
+      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/11532"
+    },
+    {
+      "id": 12844,
+      "epic_id": 12820,
+      "proyecto_azure": "BANKAOOL_GIT",
+      "titulo": "Optimizacion Liquidacion de Operaciones",
+      "ultimo_comentario_autor": "Brandon Ruiz",
+      "ultimo_comentario_fecha": "2026-12-17",
+      "ultimo_comentario_texto": "## Análisis: llamadas externas dentro de la transacción (causa raíz de los bloqueos) **Conclusión:** la lentitud intermitente de la búsqueda se explica sobre todo porque `ProccessSaveSettlement` tiene `[TransactionScopeAspect]` y llama a OMNI y al Core con la transacción abierta. Mientras responden,",
+      "asignado": "Axel Miguel Arcos Guerrero",
+      "sin_respuesta": true,
+      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12844"
+    },
+    {
+      "id": 12785,
+      "epic_id": 12820,
+      "proyecto_azure": "BANKAOOL_GIT",
+      "titulo": "Evitar cobros duplicados cuando falla el registro de movimientos en bitácora",
+      "ultimo_comentario_autor": "Brandon Ruiz",
+      "ultimo_comentario_fecha": "2026-12-17",
+      "ultimo_comentario_texto": "## Atendido en branch `12844_IA` (ref. #12844) **Causa:** `MarkExternalRequestAsSent` escribía en `TraExternalSettlementRequestLog` **dentro** de la transacción de la liquidación y sin try/catch. Si el Core aplicaba el cargo y después el registro fallaba (deadlock) o la liquidación hacía rollback, l",
+      "asignado": "José Celestino",
+      "sin_respuesta": true,
+      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12785"
+    },
+    {
+      "id": 12810,
+      "epic_id": 12725,
       "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "Mesa 2.9.39",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
+      "titulo": "[BUG-SIGLONET-PENDIENTE DE DEFINICIÓN] - Liquidación SWIFT - pacs.008: la dirección del ordenante no incluye la clave ISO del país",
+      "ultimo_comentario_autor": "José Andrés Hernández Luna",
+      "ultimo_comentario_fecha": "2026-12-18",
+      "ultimo_comentario_texto": "Hola @Isaid Arena @Enrique Chávez si que se concatene ese campo CNBVCode",
+      "asignado": "Enrique Chávez",
+      "sin_respuesta": true,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12810"
+    },
+    {
+      "id": 12870,
+      "epic_id": 12725,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-SIGLONET-PENDIENTE DE DEFINICIÓN] - Tesorería - Ejecutar Pagos: solo debe mostrar instrucciones de liquidación SPEI y Banco en el Extranjero",
+      "ultimo_comentario_autor": "Emilio Garza",
+      "ultimo_comentario_fecha": "2026-12-18",
+      "ultimo_comentario_texto": "Comment from Freshdesk posted: VSTS WorkItem Linked to Freshdesk Ticket #8597",
       "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/9846"
+      "sin_respuesta": true,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12870"
     },
     {
-      "id": 11949,
-      "epic_id": 11950,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "Corrección de solicitudes automáticas del icono del sitio",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Brandon Ruiz",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/11949"
+      "id": 12194,
+      "epic_id": 12344,
+      "proyecto_azure": "BANKAOOL_GIT",
+      "titulo": "Corregir la selección y uso del correo y domicilio principales del cliente en facturación",
+      "ultimo_comentario_autor": "Alejandro Martinez",
+      "ultimo_comentario_fecha": "2026-12-18",
+      "ultimo_comentario_texto": "Mentioned in !8334",
+      "asignado": "Andy Roberto Mesta Gonzalez",
+      "sin_respuesta": true,
+      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12194"
+    },
+    {
+      "id": 12221,
+      "epic_id": 12344,
+      "proyecto_azure": "BANKAOOL_GIT",
+      "titulo": "Ampliar los campos de número interior y exterior a 55 caracteres",
+      "ultimo_comentario_autor": "Alejandro Martinez",
+      "ultimo_comentario_fecha": "2026-12-18",
+      "ultimo_comentario_texto": "Mentioned in !8335",
+      "asignado": "Andy Roberto Mesta Gonzalez",
+      "sin_respuesta": true,
+      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12221"
     },
     {
       "id": 10415,
@@ -566,6 +626,42 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/9843"
     },
     {
+      "id": 9846,
+      "epic_id": 9842,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "Mesa 2.9.39",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Isaid Arena",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/9846"
+    },
+    {
+      "id": 11949,
+      "epic_id": 11950,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "Corrección de solicitudes automáticas del icono del sitio",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Brandon Ruiz",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/11949"
+    },
+    {
+      "id": 10195,
+      "epic_id": 10245,
+      "proyecto_azure": "ACTINVER_GIT",
+      "titulo": "Re: ops bursanet inexistentes",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "José Carlos Valdez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/10195"
+    },
+    {
       "id": 12032,
       "epic_id": 12031,
       "proyecto_azure": "BANBAJIO_GIT",
@@ -576,66 +672,6 @@
       "asignado": "Isaid Arena",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12032"
-    },
-    {
-      "id": 12033,
-      "epic_id": 12031,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.100] - Beneficiarios - Destinatarios de pago : Los cambios registrados al modificar un beneficiario no corresponden a los campos modificados por el promotor",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12033"
-    },
-    {
-      "id": 12036,
-      "epic_id": 12031,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.100] - Operaciones - Monitor de autorizaciones : El sistema no está mostrando el cuadro de texto para permitirle al backoffice agregar comentarios sobre el motivo de rechazo",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12036"
-    },
-    {
-      "id": 12038,
-      "epic_id": 12031,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.100] - Facturación - Cancelación y sustitución : Al sustituir una factura el sistema muestra la descripción incompleta y no incluye el nombre del beneficiario como en la factura original",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12038"
-    },
-    {
-      "id": 12039,
-      "epic_id": 12031,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.100] - Facturación - Cancelación y sustitución : Al generar la factura sustituta de una operación con más de 72 horas el SAT la rechaza porque se emite con la fecha de liquidación original en lugar de la fecha en que se sustituye",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12039"
-    },
-    {
-      "id": 12035,
-      "epic_id": 12031,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.100] - Tesorería - Liquidaciones : Al usar el filtro de buscar por una operación específica el sistema no muestra nada si la operación ya cuenta con una pata liquidada",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12035"
     },
     {
       "id": 12034,
@@ -650,16 +686,52 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12034"
     },
     {
-      "id": 12040,
+      "id": 12033,
       "epic_id": 12031,
       "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.100] - Tesorería - Pagos Electrónicos : Al realizar pagos no se ve la hora del pago, la columna Hora muestra la fecha",
+      "titulo": "[BUG-SIGLONET-3.12.100] - Beneficiarios - Destinatarios de pago : Los cambios registrados al modificar un beneficiario no corresponden a los campos modificados por el promotor",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Isaid Arena",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12040"
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12033"
+    },
+    {
+      "id": 12035,
+      "epic_id": 12031,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-SIGLONET-3.12.100] - Tesorería - Liquidaciones : Al usar el filtro de buscar por una operación específica el sistema no muestra nada si la operación ya cuenta con una pata liquidada",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Isaid Arena",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12035"
+    },
+    {
+      "id": 12039,
+      "epic_id": 12031,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-SIGLONET-3.12.100] - Facturación - Cancelación y sustitución : Al generar la factura sustituta de una operación con más de 72 horas el SAT la rechaza porque se emite con la fecha de liquidación original en lugar de la fecha en que se sustituye",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Isaid Arena",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12039"
+    },
+    {
+      "id": 12036,
+      "epic_id": 12031,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-SIGLONET-3.12.100] - Operaciones - Monitor de autorizaciones : El sistema no está mostrando el cuadro de texto para permitirle al backoffice agregar comentarios sobre el motivo de rechazo",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Isaid Arena",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12036"
     },
     {
       "id": 12037,
@@ -674,100 +746,28 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12037"
     },
     {
-      "id": 12041,
+      "id": 12038,
       "epic_id": 12031,
       "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.100] - Beneficiarios - Destinatarios de pago : Al filtrar beneficiarios por forma de liquidación, el detalle del beneficiario muestra formas de liquidación distintas a las del filtro",
+      "titulo": "[BUG-SIGLONET-3.12.100] - Facturación - Cancelación y sustitución : Al sustituir una factura el sistema muestra la descripción incompleta y no incluye el nombre del beneficiario como en la factura original",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Isaid Arena",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12041"
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12038"
     },
     {
-      "id": 12045,
+      "id": 12040,
       "epic_id": 12031,
       "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.100] - Reportes - Reporte de clientes : La sucursal y la regional se muestran vacías para clientes con la sucursal guardada por nombre",
+      "titulo": "[BUG-SIGLONET-3.12.100] - Tesorería - Pagos Electrónicos : Al realizar pagos no se ve la hora del pago, la columna Hora muestra la fecha",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Isaid Arena",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12045"
-    },
-    {
-      "id": 12052,
-      "epic_id": 12031,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.100] - Tesorería - Liquidaciones : Las operaciones de sucursales se muestran y se pueden liquidar en la pantalla de liquidaciones, ocasionando que lleguen al FAH",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12052"
-    },
-    {
-      "id": 12046,
-      "epic_id": 12031,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.100] - Reportes - Auditoría : La sucursal del cliente se muestra vacía porque el reporte la busca por ID en lugar de código o nombre",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12046"
-    },
-    {
-      "id": 12051,
-      "epic_id": 12031,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.100] - Facturación - Proceso de facturación : No se envían los correos de notificación \"General\" y \"Resumen\" al terminar la facturación",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12051"
-    },
-    {
-      "id": 12047,
-      "epic_id": 12031,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.100] - Reportes - Estatus de cliente : El reporte no muestra registros a algunos promotores aunque son el promotor principal de clientes",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12047"
-    },
-    {
-      "id": 12303,
-      "epic_id": 12302,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.107] - Operaciones - Completar operaciones: Para las operaciones manuales en el apartado de cheqdolar esta aparecen los beneficiario en el extranjero esto solo debe salir en orden de pago",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12303"
-    },
-    {
-      "id": 12044,
-      "epic_id": 12031,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.100] - Reportes - Utilidad por banquero personal : La sucursal se muestra vacía para clientes con la sucursal guardada por nombre",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12044"
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12040"
     },
     {
       "id": 12043,
@@ -782,6 +782,90 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12043"
     },
     {
+      "id": 12044,
+      "epic_id": 12031,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-SIGLONET-3.12.100] - Reportes - Utilidad por banquero personal : La sucursal se muestra vacía para clientes con la sucursal guardada por nombre",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Isaid Arena",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12044"
+    },
+    {
+      "id": 12046,
+      "epic_id": 12031,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-SIGLONET-3.12.100] - Reportes - Auditoría : La sucursal del cliente se muestra vacía porque el reporte la busca por ID en lugar de código o nombre",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Isaid Arena",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12046"
+    },
+    {
+      "id": 12047,
+      "epic_id": 12031,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-SIGLONET-3.12.100] - Reportes - Estatus de cliente : El reporte no muestra registros a algunos promotores aunque son el promotor principal de clientes",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Isaid Arena",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12047"
+    },
+    {
+      "id": 12045,
+      "epic_id": 12031,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-SIGLONET-3.12.100] - Reportes - Reporte de clientes : La sucursal y la regional se muestran vacías para clientes con la sucursal guardada por nombre",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Isaid Arena",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12045"
+    },
+    {
+      "id": 12041,
+      "epic_id": 12031,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-SIGLONET-3.12.100] - Beneficiarios - Destinatarios de pago : Al filtrar beneficiarios por forma de liquidación, el detalle del beneficiario muestra formas de liquidación distintas a las del filtro",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Isaid Arena",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12041"
+    },
+    {
+      "id": 12051,
+      "epic_id": 12031,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-SIGLONET-3.12.100] - Facturación - Proceso de facturación : No se envían los correos de notificación \"General\" y \"Resumen\" al terminar la facturación",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Isaid Arena",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12051"
+    },
+    {
+      "id": 12052,
+      "epic_id": 12031,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-SIGLONET-3.12.100] - Tesorería - Liquidaciones : Las operaciones de sucursales se muestran y se pueden liquidar en la pantalla de liquidaciones, ocasionando que lleguen al FAH",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Isaid Arena",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12052"
+    },
+    {
       "id": 12304,
       "epic_id": 12302,
       "proyecto_azure": "BANBAJIO_GIT",
@@ -794,16 +878,16 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12304"
     },
     {
-      "id": 12305,
+      "id": 12303,
       "epic_id": 12302,
       "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.107] - Autorizar Portafolios - Autorizacion de Portafolio Cliente - Promotor : Clientes dados de alta en forma manual que no permite asociar al promotor marcar error al backoffice",
+      "titulo": "[BUG-SIGLONET-3.12.107] - Operaciones - Completar operaciones: Para las operaciones manuales en el apartado de cheqdolar esta aparecen los beneficiario en el extranjero esto solo debe salir en orden de pago",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Isaid Arena",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12305"
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12303"
     },
     {
       "id": 12315,
@@ -830,6 +914,18 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12316"
     },
     {
+      "id": 12317,
+      "epic_id": 12302,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-SIGLONET-3.12.107] - Reportes - Reportes de Utilidad por banquero personal : Reporte de utilidad con BP aparecen sin sucursal asignada",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Isaid Arena",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12317"
+    },
+    {
       "id": 12351,
       "epic_id": 12302,
       "proyecto_azure": "BANBAJIO_GIT",
@@ -842,16 +938,16 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12351"
     },
     {
-      "id": 12317,
+      "id": 12305,
       "epic_id": 12302,
       "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.107] - Reportes - Reportes de Utilidad por banquero personal : Reporte de utilidad con BP aparecen sin sucursal asignada",
+      "titulo": "[BUG-SIGLONET-3.12.107] - Autorizar Portafolios - Autorizacion de Portafolio Cliente - Promotor : Clientes dados de alta en forma manual que no permite asociar al promotor marcar error al backoffice",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Isaid Arena",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12317"
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12305"
     },
     {
       "id": 12353,
@@ -866,16 +962,16 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12353"
     },
     {
-      "id": 12354,
+      "id": 12352,
       "epic_id": 12302,
       "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.107] - Reportes - Reporte de operaciones por banquero personal: No incluye las operaciones canceladas y con cancelación de operaciones anteriores.",
+      "titulo": "[BUG-SIGLONET-3.12.107] - Clientes - Destinatarios de pago: Alta de beneficiarios esta permitiendo a los promotores modificar el campo \"Banco corresponsal\" solo debe permitir al área de backoffice",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Isaid Arena",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12354"
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12352"
     },
     {
       "id": 12356,
@@ -902,40 +998,16 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12357"
     },
     {
-      "id": 12352,
+      "id": 12354,
       "epic_id": 12302,
       "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.107] - Clientes - Destinatarios de pago: Alta de beneficiarios esta permitiendo a los promotores modificar el campo \"Banco corresponsal\" solo debe permitir al área de backoffice",
+      "titulo": "[BUG-SIGLONET-3.12.107] - Reportes - Reporte de operaciones por banquero personal: No incluye las operaciones canceladas y con cancelación de operaciones anteriores.",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Isaid Arena",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12352"
-    },
-    {
-      "id": 12358,
-      "epic_id": 12302,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.107] - Clientes - Destinatarios de pago: Permite iniciar el alta de una forma de liquidación Cargo/Abono sin que el beneficiario tenga un cliente asociado",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12358"
-    },
-    {
-      "id": 12359,
-      "epic_id": 12302,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.107] - Clientes - Destinatarios de pago: El aviso de corresponsal no guardado se muestra en la barra de estado y aparece un mensaje de prueba al desmarcar el estatus",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12359"
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12354"
     },
     {
       "id": 12360,
@@ -950,6 +1022,18 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12360"
     },
     {
+      "id": 12358,
+      "epic_id": 12302,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-SIGLONET-3.12.107] - Clientes - Destinatarios de pago: Permite iniciar el alta de una forma de liquidación Cargo/Abono sin que el beneficiario tenga un cliente asociado",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Isaid Arena",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12358"
+    },
+    {
       "id": 12361,
       "epic_id": 12302,
       "proyecto_azure": "BANBAJIO_GIT",
@@ -962,16 +1046,16 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12361"
     },
     {
-      "id": 12392,
-      "epic_id": 12391,
+      "id": 12359,
+      "epic_id": 12302,
       "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.108] - Reportes - ACLME :: En la sección VII del Aclme, al final se generaron dos conceptos (10436 y 10636) con importe 0, estos conceptos no debieron aparecer ya que no tenían saldo.",
+      "titulo": "[BUG-SIGLONET-3.12.107] - Clientes - Destinatarios de pago: El aviso de corresponsal no guardado se muestra en la barra de estado y aparece un mensaje de prueba al desmarcar el estatus",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
-      "asignado": "Rosa Lopez",
+      "asignado": "Isaid Arena",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12392"
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12359"
     },
     {
       "id": 12393,
@@ -998,16 +1082,40 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12398"
     },
     {
-      "id": 12402,
+      "id": 12392,
       "epic_id": 12391,
       "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.108] - Contabilidad - Instrucciones contradictorias en operaciones enviadas al FAH",
+      "titulo": "[BUG-SIGLONET-3.12.108] - Reportes - ACLME :: En la sección VII del Aclme, al final se generaron dos conceptos (10436 y 10636) con importe 0, estos conceptos no debieron aparecer ya que no tenían saldo.",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
-      "asignado": "Isaid Arena",
+      "asignado": "Rosa Lopez",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12402"
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12392"
+    },
+    {
+      "id": 12404,
+      "epic_id": 12391,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-SIGLONET-3.12.108] - Contabilidad - Pólizas ZG del 12/10 aplicadas a la cuenta de Banxico en lugar de la cuenta puente 8552",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Rosa Lopez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12404"
+    },
+    {
+      "id": 12401,
+      "epic_id": 12391,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-SIGLONET-3.12.108] 8705010002 10.10.2025 tenemos 2 casos del viernes en operaciones de canje (usd-usd) que al FAH están llegando con variación en el tipo de cambio, generando un diferencial en el importe cargado al cliente y el enviado en la operación",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Rosa Lopez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12401"
     },
     {
       "id": 12403,
@@ -1022,16 +1130,16 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12403"
     },
     {
-      "id": 12404,
+      "id": 12402,
       "epic_id": 12391,
       "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.108] - Contabilidad - Pólizas ZG del 12/10 aplicadas a la cuenta de Banxico en lugar de la cuenta puente 8552",
+      "titulo": "[BUG-SIGLONET-3.12.108] - Contabilidad - Instrucciones contradictorias en operaciones enviadas al FAH",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
-      "asignado": "Rosa Lopez",
+      "asignado": "Isaid Arena",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12404"
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12402"
     },
     {
       "id": 12405,
@@ -1058,16 +1166,28 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12411"
     },
     {
-      "id": 12534,
-      "epic_id": 12522,
+      "id": 12426,
+      "epic_id": 12425,
       "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.108-fix-day-op] - Monitor de Autorizaciones - Solicitudes de precaptura de beneficiario pendientes no se muestran y detienen el fin de día",
+      "titulo": "[BUG-SIGLONET-3.12.109] - SIGLONET - Solo generé el neteo, en ningún momento liquide las patas en el modulo de liquidaciones y aun asi se mandaron a SAP, cuando el deber ser es Generen neteo/ Liquidar patas/enviar a SAP",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Isaid Arena",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12534"
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12426"
+    },
+    {
+      "id": 12554,
+      "epic_id": 12553,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-BBFX-2.4.13] - BBFX - Inicio de sesión: se borra el corresponsal de las formas Cargo/Abono del cliente",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Isaid Arena",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12554"
     },
     {
       "id": 12524,
@@ -1094,52 +1214,16 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12535"
     },
     {
-      "id": 12401,
-      "epic_id": 12391,
+      "id": 12534,
+      "epic_id": 12522,
       "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.108] 8705010002 10.10.2025 tenemos 2 casos del viernes en operaciones de canje (usd-usd) que al FAH están llegando con variación en el tipo de cambio, generando un diferencial en el importe cargado al cliente y el enviado en la operación",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Rosa Lopez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12401"
-    },
-    {
-      "id": 12426,
-      "epic_id": 12425,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.109] - SIGLONET - Solo generé el neteo, en ningún momento liquide las patas en el modulo de liquidaciones y aun asi se mandaron a SAP, cuando el deber ser es Generen neteo/ Liquidar patas/enviar a SAP",
+      "titulo": "[BUG-SIGLONET-3.12.108-fix-day-op] - Monitor de Autorizaciones - Solicitudes de precaptura de beneficiario pendientes no se muestran y detienen el fin de día",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Isaid Arena",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12426"
-    },
-    {
-      "id": 12554,
-      "epic_id": 12553,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-BBFX-2.4.13] - BBFX - Inicio de sesión: se borra el corresponsal de las formas Cargo/Abono del cliente",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12554"
-    },
-    {
-      "id": 12564,
-      "epic_id": 12563,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.110] - Destinatarios de Pago - Preselección del banco corresponsal default al dar de alta una forma Cargo/Abono",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12564"
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12534"
     },
     {
       "id": 12565,
@@ -1154,16 +1238,16 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12565"
     },
     {
-      "id": 12566,
+      "id": 12564,
       "epic_id": 12563,
       "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.110] - Formas de Liquidación - Solo nace inactiva la forma Cargo/Abono con Cargo Web de promotor; Banco en el Extranjero y demás nacen activas",
+      "titulo": "[BUG-SIGLONET-3.12.110] - Destinatarios de Pago - Preselección del banco corresponsal default al dar de alta una forma Cargo/Abono",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Isaid Arena",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12566"
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12564"
     },
     {
       "id": 12567,
@@ -1190,6 +1274,18 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12626"
     },
     {
+      "id": 12566,
+      "epic_id": 12563,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-SIGLONET-3.12.110] - Formas de Liquidación - Solo nace inactiva la forma Cargo/Abono con Cargo Web de promotor; Banco en el Extranjero y demás nacen activas",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Isaid Arena",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12566"
+    },
+    {
       "id": 12815,
       "epic_id": 12725,
       "proyecto_azure": "BANBAJIO_GIT",
@@ -1214,18 +1310,6 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12819"
     },
     {
-      "id": 12865,
-      "epic_id": 12725,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-3.12.112] - Operaciones - Consulta de Operaciones: la cancelación con contraria de operaciones Web y CCY Web debe conservar la Fecha de Liquidación Real de la operación original",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12865"
-    },
-    {
       "id": 10992,
       "epic_id": 10107,
       "proyecto_azure": "BancoBase_GIT",
@@ -1238,18 +1322,6 @@
       "url": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/10992"
     },
     {
-      "id": 9825,
-      "epic_id": 9824,
-      "proyecto_azure": "BANCREA_GIT",
-      "titulo": "Incidencias V1.0.13",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Hervey Moreno",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/9825"
-    },
-    {
       "id": 9826,
       "epic_id": 9824,
       "proyecto_azure": "BANCREA_GIT",
@@ -1260,6 +1332,18 @@
       "asignado": "Hervey Moreno",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/9826"
+    },
+    {
+      "id": 9825,
+      "epic_id": 9824,
+      "proyecto_azure": "BANCREA_GIT",
+      "titulo": "Incidencias V1.0.13",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Hervey Moreno",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/9825"
     },
     {
       "id": 9946,
@@ -1286,18 +1370,6 @@
       "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/9953"
     },
     {
-      "id": 10005,
-      "epic_id": 10098,
-      "proyecto_azure": "BANCREA_GIT",
-      "titulo": "SCISA_03067",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Hervey Moreno",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/10005"
-    },
-    {
       "id": 10111,
       "epic_id": 10098,
       "proyecto_azure": "BANCREA_GIT",
@@ -1310,16 +1382,28 @@
       "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/10111"
     },
     {
-      "id": 10182,
+      "id": 10005,
       "epic_id": 10098,
       "proyecto_azure": "BANCREA_GIT",
-      "titulo": "Tickets BUGS VERSION 15",
+      "titulo": "SCISA_03067",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Hervey Moreno",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/10182"
+      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/10005"
+    },
+    {
+      "id": 9053,
+      "epic_id": 10246,
+      "proyecto_azure": "BANCREA_GIT",
+      "titulo": "Cache Ejecutar Pagos",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Astrid Ovalle",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/9053"
     },
     {
       "id": 8683,
@@ -1346,16 +1430,16 @@
       "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/9045"
     },
     {
-      "id": 9053,
-      "epic_id": 10246,
+      "id": 10182,
+      "epic_id": 10098,
       "proyecto_azure": "BANCREA_GIT",
-      "titulo": "Cache Ejecutar Pagos",
+      "titulo": "Tickets BUGS VERSION 15",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
-      "asignado": "Astrid Ovalle",
+      "asignado": "Hervey Moreno",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/9053"
+      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/10182"
     },
     {
       "id": 9514,
@@ -1370,18 +1454,6 @@
       "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/9514"
     },
     {
-      "id": 9600,
-      "epic_id": 10260,
-      "proyecto_azure": "BANCREA_GIT",
-      "titulo": "Caracteres extraños al momento de enviar mensajes ISO  a PLD",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Hervey Moreno",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/9600"
-    },
-    {
       "id": 9653,
       "epic_id": 10262,
       "proyecto_azure": "BANCREA_GIT",
@@ -1394,28 +1466,16 @@
       "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/9653"
     },
     {
-      "id": 9593,
-      "epic_id": 10258,
+      "id": 9600,
+      "epic_id": 10260,
       "proyecto_azure": "BANCREA_GIT",
-      "titulo": "BUG || ERROR AL MAPEAR LOS CAMPOS DE el ordenante y su cuenta Y el beneficiario y su cuenta",
+      "titulo": "Caracteres extraños al momento de enviar mensajes ISO  a PLD",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Hervey Moreno",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/9593"
-    },
-    {
-      "id": 10263,
-      "epic_id": 10264,
-      "proyecto_azure": "BANCREA_GIT",
-      "titulo": "Se agrega setting en el web config para configurar el tiempo del timeout",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Hervey Moreno",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/10263"
+      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/9600"
     },
     {
       "id": 10203,
@@ -1430,6 +1490,30 @@
       "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/10203"
     },
     {
+      "id": 10263,
+      "epic_id": 10264,
+      "proyecto_azure": "BANCREA_GIT",
+      "titulo": "Se agrega setting en el web config para configurar el tiempo del timeout",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Hervey Moreno",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/10263"
+    },
+    {
+      "id": 9593,
+      "epic_id": 10258,
+      "proyecto_azure": "BANCREA_GIT",
+      "titulo": "BUG || ERROR AL MAPEAR LOS CAMPOS DE el ordenante y su cuenta Y el beneficiario y su cuenta",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Hervey Moreno",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/9593"
+    },
+    {
       "id": 10398,
       "epic_id": 10657,
       "proyecto_azure": "BANCREA_GIT",
@@ -1440,18 +1524,6 @@
       "asignado": "Hervey Moreno",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/10398"
-    },
-    {
-      "id": 11993,
-      "epic_id": 11994,
-      "proyecto_azure": "BANCREA_GIT",
-      "titulo": "No Permite Seleccionar Varios Registros para  Layouts de Pagos a Contrapartes",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Hervey Moreno",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/11993"
     },
     {
       "id": 9612,
@@ -1466,16 +1538,16 @@
       "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/9612"
     },
     {
-      "id": 11466,
-      "epic_id": 12431,
+      "id": 11993,
+      "epic_id": 11994,
       "proyecto_azure": "BANCREA_GIT",
-      "titulo": "SCISA_02938",
+      "titulo": "No Permite Seleccionar Varios Registros para  Layouts de Pagos a Contrapartes",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Hervey Moreno",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/11466"
+      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/11993"
     },
     {
       "id": 11623,
@@ -1488,6 +1560,18 @@
       "asignado": "Hervey Moreno",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/11623"
+    },
+    {
+      "id": 11466,
+      "epic_id": 12431,
+      "proyecto_azure": "BANCREA_GIT",
+      "titulo": "SCISA_02938",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Hervey Moreno",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/11466"
     },
     {
       "id": 12053,
@@ -1526,30 +1610,6 @@
       "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/10437"
     },
     {
-      "id": 12163,
-      "epic_id": 12476,
-      "proyecto_azure": "BANCREA_GIT",
-      "titulo": "SCISA_03159",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Hervey Moreno",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12163"
-    },
-    {
-      "id": 12495,
-      "epic_id": 12842,
-      "proyecto_azure": "BANCREA_GIT",
-      "titulo": "SCISA_03039",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Hervey Moreno",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12495"
-    },
-    {
       "id": 12135,
       "epic_id": 12433,
       "proyecto_azure": "BANCREA_GIT",
@@ -1562,18 +1622,6 @@
       "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12135"
     },
     {
-      "id": 10155,
-      "epic_id": 11989,
-      "proyecto_azure": "BANKAOOL_GIT",
-      "titulo": "Registro en tabla de SystemLog al editar Tipo de Cambio Valuación",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Andy Roberto Mesta Gonzalez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/10155"
-    },
-    {
       "id": 11987,
       "epic_id": 11989,
       "proyecto_azure": "BANKAOOL_GIT",
@@ -1584,6 +1632,18 @@
       "asignado": "Astrid Ovalle",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/11987"
+    },
+    {
+      "id": 12163,
+      "epic_id": 12476,
+      "proyecto_azure": "BANCREA_GIT",
+      "titulo": "SCISA_03159",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Hervey Moreno",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12163"
     },
     {
       "id": 10478,
@@ -1610,16 +1670,28 @@
       "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/11998"
     },
     {
-      "id": 10178,
-      "epic_id": 12343,
+      "id": 12495,
+      "epic_id": 12842,
+      "proyecto_azure": "BANCREA_GIT",
+      "titulo": "SCISA_03039",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Hervey Moreno",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12495"
+    },
+    {
+      "id": 10155,
+      "epic_id": 11989,
       "proyecto_azure": "BANKAOOL_GIT",
-      "titulo": "Información incorrecta en comprobante de operación (deal)",
+      "titulo": "Registro en tabla de SystemLog al editar Tipo de Cambio Valuación",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Andy Roberto Mesta Gonzalez",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/10178"
+      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/10155"
     },
     {
       "id": 10504,
@@ -1646,6 +1718,18 @@
       "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12162"
     },
     {
+      "id": 10178,
+      "epic_id": 12343,
+      "proyecto_azure": "BANKAOOL_GIT",
+      "titulo": "Información incorrecta en comprobante de operación (deal)",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Andy Roberto Mesta Gonzalez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/10178"
+    },
+    {
       "id": 11830,
       "epic_id": 12343,
       "proyecto_azure": "BANKAOOL_GIT",
@@ -1668,18 +1752,6 @@
       "asignado": "Andy Roberto Mesta Gonzalez",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/10281"
-    },
-    {
-      "id": 12194,
-      "epic_id": 12344,
-      "proyecto_azure": "BANKAOOL_GIT",
-      "titulo": "Corregir la selección y uso del correo y domicilio principales del cliente en facturación",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Andy Roberto Mesta Gonzalez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12194"
     },
     {
       "id": 12369,
@@ -1718,6 +1790,18 @@
       "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/10435"
     },
     {
+      "id": 11741,
+      "epic_id": 12447,
+      "proyecto_azure": "BANKAOOL_GIT",
+      "titulo": "Neteo de Operaciones Interbancarias",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Andy Roberto Mesta Gonzalez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/11741"
+    },
+    {
       "id": 9555,
       "epic_id": 12449,
       "proyecto_azure": "BANKAOOL_GIT",
@@ -1730,16 +1814,16 @@
       "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/9555"
     },
     {
-      "id": 11741,
-      "epic_id": 12447,
+      "id": 9661,
+      "epic_id": 12450,
       "proyecto_azure": "BANKAOOL_GIT",
-      "titulo": "Neteo de Operaciones Interbancarias",
+      "titulo": "Reporte Parametrico Operaciones no esta mostrando información",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
-      "asignado": "Andy Roberto Mesta Gonzalez",
+      "asignado": "Misael Sebastián Sarmiento",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/11741"
+      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/9661"
     },
     {
       "id": 9660,
@@ -1802,18 +1886,6 @@
       "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/9744"
     },
     {
-      "id": 9661,
-      "epic_id": 12450,
-      "proyecto_azure": "BANKAOOL_GIT",
-      "titulo": "Reporte Parametrico Operaciones no esta mostrando información",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Misael Sebastián Sarmiento",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/9661"
-    },
-    {
       "id": 12798,
       "epic_id": 12820,
       "proyecto_azure": "BANKAOOL_GIT",
@@ -1836,42 +1908,6 @@
       "asignado": "José Carlos Valdez",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/BURSAMETRICA_GIT/_workitems/edit/11066"
-    },
-    {
-      "id": 9989,
-      "epic_id": 9988,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[SIGLONET] Mapeo incorrecto de id del contrato, se manda el id de cliente",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/9989"
-    },
-    {
-      "id": 10070,
-      "epic_id": 10069,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "SIGLONET | Paginación no aplica correctamente a partir de la página 6",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10070"
-    },
-    {
-      "id": 10093,
-      "epic_id": 10094,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "SIGLONET | Búsqueda de clientes por nombre exacto no devuelve resultados de forma intermitente.",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10093"
     },
     {
       "id": 10133,
@@ -1898,6 +1934,42 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10121"
     },
     {
+      "id": 10093,
+      "epic_id": 10094,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "SIGLONET | Búsqueda de clientes por nombre exacto no devuelve resultados de forma intermitente.",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10093"
+    },
+    {
+      "id": 10070,
+      "epic_id": 10069,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "SIGLONET | Paginación no aplica correctamente a partir de la página 6",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10070"
+    },
+    {
+      "id": 9989,
+      "epic_id": 9988,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "[SIGLONET] Mapeo incorrecto de id del contrato, se manda el id de cliente",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/9989"
+    },
+    {
       "id": 10152,
       "epic_id": 10151,
       "proyecto_azure": "MIFEL_GIT",
@@ -1908,30 +1980,6 @@
       "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10152"
-    },
-    {
-      "id": 10162,
-      "epic_id": 10161,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "Validación de esquema y longitud para campo del nombre del cliente y del beneficiario PAC.008 Y 009",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10162"
-    },
-    {
-      "id": 10197,
-      "epic_id": 10196,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "Refactorización de CompleteTransactionSIGLO: Eliminación de validación de montos contra tipo de cambio.",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Astrid Ovalle",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10197"
     },
     {
       "id": 10198,
@@ -1946,16 +1994,28 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10198"
     },
     {
-      "id": 10204,
+      "id": 10197,
       "epic_id": 10196,
       "proyecto_azure": "MIFEL_GIT",
-      "titulo": "Inconsistencias Refresco de Autorizaciones",
+      "titulo": "Refactorización de CompleteTransactionSIGLO: Eliminación de validación de montos contra tipo de cambio.",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
-      "asignado": "Brandon Ruiz",
+      "asignado": "Astrid Ovalle",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10204"
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10197"
+    },
+    {
+      "id": 10162,
+      "epic_id": 10161,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "Validación de esquema y longitud para campo del nombre del cliente y del beneficiario PAC.008 Y 009",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10162"
     },
     {
       "id": 10205,
@@ -1970,6 +2030,18 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10205"
     },
     {
+      "id": 10204,
+      "epic_id": 10196,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "Inconsistencias Refresco de Autorizaciones",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Brandon Ruiz",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10204"
+    },
+    {
       "id": 10210,
       "epic_id": 10196,
       "proyecto_azure": "MIFEL_GIT",
@@ -1980,30 +2052,6 @@
       "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10210"
-    },
-    {
-      "id": 10273,
-      "epic_id": 10225,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "Mejora de validación y mensaje de error para longitud de Código Postal.",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10273"
-    },
-    {
-      "id": 10231,
-      "epic_id": 10225,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "Validación obligatoria de \"Tipo de Pago\" y \"Banco\" para operaciones de divisa vía Bancos Nacionales.",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Jesury Garcia",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10231"
     },
     {
       "id": 10226,
@@ -2018,16 +2066,28 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10226"
     },
     {
-      "id": 10287,
+      "id": 10231,
       "epic_id": 10225,
       "proyecto_azure": "MIFEL_GIT",
-      "titulo": "Implementación de Logs para diagnóstico de NullReferenceException en Autorización/Detalle.",
+      "titulo": "Validación obligatoria de \"Tipo de Pago\" y \"Banco\" para operaciones de divisa vía Bancos Nacionales.",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
+      "asignado": "Jesury Garcia",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10287"
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10231"
+    },
+    {
+      "id": 10214,
+      "epic_id": 10213,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "Inclusión de columna \"No. Cliente\" en el Reporte de Utilidad de Promotor por Contacto.",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Astrid Ovalle",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10214"
     },
     {
       "id": 10317,
@@ -2042,6 +2102,30 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10317"
     },
     {
+      "id": 10273,
+      "epic_id": 10225,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "Mejora de validación y mensaje de error para longitud de Código Postal.",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10273"
+    },
+    {
+      "id": 10287,
+      "epic_id": 10225,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "Implementación de Logs para diagnóstico de NullReferenceException en Autorización/Detalle.",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10287"
+    },
+    {
       "id": 10321,
       "epic_id": 10315,
       "proyecto_azure": "MIFEL_GIT",
@@ -2054,16 +2138,28 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10321"
     },
     {
-      "id": 10214,
-      "epic_id": 10213,
+      "id": 10357,
+      "epic_id": 10356,
       "proyecto_azure": "MIFEL_GIT",
-      "titulo": "Inclusión de columna \"No. Cliente\" en el Reporte de Utilidad de Promotor por Contacto.",
+      "titulo": "Corrección de asignación de TermCode al modificar una operación FX",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
-      "asignado": "Astrid Ovalle",
+      "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10214"
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10357"
+    },
+    {
+      "id": 10285,
+      "epic_id": 10342,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "Optimización de filtros y selección de clientes en Reporte de Comisiones.",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Jesury Garcia",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10285"
     },
     {
       "id": 10343,
@@ -2090,42 +2186,6 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10395"
     },
     {
-      "id": 10357,
-      "epic_id": 10356,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "Corrección de asignación de TermCode al modificar una operación FX",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10357"
-    },
-    {
-      "id": 10421,
-      "epic_id": 10420,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "Desarrollo - Reporte ACLME - Resumido & Detallado, montos CCY",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10421"
-    },
-    {
-      "id": 10285,
-      "epic_id": 10342,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "Optimización de filtros y selección de clientes en Reporte de Comisiones.",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Jesury Garcia",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10285"
-    },
-    {
       "id": 10433,
       "epic_id": 10432,
       "proyecto_azure": "MIFEL_GIT",
@@ -2150,6 +2210,18 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10434"
     },
     {
+      "id": 10421,
+      "epic_id": 10420,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "Desarrollo - Reporte ACLME - Resumido & Detallado, montos CCY",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10421"
+    },
+    {
       "id": 10442,
       "epic_id": 10441,
       "proyecto_azure": "MIFEL_GIT",
@@ -2160,30 +2232,6 @@
       "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10442"
-    },
-    {
-      "id": 10445,
-      "epic_id": 10441,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "Corrección de visualización CCY y recalibración de Posición Inicial en MC003 y ACLME",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10445"
-    },
-    {
-      "id": 10494,
-      "epic_id": 10491,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "Habilitar columna \"Estatus\" en pestaña Modificaciones de Autorizar Operaciones.",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10494"
     },
     {
       "id": 10574,
@@ -2198,6 +2246,18 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10574"
     },
     {
+      "id": 10445,
+      "epic_id": 10441,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "Corrección de visualización CCY y recalibración de Posición Inicial en MC003 y ACLME",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10445"
+    },
+    {
       "id": 10621,
       "epic_id": 10622,
       "proyecto_azure": "MIFEL_GIT",
@@ -2210,16 +2270,16 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10621"
     },
     {
-      "id": 10735,
-      "epic_id": 10844,
+      "id": 10494,
+      "epic_id": 10491,
       "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[SIGLONET] Lentitud en traer instrucción por default",
+      "titulo": "Habilitar columna \"Estatus\" en pestaña Modificaciones de Autorizar Operaciones.",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10735"
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10494"
     },
     {
       "id": 10624,
@@ -2232,6 +2292,18 @@
       "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10624"
+    },
+    {
+      "id": 10735,
+      "epic_id": 10844,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "[SIGLONET] Lentitud en traer instrucción por default",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10735"
     },
     {
       "id": 10843,
@@ -2270,6 +2342,18 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10860"
     },
     {
+      "id": 10865,
+      "epic_id": 10863,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "[SIGLONET] Corregir inicialización de Jobs en compilación de Azure Pipeline",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10865"
+    },
+    {
       "id": 10873,
       "epic_id": 10915,
       "proyecto_azure": "MIFEL_GIT",
@@ -2282,16 +2366,28 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10873"
     },
     {
-      "id": 10865,
-      "epic_id": 10863,
+      "id": 11152,
+      "epic_id": 11192,
       "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[SIGLONET] Corregir inicialización de Jobs en compilación de Azure Pipeline",
+      "titulo": "[BUG] FINACLE – Posición de Divisas omite renglones con compra en cero pero con datos de venta",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10865"
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11152"
+    },
+    {
+      "id": 11165,
+      "epic_id": 11192,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "[BUG] CatPhone – Campo PhoneNumber no acepta más de 10 dígitos por tipo de dato incorrecto",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11165"
     },
     {
       "id": 11065,
@@ -2318,16 +2414,16 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11052"
     },
     {
-      "id": 11152,
-      "epic_id": 11192,
+      "id": 11467,
+      "epic_id": 11469,
       "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[BUG] FINACLE – Posición de Divisas omite renglones con compra en cero pero con datos de venta",
+      "titulo": "Corrección al editar un día festivo después de su creación utilizando los checks \"Repetir anualmente\" o \"Activo\"",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
+      "asignado": "Astrid Ovalle",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11152"
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11467"
     },
     {
       "id": 11189,
@@ -2340,30 +2436,6 @@
       "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11189"
-    },
-    {
-      "id": 11165,
-      "epic_id": 11192,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[BUG] CatPhone – Campo PhoneNumber no acepta más de 10 dígitos por tipo de dato incorrecto",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11165"
-    },
-    {
-      "id": 11467,
-      "epic_id": 11469,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "Corrección al editar un día festivo después de su creación utilizando los checks \"Repetir anualmente\" o \"Activo\"",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Astrid Ovalle",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11467"
     },
     {
       "id": 11468,
@@ -2402,18 +2474,6 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11474"
     },
     {
-      "id": 11481,
-      "epic_id": 11469,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[FIX] Invoice FX - Eliminar correos hardcodeados en InvoiceLayout y leer desde configuración",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11481"
-    },
-    {
       "id": 11485,
       "epic_id": 11469,
       "proyecto_azure": "MIFEL_GIT",
@@ -2426,16 +2486,16 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11485"
     },
     {
-      "id": 11486,
+      "id": 11481,
       "epic_id": 11469,
       "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[BUG] Layout Póliza Contable - Totales de encabezado incorrectos por montos negativos en Ganancia/Pérdida",
+      "titulo": "[FIX] Invoice FX - Eliminar correos hardcodeados en InvoiceLayout y leer desde configuración",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11486"
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11481"
     },
     {
       "id": 11496,
@@ -2450,18 +2510,6 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11496"
     },
     {
-      "id": 11495,
-      "epic_id": 11469,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[BUG] Completar Operación - TC Mesa no recalcula correctamente al patear Fecha Valor",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11495"
-    },
-    {
       "id": 11499,
       "epic_id": 11469,
       "proyecto_azure": "MIFEL_GIT",
@@ -2472,6 +2520,18 @@
       "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11499"
+    },
+    {
+      "id": 11486,
+      "epic_id": 11469,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "[BUG] Layout Póliza Contable - Totales de encabezado incorrectos por montos negativos en Ganancia/Pérdida",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11486"
     },
     {
       "id": 11501,
@@ -2486,6 +2546,18 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11501"
     },
     {
+      "id": 11495,
+      "epic_id": 11469,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "[BUG] Completar Operación - TC Mesa no recalcula correctamente al patear Fecha Valor",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11495"
+    },
+    {
       "id": 11502,
       "epic_id": 11469,
       "proyecto_azure": "MIFEL_GIT",
@@ -2496,30 +2568,6 @@
       "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11502"
-    },
-    {
-      "id": 11503,
-      "epic_id": 11469,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[BUG] Destinatarios de Pago - RFC SPID del pre-registro se contamina con RFC del cliente consultado",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11503"
-    },
-    {
-      "id": 11508,
-      "epic_id": 11469,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[BUG] Completar Operación - Referencias Foreign Bank se pierden/sobreescriben entre instrucciones y con el pre-registro de beneficiario",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11508"
     },
     {
       "id": 11509,
@@ -2544,6 +2592,30 @@
       "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11512"
+    },
+    {
+      "id": 11508,
+      "epic_id": 11469,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "[BUG] Completar Operación - Referencias Foreign Bank se pierden/sobreescriben entre instrucciones y con el pre-registro de beneficiario",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11508"
+    },
+    {
+      "id": 11503,
+      "epic_id": 11469,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "[BUG] Destinatarios de Pago - RFC SPID del pre-registro se contamina con RFC del cliente consultado",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11503"
     },
     {
       "id": 11522,
@@ -2606,28 +2678,16 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12004"
     },
     {
-      "id": 12196,
+      "id": 12260,
       "epic_id": 12223,
       "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[FEATURE] Optimizar la carga del escritorio con múltiples Capturas Rápidas guardadas",
+      "titulo": "[Reportes] Migrar reporte \"Utilidad por Promotor (Con Contacto)\" de RDLC a HTML",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Angel Doria Moncada",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12196"
-    },
-    {
-      "id": 12199,
-      "epic_id": 12223,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[Features] Optimizar la búsqueda del Monitor de Operaciones por Vencer",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Angel Doria Moncada",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12199"
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12260"
     },
     {
       "id": 12222,
@@ -2642,16 +2702,28 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12222"
     },
     {
-      "id": 12260,
+      "id": 12199,
       "epic_id": 12223,
       "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[Reportes] Migrar reporte \"Utilidad por Promotor (Con Contacto)\" de RDLC a HTML",
+      "titulo": "[Features] Optimizar la búsqueda del Monitor de Operaciones por Vencer",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Angel Doria Moncada",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12260"
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12199"
+    },
+    {
+      "id": 12196,
+      "epic_id": 12223,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "[FEATURE] Optimizar la carga del escritorio con múltiples Capturas Rápidas guardadas",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Angel Doria Moncada",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12196"
     },
     {
       "id": 12261,
@@ -2664,18 +2736,6 @@
       "asignado": "Angel Doria Moncada",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12261"
-    },
-    {
-      "id": 12293,
-      "epic_id": 12223,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[FEATURE] - Operaciones - Búsqueda de clientes paginada en Captura Rápida y Completar Operación",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Angel Doria Moncada",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12293"
     },
     {
       "id": 11533,
@@ -2702,40 +2762,16 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11534"
     },
     {
-      "id": 11569,
-      "epic_id": 12301,
+      "id": 12293,
+      "epic_id": 12223,
       "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[BUG] SIFT - Agregar InsertCdmPosicion y logging de errores en SystemLog para Pantalla SIFT",
+      "titulo": "[FEATURE] - Operaciones - Búsqueda de clientes paginada en Captura Rápida y Completar Operación",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
-      "asignado": "Mauricio Gonzalez",
+      "asignado": "Angel Doria Moncada",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11569"
-    },
-    {
-      "id": 11603,
-      "epic_id": 12301,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "Captura Rápida SigloNet - Validación de límite spot por promotor al pactar",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11603"
-    },
-    {
-      "id": 11668,
-      "epic_id": 12301,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "Reporte Utilidad por Promotor - Desbordamiento de columnas a segunda página",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11668"
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12293"
     },
     {
       "id": 11610,
@@ -2762,6 +2798,18 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11669"
     },
     {
+      "id": 11668,
+      "epic_id": 12301,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "Reporte Utilidad por Promotor - Desbordamiento de columnas a segunda página",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11668"
+    },
+    {
       "id": 11602,
       "epic_id": 12301,
       "proyecto_azure": "MIFEL_GIT",
@@ -2772,6 +2820,30 @@
       "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11602"
+    },
+    {
+      "id": 11603,
+      "epic_id": 12301,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "Captura Rápida SigloNet - Validación de límite spot por promotor al pactar",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11603"
+    },
+    {
+      "id": 11569,
+      "epic_id": 12301,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "[BUG] SIFT - Agregar InsertCdmPosicion y logging de errores en SystemLog para Pantalla SIFT",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Mauricio Gonzalez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11569"
     },
     {
       "id": 11675,
@@ -2798,18 +2870,6 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11676"
     },
     {
-      "id": 11693,
-      "epic_id": 12301,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[FIX] Captura Interbancaria - Búsqueda directa de cliente por número",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11693"
-    },
-    {
       "id": 11698,
       "epic_id": 12301,
       "proyecto_azure": "MIFEL_GIT",
@@ -2822,16 +2882,16 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11698"
     },
     {
-      "id": 11695,
+      "id": 11724,
       "epic_id": 12301,
       "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[BUG] Contabilidad / P&L - Diferencias entre Monitor de Operaciones y registros contables",
+      "titulo": "[BUG] Carta de Confirmación de Deal - Instrucciones de compra/venta invertidas en correo",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11695"
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11724"
     },
     {
       "id": 11728,
@@ -2846,16 +2906,28 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11728"
     },
     {
-      "id": 11724,
+      "id": 11695,
       "epic_id": 12301,
       "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[BUG] Carta de Confirmación de Deal - Instrucciones de compra/venta invertidas en correo",
+      "titulo": "[BUG] Contabilidad / P&L - Diferencias entre Monitor de Operaciones y registros contables",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11724"
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11695"
+    },
+    {
+      "id": 11693,
+      "epic_id": 12301,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "[FIX] Captura Interbancaria - Búsqueda directa de cliente por número",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11693"
     },
     {
       "id": 11759,
@@ -2918,18 +2990,6 @@
       "url": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/12559"
     },
     {
-      "id": 12786,
-      "epic_id": 12629,
-      "proyecto_azure": "PLDNET_Actinver",
-      "titulo": "[RF-05] Alarma Pago de Crédito en Efectivo genera el detalle incompleto en QA: omite los pagos de crédito",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Jairo Jahir Chavarria Maldonado",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/12786"
-    },
-    {
       "id": 10710,
       "epic_id": 10711,
       "proyecto_azure": "SCISA SIGLO PLDNet",
@@ -2942,16 +3002,16 @@
       "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/10710"
     },
     {
-      "id": 10786,
-      "epic_id": 10711,
-      "proyecto_azure": "SCISA SIGLO PLDNet",
-      "titulo": "V.3.21.17",
+      "id": 12786,
+      "epic_id": 12629,
+      "proyecto_azure": "PLDNET_Actinver",
+      "titulo": "[RF-05] Alarma Pago de Crédito en Efectivo genera el detalle incompleto en QA: omite los pagos de crédito",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
-      "asignado": "Astrid Ovalle",
+      "asignado": "Jairo Jahir Chavarria Maldonado",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/10786"
+      "url": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/12786"
     },
     {
       "id": 10943,
@@ -2964,6 +3024,18 @@
       "asignado": "Raul Gonzalez",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/10943"
+    },
+    {
+      "id": 10786,
+      "epic_id": 10711,
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "titulo": "V.3.21.17",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Astrid Ovalle",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/10786"
     },
     {
       "id": 10750,
@@ -3002,16 +3074,16 @@
       "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/11017"
     },
     {
-      "id": 11185,
+      "id": 11087,
       "epic_id": 10711,
       "proyecto_azure": "SCISA SIGLO PLDNet",
-      "titulo": "V.3.21.22",
+      "titulo": "V.3.21.20",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Raul Gonzalez",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/11185"
+      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/11087"
     },
     {
       "id": 11102,
@@ -3026,16 +3098,16 @@
       "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/11102"
     },
     {
-      "id": 11550,
+      "id": 12048,
       "epic_id": 10711,
       "proyecto_azure": "SCISA SIGLO PLDNet",
-      "titulo": "V.3.21.23",
+      "titulo": "V.3.21.27",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Raul Gonzalez",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/11550"
+      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12048"
     },
     {
       "id": 11639,
@@ -3050,40 +3122,28 @@
       "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/11639"
     },
     {
-      "id": 11087,
+      "id": 11185,
       "epic_id": 10711,
       "proyecto_azure": "SCISA SIGLO PLDNet",
-      "titulo": "V.3.21.20",
+      "titulo": "V.3.21.22",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Raul Gonzalez",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/11087"
+      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/11185"
     },
     {
-      "id": 11694,
+      "id": 11550,
       "epic_id": 10711,
       "proyecto_azure": "SCISA SIGLO PLDNet",
-      "titulo": "V.3.21.25",
+      "titulo": "V.3.21.23",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Raul Gonzalez",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/11694"
-    },
-    {
-      "id": 12048,
-      "epic_id": 10711,
-      "proyecto_azure": "SCISA SIGLO PLDNet",
-      "titulo": "V.3.21.27",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Raul Gonzalez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12048"
+      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/11550"
     },
     {
       "id": 11732,
@@ -3098,16 +3158,16 @@
       "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/11732"
     },
     {
-      "id": 12275,
-      "epic_id": 12049,
+      "id": 11694,
+      "epic_id": 10711,
       "proyecto_azure": "SCISA SIGLO PLDNet",
-      "titulo": "V.4.0.6",
+      "titulo": "V.3.21.25",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Raul Gonzalez",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12275"
+      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/11694"
     },
     {
       "id": 12274,
@@ -3122,6 +3182,18 @@
       "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12274"
     },
     {
+      "id": 12275,
+      "epic_id": 12049,
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "titulo": "V.4.0.6",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Raul Gonzalez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12275"
+    },
+    {
       "id": 9981,
       "epic_id": 9980,
       "proyecto_azure": "TRB_GIT",
@@ -3132,6 +3204,18 @@
       "asignado": "Isaid Arena",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/TRB_GIT/_workitems/edit/9981"
+    },
+    {
+      "id": 12050,
+      "epic_id": 12049,
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "titulo": "V.4.0.5",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Raul Gonzalez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12050"
     },
     {
       "id": 12837,
@@ -3158,18 +3242,6 @@
       "url": "https://scisa.visualstudio.com/TRB_GIT/_workitems/edit/9983"
     },
     {
-      "id": 12050,
-      "epic_id": 12049,
-      "proyecto_azure": "SCISA SIGLO PLDNet",
-      "titulo": "V.4.0.5",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Raul Gonzalez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12050"
-    },
-    {
       "id": 10570,
       "epic_id": 10571,
       "proyecto_azure": "RAISEFINANCIAL_GIT",
@@ -3194,18 +3266,6 @@
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/4394"
     },
     {
-      "id": 4407,
-      "epic_id": 4353,
-      "proyecto_azure": "SCISA_SIGLONET_WEB",
-      "titulo": "El usuario debe poder recuperar su contraseña",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Alejandro Martinez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/4407"
-    },
-    {
       "id": 4408,
       "epic_id": 4353,
       "proyecto_azure": "SCISA_SIGLONET_WEB",
@@ -3216,6 +3276,18 @@
       "asignado": "dev_innovation",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/4408"
+    },
+    {
+      "id": 4407,
+      "epic_id": 4353,
+      "proyecto_azure": "SCISA_SIGLONET_WEB",
+      "titulo": "El usuario debe poder recuperar su contraseña",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Alejandro Martinez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/4407"
     },
     {
       "id": 4494,
@@ -3230,28 +3302,16 @@
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/4494"
     },
     {
-      "id": 10134,
-      "epic_id": 12446,
-      "proyecto_azure": "SCISA_Security_Console",
-      "titulo": "Agregar recurso para permiso nuevo en consola",
-      "ultimo_comentario_autor": null,
-      "ultimo_comentario_fecha": null,
-      "ultimo_comentario_texto": null,
-      "asignado": "Misael Sebastián Sarmiento",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/SCISA_Security_Console/_workitems/edit/10134"
-    },
-    {
-      "id": 12824,
+      "id": 12826,
       "epic_id": 12823,
       "proyecto_azure": "SCISA_Utilities",
-      "titulo": "Perfil del Usuario",
+      "titulo": "Modulo de Capacitaciones",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Neidy Hernandez",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/SCISA_Utilities/_workitems/edit/12824"
+      "url": "https://scisa.visualstudio.com/SCISA_Utilities/_workitems/edit/12826"
     },
     {
       "id": 10181,
@@ -3266,28 +3326,28 @@
       "url": "https://scisa.visualstudio.com/SCISA_Security_Console/_workitems/edit/10181"
     },
     {
-      "id": 12826,
+      "id": 12824,
       "epic_id": 12823,
       "proyecto_azure": "SCISA_Utilities",
-      "titulo": "Modulo de Capacitaciones",
+      "titulo": "Perfil del Usuario",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
       "asignado": "Neidy Hernandez",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/SCISA_Utilities/_workitems/edit/12826"
+      "url": "https://scisa.visualstudio.com/SCISA_Utilities/_workitems/edit/12824"
     },
     {
-      "id": 12827,
-      "epic_id": 12823,
-      "proyecto_azure": "SCISA_Utilities",
-      "titulo": "Modulo OKR, Definir Tiempo",
+      "id": 10134,
+      "epic_id": 12446,
+      "proyecto_azure": "SCISA_Security_Console",
+      "titulo": "Agregar recurso para permiso nuevo en consola",
       "ultimo_comentario_autor": null,
       "ultimo_comentario_fecha": null,
       "ultimo_comentario_texto": null,
-      "asignado": "Neidy Hernandez",
+      "asignado": "Misael Sebastián Sarmiento",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/SCISA_Utilities/_workitems/edit/12827"
+      "url": "https://scisa.visualstudio.com/SCISA_Security_Console/_workitems/edit/10134"
     },
     {
       "id": 12828,
@@ -3300,6 +3360,18 @@
       "asignado": "Enrique Chávez",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/SCISA_Utilities/_workitems/edit/12828"
+    },
+    {
+      "id": 12827,
+      "epic_id": 12823,
+      "proyecto_azure": "SCISA_Utilities",
+      "titulo": "Modulo OKR, Definir Tiempo",
+      "ultimo_comentario_autor": null,
+      "ultimo_comentario_fecha": null,
+      "ultimo_comentario_texto": null,
+      "asignado": "Neidy Hernandez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/SCISA_Utilities/_workitems/edit/12827"
     },
     {
       "id": 4367,
@@ -3350,18 +3422,6 @@
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/4361"
     },
     {
-      "id": 4391,
-      "epic_id": 4353,
-      "proyecto_azure": "SCISA_SIGLONET_WEB",
-      "titulo": "Limpiar los links para que unicamente existan en las variables de ambiente",
-      "ultimo_comentario_autor": "Gerardo Rendon",
-      "ultimo_comentario_fecha": "2023-02-22",
-      "ultimo_comentario_texto": "Completing Pull Request 343 and the associated work items.",
-      "asignado": "Luis Rayas",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/4391"
-    },
-    {
       "id": 4393,
       "epic_id": 4353,
       "proyecto_azure": "SCISA_SIGLONET_WEB",
@@ -3372,6 +3432,18 @@
       "asignado": "Luis Rayas",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/4393"
+    },
+    {
+      "id": 4391,
+      "epic_id": 4353,
+      "proyecto_azure": "SCISA_SIGLONET_WEB",
+      "titulo": "Limpiar los links para que unicamente existan en las variables de ambiente",
+      "ultimo_comentario_autor": "Gerardo Rendon",
+      "ultimo_comentario_fecha": "2023-02-22",
+      "ultimo_comentario_texto": "Completing Pull Request 343 and the associated work items.",
+      "asignado": "Luis Rayas",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/4391"
     },
     {
       "id": 4388,
@@ -3398,18 +3470,6 @@
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/4489"
     },
     {
-      "id": 4488,
-      "epic_id": 4353,
-      "proyecto_azure": "SCISA_SIGLONET_WEB",
-      "titulo": "Despues de oprimir el boton de Agregar Rol se debe hacer autofocus al Nombre del Rol",
-      "ultimo_comentario_autor": "Gerardo Rendon",
-      "ultimo_comentario_fecha": "2023-03-07",
-      "ultimo_comentario_texto": "Completing Pull Request 381 and the associated work items.",
-      "asignado": "Luis Rayas",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/4488"
-    },
-    {
       "id": 4490,
       "epic_id": 4353,
       "proyecto_azure": "SCISA_SIGLONET_WEB",
@@ -3420,6 +3480,18 @@
       "asignado": "Luis Rayas",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/4490"
+    },
+    {
+      "id": 4488,
+      "epic_id": 4353,
+      "proyecto_azure": "SCISA_SIGLONET_WEB",
+      "titulo": "Despues de oprimir el boton de Agregar Rol se debe hacer autofocus al Nombre del Rol",
+      "ultimo_comentario_autor": "Gerardo Rendon",
+      "ultimo_comentario_fecha": "2023-03-07",
+      "ultimo_comentario_texto": "Completing Pull Request 381 and the associated work items.",
+      "asignado": "Luis Rayas",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/SCISA_SIGLONET_WEB/_workitems/edit/4488"
     },
     {
       "id": 4493,
@@ -3710,18 +3782,6 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/9620"
     },
     {
-      "id": 9654,
-      "epic_id": 12449,
-      "proyecto_azure": "BANKAOOL_GIT",
-      "titulo": "Datos duplicados e incorrectos al generar reporte de Contabilidad",
-      "ultimo_comentario_autor": "Misael Sebastián Sarmiento",
-      "ultimo_comentario_fecha": "2026-01-19",
-      "ultimo_comentario_texto": "Completing Pull Request 5170 and the associated work items.",
-      "asignado": "Misael Sebastián Sarmiento",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/9654"
-    },
-    {
       "id": 9650,
       "epic_id": 12449,
       "proyecto_azure": "BANKAOOL_GIT",
@@ -3744,6 +3804,18 @@
       "asignado": "Astrid Ovalle",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/9657"
+    },
+    {
+      "id": 9654,
+      "epic_id": 12449,
+      "proyecto_azure": "BANKAOOL_GIT",
+      "titulo": "Datos duplicados e incorrectos al generar reporte de Contabilidad",
+      "ultimo_comentario_autor": "Misael Sebastián Sarmiento",
+      "ultimo_comentario_fecha": "2026-01-19",
+      "ultimo_comentario_texto": "Completing Pull Request 5170 and the associated work items.",
+      "asignado": "Misael Sebastián Sarmiento",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/9654"
     },
     {
       "id": 9675,
@@ -3794,16 +3866,16 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/9616"
     },
     {
-      "id": 9630,
-      "epic_id": 9895,
+      "id": 9641,
+      "epic_id": 9896,
       "proyecto_azure": "MIFEL_GIT",
-      "titulo": "Restricción de operación por jerarquía de empleados en SIGLONET",
+      "titulo": "[SIGLONET] Restricción de decimales para divisas sin fracciones según ISO 4217 (JPY u otras divisas)",
       "ultimo_comentario_autor": "Ibrahim Esparza",
       "ultimo_comentario_fecha": "2026-01-29",
       "ultimo_comentario_texto": "Completing Pull Request 5252 and the associated work items.",
       "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/9630"
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/9641"
     },
     {
       "id": 9639,
@@ -3818,16 +3890,16 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/9639"
     },
     {
-      "id": 9641,
-      "epic_id": 9896,
+      "id": 9630,
+      "epic_id": 9895,
       "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[SIGLONET] Restricción de decimales para divisas sin fracciones según ISO 4217 (JPY u otras divisas)",
+      "titulo": "Restricción de operación por jerarquía de empleados en SIGLONET",
       "ultimo_comentario_autor": "Ibrahim Esparza",
       "ultimo_comentario_fecha": "2026-01-29",
       "ultimo_comentario_texto": "Completing Pull Request 5252 and the associated work items.",
       "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/9641"
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/9630"
     },
     {
       "id": 9740,
@@ -3938,18 +4010,6 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/10617"
     },
     {
-      "id": 10842,
-      "epic_id": 10845,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "Cálculo incorrecto de Posición Global en Monitor de Operaciones Contratadas - Detalle",
-      "ultimo_comentario_autor": "Brandon Ruiz",
-      "ultimo_comentario_fecha": "2026-05-05",
-      "ultimo_comentario_texto": "Completing Pull Request 5985 and the associated work items.",
-      "asignado": "Alfredo Rodriguez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10842"
-    },
-    {
       "id": 10823,
       "epic_id": 10845,
       "proyecto_azure": "MIFEL_GIT",
@@ -3960,6 +4020,18 @@
       "asignado": "Astrid Ovalle",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10823"
+    },
+    {
+      "id": 10842,
+      "epic_id": 10845,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "Cálculo incorrecto de Posición Global en Monitor de Operaciones Contratadas - Detalle",
+      "ultimo_comentario_autor": "Brandon Ruiz",
+      "ultimo_comentario_fecha": "2026-05-05",
+      "ultimo_comentario_texto": "Completing Pull Request 5985 and the associated work items.",
+      "asignado": "Alfredo Rodriguez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/10842"
     },
     {
       "id": 10876,
@@ -4118,18 +4190,6 @@
       "url": "https://scisa.visualstudio.com/BancoBase_GIT/_workitems/edit/11531"
     },
     {
-      "id": 11561,
-      "epic_id": 12301,
-      "proyecto_azure": "MIFEL_GIT",
-      "titulo": "[BUG] Liquidación Operaciones FX - Corrección de condición en SetOperationPriorities para colorización por vencimiento",
-      "ultimo_comentario_autor": "Mauricio Gonzalez",
-      "ultimo_comentario_fecha": "2026-07-31",
-      "ultimo_comentario_texto": "Completing Pull Request 6649 and the associated work items.",
-      "asignado": "Mauricio Gonzalez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11561"
-    },
-    {
       "id": 11562,
       "epic_id": 12301,
       "proyecto_azure": "MIFEL_GIT",
@@ -4140,6 +4200,18 @@
       "asignado": "Alfredo Rodriguez",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11562"
+    },
+    {
+      "id": 11561,
+      "epic_id": 12301,
+      "proyecto_azure": "MIFEL_GIT",
+      "titulo": "[BUG] Liquidación Operaciones FX - Corrección de condición en SetOperationPriorities para colorización por vencimiento",
+      "ultimo_comentario_autor": "Mauricio Gonzalez",
+      "ultimo_comentario_fecha": "2026-07-31",
+      "ultimo_comentario_texto": "Completing Pull Request 6649 and the associated work items.",
+      "asignado": "Mauricio Gonzalez",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/11561"
     },
     {
       "id": 11536,
@@ -4334,18 +4406,6 @@
       "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12188"
     },
     {
-      "id": 12221,
-      "epic_id": 12344,
-      "proyecto_azure": "BANKAOOL_GIT",
-      "titulo": "Ampliar los campos de número interior y exterior a 55 caracteres",
-      "ultimo_comentario_autor": "Andy Roberto Mesta Gonzalez",
-      "ultimo_comentario_fecha": "2026-10-27",
-      "ultimo_comentario_texto": "Completing Pull Request 7425 and the associated work items.",
-      "asignado": "Andy Roberto Mesta Gonzalez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12221"
-    },
-    {
       "id": 10220,
       "epic_id": 10280,
       "proyecto_azure": "BANCREA_GIT",
@@ -4418,18 +4478,6 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12281"
     },
     {
-      "id": 12383,
-      "epic_id": 12341,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "ME - Ventanas de captura no se recuperan ante fallo de precio/forma de liquidación y falso logout en formas de liquidación",
-      "ultimo_comentario_autor": "Gael Flores",
-      "ultimo_comentario_fecha": "2026-11-07",
-      "ultimo_comentario_texto": "Completing Pull Request 7575 and the associated work items.",
-      "asignado": "Gael Flores",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12383"
-    },
-    {
       "id": 12384,
       "epic_id": 12302,
       "proyecto_azure": "BANBAJIO_GIT",
@@ -4440,6 +4488,18 @@
       "asignado": "Isaid Arena",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12384"
+    },
+    {
+      "id": 12383,
+      "epic_id": 12341,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "ME - Ventanas de captura no se recuperan ante fallo de precio/forma de liquidación y falso logout en formas de liquidación",
+      "ultimo_comentario_autor": "Gael Flores",
+      "ultimo_comentario_fecha": "2026-11-07",
+      "ultimo_comentario_texto": "Completing Pull Request 7575 and the associated work items.",
+      "asignado": "Gael Flores",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12383"
     },
     {
       "id": 12320,
@@ -4574,18 +4634,6 @@
       "url": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12519"
     },
     {
-      "id": 12500,
-      "epic_id": 12537,
-      "proyecto_azure": "PLDNET_Actinver",
-      "titulo": "CORPLD-12679 (No genera alerta con operaciones que cumplen los parámetros - RF-03)",
-      "ultimo_comentario_autor": "Orlando Ruben De la Rosa Garcia",
-      "ultimo_comentario_fecha": "2026-11-25",
-      "ultimo_comentario_texto": "Completing Pull Request 7872 and the associated work items.",
-      "asignado": "Orlando Ruben De la Rosa Garcia",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/12500"
-    },
-    {
       "id": 12501,
       "epic_id": 12537,
       "proyecto_azure": "PLDNET_Actinver",
@@ -4596,6 +4644,18 @@
       "asignado": "Orlando Ruben De la Rosa Garcia",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/12501"
+    },
+    {
+      "id": 12500,
+      "epic_id": 12537,
+      "proyecto_azure": "PLDNET_Actinver",
+      "titulo": "CORPLD-12679 (No genera alerta con operaciones que cumplen los parámetros - RF-03)",
+      "ultimo_comentario_autor": "Orlando Ruben De la Rosa Garcia",
+      "ultimo_comentario_fecha": "2026-11-25",
+      "ultimo_comentario_texto": "Completing Pull Request 7872 and the associated work items.",
+      "asignado": "Orlando Ruben De la Rosa Garcia",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/PLDNET_Actinver/_workitems/edit/12500"
     },
     {
       "id": 12457,
@@ -4694,18 +4754,6 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12623"
     },
     {
-      "id": 11997,
-      "epic_id": 12536,
-      "proyecto_azure": "BANKAOOL_GIT",
-      "titulo": "SCISA_03456",
-      "ultimo_comentario_autor": "Brandon Ruiz",
-      "ultimo_comentario_fecha": "2026-12-05",
-      "ultimo_comentario_texto": "Completing Pull Request 8074 and the associated work items.",
-      "asignado": "Astrid Ovalle",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/11997"
-    },
-    {
       "id": 12579,
       "epic_id": 12839,
       "proyecto_azure": "BURSAMETRICA_GIT",
@@ -4802,16 +4850,16 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12812"
     },
     {
-      "id": 12814,
+      "id": 12813,
       "epic_id": 12725,
       "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[FEAT-SIGLONET-3.12.112] - Operaciones - Cancelación de Días Anteriores: la operación nueva debe conservar la Fecha de Liquidación Real original",
+      "titulo": "[FEAT-SIGLONET-3.12.112] - Liquidación - Interfaz SAP: debe enviar la Fecha de Liquidación Real como fecha valor",
       "ultimo_comentario_autor": "Isaid Arena",
       "ultimo_comentario_fecha": "2026-12-16",
       "ultimo_comentario_texto": "Completing Pull Request 8265 and the associated work items.",
       "asignado": "Isaid Arena",
       "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12814"
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12813"
     },
     {
       "id": 12816,
@@ -4826,6 +4874,18 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12816"
     },
     {
+      "id": 12814,
+      "epic_id": 12725,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[FEAT-SIGLONET-3.12.112] - Operaciones - Cancelación de Días Anteriores: la operación nueva debe conservar la Fecha de Liquidación Real original",
+      "ultimo_comentario_autor": "Isaid Arena",
+      "ultimo_comentario_fecha": "2026-12-16",
+      "ultimo_comentario_texto": "Completing Pull Request 8265 and the associated work items.",
+      "asignado": "Isaid Arena",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12814"
+    },
+    {
       "id": 12817,
       "epic_id": 12725,
       "proyecto_azure": "BANBAJIO_GIT",
@@ -4836,30 +4896,6 @@
       "asignado": "Isaid Arena",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12817"
-    },
-    {
-      "id": 12813,
-      "epic_id": 12725,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[FEAT-SIGLONET-3.12.112] - Liquidación - Interfaz SAP: debe enviar la Fecha de Liquidación Real como fecha valor",
-      "ultimo_comentario_autor": "Isaid Arena",
-      "ultimo_comentario_fecha": "2026-12-16",
-      "ultimo_comentario_texto": "Completing Pull Request 8265 and the associated work items.",
-      "asignado": "Isaid Arena",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12813"
-    },
-    {
-      "id": 12821,
-      "epic_id": 12725,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[FEAT-SIGLONET-3.12.112] - Facturación - Facturación Automática: se debe ejecutar como job programado después del cierre del día, por lotes, con timeout configurable y reintentos dentro de una ventana",
-      "ultimo_comentario_autor": "Gael Flores",
-      "ultimo_comentario_fecha": "2026-12-16",
-      "ultimo_comentario_texto": "@Isaid Arena Me apoyas con estas dudas técnicas.",
-      "asignado": "Gael Flores",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12821"
     },
     {
       "id": 12818,
@@ -4874,6 +4910,18 @@
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12818"
     },
     {
+      "id": 12821,
+      "epic_id": 12725,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[FEAT-SIGLONET-3.12.112] - Facturación - Facturación Automática: se debe ejecutar como job programado después del cierre del día, por lotes, con timeout configurable y reintentos dentro de una ventana",
+      "ultimo_comentario_autor": "Gael Flores",
+      "ultimo_comentario_fecha": "2026-12-16",
+      "ultimo_comentario_texto": "@Isaid Arena Me apoyas con estas dudas técnicas.",
+      "asignado": "Gael Flores",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12821"
+    },
+    {
       "id": 12841,
       "epic_id": 12725,
       "proyecto_azure": "BANBAJIO_GIT",
@@ -4884,66 +4932,6 @@
       "asignado": "Isaid Arena",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12841"
-    },
-    {
-      "id": 11991,
-      "epic_id": 11994,
-      "proyecto_azure": "BANCREA_GIT",
-      "titulo": "Revisión de corrección par de divisa.",
-      "ultimo_comentario_autor": "Alejandro Martinez",
-      "ultimo_comentario_fecha": "2026-12-17",
-      "ultimo_comentario_texto": "Mentioned in !8305",
-      "asignado": "Hervey Moreno",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/11991"
-    },
-    {
-      "id": 11780,
-      "epic_id": 12432,
-      "proyecto_azure": "BANCREA_GIT",
-      "titulo": "Quitar Caracteres especiales de algunos tags del reporte TIF",
-      "ultimo_comentario_autor": "Alejandro Martinez",
-      "ultimo_comentario_fecha": "2026-12-17",
-      "ultimo_comentario_texto": "Mentioned in !8305",
-      "asignado": "Hervey Moreno",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/11780"
-    },
-    {
-      "id": 11532,
-      "epic_id": 12433,
-      "proyecto_azure": "BANCREA_GIT",
-      "titulo": "revision de posible sqlinyection",
-      "ultimo_comentario_autor": "Alejandro Martinez",
-      "ultimo_comentario_fecha": "2026-12-17",
-      "ultimo_comentario_texto": "Mentioned in !8305",
-      "asignado": "Hervey Moreno",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/11532"
-    },
-    {
-      "id": 12785,
-      "epic_id": 12820,
-      "proyecto_azure": "BANKAOOL_GIT",
-      "titulo": "Evitar cobros duplicados cuando falla el registro de movimientos en bitácora",
-      "ultimo_comentario_autor": "Brandon Ruiz",
-      "ultimo_comentario_fecha": "2026-12-17",
-      "ultimo_comentario_texto": "## Atendido en branch `12844_IA` (ref. #12844) **Causa:** `MarkExternalRequestAsSent` escribía en `TraExternalSettlementRequestLog` **dentro** de la transacción de la liquidación y sin try/catch. Si el Core aplicaba el cargo y después el registro fallaba (deadlock) o la liquidación hacía rollback, l",
-      "asignado": "José Celestino",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12785"
-    },
-    {
-      "id": 12844,
-      "epic_id": 12820,
-      "proyecto_azure": "BANKAOOL_GIT",
-      "titulo": "Optimizacion Liquidacion de Operaciones",
-      "ultimo_comentario_autor": "Brandon Ruiz",
-      "ultimo_comentario_fecha": "2026-12-17",
-      "ultimo_comentario_texto": "## Análisis: llamadas externas dentro de la transacción (causa raíz de los bloqueos) **Conclusión:** la lentitud intermitente de la búsqueda se explica sobre todo porque `ProccessSaveSettlement` tiene `[TransactionScopeAspect]` y llama a OMNI y al Core con la transacción abierta. Mientras responden,",
-      "asignado": "Axel Miguel Arcos Guerrero",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12844"
     },
     {
       "id": 12493,
@@ -4958,18 +4946,6 @@
       "url": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12493"
     },
     {
-      "id": 12810,
-      "epic_id": 12725,
-      "proyecto_azure": "BANBAJIO_GIT",
-      "titulo": "[BUG-SIGLONET-PENDIENTE DE DEFINICIÓN] - Liquidación SWIFT - pacs.008: la dirección del ordenante no incluye la clave ISO del país",
-      "ultimo_comentario_autor": "Isaid Arena",
-      "ultimo_comentario_fecha": "2026-12-18",
-      "ultimo_comentario_texto": "@ @ @ @ El ticket no considera escenarios donde la dirección supere los caracteres permitidos por ISO el SWIFT G actualmente esta cortando la cadena, sin embargo puede darse el caso de que corte el MX y el pago se rechace.",
-      "asignado": "Enrique Chávez",
-      "sin_respuesta": false,
-      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12810"
-    },
-    {
       "id": 12858,
       "epic_id": 12725,
       "proyecto_azure": "BANBAJIO_GIT",
@@ -4980,6 +4956,42 @@
       "asignado": "Isaid Arena",
       "sin_respuesta": false,
       "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12858"
+    },
+    {
+      "id": 12865,
+      "epic_id": 12725,
+      "proyecto_azure": "BANBAJIO_GIT",
+      "titulo": "[BUG-SIGLONET-3.12.112] - Operaciones - Consulta de Operaciones: la cancelación con contraria de operaciones Web y CCY Web debe conservar la Fecha de Liquidación Real de la operación original",
+      "ultimo_comentario_autor": "Isaid Arena",
+      "ultimo_comentario_fecha": "2026-12-18",
+      "ultimo_comentario_texto": "Completing Pull Request 8338 and the associated work items.",
+      "asignado": "Isaid Arena",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12865"
+    },
+    {
+      "id": 11997,
+      "epic_id": 12536,
+      "proyecto_azure": "BANKAOOL_GIT",
+      "titulo": "SCISA_03456",
+      "ultimo_comentario_autor": "Andy Roberto Mesta Gonzalez",
+      "ultimo_comentario_fecha": "2026-12-18",
+      "ultimo_comentario_texto": "Completing Pull Request 8336 and the associated work items.",
+      "asignado": "Astrid Ovalle",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/11997"
+    },
+    {
+      "id": 12517,
+      "epic_id": 12536,
+      "proyecto_azure": "BANKAOOL_GIT",
+      "titulo": "Bloquear completar y liquidar operaciones de clientes con localidad desactivada (Bug SC-956)",
+      "ultimo_comentario_autor": "Brandon Ruiz",
+      "ultimo_comentario_fecha": "2026-12-18",
+      "ultimo_comentario_texto": "Completing Pull Request 8335 and the associated work items.",
+      "asignado": "Astrid Ovalle",
+      "sin_respuesta": false,
+      "url": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12517"
     },
     {
       "id": 12825,
@@ -4995,15 +5007,15 @@
     }
   ],
   "resumen_global": {
-    "total_tickets_revisados": 416,
-    "total_sin_respuesta": 42,
+    "total_tickets_revisados": 417,
+    "total_sin_respuesta": 50,
     "tickets_no_cubiertos": 0
   },
   "notas": [
     "Alcance: epics cuyo titulo coincide con patron de version (v1.2.3, V.1.9.9, etc.) y NO empieza con SCISA_0. 133 de 464 epics totales cumplieron el filtro.",
-    "De esos 133 epics se derivaron 416 tickets hijos unicos (33 no cerrados).",
+    "De esos 133 epics se derivaron 417 tickets hijos unicos (31 no cerrados).",
     "Cobertura: 100% (generado automaticamente por refresh_error_detected.js con PAT).",
     "Regla de sin_respuesta: true solo si hay 1 o mas comentarios, el autor del ultimo comentario difiere del asignado actual del ticket, el comentario no es un cierre automatico tipo \"Completing Pull Request ... and the associated work items.\", y el comentario tiene 2 o mas dias de antiguedad.",
-    "Se encontraron 42 tickets con sin_respuesta=true."
+    "Se encontraron 50 tickets con sin_respuesta=true."
   ]
 }
