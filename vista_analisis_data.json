@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:00:00.000Z",
+  "generated_at": "2026-12-21T15:34:34.143Z",
   "proyectos": [
     {
       "clickup_task_id": "17tq1aegcy8",
@@ -20,11 +20,20 @@
         "total": 0,
         "categorias": {}
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Nayeli Hernandez"
     },
     {
@@ -32,7 +41,7 @@
       "nombre": "SCISA_03537_Escenario BASE SE - Proveedor de Liquidez para Clientes en 360T - Cambio de Alcance",
       "ticket_code": "SCISA_03537",
       "clickup_url": "https://app.clickup.com/t/17tq1aefbtf",
-      "fecha_limite": "2026-12-17T11:00:00.000Z",
+      "fecha_limite": "2026-12-25T10:00:00.000Z",
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/document/d/1UI8MqLOlRr587QLxcVsPyN_GitZR2CjJHVi5oBZxYDo/edit?usp=drivesdk",
       "doc_fecha_creacion": "2026-11-17T21:50:16.333Z",
@@ -44,13 +53,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1bqxnLuxwozcMT6feJibiChI2nsg2NU-nFIktYMyc1o0/edit?usp=drivesdk",
         "total": 43,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 1, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 1 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 1,
+          "DOC": 4,
+          "ADV": 12,
+          "ACO": 7,
+          "ADM": 1
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Raul Ponce"
     },
     {
@@ -70,13 +97,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1-FcvM7hrVtLJ6n2f2rr25tURxDLGVECpDzsver5WEaU/edit?usp=drivesdk",
         "total": 43,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 1, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 1 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 1,
+          "DOC": 4,
+          "ADV": 12,
+          "ACO": 7,
+          "ADM": 1
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Jesus Martinez"
     },
     {
@@ -96,13 +141,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1fhBcmzQg8qIRhxCVwIyYJMaLzpfL7Y1VYxyfWoT3Fq4/edit?usp=drivesdk",
         "total": 43,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 1, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 1 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 1,
+          "DOC": 4,
+          "ADV": 12,
+          "ACO": 7,
+          "ADM": 1
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Rosa de Lima Lopez Sifuentes"
     },
     {
@@ -122,13 +185,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1Mc6kFRGWkeYadexHxDucKTxihSE8n0-R2zRH2Dm1-0I/edit?usp=drivesdk",
         "total": 30,
-        "categorias": { "ANL": 6, "PTC": 4, "DEV": 5, "TST": 4, "DOC": 2, "ADV": 4, "ACO": 2, "ADM": 1 }
+        "categorias": {
+          "ANL": 6,
+          "PTC": 4,
+          "DEV": 5,
+          "TST": 4,
+          "DOC": 2,
+          "ADV": 4,
+          "ACO": 2,
+          "ADM": 1
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Astrid Ovalle"
     },
     {
@@ -150,11 +231,20 @@
         "total": 0,
         "categorias": {}
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Raul Ponce"
     },
     {
@@ -174,13 +264,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1OWxguyc0SVoPulE42tAtZ0tqjgy_yB6Wd3H7fJtlYQ0/edit?usp=drivesdk",
         "total": 43,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 1, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 1 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 1,
+          "DOC": 4,
+          "ADV": 12,
+          "ACO": 7,
+          "ADM": 1
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Claudia Elena Loya Becerra"
     },
     {
@@ -200,13 +308,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1kOKYbcdvqyn9bDubpwk75-G681VUV7aFfZlAw8DLZww/edit?usp=drivesdk",
         "total": 204,
-        "categorias": { "ANL": 21, "PTC": 13, "DEV": 78, "TST": 47, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 4 }
+        "categorias": {
+          "ANL": 21,
+          "PTC": 13,
+          "DEV": 78,
+          "TST": 47,
+          "DOC": 4,
+          "ADV": 12,
+          "ACO": 7,
+          "ADM": 4
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Jesus Martinez"
     },
     {
@@ -228,11 +354,20 @@
         "total": 0,
         "categorias": {}
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Monica Barajas"
     },
     {
@@ -254,11 +389,20 @@
         "total": 0,
         "categorias": {}
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Monica Barajas"
     },
     {
@@ -278,13 +422,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1jHZgbLUpZbdmO_MpLyFOGGlFdLSqoVBOAvT1qZDj3Mg/edit?usp=drivesdk",
         "total": 143,
-        "categorias": { "ANL": 10, "PTC": 12, "DEV": 61, "TST": 30, "DOC": 8, "ADV": 6, "ACO": 0, "ADM": 3 }
+        "categorias": {
+          "ANL": 10,
+          "PTC": 12,
+          "DEV": 61,
+          "TST": 30,
+          "DOC": 8,
+          "ADV": 6,
+          "ACO": 0,
+          "ADM": 3
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Antonio Pequeño Martinez"
     },
     {
@@ -292,7 +454,7 @@
       "nombre": "SCISA_03394 - S2- RF-30 Reportería -SigloWeb SP2 (03237)",
       "ticket_code": "SCISA_03394",
       "clickup_url": "https://app.clickup.com/t/86ake6yqd",
-      "fecha_limite": "2026-12-17T10:00:00.000Z",
+      "fecha_limite": "2026-12-23T10:00:00.000Z",
       "doc_encontrado": false,
       "doc_url": null,
       "doc_fecha_creacion": null,
@@ -306,11 +468,20 @@
         "total": 0,
         "categorias": {}
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Nayeli Hernandez"
     },
     {
@@ -318,7 +489,7 @@
       "nombre": "SCISA_03396 - S2 - RF-09 Módulo de Consultas y Reportes Regulatorios SP2 (03237)",
       "ticket_code": "SCISA_03396",
       "clickup_url": "https://app.clickup.com/t/86ake6ypq",
-      "fecha_limite": "2026-12-18T10:00:00.000Z",
+      "fecha_limite": "2026-12-25T10:00:00.000Z",
       "doc_encontrado": false,
       "doc_url": null,
       "doc_fecha_creacion": null,
@@ -332,11 +503,20 @@
         "total": 0,
         "categorias": {}
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Nayeli Hernandez"
     },
     {
@@ -356,13 +536,30 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1OeuHHrIwFOyzX2zboSvEuefKSpdJO_cj-FfltpP5SdY/edit?usp=drivesdk",
         "total": 296,
-        "categorias": { "ANL": 2, "PTC": 194, "ACO": 0, "ADM": 88, "DEV": 3, "TST": 4, "DOC": 5 }
+        "categorias": {
+          "ANL": 2,
+          "PTC": 194,
+          "ACO": 0,
+          "ADM": 88,
+          "DEV": 3,
+          "TST": 4,
+          "DOC": 5
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Monica Barajas"
     },
     {
@@ -382,13 +579,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1BYQADKd4xfGeDCvbXlxblSF_-4fAqcvNlCevK5cvrkU/edit?usp=drivesdk",
         "total": 35,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 1, "DOC": 8, "ADV": 4, "ACO": 0, "ADM": 4 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 1,
+          "DOC": 8,
+          "ADV": 4,
+          "ACO": 0,
+          "ADM": 4
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Claudia Elena Loya Becerra"
     },
     {
@@ -408,13 +623,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/12OnI_HglQLwcw6JNcANgOrAgB36cUGELy1xozCW2ZeY/edit?usp=drivesdk",
         "total": 59,
-        "categorias": { "ANL": 16, "PTC": 9, "DEV": 13, "TST": 6, "DOC": 2, "ADV": 4, "ACO": 1, "ADM": 4 }
+        "categorias": {
+          "ANL": 16,
+          "PTC": 9,
+          "DEV": 13,
+          "TST": 6,
+          "DOC": 2,
+          "ADV": 4,
+          "ACO": 1,
+          "ADM": 4
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Raul Ponce"
     },
     {
@@ -436,11 +669,20 @@
         "total": 0,
         "categorias": {}
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Antonio Pequeño Martinez"
     },
     {
@@ -462,11 +704,20 @@
         "total": 0,
         "categorias": {}
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Raul Ponce"
     },
     {
@@ -486,13 +737,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/16XQQ6_mQ6ttKQ5HAa_G7NdOg2x8RQHefH3L1r76qrkw/edit?usp=drivesdk",
         "total": 5903,
-        "categorias": { "ANL": 2, "PTC": 194, "DEV": 5544, "TST": 0, "ACO": 70, "ADV": 0, "ADM": 88, "DOC": 5 }
+        "categorias": {
+          "ANL": 2,
+          "PTC": 194,
+          "DEV": 5544,
+          "TST": 0,
+          "ACO": 70,
+          "ADV": 0,
+          "ADM": 88,
+          "DOC": 5
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Rosa de Lima Lopez Sifuentes"
     },
     {
@@ -512,13 +781,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1ZvcngMq58KZJI6cdu__DZyHYsv2jNJsgDnjMgA3EOVQ/edit?usp=drivesdk",
         "total": 17,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 0, "DOC": 0, "ADV": 0, "ACO": 0, "ADM": 0 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 0,
+          "DOC": 0,
+          "ADV": 0,
+          "ACO": 0,
+          "ADM": 0
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Alfredo Rodríguez Coronado"
     },
     {
@@ -538,58 +825,66 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/15TGOvHMrVaBV7ey_iuk3n-X0HOadV344DYUtQN6weyo/edit?usp=drivesdk",
         "total": 43,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 1, "DOC": 4, "ADV": 13, "ACO": 8, "ADM": 1 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 1,
+          "DOC": 4,
+          "ADV": 13,
+          "ACO": 8,
+          "ADM": 1
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Antonio Pequeño Martinez"
-    },
-    {
-      "clickup_task_id": "17tq1aee0zn",
-      "nombre": "SCISA_03528_Migración PB 2025 PLD - Implementación PLD Net",
-      "ticket_code": "SCISA_03528",
-      "clickup_url": "https://app.clickup.com/t/17tq1aee0zn",
-      "fecha_limite": "2026-12-09T11:00:00.000Z",
-      "doc_encontrado": true,
-      "doc_url": "https://docs.google.com/document/d/1JFAvuGdfR5LwC2lCVsXnkigrTNkW27Drs2fm_1Y6UJA/edit?usp=drivesdk",
-      "doc_fecha_creacion": "2026-11-13T00:18:45.514Z",
-      "doc_fecha_modificacion": "2026-12-03T19:54:47.329Z",
-      "doc_autor_o_editor": "gerardo.cardenas@scisa.com.mx",
-      "plan_trabajo": {
-        "doc_encontrado": true,
-        "doc_url": "https://docs.google.com/spreadsheets/d/11Dil7CyByJ9Y80YTjgFkItiobXpIe3YqPPZyJbGb5do/edit?usp=drivesdk",
-        "encontrado": true,
-        "url": "https://docs.google.com/spreadsheets/d/11Dil7CyByJ9Y80YTjgFkItiobXpIe3YqPPZyJbGb5do/edit?usp=drivesdk",
-        "total": 43,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 1, "DOC": 4, "ADV": 13, "ACO": 8, "ADM": 1 }
-      },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
-      "total_aprobaciones_requeridas": 2,
-      "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
-      "responsable": "Orlando Ruben De la Rosa Garcia"
     },
     {
       "clickup_task_id": "86ake6ypd",
       "nombre": "SCISA_03397 - S3 -RF-10 Procesos Batch de Cierre de Día y Conciliación SP2 (03237)",
       "ticket_code": "SCISA_03397",
       "clickup_url": "https://app.clickup.com/t/86ake6ypd",
-      "fecha_limite": null,
+      "fecha_limite": "2026-12-22T10:00:00.000Z",
       "doc_encontrado": false,
       "doc_url": null,
       "doc_fecha_creacion": null,
       "doc_fecha_modificacion": null,
       "doc_autor_o_editor": null,
-      "plan_trabajo": { "doc_encontrado": false, "doc_url": null, "encontrado": false, "url": null, "total": 0, "categorias": {} },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "plan_trabajo": {
+        "doc_encontrado": false,
+        "doc_url": null,
+        "encontrado": false,
+        "url": null,
+        "total": 0,
+        "categorias": {}
+      },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Nayeli Hernandez"
     },
     {
@@ -597,7 +892,7 @@
       "nombre": "SCISA_03556_Implementación ChatBot Negocio",
       "ticket_code": "SCISA_03556",
       "clickup_url": "https://app.clickup.com/t/17tq1af2k9e",
-      "fecha_limite": "2026-12-16T10:00:00.000Z",
+      "fecha_limite": "2026-12-18T10:00:00.000Z",
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/document/d/1JUNUJaG11K4KlPuPbMmorjyrgkYXPB7Dst9p6m3neOI/edit?usp=drivesdk",
       "doc_fecha_creacion": "2026-12-08T21:18:53.042Z",
@@ -609,13 +904,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1igjhT8o8ANdf00ioxqe1fUGpAgUE4tLTvyMK4_FEL2w/edit?usp=drivesdk",
         "total": 39.5,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 0.5, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 1 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 0.5,
+          "DOC": 4,
+          "ADV": 12,
+          "ACO": 7,
+          "ADM": 1
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Brandon Alonso Ruiz Fernandez"
     },
     {
@@ -635,92 +948,32 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1hugMvAo7zFhPQf2MLQLcLHaegnTZ1RsHsdyLCnMi6VI/edit?usp=drivesdk",
         "total": 39.5,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 0.5, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 1 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 0.5,
+          "DOC": 4,
+          "ADV": 12,
+          "ACO": 7,
+          "ADM": 1
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Rosa de Lima Lopez Sifuentes"
-    },
-    {
-      "clickup_task_id": "17tq1af0yb4",
-      "nombre": "SCISA_03550_Cálculo inverso TC Mesa - Proveedor de Liquidez para Clientes en 360T - Cambio de Alcance",
-      "ticket_code": "SCISA_03550",
-      "clickup_url": "https://app.clickup.com/t/17tq1af0yb4",
-      "fecha_limite": "2026-12-23T11:00:00.000Z",
-      "doc_encontrado": true,
-      "doc_url": "https://docs.google.com/document/d/1r8r2V3KDU0SHKdD72ZZNXOe5-9HpLDxRcWWMD2_c2-w/edit?usp=drivesdk",
-      "doc_fecha_creacion": "2026-12-03T17:59:21.624Z",
-      "doc_fecha_modificacion": "2026-12-03T17:59:21.624Z",
-      "doc_autor_o_editor": "patricia.lopez@scisa.com.mx",
-      "plan_trabajo": {
-        "doc_encontrado": true,
-        "doc_url": "https://docs.google.com/spreadsheets/d/1MZWUq-u8IJZ09gYbgMgC3xqG1otm02557jo5aAll7UU/edit?usp=drivesdk",
-        "encontrado": true,
-        "url": "https://docs.google.com/spreadsheets/d/1MZWUq-u8IJZ09gYbgMgC3xqG1otm02557jo5aAll7UU/edit?usp=drivesdk",
-        "total": 39.5,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 0.5, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 1 }
-      },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
-      "total_aprobaciones_requeridas": 2,
-      "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
-      "responsable": "Rosa de Lima Lopez Sifuentes"
-    },
-    {
-      "clickup_task_id": "17tq1aee9ee",
-      "nombre": "SCISA_03535_Envío automático de comprobante al Cliente",
-      "ticket_code": "SCISA_03535",
-      "clickup_url": "https://app.clickup.com/t/17tq1aee9ee",
-      "fecha_limite": "2026-12-18T10:00:00.000Z",
-      "doc_encontrado": true,
-      "doc_url": "https://docs.google.com/document/d/1iPpJTEx39UTQbId8tkNDqSDvorMv9C1sglxZvMfxgZs/edit?usp=drivesdk",
-      "doc_fecha_creacion": "2026-11-13T20:07:52.345Z",
-      "doc_fecha_modificacion": "2026-12-08T23:03:32.957Z",
-      "doc_autor_o_editor": "patricia.lopez@scisa.com.mx",
-      "plan_trabajo": {
-        "doc_encontrado": true,
-        "doc_url": "https://docs.google.com/spreadsheets/d/1LEwAlKDdFagJQbM6qYjjeStewg0ikaTL4_RdVui8F2g/edit?usp=drivesdk",
-        "encontrado": true,
-        "url": "https://docs.google.com/spreadsheets/d/1LEwAlKDdFagJQbM6qYjjeStewg0ikaTL4_RdVui8F2g/edit?usp=drivesdk",
-        "total": 39.5,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 0.5, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 1 }
-      },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
-      "total_aprobaciones_requeridas": 2,
-      "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
-      "responsable": "Raul Ponce"
-    },
-    {
-      "clickup_task_id": "17tq1aee9e8",
-      "nombre": "SCISA_03534_Jerarquía de Promoción",
-      "ticket_code": "SCISA_03534",
-      "clickup_url": "https://app.clickup.com/t/17tq1aee9e8",
-      "fecha_limite": "2026-12-17T10:00:00.000Z",
-      "doc_encontrado": true,
-      "doc_url": "https://docs.google.com/document/d/1xt2EI0SGWXpiu33gMZwploOXaNg8eZF3X2uVkZ8-2xo/edit?usp=drivesdk",
-      "doc_fecha_creacion": "2026-11-13T20:05:56.281Z",
-      "doc_fecha_modificacion": "2026-12-10T22:26:44.421Z",
-      "doc_autor_o_editor": "patricia.lopez@scisa.com.mx",
-      "plan_trabajo": {
-        "doc_encontrado": true,
-        "doc_url": "https://docs.google.com/spreadsheets/d/1GRVTkSFRhSYT8gCa3eoKH5IkjPatYga8heWzjbPVCuw/edit?usp=drivesdk",
-        "encontrado": true,
-        "url": "https://docs.google.com/spreadsheets/d/1GRVTkSFRhSYT8gCa3eoKH5IkjPatYga8heWzjbPVCuw/edit?usp=drivesdk",
-        "total": 39.5,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 0.5, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 1 }
-      },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
-      "total_aprobaciones_requeridas": 2,
-      "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
-      "responsable": "Raul Ponce"
     },
     {
       "clickup_task_id": "17tq1aed05y",
@@ -739,13 +992,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1yZ9K7E6nJIudq_Squa88kjY1YUCdu3Rm3ejX2dxIoBQ/edit?usp=drivesdk",
         "total": 496,
-        "categorias": { "ANL": 29, "PTC": 18, "DEV": 342, "TST": 60, "DOC": 6, "ADV": 20, "ACO": 11, "ADM": 10 }
+        "categorias": {
+          "ANL": 29,
+          "PTC": 18,
+          "DEV": 342,
+          "TST": 60,
+          "DOC": 6,
+          "ADV": 20,
+          "ACO": 11,
+          "ADM": 10
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Raul Ponce"
     },
     {
@@ -753,18 +1024,34 @@
       "nombre": "SCISA_03361_Implementación Pruebas Integrales",
       "ticket_code": "SCISA_03361",
       "clickup_url": "https://app.clickup.com/t/86ak7775f",
-      "fecha_limite": "2026-12-14T10:00:00.000Z",
+      "fecha_limite": "2026-12-24T10:00:00.000Z",
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/document/d/1DkHkk9TOcg4EPprrcCICnJpout1Apo4-yoShPXWaa7w/edit?usp=drivesdk",
       "doc_fecha_creacion": "2026-10-13T18:14:07.765Z",
       "doc_fecha_modificacion": "2026-10-13T18:31:52.285Z",
       "doc_autor_o_editor": "brandon.ruiz@scisa.com.mx",
-      "plan_trabajo": { "doc_encontrado": false, "doc_url": null, "encontrado": false, "url": null, "total": 0, "categorias": {} },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "plan_trabajo": {
+        "doc_encontrado": false,
+        "doc_url": null,
+        "encontrado": false,
+        "url": null,
+        "total": 0,
+        "categorias": {}
+      },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Alexandro Abbad Martinez Sandoval"
     },
     {
@@ -772,7 +1059,7 @@
       "nombre": "SCISA_03557_[41840] - SmartTrade - Liquidaciones Siglo Divisas",
       "ticket_code": "SCISA_03557",
       "clickup_url": "https://app.clickup.com/t/17tq1af2bqj",
-      "fecha_limite": "2026-12-18T10:00:00.000Z",
+      "fecha_limite": "2026-12-21T10:00:00.000Z",
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/document/d/1OnOgSNb1W_wuG5uJXocmlSvwyowBjb5X4PbZwx5oW_g/edit?usp=drivesdk",
       "doc_fecha_creacion": "2026-12-08T23:45:15.175Z",
@@ -784,13 +1071,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1ynqR6536r1Ugw8wnTIBmQTjgYzPomDk00m7-pfKpcQY/edit?usp=drivesdk",
         "total": 39.5,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 0.5, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 1 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 0.5,
+          "DOC": 4,
+          "ADV": 12,
+          "ACO": 7,
+          "ADM": 1
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Rosa de Lima Lopez Sifuentes"
     },
     {
@@ -798,7 +1103,7 @@
       "nombre": "SCISA_03458_Manejo de deadlock - transaccionalidad (Cambio de Alcance)",
       "ticket_code": "SCISA_03458",
       "clickup_url": "https://app.clickup.com/t/17tq1adxabh",
-      "fecha_limite": "2026-12-18T11:00:00.000Z",
+      "fecha_limite": "2026-12-22T10:00:00.000Z",
       "doc_encontrado": false,
       "doc_url": null,
       "doc_fecha_creacion": null,
@@ -810,13 +1115,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/11hAnJ7BhVC0aG9_M8Ks7bHnRY0iPamAprmbZIhPawew/edit?usp=drivesdk",
         "total": 31.5,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 0.5, "DOC": 8, "ADV": 4, "ACO": 0, "ADM": 4 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 0.5,
+          "DOC": 8,
+          "ADV": 4,
+          "ACO": 0,
+          "ADM": 4
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Raul Ponce"
     },
     {
@@ -824,7 +1147,7 @@
       "nombre": "SCISA_03558 - S2 - Monitor Unificado de Interfaces SP2 (03237)",
       "ticket_code": "SCISA_03558",
       "clickup_url": "https://app.clickup.com/t/17tq1af4t0z",
-      "fecha_limite": "2026-12-16T10:00:00.000Z",
+      "fecha_limite": "2026-12-21T10:00:00.000Z",
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/document/d/19jZD6GKV71KV0iQe0DCnzwrAXpNEY4DkqfnRAIAZ1jg/edit?usp=drivesdk",
       "doc_fecha_creacion": "2026-12-10T15:57:25.331Z",
@@ -836,13 +1159,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1Z1p5JmpFU9rBxayHD5JuNib2AiWKQDloIT9N9VNLrus/edit?usp=drivesdk",
         "total": 39.5,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 0.5, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 1 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 0.5,
+          "DOC": 4,
+          "ADV": 12,
+          "ACO": 7,
+          "ADM": 1
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Nayeli Hernandez"
     },
     {
@@ -862,13 +1203,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1YJ-rYEGz8WSthLUilBBhT-OZP_Utj8-B44tN_o3p4VY/edit?usp=drivesdk",
         "total": 39.5,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 0.5, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 1 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 0.5,
+          "DOC": 4,
+          "ADV": 12,
+          "ACO": 7,
+          "ADM": 1
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Brandon Alonso Ruiz Fernandez"
     },
     {
@@ -888,13 +1247,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1Pt-wXb98vAJYbTVHXwRzcArFHDD7zr7rPZYmb-BRvHQ/edit?usp=drivesdk",
         "total": 39.5,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 0.5, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 1 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 0.5,
+          "DOC": 4,
+          "ADV": 12,
+          "ACO": 7,
+          "ADM": 1
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Jesus Martinez"
     },
     {
@@ -914,13 +1291,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1d1Eys6YYXBVRhSbnqGxu39iVadUhbKtaD3_-7MftVvo/edit?usp=drivesdk",
         "total": 39.5,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 0.5, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 1 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 0.5,
+          "DOC": 4,
+          "ADV": 12,
+          "ACO": 7,
+          "ADM": 1
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Orlando Ruben De la Rosa Garcia"
     },
     {
@@ -928,7 +1323,7 @@
       "nombre": "SCISA_03526_Alarma de Beneficiarios Mismo Beneficiario diferente cliente - Implementación PLD Net",
       "ticket_code": "SCISA_03526",
       "clickup_url": "https://app.clickup.com/t/17tq1aee0zb",
-      "fecha_limite": "2026-12-18T11:00:00.000Z",
+      "fecha_limite": "2026-12-21T10:00:00.000Z",
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/document/d/1HFAWu_U4FhcDEcBoA1n1i-hUwekDExD_-VIXJGEHU_M/edit?usp=drivesdk",
       "doc_fecha_creacion": "2026-11-13T00:17:57.726Z",
@@ -940,13 +1335,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1zwk0R-XcPJyWtwY2syXsHclKY1cie0ecFUdYqfIApFs/edit?usp=drivesdk",
         "total": 39.5,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 0.5, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 1 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 0.5,
+          "DOC": 4,
+          "ADV": 12,
+          "ACO": 7,
+          "ADM": 1
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Orlando Ruben De la Rosa Garcia"
     },
     {
@@ -954,7 +1367,7 @@
       "nombre": "SCISA_03525_Descripción Descarte Alarmas - Implementación PLD Net",
       "ticket_code": "SCISA_03525",
       "clickup_url": "https://app.clickup.com/t/17tq1aee0z6",
-      "fecha_limite": "2026-12-18T11:00:00.000Z",
+      "fecha_limite": "2026-12-22T10:00:00.000Z",
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/document/d/1Tz-kriQoIHbW2QT6VzoBrQf0EI_ce0bmM37_M9dFc9U/edit?usp=drivesdk",
       "doc_fecha_creacion": "2026-11-13T00:17:12.196Z",
@@ -966,13 +1379,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1Y3ij1S1zn4c8EX68Tz32gC1BgytFbqe1hTCxAhlfqlw/edit?usp=drivesdk",
         "total": 39.5,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 0.5, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 1 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 0.5,
+          "DOC": 4,
+          "ADV": 12,
+          "ACO": 7,
+          "ADM": 1
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Orlando Ruben De la Rosa Garcia"
     },
     {
@@ -980,7 +1411,7 @@
       "nombre": "SCISA_03524_Reporte de Documentos Vencidos - Implementación PLD Net",
       "ticket_code": "SCISA_03524",
       "clickup_url": "https://app.clickup.com/t/17tq1aee0z1",
-      "fecha_limite": "2026-12-18T11:00:00.000Z",
+      "fecha_limite": "2026-12-23T10:00:00.000Z",
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/document/d/1EcOlTaCn7C-NvrBQ6wDzooesJfA8OTalPdToUmSJ0Ho/edit?usp=drivesdk",
       "doc_fecha_creacion": "2026-11-13T00:15:58.463Z",
@@ -992,13 +1423,31 @@
         "encontrado": true,
         "url": "https://docs.google.com/spreadsheets/d/1FgW6Fyu1JeZET9-ySoQdlqZIEp6PNHFMLCfDHigRhJQ/edit?usp=drivesdk",
         "total": 39.5,
-        "categorias": { "ANL": 1, "PTC": 13, "DEV": 1, "TST": 0.5, "DOC": 4, "ADV": 12, "ACO": 7, "ADM": 1 }
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 0.5,
+          "DOC": 4,
+          "ADV": 12,
+          "ACO": 7,
+          "ADM": 1
+        }
       },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Orlando Ruben De la Rosa Garcia"
     },
     {
@@ -1012,12 +1461,28 @@
       "doc_fecha_creacion": null,
       "doc_fecha_modificacion": null,
       "doc_autor_o_editor": null,
-      "plan_trabajo": { "doc_encontrado": false, "doc_url": null, "encontrado": false, "url": null, "total": 0, "categorias": {} },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "plan_trabajo": {
+        "doc_encontrado": false,
+        "doc_url": null,
+        "encontrado": false,
+        "url": null,
+        "total": 0,
+        "categorias": {}
+      },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Rosa de Lima Lopez Sifuentes"
     },
     {
@@ -1031,12 +1496,28 @@
       "doc_fecha_creacion": null,
       "doc_fecha_modificacion": null,
       "doc_autor_o_editor": null,
-      "plan_trabajo": { "doc_encontrado": false, "doc_url": null, "encontrado": false, "url": null, "total": 0, "categorias": {} },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "plan_trabajo": {
+        "doc_encontrado": false,
+        "doc_url": null,
+        "encontrado": false,
+        "url": null,
+        "total": 0,
+        "categorias": {}
+      },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Rosa de Lima Lopez Sifuentes"
     },
     {
@@ -1050,12 +1531,28 @@
       "doc_fecha_creacion": null,
       "doc_fecha_modificacion": null,
       "doc_autor_o_editor": null,
-      "plan_trabajo": { "doc_encontrado": false, "doc_url": null, "encontrado": false, "url": null, "total": 0, "categorias": {} },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "plan_trabajo": {
+        "doc_encontrado": false,
+        "doc_url": null,
+        "encontrado": false,
+        "url": null,
+        "total": 0,
+        "categorias": {}
+      },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Rosa de Lima Lopez Sifuentes"
     },
     {
@@ -1069,32 +1566,29 @@
       "doc_fecha_creacion": null,
       "doc_fecha_modificacion": null,
       "doc_autor_o_editor": null,
-      "plan_trabajo": { "doc_encontrado": false, "doc_url": null, "encontrado": false, "url": null, "total": 0, "categorias": {} },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "plan_trabajo": {
+        "doc_encontrado": false,
+        "doc_url": null,
+        "encontrado": false,
+        "url": null,
+        "total": 0,
+        "categorias": {}
+      },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Rosa de Lima Lopez Sifuentes"
-    },
-    {
-      "clickup_task_id": "86ake6ywy",
-      "nombre": "SCISA_03376 - S3 -RF-14_Operaciones con y sin TC especial SP1 (03237)",
-      "ticket_code": "SCISA_03376",
-      "clickup_url": "https://app.clickup.com/t/86ake6ywy",
-      "fecha_limite": null,
-      "doc_encontrado": false,
-      "doc_url": null,
-      "doc_fecha_creacion": null,
-      "doc_fecha_modificacion": null,
-      "doc_autor_o_editor": null,
-      "plan_trabajo": { "doc_encontrado": false, "doc_url": null, "encontrado": false, "url": null, "total": 0, "categorias": {} },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
-      "total_aprobaciones_requeridas": 2,
-      "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
-      "responsable": "Nayeli Hernandez"
     },
     {
       "clickup_task_id": "86ake6xfy",
@@ -1107,20 +1601,80 @@
       "doc_fecha_creacion": null,
       "doc_fecha_modificacion": null,
       "doc_autor_o_editor": null,
-      "plan_trabajo": { "doc_encontrado": false, "doc_url": null, "encontrado": false, "url": null, "total": 0, "categorias": {} },
-      "aprobacion_scisa": { "enviado": false, "contenido": null },
-      "aprobacion_cliente": { "enviado": false, "contenido": null },
+      "plan_trabajo": {
+        "doc_encontrado": false,
+        "doc_url": null,
+        "encontrado": false,
+        "url": null,
+        "total": 0,
+        "categorias": {}
+      },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
       "total_aprobaciones_requeridas": 2,
       "total_aprobaciones_recibidas": 0,
-      "quien_falta": ["SCISA", "Cliente"],
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
       "responsable": "Nayeli Hernandez"
+    },
+    {
+      "clickup_task_id": "17tq1aea2n3",
+      "nombre": "SCISA_03507_Integración con proveedor de listas restringidas FACEKI",
+      "ticket_code": "SCISA_03507",
+      "clickup_url": "https://app.clickup.com/t/17tq1aea2n3",
+      "fecha_limite": "2026-12-21T10:00:00.000Z",
+      "doc_encontrado": true,
+      "doc_url": "https://docs.google.com/document/d/1RHgatu9e0DrAHTYRLXBvPKS8jR7oQ-HrA1u3_jztfxA/edit?usp=drivesdk",
+      "doc_fecha_creacion": "2026-11-02T17:09:45.879Z",
+      "doc_fecha_modificacion": "2026-12-17T19:24:38.078Z",
+      "doc_autor_o_editor": "patricia.lopez@scisa.com.mx",
+      "plan_trabajo": {
+        "doc_encontrado": true,
+        "doc_url": "https://docs.google.com/spreadsheets/d/1yTQUichptOBW-zIvxlw1dIx2IT-JXWF4tp34E5e-KlI/edit?usp=drivesdk",
+        "encontrado": true,
+        "url": "https://docs.google.com/spreadsheets/d/1yTQUichptOBW-zIvxlw1dIx2IT-JXWF4tp34E5e-KlI/edit?usp=drivesdk",
+        "total": 137,
+        "categorias": {
+          "ANL": 14,
+          "PTC": 9,
+          "DEV": 84,
+          "TST": 16,
+          "DOC": 4,
+          "ADV": 6,
+          "ACO": 2,
+          "ADM": 2
+        }
+      },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
+      "total_aprobaciones_requeridas": 2,
+      "total_aprobaciones_recibidas": 0,
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
+      "responsable": "José Contreras"
     }
   ],
   "resumen_global": {
-    "total_proyectos_pre_analisis": 45,
-    "total_con_doc_encontrado": 26,
+    "total_proyectos_pre_analisis": 41,
+    "total_con_doc_encontrado": 22,
     "total_con_ambas_aprobaciones": 0,
-    "total_sin_ninguna_aprobacion": 45
+    "total_sin_ninguna_aprobacion": 41
   },
   "notas": [
     "Generado por script via Apps Script. Doc por nombre \"DetalleAlcance\"+codigo o dentro de la carpeta/subcarpeta de Analisis del proyecto.",
@@ -1135,6 +1689,7 @@
     "Corrida 2026-12-07: ningún proyecto previo salió de pre análisis/propuesta (los 24 anteriores siguen vigentes). Se agregaron 8 proyectos nuevos detectados en ClickUp: SCISA_03552 e SCISA_03528, ambos con Detalle de Alcance (Google Doc) y Plan de Trabajo (Google Sheet, hoja 'Estimación Final', columna 'Horas Ajustadas') ya encontrados en Drive; y 6 sub-items de Epics grandes (SCISA_03425, SCISA_03420, SCISA_03409, SCISA_03407 bajo SP1 de 02995, y SCISA_03397, SCISA_03391-SP2 bajo 03237) que, igual que sus pares SP1/SP2 ya documentados (03388/03373/03394/03396/03393/03392), solo tienen las carpetas vacías del flujo estándar en Drive: sin Detalle de Alcance ni Plan de Trabajo subidos, plan_trabajo.doc_encontrado=false. Nota: este SCISA_03391 (task ClickUp 86ake6xcq, carpeta 'SCISA_03391_RF-04... SP2 (03237)') es una fila distinta del SCISA_03391 ya existente en el grid (task 17tq1aegcy8, sin 'SP2 (03237)' en el nombre); ambos comparten código de ticket pero son tareas y carpetas de Drive diferentes, no se fusionaron. SCISA_03407 sí tiene un Detalle de Alcance en Drive pero solo como .docx (no Google Doc nativo), por lo que no es legible por este proceso: doc_encontrado=false. No se pudo verificar contenido de aprobación SCISA/Cliente dentro de los Detalles de Alcance de SCISA_03552 y SCISA_03528 en esta corrida; se dejan aprobacion_scisa/cliente en false por precaución, igual que en el resto del grid.",
     "Corrida 2026-12-11: SCISA_03270 (Mejoras Multidivisas) ya no está en pre análisis/propuesta en ClickUp y se retiró del grid. Se agregaron 10 proyectos nuevos: SCISA_03559, 03533, 03556, 03553, 03551, 03550, 03535, 03534, 03517 y 03361, todos con Detalle de Alcance en Google Doc. Plan de Trabajo (hoja PlanActividades): 03517 ya estimado (496 h por categorías); 03559/03533/03556/03553/03551/03550/03535/03534 existen pero siguen con los valores de la plantilla sin llenar (RF/RE en 0, 39.5 h de base); 03361 sin Plan de Trabajo localizado. Se actualizaron fecha_limite y responsable de los proyectos existentes desde ClickUp (03388 y 03373 ahora asignados a Monica Barajas; cambiaron fechas límite de 03548, 03391, 03528, 03391-SP2, 03407, 03388, 03373, 03552, 03425, 03420, 03394, 03396, 03397, 03393 y 03392). Tareas sin código SCISA en estos estatus (subtareas 'Detalle de Alcance', 'Plan de Trabajo', 'SPRINT 1/2', minutas, etc.) y la tarea de Roadmap INN-1331 se siguen excluyendo. Aprobaciones SCISA/Cliente no verificadas dentro de los documentos: se dejan en false por precaución.",
     "Corrida 2026-12-15: salieron de pre análisis/propuesta en ClickUp y se retiraron del grid SCISA_03548, 03425, 03420, 03409, 03407, 03391-SP2 (task 86ake6xcq), 03559, 03533 y 03553. Se agregaron SCISA_03557 (Detalle de Alcance en Google Doc; Plan de Trabajo con plantilla sin llenar, 39.5 h base; sin fecha límite en ClickUp) y SCISA_03458 (Detalle de Alcance solo en .docx, doc_encontrado=false; Plan de Trabajo 31.5 h). Cambiaron fechas límite de 03529, 03552, 03535 (ahora 18-dic), 03550 (16-dic) y 03551 (14-dic); responsables sin cambios. Aprobaciones SCISA/Cliente no verificadas: se dejan en false por precaución.",
-    "Corrida 2026-12-17: salieron de pre análisis/propuesta y se retiraron del grid SCISA_03393 y SCISA_03392. Se agregaron SCISA_03558, 03563, 03524, 03525, 03526 y 03527; volvieron al grid SCISA_03553, 03425, 03420, 03409 y 03407 (siguen en pre análisis/propuesta en ClickUp), además de 03376 y 03390 (sub-items de 03237). 03558/03563/03553/03524-03527 tienen Detalle de Alcance en Google Doc y Plan de Trabajo (Plan_Actividades) sin editar desde su creación: se usan los valores base de la plantilla (39.5 h). 03390 y 03407 solo tienen Detalle de Alcance en .docx (doc_encontrado=false); 03425/03420/03409/03376 sin documentos en Drive. Cambiaron fechas límite de 03391, 03537, 03557, 03394, 03396, 03397 (ahora sin fecha), 03551, 03550 y 03458; responsables sin cambios. Aprobaciones SCISA/Cliente no verificadas: se dejan en false por precaución."
+    "Corrida 2026-12-17: salieron de pre análisis/propuesta y se retiraron del grid SCISA_03393 y SCISA_03392. Se agregaron SCISA_03558, 03563, 03524, 03525, 03526 y 03527; volvieron al grid SCISA_03553, 03425, 03420, 03409 y 03407 (siguen en pre análisis/propuesta en ClickUp), además de 03376 y 03390 (sub-items de 03237). 03558/03563/03553/03524-03527 tienen Detalle de Alcance en Google Doc y Plan de Trabajo (Plan_Actividades) sin editar desde su creación: se usan los valores base de la plantilla (39.5 h). 03390 y 03407 solo tienen Detalle de Alcance en .docx (doc_encontrado=false); 03425/03420/03409/03376 sin documentos en Drive. Cambiaron fechas límite de 03391, 03537, 03557, 03394, 03396, 03397 (ahora sin fecha), 03551, 03550 y 03458; responsables sin cambios. Aprobaciones SCISA/Cliente no verificadas: se dejan en false por precaución.",
+    "Corrida 2026-12-21: salieron de pre análisis/propuesta y se retiraron del grid SCISA_03528, SCISA_03550, SCISA_03535, SCISA_03534, SCISA_03376. Se agregó SCISA_03507 (FACEKI, José Contreras): Detalle de Alcance en Google Doc y Plan de Trabajo (PlanActividades) estimado en 137 h por categorías. Se actualizaron fechas límite desde ClickUp (03558, 03556, 03557, 03537, 03526, 03525, 03524, 03458, 03394, 03396, 03397, 03361). Aprobaciones SCISA/Cliente no verificadas: se dejan en false por precaución."
   ]
 }
