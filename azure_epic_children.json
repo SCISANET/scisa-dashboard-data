@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:05:10.134Z",
+  "generated_at": "2026-12-21T18:04:42.223Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -3113,7 +3113,7 @@
           "id": 12872,
           "titulo": "[BUG] SIGLONET - Reporte Utilidad por Promotor no agrupa por promotor ni filtra por sucursal",
           "tipo": "Bug",
-          "estado": "New",
+          "estado": "In Progress",
           "fecha_inicio": "2026-12-21",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-23",
@@ -5942,7 +5942,7 @@
           "id": 12810,
           "titulo": "[BUG-SIGLONET-PENDIENTE DE DEFINICIÓN] - Liquidación SWIFT - pacs.008: la dirección del ordenante no incluye la clave ISO del país",
           "tipo": "Bug",
-          "estado": "Committed",
+          "estado": "On Hold",
           "fecha_inicio": "2026-12-16",
           "fecha_fin": "2026-12-18",
           "fecha_objetivo": "2026-12-17",
@@ -6122,8 +6122,8 @@
           "id": 12870,
           "titulo": "[BUG-SIGLONET-PENDIENTE DE DEFINICIÓN] - Tesorería - Ejecutar Pagos: solo debe mostrar instrucciones de liquidación SPEI y Banco en el Extranjero",
           "tipo": "Bug",
-          "estado": "New",
-          "fecha_inicio": "2026-12-18",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-21",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-22",
           "asignado": "Isaid Arena",
@@ -7499,9 +7499,12 @@
           "fecha_fin": "2026-09-30",
           "fecha_objetivo": "2026-09-28",
           "asignado": "José Carlos Valdez",
-          "horas": null,
+          "horas": 8,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/11888",
-          "total_hijos": 0,
+          "bugs_reincidencia": [
+            12874
+          ],
+          "total_hijos": 1,
           "hijos_cerrados": 0
         },
         {
@@ -7831,6 +7834,80 @@
           "asignado": "Mauricio Gonzalez",
           "horas": 16,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12749",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12878,
+          "titulo": "Alinear la base de datos del cliente con el esquema de producción",
+          "tipo": "Task",
+          "estado": "To Do",
+          "fecha_inicio": "2026-12-21",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-23",
+          "asignado": "Emilio Graterol",
+          "horas": null,
+          "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12878"
+        }
+      ]
+    },
+    {
+      "epic_id": 12875,
+      "proyecto_azure": "BancoBase_GIT",
+      "hijos": [
+        {
+          "id": 12884,
+          "titulo": "[RF-01] - Recepción y lectura de los pips de la operación",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-22",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-22",
+          "asignado": "Axel Miguel Arcos Guerrero",
+          "horas": 8,
+          "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12884",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12885,
+          "titulo": "[RF-02] - Escala del Pip por par de divisas en Archivo > CCY",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-23",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-29",
+          "asignado": "Claudia Loya",
+          "horas": 8,
+          "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12885",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12886,
+          "titulo": "[RF-03] - Cálculo del T.C. Mesa ajustado en operaciones de 360T",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-28",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-01-04",
+          "asignado": "Axel Miguel Arcos Guerrero",
+          "horas": 8,
+          "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12886",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12887,
+          "titulo": "[RF-00] - Documentación",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-21",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-01-18",
+          "asignado": "Claudia Loya",
+          "horas": 8,
+          "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12887",
           "total_hijos": 0,
           "hijos_cerrados": 0
         }
@@ -10706,6 +10783,30 @@
           "asignado": "Andy Roberto Mesta Gonzalez",
           "horas": 1,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12871"
+        },
+        {
+          "id": 12877,
+          "titulo": "TRANSFINT: columnas 1 y 2 con la fecha y hora del movimiento de la transferencia; 3 y 4 con la fecha y hora de pactado (instrucción del ordenante)",
+          "tipo": "Bug",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-21",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-21",
+          "asignado": "Andy Roberto Mesta Gonzalez",
+          "horas": 2,
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12877"
+        },
+        {
+          "id": 12882,
+          "titulo": "TRANSFINT: la columna 27 (Tipo de identificador de la institución) se genera con 1 (CASFIM) cuando la columna 6 es 1 (Nacional)",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-21",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-21",
+          "asignado": "Andy Roberto Mesta Gonzalez",
+          "horas": 2,
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12882"
         }
       ]
     },
@@ -10835,9 +10936,9 @@
           "id": 12490,
           "titulo": "[RF-05] - Captura Obligatoria, Mapeo de Dirección y Ciudad del Beneficiario",
           "tipo": "Feature",
-          "estado": "New",
+          "estado": "Committed",
           "fecha_inicio": "2026-12-04",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-21",
           "fecha_objetivo": "2026-12-07",
           "asignado": "Astrid Ovalle",
           "horas": 100,
@@ -11479,8 +11580,8 @@
           "id": 11997,
           "titulo": "SCISA_03456",
           "tipo": "Epic",
-          "estado": "Done",
-          "fecha_inicio": "2026-12-15",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-21",
           "fecha_fin": "2026-12-18",
           "fecha_objetivo": "2026-11-25",
           "asignado": "Astrid Ovalle",
@@ -11874,7 +11975,7 @@
           "estado": "In Progress",
           "fecha_inicio": "2026-12-15",
           "fecha_fin": null,
-          "fecha_objetivo": "2026-12-16",
+          "fecha_objetivo": "2026-12-21",
           "asignado": "José Celestino",
           "horas": 1,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12785"
@@ -11895,7 +11996,7 @@
           "id": 12844,
           "titulo": "Optimizacion Liquidacion de Operaciones",
           "tipo": "Feature",
-          "estado": "New",
+          "estado": "In Progress",
           "fecha_inicio": "2026-12-17",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-21",
@@ -11904,6 +12005,18 @@
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12844",
           "total_hijos": 0,
           "hijos_cerrados": 0
+        },
+        {
+          "id": 12873,
+          "titulo": "Movimientos Tesoreria, Pagos Instrucciones",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-21",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-23",
+          "asignado": "José Celestino",
+          "horas": 24,
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12873"
         }
       ]
     },
@@ -15345,6 +15458,24 @@
       "hijos": []
     },
     {
+      "epic_id": 12876,
+      "proyecto_azure": "PLDNet Bancrea",
+      "hijos": [
+        {
+          "id": 12368,
+          "titulo": "MER-Marcar una X al Cálcular el nivel de riesgo manual.",
+          "tipo": "Bug",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-18",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-11-22",
+          "asignado": "Jesury Garcia",
+          "horas": 6,
+          "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12368"
+        }
+      ]
+    },
+    {
       "epic_id": 8131,
       "proyecto_azure": "PLDNET_Actinver",
       "hijos": [
@@ -16454,6 +16585,24 @@
           "related": [
             12499
           ]
+        }
+      ]
+    },
+    {
+      "epic_id": 12881,
+      "proyecto_azure": "PLDNET_Actinver",
+      "hijos": [
+        {
+          "id": 12737,
+          "titulo": "Optimizar consulta de búsqueda de personas relacionadas en carga masiva (alto consumo en BD)",
+          "tipo": "Bug",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-18",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-21",
+          "asignado": "Jairo Jahir Chavarria Maldonado",
+          "horas": 21,
+          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12737"
         }
       ]
     },
@@ -18119,9 +18268,9 @@
           "id": 12639,
           "titulo": "[RF-06] - Mensaje funcional homologado al usuario",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Committed",
           "fecha_inicio": "2026-12-16",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-21",
           "fecha_objetivo": "2026-12-18",
           "asignado": "Michael Albertini González González",
           "horas": 1,
@@ -18161,8 +18310,8 @@
           "id": 12642,
           "titulo": "[RE-03] - Actualización automática del catálogo sin detener el sistema",
           "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-12-30",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-21",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-31",
           "asignado": "Michael Albertini González González",
@@ -18244,9 +18393,9 @@
           "titulo": "[RF-01] - Alta y configuración del proveedor FACEKI",
           "tipo": "Feature",
           "estado": "To Do",
-          "fecha_inicio": "2026-12-21",
+          "fecha_inicio": "2026-12-22",
           "fecha_fin": null,
-          "fecha_objetivo": "2026-12-21",
+          "fecha_objetivo": "2026-12-22",
           "asignado": "Carlos Arturo Saldivar Morales",
           "horas": 1,
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12851",
@@ -22066,7 +22215,7 @@
           "asignado": "Neidy Hernandez",
           "horas": null,
           "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/12824",
-          "total_hijos": 0,
+          "total_hijos": 1,
           "hijos_cerrados": 0
         },
         {
@@ -22116,9 +22265,9 @@
           "titulo": "Modulo Reincidencias",
           "tipo": "Feature",
           "estado": "New",
-          "fecha_inicio": null,
+          "fecha_inicio": "2026-12-22",
           "fecha_fin": null,
-          "fecha_objetivo": null,
+          "fecha_objetivo": "2026-12-24",
           "asignado": "Enrique Chávez",
           "horas": null,
           "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/12828",
