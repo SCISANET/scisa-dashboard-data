@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-21T15:34:34.143Z",
+  "generated_at": "2026-12-22T16:00:00.000Z",
   "proyectos": [
+    {
+      "clickup_task_id": "17tq1af64n0",
+      "nombre": "SCISA_03571_[SIT-3616] Configuración de relación Cte-Promotor - Validación de contratos propios",
+      "ticket_code": "SCISA_03571",
+      "clickup_url": "https://app.clickup.com/t/17tq1af64n0",
+      "fecha_limite": "2026-12-22T10:00:00.000Z",
+      "doc_encontrado": false,
+      "doc_url": null,
+      "doc_fecha_creacion": null,
+      "doc_fecha_modificacion": null,
+      "doc_autor_o_editor": null,
+      "plan_trabajo": {
+        "doc_encontrado": false,
+        "doc_url": null,
+        "encontrado": false,
+        "url": null,
+        "total": 0,
+        "categorias": {}
+      },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
+      "total_aprobaciones_requeridas": 2,
+      "total_aprobaciones_recibidas": 0,
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
+      "responsable": "Nayeli Hernandez"
+    },
     {
       "clickup_task_id": "17tq1aegcy8",
       "nombre": "SCISA_03391 -S2- RF-04 Layout Operaciones Interbancarias Monex",
@@ -809,50 +844,6 @@
       "responsable": "Alfredo Rodríguez Coronado"
     },
     {
-      "clickup_task_id": "17tq1af1acf",
-      "nombre": "SCISA_03552_Implementación Sigstore Cosign",
-      "ticket_code": "SCISA_03552",
-      "clickup_url": "https://app.clickup.com/t/17tq1af1acf",
-      "fecha_limite": "2026-12-18T10:00:00.000Z",
-      "doc_encontrado": true,
-      "doc_url": "https://docs.google.com/document/d/1ltE2jXnL3SqR9r23GkBAEfk8yJA9SD_c2rKYPoUj0uU/edit?usp=drivesdk",
-      "doc_fecha_creacion": "2026-12-04T19:31:26.455Z",
-      "doc_fecha_modificacion": "2026-12-04T19:31:26.455Z",
-      "doc_autor_o_editor": "patricia.lopez@scisa.com.mx",
-      "plan_trabajo": {
-        "doc_encontrado": true,
-        "doc_url": "https://docs.google.com/spreadsheets/d/15TGOvHMrVaBV7ey_iuk3n-X0HOadV344DYUtQN6weyo/edit?usp=drivesdk",
-        "encontrado": true,
-        "url": "https://docs.google.com/spreadsheets/d/15TGOvHMrVaBV7ey_iuk3n-X0HOadV344DYUtQN6weyo/edit?usp=drivesdk",
-        "total": 43,
-        "categorias": {
-          "ANL": 1,
-          "PTC": 13,
-          "DEV": 1,
-          "TST": 1,
-          "DOC": 4,
-          "ADV": 13,
-          "ACO": 8,
-          "ADM": 1
-        }
-      },
-      "aprobacion_scisa": {
-        "enviado": false,
-        "contenido": null
-      },
-      "aprobacion_cliente": {
-        "enviado": false,
-        "contenido": null
-      },
-      "total_aprobaciones_requeridas": 2,
-      "total_aprobaciones_recibidas": 0,
-      "quien_falta": [
-        "SCISA",
-        "Cliente"
-      ],
-      "responsable": "Antonio Pequeño Martinez"
-    },
-    {
       "clickup_task_id": "86ake6ypd",
       "nombre": "SCISA_03397 - S3 -RF-10 Procesos Batch de Cierre de Día y Conciliación SP2 (03237)",
       "ticket_code": "SCISA_03397",
@@ -886,50 +877,6 @@
         "Cliente"
       ],
       "responsable": "Nayeli Hernandez"
-    },
-    {
-      "clickup_task_id": "17tq1af2k9e",
-      "nombre": "SCISA_03556_Implementación ChatBot Negocio",
-      "ticket_code": "SCISA_03556",
-      "clickup_url": "https://app.clickup.com/t/17tq1af2k9e",
-      "fecha_limite": "2026-12-18T10:00:00.000Z",
-      "doc_encontrado": true,
-      "doc_url": "https://docs.google.com/document/d/1JUNUJaG11K4KlPuPbMmorjyrgkYXPB7Dst9p6m3neOI/edit?usp=drivesdk",
-      "doc_fecha_creacion": "2026-12-08T21:18:53.042Z",
-      "doc_fecha_modificacion": "2026-12-08T21:18:53.042Z",
-      "doc_autor_o_editor": "patricia.lopez@scisa.com.mx",
-      "plan_trabajo": {
-        "doc_encontrado": true,
-        "doc_url": "https://docs.google.com/spreadsheets/d/1igjhT8o8ANdf00ioxqe1fUGpAgUE4tLTvyMK4_FEL2w/edit?usp=drivesdk",
-        "encontrado": true,
-        "url": "https://docs.google.com/spreadsheets/d/1igjhT8o8ANdf00ioxqe1fUGpAgUE4tLTvyMK4_FEL2w/edit?usp=drivesdk",
-        "total": 39.5,
-        "categorias": {
-          "ANL": 1,
-          "PTC": 13,
-          "DEV": 1,
-          "TST": 0.5,
-          "DOC": 4,
-          "ADV": 12,
-          "ACO": 7,
-          "ADM": 1
-        }
-      },
-      "aprobacion_scisa": {
-        "enviado": false,
-        "contenido": null
-      },
-      "aprobacion_cliente": {
-        "enviado": false,
-        "contenido": null
-      },
-      "total_aprobaciones_requeridas": 2,
-      "total_aprobaciones_recibidas": 0,
-      "quien_falta": [
-        "SCISA",
-        "Cliente"
-      ],
-      "responsable": "Brandon Alonso Ruiz Fernandez"
     },
     {
       "clickup_task_id": "17tq1af12ev",
@@ -1185,50 +1132,6 @@
         "Cliente"
       ],
       "responsable": "Nayeli Hernandez"
-    },
-    {
-      "clickup_task_id": "17tq1af4kr3",
-      "nombre": "SCISA_03563_IA Correos Soporte Listo",
-      "ticket_code": "SCISA_03563",
-      "clickup_url": "https://app.clickup.com/t/17tq1af4kr3",
-      "fecha_limite": "2026-12-18T10:00:00.000Z",
-      "doc_encontrado": true,
-      "doc_url": "https://docs.google.com/document/d/1sxJFltKMffW2Q4Era2ycRDS5_obL7pzBPYKz3OUhTE8/edit?usp=drivesdk",
-      "doc_fecha_creacion": "2026-12-16T00:26:24.495Z",
-      "doc_fecha_modificacion": "2026-12-16T00:26:24.495Z",
-      "doc_autor_o_editor": "patricia.lopez@scisa.com.mx",
-      "plan_trabajo": {
-        "doc_encontrado": true,
-        "doc_url": "https://docs.google.com/spreadsheets/d/1YJ-rYEGz8WSthLUilBBhT-OZP_Utj8-B44tN_o3p4VY/edit?usp=drivesdk",
-        "encontrado": true,
-        "url": "https://docs.google.com/spreadsheets/d/1YJ-rYEGz8WSthLUilBBhT-OZP_Utj8-B44tN_o3p4VY/edit?usp=drivesdk",
-        "total": 39.5,
-        "categorias": {
-          "ANL": 1,
-          "PTC": 13,
-          "DEV": 1,
-          "TST": 0.5,
-          "DOC": 4,
-          "ADV": 12,
-          "ACO": 7,
-          "ADM": 1
-        }
-      },
-      "aprobacion_scisa": {
-        "enviado": false,
-        "contenido": null
-      },
-      "aprobacion_cliente": {
-        "enviado": false,
-        "contenido": null
-      },
-      "total_aprobaciones_requeridas": 2,
-      "total_aprobaciones_recibidas": 0,
-      "quien_falta": [
-        "SCISA",
-        "Cliente"
-      ],
-      "responsable": "Brandon Alonso Ruiz Fernandez"
     },
     {
       "clickup_task_id": "17tq1af25a0",
