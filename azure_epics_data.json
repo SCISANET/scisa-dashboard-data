@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:09:57.972Z",
+  "generated_at": "2026-12-22T22:05:00.579Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -921,8 +921,8 @@
           "asignado": "Isaid Arena",
           "revisado_por": "Isaid Arena <isaid.arena@scisa.com.mx>",
           "total_hijos": 15,
-          "hijos_cerrados": 13,
-          "pct_progreso": 87,
+          "hijos_cerrados": 14,
+          "pct_progreso": 93,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12725"
         },
         {
@@ -2170,9 +2170,9 @@
           "fecha_objetivo": "2026-11-25",
           "asignado": "Astrid Ovalle",
           "revisado_por": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
-          "total_hijos": 26,
-          "hijos_cerrados": 22,
-          "pct_progreso": 85,
+          "total_hijos": 13,
+          "hijos_cerrados": 13,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/11997"
         },
         {
@@ -2196,9 +2196,9 @@
           "fecha_objetivo": "2026-12-10",
           "asignado": "Astrid Ovalle",
           "revisado_por": "Andy Roberto Mesta Gonzalez <andy.mesta@scisa.com.mx>",
-          "total_hijos": 13,
-          "hijos_cerrados": 12,
-          "pct_progreso": 92,
+          "total_hijos": 14,
+          "hijos_cerrados": 13,
+          "pct_progreso": 93,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12255"
         },
         {
@@ -2357,6 +2357,19 @@
           "hijos_cerrados": 2,
           "pct_progreso": 50,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12820"
+        },
+        {
+          "id": 12920,
+          "titulo": "V.1.1.8_HotFix",
+          "estado": "Done",
+          "fecha_inicio": "2026-12-22",
+          "fecha_objetivo": "2026-12-26",
+          "asignado": "Andy Roberto Mesta Gonzalez",
+          "revisado_por": "Andy Roberto Mesta Gonzalez <andy.mesta@scisa.com.mx>",
+          "total_hijos": 15,
+          "hijos_cerrados": 15,
+          "pct_progreso": 100,
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12920"
         }
       ]
     },
@@ -2388,6 +2401,58 @@
           "hijos_cerrados": 7,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANSI_GIT/_workitems/edit/11291"
+        },
+        {
+          "id": 12929,
+          "titulo": "SCISA_03407",
+          "estado": "New",
+          "fecha_inicio": "2026-12-22",
+          "fecha_objetivo": "2026-12-30",
+          "asignado": "Rosa Lopez",
+          "revisado_por": "Rosa Lopez <rosa.lopez@scisa.com.mx>",
+          "total_hijos": 0,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/BANSI_GIT/_workitems/edit/12929"
+        },
+        {
+          "id": 12930,
+          "titulo": "SCISA_03418",
+          "estado": "New",
+          "fecha_inicio": "2026-12-22",
+          "fecha_objetivo": "2026-12-29",
+          "asignado": "Rosa Lopez",
+          "revisado_por": "Rosa Lopez <rosa.lopez@scisa.com.mx>",
+          "total_hijos": 0,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/BANSI_GIT/_workitems/edit/12930"
+        },
+        {
+          "id": 12931,
+          "titulo": "SCISA_03421",
+          "estado": "New",
+          "fecha_inicio": "2026-12-22",
+          "fecha_objetivo": "2026-12-30",
+          "asignado": "Rosa Lopez",
+          "revisado_por": "Rosa Lopez <rosa.lopez@scisa.com.mx>",
+          "total_hijos": 0,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/BANSI_GIT/_workitems/edit/12931"
+        },
+        {
+          "id": 12932,
+          "titulo": "SCISA_03422",
+          "estado": "New",
+          "fecha_inicio": "2026-12-22",
+          "fecha_objetivo": "2026-12-30",
+          "asignado": "Rosa Lopez",
+          "revisado_por": "Rosa Lopez <rosa.lopez@scisa.com.mx>",
+          "total_hijos": 0,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/BANSI_GIT/_workitems/edit/12932"
         }
       ]
     },
@@ -2467,6 +2532,19 @@
           "hijos_cerrados": 2,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BURSAMETRICA_GIT/_workitems/edit/12839"
+        },
+        {
+          "id": 12925,
+          "titulo": "SCISA_03313_Creación de Pipelines",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-22",
+          "fecha_objetivo": "2026-12-24",
+          "asignado": "Mauricio Gonzalez",
+          "revisado_por": "Brandon Ruiz <brandon.ruiz@scisa.com.mx>",
+          "total_hijos": 2,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/BURSAMETRICA_GIT/_workitems/edit/12925"
         }
       ]
     },
@@ -3196,7 +3274,7 @@
         },
         {
           "id": 12441,
-          "titulo": "v1.5.1",
+          "titulo": "V.1.5.1",
           "estado": "Done",
           "fecha_inicio": "2026-11-18",
           "fecha_objetivo": "2026-11-20",
@@ -3990,8 +4068,8 @@
           "asignado": "Raul Gonzalez",
           "revisado_por": "Brandon Ruiz <brandon.ruiz@scisa.com.mx>",
           "total_hijos": 15,
-          "hijos_cerrados": 14,
-          "pct_progreso": 93,
+          "hijos_cerrados": 15,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/10711"
         },
         {
@@ -4133,8 +4211,8 @@
           "asignado": "Raul Gonzalez",
           "revisado_por": "Brandon Ruiz <brandon.ruiz@scisa.com.mx>",
           "total_hijos": 4,
-          "hijos_cerrados": 2,
-          "pct_progreso": 50,
+          "hijos_cerrados": 3,
+          "pct_progreso": 75,
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12049"
         },
         {
@@ -4185,8 +4263,8 @@
           "asignado": "Michael Albertini González González",
           "revisado_por": "Raul Gonzalez <raul.gonzalez@scisa.com.mx>",
           "total_hijos": 12,
-          "hijos_cerrados": 4,
-          "pct_progreso": 33,
+          "hijos_cerrados": 5,
+          "pct_progreso": 42,
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12632"
         },
         {
@@ -4205,7 +4283,7 @@
         {
           "id": 12850,
           "titulo": "SCISA_03507",
-          "estado": "In Progress",
+          "estado": "On Hold",
           "fecha_inicio": "2026-12-21",
           "fecha_objetivo": "2027-01-15",
           "asignado": "Carlos Arturo Saldivar Morales",
@@ -4676,14 +4754,14 @@
         {
           "id": 12830,
           "titulo": "SCISA_03313_Creación de Pipelines",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-16",
           "fecha_objetivo": "2026-12-18",
           "asignado": "Mauricio Gonzalez",
           "revisado_por": "Brandon Ruiz <brandon.ruiz@scisa.com.mx>",
           "total_hijos": 1,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/Monitor_Prices/_workitems/edit/12830"
         }
       ]
@@ -6287,7 +6365,7 @@
   ],
   "resumen_global": {
     "total_proyectos": 42,
-    "total_epics": 467
+    "total_epics": 473
   },
   "notas": [
     "Generado por script (REST API de Azure DevOps), sin LLM.",
