@@ -4049,7 +4049,29 @@ function enviosRowHTML(r, faltaEnReal){
 // la columna "Backlog" del Excel (o, si no hay backlog capturado, por match heurístico cliente+versión).
 function ticketsParaEnvio(row){
   const epic = matchEpicParaEnvio(row);
-  return epic ? (epic.total_hijos ?? null) : null;
+  if(!epic) return null;
+  const corte = ticketsAlCorteEnvio(row, epic);
+  return corte ? corte.total : (epic.total_hijos ?? null);
+}
+
+// Tickets que YA existían en el backlog cuando se mandó ESE envío (fecha_creacion <= fecha_envio).
+// Varias versiones de una familia (ej. BANCREA 4.11.8, 4.11.8.1, ...) suelen compartir el mismo
+// Backlog: sin este corte todas mostraban el total de hoy. Regresa null si falta la fecha de envío
+// o la fecha de creación de algún hijo (JSON generado antes de guardarla) -> se usa el total actual.
+function ticketsAlCorteEnvio(row, epic){
+  const fecha = (row.fecha_envio||'').toString().slice(0,10);
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(fecha)) return null;
+  const hijos = (epic.hijos && epic.hijos.length ? epic.hijos : (EPIC_CHILDREN_MAP[epic.id] || [])).filter(h=>h.estado!=='Removed');
+  if(hijos.length){
+    if(!hijos.every(h=>h.fecha_creacion)) return null;
+    const enCorte = hijos.filter(h=> h.fecha_creacion <= fecha);
+    return { total: enCorte.length, hijos: enCorte };
+  }
+  // Backlog que resuelve a una Feature sin lista de hijos embebida: solo trae sus fechas.
+  if(Array.isArray(epic.hijos_creacion) && epic.hijos_creacion.length && epic.hijos_creacion.every(Boolean)){
+    return { total: epic.hijos_creacion.filter(f=> f <= fecha).length, hijos: null };
+  }
+  return null;
 }
 
 // Tickets de una familia (raíz + sus patches, ej. ACTINVER 2.14.0 + 2.14.0.1): suma los
@@ -4094,7 +4116,8 @@ function ticketsTipoParaEnvio(row){
   // Si el Backlog resolvió a una Feature hija (caso "Epic -> Feature -> Bug/Task"), sus
   // propios hijos vienen embebidos en epic.hijos (ver findEpicById); si resolvió a un
   // Epic real, se usan los hijos de EPIC_CHILDREN_MAP[epic.id] como siempre.
-  const hijos = (epic.hijos && epic.hijos.length ? epic.hijos : (EPIC_CHILDREN_MAP[epic.id] || [])).filter(h=>h.estado!=='Removed');
+  const corte = ticketsAlCorteEnvio(row, epic);
+  const hijos = corte && corte.hijos ? corte.hijos : (epic.hijos && epic.hijos.length ? epic.hijos : (EPIC_CHILDREN_MAP[epic.id] || [])).filter(h=>h.estado!=='Removed');
   if(!hijos.length) return null;
   const counts = {};
   hijos.forEach(h=>{ const t = h.tipo || 'Otro'; counts[t] = (counts[t]||0)+1; });
