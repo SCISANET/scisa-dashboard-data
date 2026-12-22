@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:04:52.553Z",
+  "generated_at": "2026-12-22T15:09:57.972Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -2349,7 +2349,13 @@
           "asignado": "José Celestino",
           "horas": 8,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/11965",
-          "total_hijos": 0,
+          "related": [
+            12918
+          ],
+          "bugs_reincidencia": [
+            12918
+          ],
+          "total_hijos": 1,
           "hijos_cerrados": 0
         },
         {
@@ -2379,6 +2385,21 @@
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/11967",
           "total_hijos": 0,
           "hijos_cerrados": 0
+        },
+        {
+          "id": 12918,
+          "titulo": "[BUG] SIGLONET - Monitor de Precios: el TC Base Venta en 0 o negativo se sustituye por el TC Base Compra (homologar con BanBajío)",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-22",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-23",
+          "asignado": "José Celestino",
+          "horas": 6,
+          "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12918",
+          "related": [
+            11965
+          ]
         }
       ]
     },
@@ -3113,9 +3134,9 @@
           "id": 12872,
           "titulo": "[BUG] SIGLONET - Reporte Utilidad por Promotor no agrupa por promotor ni filtra por sucursal",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-21",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-21",
           "fecha_objetivo": "2026-12-23",
           "asignado": "Michelle Ramirez",
           "horas": 6,
@@ -5942,9 +5963,9 @@
           "id": 12810,
           "titulo": "[BUG-SIGLONET-PENDIENTE DE DEFINICIÓN] - Liquidación SWIFT - pacs.008: la dirección del ordenante no incluye la clave del país",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-21",
-          "fecha_fin": "2026-12-18",
+          "fecha_fin": "2026-12-22",
           "fecha_objetivo": "2026-12-17",
           "asignado": "Enrique Chávez",
           "horas": 1,
@@ -6120,11 +6141,11 @@
         },
         {
           "id": 12870,
-          "titulo": "[BUG-SIGLONET-PENDIENTE DE DEFINICIÓN] - Tesorería - Ejecutar Pagos: solo debe mostrar instrucciones de liquidación SPEI y Banco en el Extranjero",
+          "titulo": "[BUG-SIGLONET] - Tesorería - Ejecutar Pagos solo SPEI/Extranjero y Liquidación de Operaciones para clientes COMI e INT",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Committed",
           "fecha_inicio": "2026-12-21",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-22",
           "fecha_objetivo": "2026-12-22",
           "asignado": "Isaid Arena",
           "horas": 1,
@@ -7859,8 +7880,8 @@
           "id": 12884,
           "titulo": "[RF-01] - Recepción y lectura de los pips de la operación",
           "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-12-22",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-21",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-22",
           "asignado": "Axel Miguel Arcos Guerrero",
@@ -10800,13 +10821,25 @@
           "id": 12882,
           "titulo": "TRANSFINT: la columna 27 (Tipo de identificador de la institución) se genera con 1 (CASFIM) cuando la columna 6 es 1 (Nacional)",
           "tipo": "Bug",
-          "estado": "New",
+          "estado": "In Progress",
           "fecha_inicio": "2026-12-21",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-21",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "horas": 2,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12882"
+        },
+        {
+          "id": 12917,
+          "titulo": "TRANSFINT: las columnas 21 y 22 (tipo e identificador de cliente extranjero) se generan también para personas morales y con documentos no marcados como originales",
+          "tipo": "Bug",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-21",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-21",
+          "asignado": "Andy Roberto Mesta Gonzalez",
+          "horas": 2,
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12917"
         }
       ]
     },
@@ -11580,9 +11613,9 @@
           "id": 11997,
           "titulo": "SCISA_03456",
           "tipo": "Epic",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-21",
-          "fecha_fin": "2026-12-18",
+          "fecha_fin": "2026-12-22",
           "fecha_objetivo": "2026-11-25",
           "asignado": "Astrid Ovalle",
           "horas": null,
@@ -11972,9 +12005,9 @@
           "id": 12785,
           "titulo": "Evitar cobros duplicados cuando falla el registro de movimientos en bitácora",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Committed",
           "fecha_inicio": "2026-12-15",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-21",
           "fecha_objetivo": "2026-12-21",
           "asignado": "José Celestino",
           "horas": 1,
@@ -11996,9 +12029,9 @@
           "id": 12844,
           "titulo": "Optimizacion Liquidacion de Operaciones",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Committed",
           "fecha_inicio": "2026-12-17",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-21",
           "fecha_objetivo": "2026-12-21",
           "asignado": "Axel Miguel Arcos Guerrero",
           "horas": 16,
@@ -17972,7 +18005,7 @@
             12867
           ],
           "total_hijos": 3,
-          "hijos_cerrados": 1
+          "hijos_cerrados": 2
         }
       ]
     },
@@ -18280,7 +18313,7 @@
           "id": 12639,
           "titulo": "[RF-06] - Mensaje funcional homologado al usuario",
           "tipo": "Feature",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-16",
           "fecha_fin": "2026-12-21",
           "fecha_objetivo": "2026-12-18",
