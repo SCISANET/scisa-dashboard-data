@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:05:43.120Z",
+  "generated_at": "2026-12-22T22:00:24.881Z",
   "envios": [
     {
       "cliente": "BANCREA",
@@ -8,11 +8,11 @@
       "fecha_envio": "2026-12-22",
       "producto": "SmartTradeFixEngine",
       "ruta_artifact": "https://scisa.visualstudio.com/Monitor_Prices/_artifacts/feed/FixEngine/UPack/fixengine-smarttrade/overview/0.1.0-202612220006",
-      "backlog": null,
+      "backlog": "https://scisa.visualstudio.com/BANCREA_GIT/_workitems/edit/12070/",
       "pipe": "true",
       "pestana": "FixEngine",
       "justificacion": "",
-      "proyecto_azure": ""
+      "proyecto_azure": "BANCREA_GIT"
     },
     {
       "cliente": "BASE",
@@ -214,6 +214,19 @@
       "ambiente_cliente": "QA",
       "version": "2.5.0",
       "fecha_envio": "2026-12-21",
+      "producto": "Siglo",
+      "ruta_artifact": null,
+      "backlog": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/11886",
+      "pipe": "false",
+      "pestana": "Banco BASE",
+      "justificacion": "❌ Error detectado por Cliente",
+      "proyecto_azure": "BancoBase_GIT"
+    },
+    {
+      "cliente": "BASE",
+      "ambiente_cliente": "QA",
+      "version": "2.5.1 20261222",
+      "fecha_envio": "2026-12-22",
       "producto": "Siglo",
       "ruta_artifact": null,
       "backlog": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/11886",
@@ -589,19 +602,6 @@
     {
       "cliente": "ACTINVER",
       "ambiente_cliente": "QA",
-      "version": "2.14.0-202612071648",
-      "fecha_envio": "2026-12-07",
-      "producto": "SigloPLD",
-      "ruta_artifact": "https://scisa.visualstudio.com/PLDNET_Actinver/_artifacts/feed/PLD_ACTINVER_PROD/UPack/pld-release/overview/2.14.0-202612071648",
-      "backlog": null,
-      "pipe": "true",
-      "pestana": "Actinver PLD",
-      "justificacion": "",
-      "proyecto_azure": ""
-    },
-    {
-      "cliente": "ACTINVER",
-      "ambiente_cliente": "QA",
       "version": "2.14.0",
       "fecha_envio": "2026-11-27",
       "producto": "SigloPLD",
@@ -788,11 +788,11 @@
       "fecha_envio": "2026-12-07",
       "producto": "SigloPLD",
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_artifacts/feed/PLD_BANCREA_PROD/UPack/pld-release/overview/4.14.5-202612071732",
-      "backlog": null,
+      "backlog": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12533/",
       "pipe": "true",
       "pestana": "Bancrea PLD",
       "justificacion": "",
-      "proyecto_azure": ""
+      "proyecto_azure": "PLDNet Bancrea"
     },
     {
       "cliente": "BANCREA",
@@ -801,11 +801,11 @@
       "fecha_envio": "2026-12-07",
       "producto": "SigloPLD",
       "ruta_artifact": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_artifacts/feed/PLD_BANCREA_PROD/UPack/pld-release/overview/4.14.4-202612071907",
-      "backlog": null,
+      "backlog": "https://scisa.visualstudio.com/PLDNet%20Bancrea/_workitems/edit/12528/",
       "pipe": "true",
       "pestana": "Bancrea PLD",
       "justificacion": "",
-      "proyecto_azure": ""
+      "proyecto_azure": "PLDNet Bancrea"
     },
     {
       "cliente": "BANCREA",
@@ -2192,11 +2192,11 @@
       "fecha_envio": "2026-07-17",
       "producto": "WebServices CB",
       "ruta_artifact": "https://scisa.visualstudio.com/ACTINVER_GIT/_git/SIGLO_CB_WS?version=GBreleases%2Fv1.12.0",
-      "backlog": null,
+      "backlog": "https://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/11723/\nhttps://scisa.visualstudio.com/ACTINVER_GIT/_workitems/edit/12019/",
       "pipe": "false",
       "pestana": "Actinver Siglo",
       "justificacion": "",
-      "proyecto_azure": ""
+      "proyecto_azure": "ACTINVER_GIT"
     },
     {
       "cliente": "ACTINVER",
@@ -3254,28 +3254,28 @@
     {
       "cliente": "BAJIO",
       "ambiente_cliente": "QA",
-      "version": "3.12.112-202612101521",
+      "version": "3.12.111-202612101521",
       "fecha_envio": "2026-12-10",
       "producto": "SIGLONET",
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_artifacts/feed/BAJIO_SIGLONET_Dev/UPack/siglonet/overview/3.12.112-202612101521",
-      "backlog": null,
+      "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12725",
       "pipe": "true",
       "pestana": "Bajio Siglo",
-      "justificacion": "",
-      "proyecto_azure": ""
+      "justificacion": "⚠️ Error Productivo, no versión | ❌ Error detectado por Cliente",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "BAJIO",
       "ambiente_cliente": "QA",
-      "version": "2.4.15-202612101534",
+      "version": "2.4.13-202612101534",
       "fecha_envio": "2026-12-10",
       "producto": "BBFX",
       "ruta_artifact": "https://scisa.visualstudio.com/BANBAJIO_GIT/_artifacts/feed/BAJIO_BBFX_Dev/UPack/bbfx/overview/2.4.15-202612101534",
-      "backlog": null,
+      "backlog": "https://scisa.visualstudio.com/BANBAJIO_GIT/_workitems/edit/12849",
       "pipe": "true",
       "pestana": "Bajio Siglo",
-      "justificacion": "",
-      "proyecto_azure": ""
+      "justificacion": "⚠️ Error Productivo, no versión | ❌ Error detectado por Cliente",
+      "proyecto_azure": "BANBAJIO_GIT"
     },
     {
       "cliente": "MIFEL",
@@ -3917,19 +3917,6 @@
     {
       "cliente": "MIFEL",
       "ambiente_cliente": "Desarrollo",
-      "version": "1.5.1-202611280050",
-      "fecha_envio": "2026-11-28",
-      "producto": "SIGLONET",
-      "ruta_artifact": "https://scisa.visualstudio.com/MIFEL_GIT/_artifacts/feed/MIFEL_Siglonet_QA/UPack/siglonet/overview/1.5.1-202611280050",
-      "backlog": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12441",
-      "pipe": null,
-      "pestana": "MIFEL Siglo",
-      "justificacion": "❌ Error detectado por Cliente",
-      "proyecto_azure": "MIFEL_GIT"
-    },
-    {
-      "cliente": "MIFEL",
-      "ambiente_cliente": "Desarrollo",
       "version": "1.5.1-202611280107",
       "fecha_envio": "2026-11-28",
       "producto": "SIGLONET",
@@ -3943,28 +3930,15 @@
     {
       "cliente": "MIFEL",
       "ambiente_cliente": "Desarrollo",
-      "version": "1.5.1-202612101929",
-      "fecha_envio": "2026-12-10",
-      "producto": "SIGLONET",
-      "ruta_artifact": "https://scisa.visualstudio.com/MIFEL_GIT/_artifacts/feed/MIFEL_Siglonet_QA/UPack/siglonet/overview/1.5.1-202612101929",
-      "backlog": null,
-      "pipe": "true",
-      "pestana": "MIFEL Siglo",
-      "justificacion": "",
-      "proyecto_azure": ""
-    },
-    {
-      "cliente": "MIFEL",
-      "ambiente_cliente": "Desarrollo",
       "version": "1.5.1-202612101947",
       "fecha_envio": "2026-12-10",
       "producto": "SIGLONET",
       "ruta_artifact": "https://scisa.visualstudio.com/MIFEL_GIT/_artifacts/feed/MIFEL_Siglonet_QA/UPack/siglonet/overview/1.5.1-202612101947",
-      "backlog": null,
+      "backlog": "https://scisa.visualstudio.com/MIFEL_GIT/_workitems/edit/12441",
       "pipe": "true",
       "pestana": "MIFEL Siglo",
-      "justificacion": "",
-      "proyecto_azure": ""
+      "justificacion": "❌ Error detectado por Cliente",
+      "proyecto_azure": "MIFEL_GIT"
     },
     {
       "cliente": "PLD SCISA",
@@ -4064,11 +4038,11 @@
       "fecha_envio": "2026-12-15",
       "producto": "SigloPLD",
       "ruta_artifact": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_artifacts/feed/PLD_LTS/UPack/lts_3.21.z/overview/3.21.28-202612152104",
-      "backlog": null,
+      "backlog": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12274",
       "pipe": "true",
       "pestana": "PLD",
-      "justificacion": "",
-      "proyecto_azure": ""
+      "justificacion": "❌ Error detectado por Cliente",
+      "proyecto_azure": "SCISA SIGLO PLDNet"
     },
     {
       "cliente": "Transfer Direct",
@@ -4090,11 +4064,11 @@
       "fecha_envio": "2026-12-17",
       "producto": "PLD NET",
       "ruta_artifact": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_artifacts/feed/PLD_LTS/UPack/lts_3.21.z/overview/3.21.28-202612172248",
-      "backlog": null,
+      "backlog": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12274",
       "pipe": "true",
       "pestana": "PLD",
-      "justificacion": "",
-      "proyecto_azure": ""
+      "justificacion": "❌ Error detectado por Cliente",
+      "proyecto_azure": "SCISA SIGLO PLDNet"
     },
     {
       "cliente": "Bankaool",
@@ -4275,47 +4249,8 @@
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12536/",
       "pipe": "false",
       "pestana": "Bankaool Siglo",
-      "justificacion": "❌ Error detectado por Cliente | ✅ Error detectado en SCISA",
+      "justificacion": "❌ Error detectado por Cliente",
       "proyecto_azure": "BANKAOOL_GIT"
-    },
-    {
-      "cliente": "Bankaool",
-      "ambiente_cliente": "Desarrollo",
-      "version": "1.1.6-202612152040",
-      "fecha_envio": "2026-12-15",
-      "producto": "SIGLONET",
-      "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_artifacts/feed/Bankaool_Siglonet_PROD/UPack/siglonet/overview/1.1.6-202612152040",
-      "backlog": null,
-      "pipe": "true",
-      "pestana": "Bankaool Siglo",
-      "justificacion": "",
-      "proyecto_azure": ""
-    },
-    {
-      "cliente": "Bankaool",
-      "ambiente_cliente": "Desarrollo",
-      "version": "1.1.5-202612152006",
-      "fecha_envio": "2026-12-15",
-      "producto": "SIGLONET",
-      "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_artifacts/feed/Bankaool_Siglonet_PROD/UPack/siglonet/overview/1.1.5-202612152006",
-      "backlog": null,
-      "pipe": "true",
-      "pestana": "Bankaool Siglo",
-      "justificacion": "",
-      "proyecto_azure": ""
-    },
-    {
-      "cliente": "Bankaool",
-      "ambiente_cliente": "Desarrollo",
-      "version": "1.1.4-202612151801",
-      "fecha_envio": "2026-12-15",
-      "producto": "SIGLONET",
-      "ruta_artifact": "Versión",
-      "backlog": null,
-      "pipe": "true",
-      "pestana": "Bankaool Siglo",
-      "justificacion": "",
-      "proyecto_azure": ""
     },
     {
       "cliente": "Bankaool",
