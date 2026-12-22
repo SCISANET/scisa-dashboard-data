@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:04:52.553Z",
+  "generated_at": "2026-12-22T15:09:57.972Z",
   "entregas": [
     {
       "proyecto_azure": "PLDNet Bancrea",
@@ -422,6 +422,17 @@
     {
       "proyecto_azure": "AFIRME_GIT",
       "pipeline": "Code Reviewer",
+      "build_id": 6669,
+      "build_number": "20261221.1",
+      "fecha": "2026-12-21T23:02:31.5503235Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Michelle Ramirez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "AFIRME_GIT",
+      "pipeline": "Code Reviewer",
       "build_id": 6523,
       "build_number": "20261217.1",
       "fecha": "2026-12-17T17:30:57.8149552Z",
@@ -758,6 +769,28 @@
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Samuel Galindo",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6683,
+      "build_number": "20261221.6",
+      "fecha": "2026-12-22T00:21:18.9799176Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Diego Lara",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6682,
+      "build_number": "20261221.5",
+      "fecha": "2026-12-22T00:20:21.7915444Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Diego Lara",
       "artifacts": []
     },
     {
@@ -2127,6 +2160,39 @@
     {
       "proyecto_azure": "BANBAJIO_GIT",
       "pipeline": "CodeReviewer",
+      "build_id": 6690,
+      "build_number": "20261222.1",
+      "fecha": "2026-12-22T14:54:36.223606Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Enrique Chávez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BANBAJIO_GIT",
+      "pipeline": "CodeReviewer",
+      "build_id": 6688,
+      "build_number": "20261221.2",
+      "fecha": "2026-12-22T03:48:18.8051314Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Isaid Arena",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BANBAJIO_GIT",
+      "pipeline": "CodeReviewer",
+      "build_id": 6687,
+      "build_number": "20261221.1",
+      "fecha": "2026-12-22T02:47:46.0523815Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Isaid Arena",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BANBAJIO_GIT",
+      "pipeline": "CodeReviewer",
       "build_id": 6616,
       "build_number": "20261218.4",
       "fecha": "2026-12-18T21:54:07.759214Z",
@@ -2731,7 +2797,7 @@
     }
   ],
   "resumen_global": {
-    "total_entregas": 248
+    "total_entregas": 254
   },
   "notas": [
     "Builds de los ultimos 90 dias (>= 2026-08-20). Generado por script."
