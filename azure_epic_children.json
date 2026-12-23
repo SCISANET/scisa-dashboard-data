@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:05:11.570Z",
+  "generated_at": "2026-12-23T22:05:20.165Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -2600,7 +2600,7 @@
           "hijos_creacion": [
             "2026-12-22"
           ],
-          "hijos_cerrados": 0
+          "hijos_cerrados": 1
         },
         {
           "id": 11966,
@@ -2636,9 +2636,9 @@
           "id": 12918,
           "titulo": "[BUG] SIGLONET - Monitor de Precios: el TC Base Venta en 0 o negativo se sustituye por el TC Base Compra (homologar con BanBajío)",
           "tipo": "Bug",
-          "estado": "New",
+          "estado": "Committed",
           "fecha_inicio": "2026-12-22",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-23",
           "fecha_objetivo": "2026-12-23",
           "fecha_creacion": "2026-12-22",
           "asignado": "José Celestino",
@@ -7044,6 +7044,21 @@
           "asignado": "Isaid Arena",
           "horas": 1,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12870"
+        },
+        {
+          "id": 12953,
+          "titulo": "[FEAT-SIGLONET-3.12.112] - Facturación - Correo de resumen: debe enviarse una sola vez por día cerrado desde un job independiente de la facturación",
+          "tipo": "Feature",
+          "estado": "Committed",
+          "fecha_inicio": "2026-12-23",
+          "fecha_fin": "2026-12-23",
+          "fecha_objetivo": "2026-12-23",
+          "fecha_creacion": "2026-12-23",
+          "asignado": "Isaid Arena",
+          "horas": 1,
+          "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12953",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
         }
       ]
     },
@@ -9016,9 +9031,9 @@
           "id": 12884,
           "titulo": "[RF-01] - Recepción y lectura de los pips de la operación",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Committed",
           "fecha_inicio": "2026-12-21",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-23",
           "fecha_objetivo": "2026-12-22",
           "fecha_creacion": "2026-12-21",
           "asignado": "Axel Miguel Arcos Guerrero",
@@ -13607,6 +13622,11 @@
       ]
     },
     {
+      "epic_id": 12954,
+      "proyecto_azure": "BANKAOOL_GIT",
+      "hijos": []
+    },
+    {
       "epic_id": 10902,
       "proyecto_azure": "BANSI_GIT",
       "hijos": [
@@ -17630,6 +17650,42 @@
           "asignado": "Jesury Garcia",
           "horas": 6,
           "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12368"
+        }
+      ]
+    },
+    {
+      "epic_id": 12948,
+      "proyecto_azure": "PLDNet Bancrea",
+      "hijos": [
+        {
+          "id": 12949,
+          "titulo": "ENERO_2027",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-23",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-01-31",
+          "fecha_creacion": "2026-12-23",
+          "asignado": "Vicente",
+          "horas": 1,
+          "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12949",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12952,
+          "titulo": "DICIEMBRE_2026",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-23",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-31",
+          "fecha_creacion": "2026-12-23",
+          "asignado": "Vicente",
+          "horas": 1,
+          "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12952",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
         }
       ]
     },
