@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:05:00.579Z",
+  "generated_at": "2026-12-23T15:13:55.288Z",
   "entregas": [
     {
       "proyecto_azure": "PLDNet Bancrea",
@@ -813,6 +813,28 @@
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Samuel Galindo",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "PLD_Release",
+      "build_id": 6744,
+      "build_number": "20261222.2",
+      "fecha": "2026-12-23T00:54:22.2857266Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Axel Miguel Arcos Guerrero",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "PLD_Release",
+      "build_id": 6738,
+      "build_number": "20261222.1",
+      "fecha": "2026-12-22T23:37:26.5703157Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Axel Miguel Arcos Guerrero",
       "artifacts": []
     },
     {
@@ -2852,7 +2874,7 @@
     }
   ],
   "resumen_global": {
-    "total_entregas": 259
+    "total_entregas": 261
   },
   "notas": [
     "Builds de los ultimos 90 dias (>= 2026-08-20). Generado por script."
