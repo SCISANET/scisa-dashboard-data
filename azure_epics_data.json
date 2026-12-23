@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:13:55.288Z",
+  "generated_at": "2026-12-23T18:05:11.570Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -459,6 +459,19 @@
           "hijos_cerrados": 4,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12596"
+        },
+        {
+          "id": 12943,
+          "titulo": "V.3.10.7",
+          "estado": "New",
+          "fecha_inicio": "2026-12-23",
+          "fecha_objetivo": "2026-12-28",
+          "asignado": "José Carlos Valdez",
+          "revisado_por": "German Hernandez <german.hernandez@scisa.com.mx>",
+          "total_hijos": 0,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/ACTINVER_GIT/_workitems/edit/12943"
         }
       ]
     },
@@ -1931,9 +1944,9 @@
           "fecha_objetivo": "2026-11-30",
           "asignado": "Hervey Moreno",
           "revisado_por": "Hervey Moreno <hervey.moreno@scisa.com.mx>",
-          "total_hijos": 2,
+          "total_hijos": 3,
           "hijos_cerrados": 2,
-          "pct_progreso": 100,
+          "pct_progreso": 67,
           "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12577"
         },
         {
@@ -2542,8 +2555,8 @@
           "asignado": "Mauricio Gonzalez",
           "revisado_por": "Brandon Ruiz <brandon.ruiz@scisa.com.mx>",
           "total_hijos": 2,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "hijos_cerrados": 2,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BURSAMETRICA_GIT/_workitems/edit/12925"
         }
       ]
@@ -3779,9 +3792,9 @@
         {
           "id": 9814,
           "titulo": "SCISA_3047_Bolsa600Horas",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-11-27",
-          "fecha_objetivo": null,
+          "fecha_objetivo": "2026-12-23",
           "asignado": "Orlando Ruben De la Rosa Garcia",
           "revisado_por": "Uriel Peralta Lopez <uriel.peralta@scisa.com.mx>",
           "total_hijos": 21,
@@ -3909,7 +3922,7 @@
         {
           "id": 12629,
           "titulo": "V.2.13.5.desarrollo",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-07",
           "fecha_objetivo": "2026-12-09",
           "asignado": "Jairo Jahir Chavarria Maldonado",
@@ -3922,15 +3935,28 @@
         {
           "id": 12881,
           "titulo": "V.2.13.5",
-          "estado": "New",
-          "fecha_inicio": "2026-12-21",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-23",
           "fecha_objetivo": "2026-12-24",
           "asignado": "Jairo Jahir Chavarria Maldonado",
           "revisado_por": "Nancy Altamirano <nancy.altamirano@scisa.com.mx>",
-          "total_hijos": 1,
+          "total_hijos": 2,
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12881"
+        },
+        {
+          "id": 12944,
+          "titulo": "v2.14.1",
+          "estado": "New",
+          "fecha_inicio": "2026-12-23",
+          "fecha_objetivo": "2026-12-30",
+          "asignado": "Jairo Jahir Chavarria Maldonado",
+          "revisado_por": "Orlando Ruben De la Rosa Garcia <orlando.garcia@scisa.com.mx>",
+          "total_hijos": 1,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12944"
         }
       ]
     },
@@ -6365,7 +6391,7 @@
   ],
   "resumen_global": {
     "total_proyectos": 42,
-    "total_epics": 473
+    "total_epics": 475
   },
   "notas": [
     "Generado por script (REST API de Azure DevOps), sin LLM.",
