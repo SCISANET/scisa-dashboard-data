@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:05:11.570Z",
+  "generated_at": "2026-12-23T22:05:20.165Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -513,8 +513,8 @@
           "asignado": "José Celestino",
           "revisado_por": "Nayeli Hernandez <nayeli.hernandez@scisa.com.mx>",
           "total_hijos": 10,
-          "hijos_cerrados": 9,
-          "pct_progreso": 90,
+          "hijos_cerrados": 10,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/11958"
         },
         {
@@ -933,9 +933,9 @@
           "fecha_objetivo": "2027-01-08",
           "asignado": "Isaid Arena",
           "revisado_por": "Isaid Arena <isaid.arena@scisa.com.mx>",
-          "total_hijos": 15,
-          "hijos_cerrados": 14,
-          "pct_progreso": 93,
+          "total_hijos": 16,
+          "hijos_cerrados": 15,
+          "pct_progreso": 94,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12725"
         },
         {
@@ -1433,8 +1433,8 @@
           "asignado": "Claudia Loya",
           "revisado_por": "Rosa Lopez <rosa.lopez@scisa.com.mx>",
           "total_hijos": 4,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "hijos_cerrados": 1,
+          "pct_progreso": 25,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12875"
         }
       ]
@@ -2383,6 +2383,19 @@
           "hijos_cerrados": 15,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12920"
+        },
+        {
+          "id": 12954,
+          "titulo": "SCISA_03535",
+          "estado": "New",
+          "fecha_inicio": "2026-12-29",
+          "fecha_objetivo": "2027-01-14",
+          "asignado": "José Celestino",
+          "revisado_por": "Raul Ponce <raul.ponce@scisa.com.mx>",
+          "total_hijos": 0,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12954"
         }
       ]
     },
@@ -2549,7 +2562,7 @@
         {
           "id": 12925,
           "titulo": "SCISA_03313_Creación de Pipelines",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-22",
           "fecha_objetivo": "2026-12-24",
           "asignado": "Mauricio Gonzalez",
@@ -3640,6 +3653,19 @@
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12876"
+        },
+        {
+          "id": 12948,
+          "titulo": "SOPORTE_PLD",
+          "estado": "New",
+          "fecha_inicio": "2026-12-23",
+          "fecha_objetivo": "2027-12-31",
+          "asignado": "Vicente",
+          "revisado_por": "Vicente <vicente.baxin@scisa.com.mx>",
+          "total_hijos": 2,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/PLDNet%20Bancrea/_workitems/edit/12948"
         }
       ]
     },
@@ -6391,7 +6417,7 @@
   ],
   "resumen_global": {
     "total_proyectos": 42,
-    "total_epics": 475
+    "total_epics": 477
   },
   "notas": [
     "Generado por script (REST API de Azure DevOps), sin LLM.",
