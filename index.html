@@ -1596,7 +1596,10 @@ function initEpicFilters(){
   const selL = document.getElementById('epLider');
   lideres.forEach(l=>{ const o=document.createElement('option'); o.value=l; o.textContent=l; selL.appendChild(o); });
   const asignados = [...new Set(allEpicsFlat().map(e=>e.asignado).filter(Boolean))].sort();
-  epDdAsignado = makeCheckboxDropdown(document.getElementById('epAsignado'), asignados.map(a=>({value:a,label:a})), {onChange: renderEpics});
+  // "Asignado" incluye también a quien tiene tickets hijos del Epic (ej. Axel Arcos solo aparece
+  // en hijos, nunca como asignado del Epic, y no salía en el combo).
+  const asignadosConHijos = [...new Set(allEpicsFlat().flatMap(e=>[e.asignado, ...(EPIC_CHILDREN_MAP[e.id]||[]).map(h=>h.asignado)]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es'));
+  epDdAsignado = makeCheckboxDropdown(document.getElementById('epAsignado'), asignadosConHijos.map(a=>({value:a,label:a})), {onChange: renderEpics});
   epDdDev = makeCheckboxDropdown(document.getElementById('epDev'), asignados.map(a=>({value:a,label:a})), {onChange: renderEpics});
 
   const MESES_NOMBRES_EP = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
@@ -1838,7 +1841,7 @@ function renderEpics(){
     }
     if(proy!=='__all__' && e.proyecto_azure!==proy) return false;
     if(estado!=='__all__' && e.estado!==estado) return false;
-    if(asignadosSel.length && !asignadosSel.includes(e.asignado)) return false;
+    if(asignadosSel.length && !asignadosSel.includes(e.asignado) && !(EPIC_CHILDREN_MAP[e.id]||[]).some(h=>asignadosSel.includes(h.asignado))) return false;
     if(lider!=='__all__' && e.lider!==lider) return false;
     if(devSel.length && !devSel.includes(e.asignado)) return false;
     if(q && !(String(e.id).includes(q) || (e.titulo||'').toLowerCase().includes(q) || e.proyecto_azure.toLowerCase().includes(q))) return false;
@@ -1994,6 +1997,7 @@ function expandirSoporteView(v){
         fecha_cambio_estado: r[13] || null,
         parent_id: r[14] == null ? null : r[14],
         horas: r[15] == null ? null : r[15],
+        dba: r[16] || null,
         url: (v.u && v.u[r[0]]) || (v.org + encodeURIComponent(proyecto) + '/_workitems/edit/' + r[0]),
       };
     }),
@@ -2036,9 +2040,12 @@ async function refreshEntregas(btn){
   finally { if(btn){ btn.disabled = false; btn.textContent = '↻ Actualizar datos'; } }
 }
 
+// (2026-12-23) A petición del usuario, Vista Soporte no muestra tickets de estas personas.
+const SOPORTE_EXCLUIDOS = ['gerardo rendon', 'monica barajas'];
 function soporteTicketsBase(){
   return (TICKETS_SOPORTE && TICKETS_SOPORTE.tickets || [])
-    .filter(t=> TIPOS_SOPORTE.includes(t.tipo) && ESTADOS_SOPORTE.includes(t.estado) && t.asignado);
+    .filter(t=> TIPOS_SOPORTE.includes(t.tipo) && ESTADOS_SOPORTE.includes(t.estado) && t.asignado
+      && !SOPORTE_EXCLUIDOS.includes(normalize(t.asignado)));
 }
 
 function initEntregasFilters(){
@@ -2129,7 +2136,10 @@ function renderSoporteEpics(){
   // Epics de versión en producción cuyo título empieza "V."/"v,"/"v#" (ej. PLDNET_Actinver
   // #12537) — allVersionEpicsFlat() ya separa justo ese patrón. Mismas columnas/datos que
   // Vista Proyectos (EPICS_DATA + EPIC_CHILDREN_MAP).
-  const sinEpic = tickets.filter(t=>t.tipo!=='Epic' && !t.epic_id);
+  // (2026-12-23) Si el Epic del ticket NO es de versión (ej. Epic de proyecto SCISA_0#####), no
+  // tiene tabla aquí: va a "Tickets sin Epic" para que no se cuente en "Tickets en vista" sin aparecer.
+  const idsEpicsVersion = new Set(EPICS_DATA ? allVersionEpicsFlat(true).map(e=>e.id) : []);
+  const sinEpic = tickets.filter(t=>t.tipo!=='Epic' && (!t.epic_id || !idsEpicsVersion.has(t.epic_id)));
   // "Reviewed By" (Microsoft.VSTS.Common.ReviewedBy) es el campo que de verdad llenan a mano en
   // estos Epics de versión — azure_tickets_soporte.json ya lo trae como "revisor" por ticket
   // (refresh_tickets_soporte.js); azure_epic_reviewers.json es para los Epics de proyecto
@@ -2195,7 +2205,7 @@ function renderSoporteEpics(){
     </section>
     <section style="margin-top:20px;">
       <h2>Tickets sin Epic</h2>
-      <p class="hint">${fmtN(sinEpic.length)} resultado(s). Features, Bugs y Tasks abiertos que no cuelgan de ningún Epic.</p>
+      <p class="hint">${fmtN(sinEpic.length)} resultado(s). Features, Bugs y Tasks abiertos que no cuelgan de un Epic de versión (incluye los de Epics de proyecto SCISA_0#####).</p>
       <div class="card table-wrap">
         <table id="tblSoporte"><thead><tr>
           <th class="sortable" data-k="proyecto_azure">Proyecto</th>
@@ -2213,6 +2223,19 @@ function renderSoporteEpics(){
 
   try{ fillSoporteEpicsTable(epicsProduccion); }catch(e){ console.error('tabla epics soporte', e); }
   try{ fillSoporteTicketsTable(sinEpic); }catch(e){ console.error('tabla tickets sin epic', e); }
+}
+
+// DBA Support (campo Custom.DBASupport de Azure): solo en Bugs y solo si viene lleno.
+// Las filas hijas salen de azure_epic_children.json (sin ese campo), así que se busca por id
+// en los tickets de Soporte.
+function dbaSupportHtml(c){
+  if(!c || c.tipo!=='Bug') return '';
+  let dba = c.dba;
+  if(!dba && TICKETS_SOPORTE && TICKETS_SOPORTE.tickets){
+    const t = TICKETS_SOPORTE.tickets.find(x=>x.id===c.id);
+    dba = t && t.dba;
+  }
+  return dba ? `<div class="muted" style="font-size:11px;">DBA: ${dba}</div>` : '';
 }
 
 let soporteEpicSort = {k:'estado', dir:1};
@@ -2252,7 +2275,7 @@ function fillSoporteEpicsTable(epics){
             <td>${c.estado||'—'}</td>
             <td>${c.fecha_inicio||(c.fecha_creacion?c.fecha_creacion.slice(0,10):'')||'<span class="muted">—</span>'}</td>
             <td>${(c.fecha_objetivo||'').slice(0,10)||'<span class="muted">—</span>'}</td>
-            <td>${c.asignado||'<span class="muted">sin asignar</span>'}</td>
+            <td>${c.asignado||'<span class="muted">sin asignar</span>'}${dbaSupportHtml(c)}</td>
             <td class="num">${c.horas!=null ? fmtN(c.horas,1) : '<span class="muted">—</span>'}</td>
           </tr>`;
         const usados = new Set();
@@ -2327,7 +2350,7 @@ function fillSoporteTicketsTable(tickets){
         <td>${t.fecha_creacion ? t.fecha_creacion.slice(0,10) : '<span class="muted">—</span>'}</td>
         <td>${t.fecha_objetivo ? t.fecha_objetivo.slice(0,10) : '<span class="muted">—</span>'}</td>
         <td><span class="pill ${tiempo.cls}">${tiempo.txt}</span></td>
-        <td>${t.asignado || '<span class="muted">sin asignar</span>'}</td>
+        <td>${t.asignado || '<span class="muted">sin asignar</span>'}${dbaSupportHtml(t)}</td>
         <td class="num">${t.dias_en_estado!=null ? fmtN(t.dias_en_estado)+' d' : '<span class="muted">—</span>'}</td>
       </tr>`;
     }).join('') || '<tr><td colspan=8 class="empty">Sin tickets registrados</td></tr>';
@@ -2521,7 +2544,9 @@ function renderMetAnalisis(){
   // revisor en el mes, no debe cambiar según qué se esté filtrando a la vista).
   const creditosMap = metAnalisisCreditosLookup(metAnalisisCreditosPorMes(todas));
 
-  const recursos = [...new Set(todas.map(a=>a.recurso).filter(Boolean))].sort();
+  // Recurso: "Equipo Astrid" agrupa a sus analistas; el resto sale individual en el combo.
+  const enAstrid = r => metEnEquipo((r||'').replace(/./g,' '), 'Astrid');
+  const recursos = [...new Set(todas.map(a=>a.recurso).filter(Boolean))].filter(r=>!enAstrid(r)).sort();
   const proyectos = [...new Set(todas.map(a=>a.proyecto).filter(Boolean))].sort();
   const anios = [...new Set(todas.map(a=>(a.fecha||'').slice(0,4)).filter(Boolean))].sort();
   const meses = [...new Set(todas.map(a=>(a.fecha||'').slice(5,7)).filter(Boolean))].sort();
@@ -2531,7 +2556,7 @@ function renderMetAnalisis(){
     <div class="filters" style="margin-bottom:14px;">
       <button class="btn" onclick="refreshMetAnalisis(this)">↻ Actualizar datos</button>
       <div class="field"><label for="maRecurso">Recurso</label>
-        <select id="maRecurso"><option value="__all__">Todos</option>${recursos.map(r=>`<option value="${r}">${r}</option>`).join('')}</select>
+        <select id="maRecurso"><option value="__all__">Todos</option><option value="__eq_Astrid__">Equipo Astrid</option>${recursos.map(r=>`<option value="${r}">${r}</option>`).join('')}</select>
       </div>
       <div class="field"><label for="maProyecto">Proyecto</label>
         <input list="maDlProyectos" id="maProyecto" placeholder="Todos" style="min-width:160px;"><datalist id="maDlProyectos">${proyectos.map(p=>`<option value="${p}">`).join('')}</datalist>
@@ -2559,7 +2584,8 @@ function renderMetAnalisis(){
     const selAnios = metAnDdAnio.getSelected();
     const selMeses = metAnDdMes.getSelected();
     const auditorias = todas.filter(a=>{
-      if(fRecurso!=='__all__' && a.recurso!==fRecurso) return false;
+      if(fRecurso==='__eq_Astrid__'){ if(!enAstrid(a.recurso)) return false; }
+      else if(fRecurso!=='__all__' && a.recurso!==fRecurso) return false;
       if(fProyecto && !(a.proyecto||'').toLowerCase().includes(fProyecto)) return false;
       if(selAnios.length && !selAnios.includes((a.fecha||'').slice(0,4))) return false;
       if(selMeses.length && !selMeses.includes((a.fecha||'').slice(5,7))) return false;
@@ -4290,7 +4316,7 @@ function initMetricasFilters(){
     <div class="filters" style="margin-bottom:14px;">
       <div class="field"><label>Año</label><div id="fMetAnio"></div></div>
       <div class="field"><label>Mes</label><div id="fMetMes"></div></div>
-      <div class="field"><label for="fMetDev">Desarrollador</label><input list="dlMetDev" id="fMetDev" placeholder="Nombre…"><datalist id="dlMetDev"></datalist></div>
+      <div class="field"><label for="fMetDev">Equipo</label><select id="fMetDev"><option value="">Todos</option><option value="Antonio">Equipo Antonio</option><option value="Isaid">Equipo Isaid</option><option value="Alexandro">Equipo Alexandro</option></select></div>
       <button class="btn" id="metBtnReset">Limpiar</button>
       <button class="btn" onclick="refreshMetricas(this)">↻ Actualizar datos</button>
       <button class="btn" onclick="openCatalogoErroresModal()">📋 Catálogo de créditos</button>
@@ -4304,11 +4330,7 @@ function initMetricasFilters(){
   ddMetAnio = makeCheckboxDropdown(document.getElementById('fMetAnio'), anioItems.length?anioItems:[{value:hoy.slice(0,4), label:hoy.slice(0,4)}], { defaultSelected:[hoy.slice(0,4)], onChange: renderMetricas });
   ddMetMes = makeCheckboxDropdown(document.getElementById('fMetMes'), mesItems, { defaultSelected:[], onChange: renderMetricas });
 
-  const dlDev = document.getElementById('dlMetDev');
-  [...new Set([...hallazgos.map(h=>h.autor), ...prsRoster.map(p=>p.autor)].filter(Boolean))].sort().forEach(a=>{
-    const o=document.createElement('option'); o.value=a; dlDev.appendChild(o);
-  });
-  document.getElementById('fMetDev').addEventListener('input', renderMetricas);
+  document.getElementById('fMetDev').addEventListener('change', renderMetricas);
   document.getElementById('metBtnReset').addEventListener('click', ()=>{
     document.getElementById('fMetDev').value='';
     ddMetAnio.setSelected([hoy.slice(0,4)]);
@@ -4573,13 +4595,27 @@ function metAgregarPorAutor(hallazgos, prs){
   .map((a,idx,arr)=>({ ...a, percentil_peor_equipo: arr.length>1 ? Math.round(((idx+1)/arr.length)*100) : 100 }));
 }
 
+// Equipos de desarrollo (Vista Métricas Code). Cada integrante = palabras que deben aparecer
+// en el autor (sin acentos/mayúsculas).
+const MET_EQUIPOS = {
+  Antonio: ['hervey moreno','jesury garcia','andy mesta','jose emiliano','jose carlos valdez','eduar hernandez','mauricio gonzalez','neidy hernandez'],
+  Isaid: ['angel doria','diego lara','carlos saldivar','michelle ramirez','claudia loya','axel arcos','gael flores'],
+  Astrid: ['nayeli hernandez','rosa lopez','raul ponce','jesus martinez','orlando rosa'],
+  Alexandro: ['enrique chavez','emilio graterol','jairo chavarria','michael albertini']
+};
+function metNorm(t){ return (t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase(); }
+function metEnEquipo(autor, eq){
+  const a = metNorm(autor);
+  return (MET_EQUIPOS[eq]||[]).some(k => k.split(' ').every(w => a.includes(w)));
+}
+
 function renderMetricas(){
   const d = METRICAS_DATA || {};
   const todos = d.hallazgos || [];
   const todosPrs = d.prs || [];
   const aniosSel = ddMetAnio ? ddMetAnio.getSelected() : [];
   const mesesSel = ddMetMes ? ddMetMes.getSelected() : [];
-  const devQ = (document.getElementById('fMetDev')?.value||'').trim().toLowerCase();
+  const devQ = document.getElementById('fMetDev')?.value||'';
   const aniosAll = ddMetAnio ? ddMetAnio.allValues() : [];
   const mesesAll = ddMetMes ? ddMetMes.allValues() : [];
   const anios = aniosSel.length ? aniosSel : aniosAll;
@@ -4594,12 +4630,12 @@ function renderMetricas(){
 
   const filtrados = todos.filter(h=>{
     if(periodoSet.size && h.mes && !periodoSet.has(h.mes)) return false;
-    if(devQ && !(h.autor||'').toLowerCase().includes(devQ)) return false;
+    if(devQ && !metEnEquipo(h.autor, devQ)) return false;
     return true;
   });
   const prsFiltrados = todosPrs.filter(p=>{
     if(periodoSet.size && p.mes && !periodoSet.has(p.mes)) return false;
-    if(devQ && !(p.autor||'').toLowerCase().includes(devQ)) return false;
+    if(devQ && !metEnEquipo(p.autor, devQ)) return false;
     return true;
   });
 
