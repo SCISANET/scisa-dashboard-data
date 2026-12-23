@@ -2472,12 +2472,18 @@ const METANALISIS_CATS = [
 // escala en Fibonacci (x1, x1, x2, x3, x5, x8...) — a la 3a reprobada del mes se marca "Propenso".
 // Un intento que sí puede enviarse no resta nada.
 const METANALISIS_CREDITO_FALLO = 10;
+// Los créditos son del ANALISTA (recurso), no del revisor (que es la IA): igual que Dev usa el autor del PR.
+function metAnalisisPersona(a){
+  const r = String(a.recurso||'').trim();
+  if(!r) return 'Sin recurso';
+  return r.replace(/[._]+/g,' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\b\w/g,c=>c.toUpperCase());
+}
 function fibN(n){ let a=1,b=1; for(let i=1;i<n;i++){ [a,b]=[b,a+b]; } return a; }
 function metAnalisisCreditosPorMes(auditorias){
   const porClave = {}; // mes|revisor -> {mes, revisor, creditos, fallos, propenso}
   [...auditorias].sort((a,b)=>(a.fecha||'').localeCompare(b.fecha||'')).forEach(a=>{
     const mes = (a.fecha||'').slice(0,7);
-    const revisor = a.revisor || 'Sin revisor';
+    const revisor = metAnalisisPersona(a);
     if(!mes) return;
     const clave = mes+'|'+revisor;
     if(!porClave[clave]) porClave[clave] = {mes, revisor, creditos:100, fallos:0, propenso:false};
@@ -2528,7 +2534,10 @@ function renderMetAnalisis(){
   // que un cambio de fórmula no requiera reprocesar los datos ya guardados.
   const todas = (d.auditorias || []).map((a,i)=>{
     const calc = metAnalisisCalcula(a);
-    return {...a, calificacion: calc.calificacion, puede_enviarse: calc.puedeEnviarse};
+    // Unifica el nombre del recurso (p.ej. "raul.ponce" -> "Raul Ponce") con la lista del Equipo Astrid.
+    const rn = metNorm((a.recurso||'').split('.').join(' '));
+    const canon = MET_NOMBRES_ASTRID.find(n => metNorm(n).split(' ').filter(w=>w.length>2).every(w=>rn.includes(w)));
+    return {...a, recurso: canon || a.recurso, calificacion: calc.calificacion, puede_enviarse: calc.puedeEnviarse};
   });
   // Intento: n-ésima vez que se corre comparaDetalle para el mismo proyecto+ticket, en orden
   // de fecha (1 = primera corrida). Así se puede ver "sacó 40, se corrigió, sacó 60..." hasta
@@ -2544,7 +2553,9 @@ function renderMetAnalisis(){
   // revisor en el mes, no debe cambiar según qué se esté filtrando a la vista).
   const creditosMap = metAnalisisCreditosLookup(metAnalisisCreditosPorMes(todas));
 
-  const recursos = [...new Set(todas.map(a=>a.recurso).filter(Boolean))].sort();
+  // Recurso: "Equipo Astrid" agrupa a sus analistas; el resto sale individual en el combo.
+  const enAstrid = r => metEnEquipo((r||'').split('.').join(' '), 'Astrid');
+  const recursos = [...new Set(todas.map(a=>a.recurso).filter(Boolean))].filter(r=>!enAstrid(r)).sort();
   const proyectos = [...new Set(todas.map(a=>a.proyecto).filter(Boolean))].sort();
   const anios = [...new Set(todas.map(a=>(a.fecha||'').slice(0,4)).filter(Boolean))].sort();
   const meses = [...new Set(todas.map(a=>(a.fecha||'').slice(5,7)).filter(Boolean))].sort();
@@ -2554,7 +2565,7 @@ function renderMetAnalisis(){
     <div class="filters" style="margin-bottom:14px;">
       <button class="btn" onclick="refreshMetAnalisis(this)">↻ Actualizar datos</button>
       <div class="field"><label for="maRecurso">Recurso</label>
-        <select id="maRecurso"><option value="__all__">Todos</option>${recursos.map(r=>`<option value="${r}">${r}</option>`).join('')}</select>
+        <select id="maRecurso"><option value="__all__">Todos</option><option value="__eq_Astrid__">Equipo Astrid</option>${recursos.map(r=>`<option value="${r}">${r}</option>`).join('')}</select>
       </div>
       <div class="field"><label for="maProyecto">Proyecto</label>
         <input list="maDlProyectos" id="maProyecto" placeholder="Todos" style="min-width:160px;"><datalist id="maDlProyectos">${proyectos.map(p=>`<option value="${p}">`).join('')}</datalist>
@@ -2582,7 +2593,8 @@ function renderMetAnalisis(){
     const selAnios = metAnDdAnio.getSelected();
     const selMeses = metAnDdMes.getSelected();
     const auditorias = todas.filter(a=>{
-      if(fRecurso!=='__all__' && a.recurso!==fRecurso) return false;
+      if(fRecurso==='__eq_Astrid__'){ if(!enAstrid(a.recurso)) return false; }
+      else if(fRecurso!=='__all__' && a.recurso!==fRecurso) return false;
       if(fProyecto && !(a.proyecto||'').toLowerCase().includes(fProyecto)) return false;
       if(selAnios.length && !selAnios.includes((a.fecha||'').slice(0,4))) return false;
       if(selMeses.length && !selMeses.includes((a.fecha||'').slice(5,7))) return false;
@@ -2596,6 +2608,7 @@ function renderMetAnalisis(){
     const ultimoPorProyecto = {};
     auditorias.forEach(a=>{ const clave=(a.proyecto||'')+'|'+(a.ticket_code||''); if(!ultimoPorProyecto[clave] || a.intento > ultimoPorProyecto[clave].intento) ultimoPorProyecto[clave]=a; });
     const proyectosBloqueados = Object.values(ultimoPorProyecto).filter(a=>!a.puede_enviarse).length;
+    const necesitanCap = new Set(auditorias.map(a=>{ const c = creditosMap[(a.fecha||'').slice(0,7)+'|'+metAnalisisPersona(a)]; return c && c.creditos_mes < 60 ? c.mes+'|'+c.revisor : null; }).filter(Boolean)).size;
 
     document.getElementById('maAppBody').innerHTML = `
       <div class="kpis">
@@ -2603,6 +2616,7 @@ function renderMetAnalisis(){
         <div class="kpi"><div class="v">${califProm ?? '—'}</div><div class="l">Calificación promedio del grupo</div></div>
         <div class="kpi flag"><div class="v">${fmtN(proyectosBloqueados)}</div><div class="l">Proyectos sin poder enviarse (último intento)</div></div>
         <div class="kpi flag"><div class="v">${fmtN(noEnviables)}</div><div class="l">Intentos reprobados (de ${fmtN(n)})</div></div>
+        <div class="kpi flag"><div class="v">${fmtN(necesitanCap)}</div><div class="l">Necesitan capacitación (&lt;60 créditos)</div></div>
       </div>
       <section>
         <h2>Historial de auditorías / intentos (comparaDetalle)</h2>
@@ -2622,7 +2636,7 @@ function renderMetAnalisis(){
             <th class="num">Dif.</th>
             <th class="num">Incoh.</th>
             <th class="num">RF faltantes</th>
-            <th class="num" title="Créditos del revisor ese mes calendario (100 al arrancar, no se acumulan entre meses)">Créditos (mes)</th>
+            <th class="num" title="Créditos del analista ese mes calendario (menos de 60 = Necesita capacitación) (100 al arrancar, no se acumulan entre meses)">Créditos (mes)</th>
           </tr></thead><tbody></tbody></table>
         </div>
       </section>
@@ -2738,7 +2752,7 @@ function fillMetAnalisisTable(auditorias, creditosMap){
       const id = a.proyecto + '_' + (a.ticket_code||'');
       const expanded = metAnalisisExpanded.has(id);
       const mes = (a.fecha||'').slice(0,7);
-      const cred = creditosMap[mes+'|'+(a.revisor||'Sin revisor')];
+      const cred = creditosMap[mes+'|'+metAnalisisPersona(a)];
       let detailRow = '';
       if(expanded){
         const historialHTML = a._historial.map((h,i)=>`
@@ -2766,7 +2780,7 @@ function fillMetAnalisisTable(auditorias, creditosMap){
         <td class="num" style="cursor:pointer;" onclick="showMetAnalisisCategoria('diferencias','Diferencias')">${fmtN(a.diferencias||0)}</td>
         <td class="num" style="cursor:pointer;" onclick="showMetAnalisisCategoria('incoherencias','Incoherencias')">${fmtN(a.incoherencias||0)}</td>
         <td class="num" style="cursor:pointer;" onclick="showMetAnalisisCategoria('rf_faltantes','RFs faltantes')">${fmtN(a.rf_faltantes||0)}</td>
-        <td class="num">${cred ? cred.creditos_mes + (cred.propenso_mes ? ' <span class="pill crit" title="3+ intentos reprobados este mes">⚠</span>' : '') : '<span class="muted">—</span>'}</td>
+        <td class="num">${cred ? cred.creditos_mes + (cred.propenso_mes ? ' <span class="pill crit" title="3+ intentos reprobados este mes">⚠</span>' : '') + (cred.creditos_mes < 60 ? ' <span class="pill crit">Necesita capacitación</span>' : '') : '<span class="muted">—</span>'}</td>
       </tr>${detailRow}`;
     }).join('') || '<tr><td colspan=14 class="empty">Todavía no hay auditorías registradas en analisis.csv</td></tr>';
     tbody.querySelectorAll('.met-an-expand-btn').forEach(btn=>{
@@ -4336,6 +4350,16 @@ function initMetricasFilters(){
   });
 }
 
+// Estatus de Métricas Dev por créditos del mes (regla del usuario).
+function metNivelCreditos(c){
+  if(c < 60) return {txt:'Necesita capacitación', cls:'crit'};
+  if(c < 70) return {txt:'Requiere atención', cls:'crit'};
+  if(c < 80) return {txt:'Requiere observación', cls:'progress'};
+  if(c < 90) return {txt:'Puede mejorar', cls:'new'};
+  return {txt:'🏆 Código ejemplar', cls:'done'};
+}
+function metNivelPill(n){ return n ? `<span class="pill ${n.cls}">${n.txt}</span>` : '<span class="muted">—</span>'; }
+
 function atencionPill(atencion){
   if(atencion==='critico') return '<span class="pill crit">Necesita capacitación</span>';
   if(atencion==='seguimiento') return '<span class="pill progress">En seguimiento</span>';
@@ -4551,6 +4575,25 @@ const MET_AREA_CAPACITACION = {
 };
 function metAreaCapacitacion(cat){ return MET_AREA_CAPACITACION[cat] || null; }
 
+// Mensaje simple para el subgrid Top 5: "Necesita capacitación: cometió N errores en <tema>".
+const MET_TEMA_SIMPLE = {
+  try_catch_faltante:'try/catch', catch_vacio:'try/catch', catch_generico:'try/catch', excepciones:'try/catch',
+  null:'validación de null', null_sin_validar:'validación de null', posible_null_object:'validación de null',
+  no_changelog_summary:'changelog', changelog_sin_ticket:'changelog', changelog_version:'changelog', changelog_ticket_ajeno:'changelog',
+  inconsistencia_ticket:'redacción de tickets', mala_gramatica:'redacción',
+  sql:'SQL', sql_sin_parametrizar:'SQL', transaccion_incompleta:'transacciones SQL', sin_paginacion:'paginación',
+  bug_logico:'lógica de negocio', credenciales_hardcoded:'seguridad (credenciales)', no_lock:'concurrencia',
+  validacion_parametros:'validación de parámetros', recurso_sin_dispose:'liberar recursos (using/Dispose)',
+  codigo_duplicado:'código duplicado', sin_prueba:'pruebas unitarias', codigo_muerto:'código muerto',
+  magic_number:'números mágicos', puntos_y_coma:'sintaxis/estilo',
+  concurrencia:'concurrencia', async:'concurrencia', magic_values:'números mágicos', dry:'código duplicado',
+  limites:'valores límite', dependencias:'dependencias', solid:'principios SOLID',
+};
+function metTemaSimple(cat){ return MET_TEMA_SIMPLE[cat] || 'estándar de código'; }
+function metMensajeSimple(cat, n){
+  return `Necesita capacitación: cometió ${n} error${n===1?'':'es'} en ${metTemaSimple(cat)}`;
+}
+
 function metAgregarPorAutor(hallazgos, prs){
   const porAutor = {};
   (prs||[]).forEach(p=>{
@@ -4558,6 +4601,9 @@ function metAgregarPorAutor(hallazgos, prs){
     if(!porAutor[autor]) porAutor[autor] = { autor, hallazgos:0, bugs:0, posiblesBugs:0, estandar:0, sugerencias:0, puntos:0, prs:new Set(), categorias:{}, top:[], resueltosSinCorregir:0, complejidades:{} };
     const a = porAutor[autor];
     a.prs.add(`${p.repo}#${p.pr}`);
+    a.conc = a.conc || {};
+    if(p.concordancia && p.concordancia!=='N/A') a.conc[`${p.repo}#${p.pr}`] = p.concordancia;
+    if(/^(parcial|no)$/i.test(String(p.concordancia||'').trim())){ a.concMal = a.concMal || {}; a.concMal[`${p.repo}#${p.pr}`] = p; }
     if(p.complejidad) a.complejidades[p.complejidad] = (a.complejidades[p.complejidad]||0)+1;
   });
   hallazgos.forEach(h=>{
@@ -4569,8 +4615,14 @@ function metAgregarPorAutor(hallazgos, prs){
     if(metCuentaParaPenalizacion(h)) a.puntos += metPesoDe(h);
     if(h.tipo==='bug') a.bugs++; else if(h.tipo==='posible_bug') a.posiblesBugs++; else if(h.tipo==='estandar') a.estandar++; else a.sugerencias++;
     if(h.resuelto_sin_corregir) a.resueltosSinCorregir++;
+    if(h.wontfix) a.wontfix = (a.wontfix||0)+1;
+    if(String(h.preexistente||'').toLowerCase()==='si') a.preexistentes = (a.preexistentes||0)+1;
+    if(h.wontfix_sin_justificar) a.wontfixSinJust = (a.wontfixSinJust||0)+1;
     const area = metAreaCapacitacion(h.categoria);
     if(area) a.categorias[area] = (a.categorias[area]||0)+1;
+    const tema = metTemaSimple(h.categoria);
+    a.temas = a.temas || {};
+    a.temas[tema] = (a.temas[tema]||0)+1;
     a.top.push({...h, peso:metPesoDe(h)});
   });
   return Object.values(porAutor).map(a=>{
@@ -4586,7 +4638,12 @@ function metAgregarPorAutor(hallazgos, prs){
       dificultad: metDificultadPorComplejidad(a.complejidades) || metDificultad(a.puntos/numPrs),
       categoria_mas_frecuente: categoriaTop ? categoriaTop[0] : null,
       resueltos_sin_corregir: a.resueltosSinCorregir,
-      top5: a.top.sort((x,y)=>y.peso-x.peso).slice(0,5),
+      wontfix: a.wontfix||0, wontfix_sin_justificar: a.wontfixSinJust||0,
+      preexistentes: a.preexistentes||0,
+      conc_detalle: Object.values(a.concMal||{}).sort((x,y)=>String(y.fecha||'').localeCompare(String(x.fecha||''))),
+      ...(()=>{ const v = Object.values(a.conc||{}); const si = v.filter(x=>/^s[ií]$/i.test(x)).length; const no = v.filter(x=>/^no$/i.test(x)).length;
+        return { conc_total: v.length, conc_si: si, conc_parcial: v.length-si-no, conc_no: no, conc_pct: v.length ? Math.round(si*100/v.length) : null }; })(),
+      top5: a.top.sort((x,y)=>y.peso-x.peso).slice(0,5).map(h=>({...h, mensaje_simple: metMensajeSimple(h.categoria, (a.temas||{})[metTemaSimple(h.categoria)]||1)})),
     };
   }).sort((x,y)=>x.calificacion-y.calificacion)
   .map((a,idx,arr)=>({ ...a, percentil_peor_equipo: arr.length>1 ? Math.round(((idx+1)/arr.length)*100) : 100 }));
@@ -4597,8 +4654,10 @@ function metAgregarPorAutor(hallazgos, prs){
 const MET_EQUIPOS = {
   Antonio: ['hervey moreno','jesury garcia','andy mesta','jose emiliano','jose carlos valdez','eduar hernandez','mauricio gonzalez','neidy hernandez'],
   Isaid: ['angel doria','diego lara','carlos saldivar','michelle ramirez','claudia loya','axel arcos','gael flores'],
+  Astrid: ['nayeli hernandez','rosa lopez','raul ponce','jesus martinez','orlando rosa'],
   Alexandro: ['enrique chavez','emilio graterol','jairo chavarria','michael albertini']
 };
+const MET_NOMBRES_ASTRID = ['Nayeli Hernandez','Rosa López','Raul Ponce','Jesus Martinez','Orlando De La Rosa'];
 function metNorm(t){ return (t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase(); }
 function metEnEquipo(autor, eq){
   const a = metNorm(autor);
@@ -4638,8 +4697,18 @@ function renderMetricas(){
   const autores = metAgregarPorAutor(filtrados, prsFiltrados).sort((a,b)=>a.calificacion-b.calificacion);
   const prsPeriodo = new Set(prsFiltrados.map(p=>`${p.repo}#${p.pr}`)).size || new Set(filtrados.map(h=>`${h.repo}#${h.pr}`)).size;
   const califProm = autores.length ? Math.round((autores.reduce((s,a)=>s+a.calificacion,0)/autores.length)*10)/10 : null;
-  const necesitanAtencion = autores.filter(a=>a.atencion!=='ok').length;
+  // Regla del usuario: con menos de 60 créditos en el mes mostrado -> "Necesita capacitación".
+  autores.forEach(a=>{
+    const ag = METRICAS_GLOBAL_AUTOR(a.autor) || {};
+    const m = mesObjetivo ? (ag.serie_mensual||[]).find(x=>x.mes===mesObjetivo) : null;
+    const cred = mesObjetivo ? (m ? m.creditos_mes : 100) : (ag.creditos_mes_actual ?? 100);
+    a._cred = cred;
+    a.nivel = metNivelCreditos(cred);
+  });
+  const necesitanAtencion = autores.filter(a=>a._cred < 80).length;
   const resueltosSinCorregir = filtrados.filter(h=>h.resuelto_sin_corregir).length;
+  const wontfixSinJust = filtrados.filter(h=>h.wontfix_sin_justificar).length;
+  const wontfixTotal = filtrados.filter(h=>h.wontfix).length;
 
   document.getElementById('appMetricasBody').innerHTML = `
     <div class="kpis">
@@ -4647,8 +4716,9 @@ function renderMetricas(){
       <div class="kpi"><div class="v">${fmtN(prsPeriodo)}</div><div class="l">PRs en el periodo</div></div>
       <div class="kpi"><div class="v">${fmtN(autores.length)}</div><div class="l">Autores evaluados</div></div>
       <div class="kpi"><div class="v">${califProm ?? '—'}</div><div class="l">Calificación promedio</div></div>
-      <div class="kpi flag"><div class="v">${fmtN(necesitanAtencion)}</div><div class="l">Necesitan capacitación/seguimiento</div></div>
+      <div class="kpi flag"><div class="v">${fmtN(necesitanAtencion)}</div><div class="l">Con menos de 80 créditos (capacitación, atención u observación)</div></div>
       <div class="kpi flag"><div class="v">${fmtN(resueltosSinCorregir)}</div><div class="l">"Resolved" sin corregir el código</div></div>
+      <div class="kpi flag"><div class="v">${fmtN(wontfixSinJust)}</div><div class="l">Won't fix sin justificar (de ${fmtN(wontfixTotal)} won't fix)</div></div>
     </div>
     <section>
       <h2>Calificación por autor — quién necesita atención</h2>
@@ -4660,8 +4730,9 @@ function renderMetricas(){
           <th class="sortable num" data-k="bugs" title="Solo hallazgos tipo bug (críticos), sin contar posibles bugs">Bugs críticos</th>
           <th class="sortable num" data-k="prs_periodo">PRs</th>
           <th class="sortable" data-k="_fecha_pr" title="Histórico: fecha del PR más reciente que se le revisó, no cambia con el filtro de periodo">Fecha de PR</th>
-          <th class="sortable" data-k="_severidad">Severidad</th>
           <th class="sortable" data-k="_capacitacion" title="Área donde más comete errores en el periodo">Necesita capacitación en</th>
+          <th class="sortable num" data-k="_conc" title="PRs cuyo cambio concuerda con lo que pide su ticket, según el bot (Sí / Parcial / No; no cuenta N/A)">Concordancia con ticket</th>
+          <th class="sortable num" data-k="wontfix_sin_justificar" title="Comentarios del bot marcados Won't fix / By design sin escribir por qué (de total won't fix)">Won't fix sin justificar</th>
           <th class="sortable" data-k="_estatus">Estatus</th>
           <th class="sortable" data-k="_tendencia">Tendencia</th>
           <th class="sortable num" data-k="_creditos" title="100 créditos cada mes, no se acumulan. Cada error descuenta su crédito fijo (ver catálogo), aunque se repita. Si el filtro de periodo deja un solo mes seleccionado, muestra los créditos de ese mes; si no, muestra el mes calendario actual.">Créditos${mesObjetivo ? ` (${mesObjetivo})` : ' (mes)'}</th>        </tr></thead><tbody></tbody></table>
@@ -4670,6 +4741,25 @@ function renderMetricas(){
   `;
 
   try{ fillMetricasAutorTable(autores, mesObjetivo); }catch(e){ console.error('tabla metricas autor', e); }
+}
+
+// Popup: PRs del autor (en el periodo) que no concuerdan del todo con su ticket, con el motivo
+// que dio el bot (concordancia_nota, del cache del bot en SCISA_Metricas).
+function openMetConcordanciaModal(a){
+  const el = metModalEl();
+  const esc = t => String(t||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  el.querySelector('#metModalTitle').textContent = `PRs que no concuerdan con su ticket — ${a.autor}`;
+  const filas = a.conc_detalle.map(p=>`<tr>
+      <td>${esc(String(p.fecha||'').slice(0,10))}</td>
+      <td>${esc(String(p.repo||'').replace('_GIT',''))}</td>
+      <td>#${esc(p.pr)}</td>
+      <td>${esc(p.tickets)||'<span class="muted">—</span>'}</td>
+      <td><span class="pill ${/^no$/i.test(p.concordancia)?'crit':'progress'}">${esc(p.concordancia)}</span>${p.epic_ok==='no'?' <span class="pill crit">Epic incorrecto</span>':''}</td>
+      <td>${p.concordancia_nota ? esc(p.concordancia_nota) : '<span class="muted">El bot no dejó el motivo para este PR</span>'}</td>
+    </tr>`).join('');
+  el.querySelector('#metModalBody').innerHTML = `<p class="hint">${a.conc_si} de ${a.conc_total} PR(s) del periodo concuerdan por completo con su ticket. Estos son los que no:</p>
+    <div class="table-wrap"><table><thead><tr><th>Fecha</th><th>Repo</th><th>PR</th><th>Ticket(s)</th><th>Concordancia</th><th>Qué estuvo mal</th></tr></thead><tbody>${filas}</tbody></table></div>`;
+  el.hidden = false;
 }
 
 function fillMetricasAutorTable(autores, mesObjetivo){
@@ -4682,7 +4772,8 @@ function fillMetricasAutorTable(autores, mesObjetivo){
     a._fecha_pr = ag.ultima_fecha_pr || '';
     a._severidad = ORD_SEV[a.dificultad && a.dificultad.txt] || 0;
     a._capacitacion = a.categoria_mas_frecuente || '';
-    a._estatus = ORD_EST[a.atencion] || 1;
+    a._estatus = a._cred ?? 100;
+    a._conc = a.conc_pct ?? 101;
     a._tendencia = ORD_TEN[ag.tendencia] || 2;
     a._creditos = mesObjetivo ? (m ? m.creditos_mes : 100) : (ag.creditos_mes_actual ?? 100);
   });
@@ -4701,7 +4792,7 @@ function fillMetricasAutorTable(autores, mesObjetivo){
       const mesCreditos = mesObjetivo
         ? { creditos: mesDelAutor ? mesDelAutor.creditos_mes : 100, propenso: mesDelAutor ? mesDelAutor.propenso_mes : false, categoriasPropensas: mesDelAutor ? mesDelAutor.categorias_propensas_mes : [] }
         : { creditos: ag.creditos_mes_actual ?? 100, propenso: ag.propenso, categoriasPropensas: ag.categorias_propensas_mes_actual };
-      const top5Row = expanded ? `<tr class="epic-detail-row"><td colspan="11" style="background:var(--surface-2); padding:12px 14px;">
+      const top5Row = expanded ? `<tr class="epic-detail-row"><td colspan="12" style="background:var(--surface-2); padding:12px 14px;">
           <div style="font-size:12px; margin-bottom:10px; background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:10px 14px;">
             <strong>Recomendación de capacitación:</strong> ${ag.recomendacion || 'Sin datos suficientes.'}
             ${ag.promedio_iteraciones_por_pr ? ` <span class="muted">· Promedio de ${ag.promedio_iteraciones_por_pr} iteración(es) de revisión por PR (histórico)</span>` : ''}
@@ -4713,12 +4804,12 @@ function fillMetricasAutorTable(autores, mesObjetivo){
                 <td>${h.fecha||'—'}</td>
                 <td>${(h.repo||'').replace('_GIT','')}</td>
                 <td>#${h.pr||'—'}</td>
-                <td><span class="pill ${h.tipo==='bug'?'crit':h.tipo==='posible_bug'?'progress':h.tipo==='estandar'?'new':''}">${h.tipo||'—'}</span></td>
+                <td><span class="pill ${h.tipo==='bug'?'crit':h.tipo==='posible_bug'?'progress':h.tipo==='estandar'?'new':''}">${h.tipo||'—'}</span>${String(h.preexistente||'').toLowerCase()==='si' ? ' <span class="pill new" title="Ya existía antes del PR; no resta">Preexistente</span>' : ''}</td>
                 <td>${h.categoria||'<span class="muted">—</span>'}</td>
                 <td>${h.archivo||'—'}</td>
                 <td>${h.linea||'—'}</td>
-                <td>${h.mensaje||''}</td>
-                <td>${h.resuelto_sin_corregir ? '<span class="pill crit">Resolved sin corregir</span>' : (h.estado_comentario ? `<span class="muted">${h.estado_comentario}</span>` : '<span class="muted">—</span>')}</td>
+                <td title="${String(h.mensaje||'').replace(/"/g,'&quot;')}">${h.mensaje_simple||''}</td>
+                <td>${h.wontfix ? (h.wontfix_sin_justificar ? '<span class="pill crit">Won&#39;t fix sin justificar</span>' : `<span class="pill progress" title="${String(h.wontfix_justificacion||'').replace(/"/g,'&quot;')}">Won't fix justificado</span><div class="muted" style="font-size:11px;">${h.wontfix_justificacion||''}</div>`) : h.resuelto_sin_corregir ? '<span class="pill crit">Resolved sin corregir</span>' : (h.estado_comentario ? `<span class="muted">${h.estado_comentario}</span>` : '<span class="muted">—</span>')}</td>
               </tr>`).join('') || '<tr><td colspan=9 class="empty">Sin hallazgos en el periodo</td></tr>'}
             </tbody></table>
           </div>
@@ -4730,19 +4821,28 @@ function fillMetricasAutorTable(autores, mesObjetivo){
         <td class="num">${fmtN(a.bugs)}</td>
         <td class="num">${fmtN(a.prs_periodo)}</td>
         <td>${ag.ultima_fecha_pr || '<span class="muted">—</span>'}</td>
-        <td><span class="pill ${a.dificultad.cls}">${a.dificultad.txt}</span></td>
         <td>${a.categoria_mas_frecuente || '<span class="muted">—</span>'}</td>
-        <td>${atencionPill(a.atencion)}</td>
+        <td class="num met-conc-cell" data-autor-c="${encodeURIComponent(a.autor)}" style="${(a.conc_detalle||[]).length?'cursor:pointer; text-decoration:underline dotted;':''}" title="Sí ${a.conc_si} · Parcial ${a.conc_parcial} · No ${a.conc_no}${(a.conc_detalle||[]).length?' — clic para ver cuáles no concuerdan':''}">${a.conc_total ? `<span class="pill ${a.conc_pct<50?'crit':a.conc_pct<80?'progress':'done'}">${a.conc_pct}%</span><span class="muted"> ${a.conc_si}/${a.conc_total}</span>${a.conc_no?` <span class="pill crit">${a.conc_no} no</span>`:''}` : '<span class="muted">—</span>'}</td>
+        <td class="num">${a.wontfix_sin_justificar ? `<span class="pill crit">${a.wontfix_sin_justificar}</span>` : '0'}<span class="muted"> / ${a.wontfix||0}</span></td>
+        <td>${metNivelPill(a.nivel)}</td>
         <td><button type="button" class="btn met-tendencia-btn" data-autor-t="${encodeURIComponent(a.autor)}" style="font-size:11px; padding:2px 8px;">${tendenciaIcono(ag.tendencia)} Ver gráfica</button></td>
         <td class="num"${mesCreditos.creditos<0?' style="color:var(--crit,#d03b3b); font-weight:700;"':''}>${mesCreditos.creditos}</td>
       </tr>${top5Row}`;
-    }).join('') || '<tr><td colspan=11 class="empty">Sin hallazgos registrados en este periodo</td></tr>';
+    }).join('') || '<tr><td colspan=12 class="empty">Sin hallazgos registrados en este periodo</td></tr>';
     tbody.querySelectorAll('.met-expand-btn').forEach(btn=>{
       btn.addEventListener('click', e=>{
         e.stopPropagation();
         const autor = decodeURIComponent(btn.dataset.autorE);
         if(metricasExpanded.has(autor)) metricasExpanded.delete(autor); else metricasExpanded.add(autor);
         draw();
+      });
+    });
+    tbody.querySelectorAll('.met-conc-cell').forEach(td=>{
+      td.addEventListener('click', e=>{
+        e.stopPropagation();
+        const autor = decodeURIComponent(td.dataset.autorC);
+        const a = autores.find(x=>x.autor===autor);
+        if(a && (a.conc_detalle||[]).length) openMetConcordanciaModal(a);
       });
     });
     tbody.querySelectorAll('.met-tendencia-btn').forEach(btn=>{
