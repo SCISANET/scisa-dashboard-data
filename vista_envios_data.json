@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:09:01.769Z",
+  "generated_at": "2026-12-23T18:00:25.951Z",
   "envios": [
     {
       "cliente": "BANCREA",
@@ -4060,7 +4060,7 @@
     {
       "cliente": "PLD SCISA",
       "ambiente_cliente": "LTS",
-      "version": "04.07",
+      "version": "4.0.7",
       "fecha_envio": "2026-12-22",
       "producto": "SigloPLD",
       "ruta_artifact": null,
@@ -4364,7 +4364,7 @@
       "producto": "SigloNet",
       "ruta_artifact": null,
       "backlog": "Task 9944: Habilitar opción Plantillas de Correo",
-      "pipe": null,
+      "pipe": "false",
       "pestana": "Bursametrica Siglo",
       "justificacion": "",
       "proyecto_azure": "BURSAMETRICA_GIT"
@@ -4377,7 +4377,7 @@
       "producto": "SigloNet",
       "ruta_artifact": "https://scisa.visualstudio.com/BURSAMETRICA_GIT/_artifacts/feed/Bursametrica_Siglonet_QA/UPack/siglonet/overview/2.9.11",
       "backlog": "Bug 10097: Habilitar Monitor de Divisas",
-      "pipe": null,
+      "pipe": "false",
       "pestana": "Bursametrica Siglo",
       "justificacion": "",
       "proyecto_azure": "BANCREA_GIT"
@@ -4390,7 +4390,7 @@
       "producto": "sigloNet",
       "ruta_artifact": null,
       "backlog": "https://scisa.visualstudio.com/BURSAMETRICA_GIT/_sprints/backlog/BURSAMETRICA_GIT%20Team/BURSAMETRICA_GIT/SCISA_MAR_26",
-      "pipe": null,
+      "pipe": "false",
       "pestana": "Bursametrica Siglo",
       "justificacion": "",
       "proyecto_azure": ""
@@ -4403,7 +4403,7 @@
       "producto": "SigloNet",
       "ruta_artifact": null,
       "backlog": "Bug 10903: Error al completar operación, relacionado a estatus nuevo 5 - Por Autorizar / Completar",
-      "pipe": null,
+      "pipe": "false",
       "pestana": "Bursametrica Siglo",
       "justificacion": "",
       "proyecto_azure": "BURSAMETRICA_GIT"
@@ -4416,7 +4416,7 @@
       "producto": "SigloNet",
       "ruta_artifact": null,
       "backlog": "https://scisa.visualstudio.com/BURSAMETRICA_GIT/_workitems/edit/12839",
-      "pipe": null,
+      "pipe": "false",
       "pestana": "Bursametrica Siglo",
       "justificacion": "🏭 Producción | ❌ Error detectado por Cliente",
       "proyecto_azure": "BURSAMETRICA_GIT"
