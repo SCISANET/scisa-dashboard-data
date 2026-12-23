@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:13:55.288Z",
+  "generated_at": "2026-12-23T18:05:11.570Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -210,6 +210,12 @@
       "proyecto_azure": "ACTINVER_GIT",
       "lider_nombre": "Brandon Ruiz",
       "lider_email": "brandon.ruiz@scisa.com.mx"
+    },
+    {
+      "epic_id": 12943,
+      "proyecto_azure": "ACTINVER_GIT",
+      "lider_nombre": "German Hernandez",
+      "lider_email": "german.hernandez@scisa.com.mx"
     },
     {
       "epic_id": 11595,
@@ -1782,6 +1788,12 @@
       "proyecto_azure": "PLDNET_Actinver",
       "lider_nombre": "Nancy Altamirano",
       "lider_email": "nancy.altamirano@scisa.com.mx"
+    },
+    {
+      "epic_id": 12944,
+      "proyecto_azure": "PLDNET_Actinver",
+      "lider_nombre": "Orlando Ruben De la Rosa Garcia",
+      "lider_email": "orlando.garcia@scisa.com.mx"
     },
     {
       "epic_id": 6824,
