@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:05:11.570Z",
+  "generated_at": "2026-12-23T22:05:20.165Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -1088,6 +1088,12 @@
       "lider_email": "andy.mesta@scisa.com.mx"
     },
     {
+      "epic_id": 12954,
+      "proyecto_azure": "BANKAOOL_GIT",
+      "lider_nombre": "Raul Ponce",
+      "lider_email": "raul.ponce@scisa.com.mx"
+    },
+    {
       "epic_id": 10902,
       "proyecto_azure": "BANSI_GIT",
       "lider_nombre": "Monica Barajas",
@@ -1647,6 +1653,12 @@
     },
     {
       "epic_id": 12876,
+      "proyecto_azure": "PLDNet Bancrea",
+      "lider_nombre": "Vicente",
+      "lider_email": "vicente.baxin@scisa.com.mx"
+    },
+    {
+      "epic_id": 12948,
       "proyecto_azure": "PLDNet Bancrea",
       "lider_nombre": "Vicente",
       "lider_email": "vicente.baxin@scisa.com.mx"
