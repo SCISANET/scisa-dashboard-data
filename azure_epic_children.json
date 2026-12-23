@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:13:55.288Z",
+  "generated_at": "2026-12-23T18:05:11.570Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -2436,6 +2436,11 @@
           "hijos_cerrados": 0
         }
       ]
+    },
+    {
+      "epic_id": 12943,
+      "proyecto_azure": "ACTINVER_GIT",
+      "hijos": []
     },
     {
       "epic_id": 11595,
@@ -10944,6 +10949,19 @@
       "proyecto_azure": "BANCREA_GIT",
       "hijos": [
         {
+          "id": 12362,
+          "titulo": "Referencia en Swift con Caracteres especiales-Opcionales",
+          "tipo": "Bug",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-23",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-11-17",
+          "fecha_creacion": "2026-11-05",
+          "asignado": "Andy Roberto Mesta Gonzalez",
+          "horas": 4,
+          "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12362"
+        },
+        {
           "id": 12532,
           "titulo": "Múltiples clicks en guardar en sección de Siglo > Parámetros en pantalla de Clientes, hacen que se dupliquen los parámetros en CatParameterSiglo",
           "tipo": "Bug",
@@ -14065,9 +14083,9 @@
           "id": 12926,
           "titulo": "Agregar y ejecutar pipelines Bursametrica - Envíos Excel - master",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-22",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-23",
           "fecha_objetivo": "2026-12-23",
           "fecha_creacion": "2026-12-22",
           "asignado": "Mauricio Gonzalez",
@@ -14080,9 +14098,9 @@
           "id": 12927,
           "titulo": "Agregar y ejecutar pipelines Bursametrica - Envíos Excel - v2.9.19",
           "tipo": "Feature",
-          "estado": "New",
+          "estado": "Done",
           "fecha_inicio": "2026-12-23",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-23",
           "fecha_objetivo": "2026-12-24",
           "fecha_creacion": "2026-12-22",
           "asignado": "Mauricio Gonzalez",
@@ -18909,6 +18927,38 @@
           "asignado": "Jairo Jahir Chavarria Maldonado",
           "horas": 21,
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12737"
+        },
+        {
+          "id": 12928,
+          "titulo": "Tarea FIX (job 105): procesar primero la divisa USD al importar tipos de cambio",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-22",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-31",
+          "fecha_creacion": "2026-12-22",
+          "asignado": "Jairo Jahir Chavarria Maldonado",
+          "horas": 8,
+          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12928"
+        }
+      ]
+    },
+    {
+      "epic_id": 12944,
+      "proyecto_azure": "PLDNET_Actinver",
+      "hijos": [
+        {
+          "id": 12945,
+          "titulo": "CORPLD-13352 (Reporte TIF: el folio consecutivo del archivo FTI no coincide con el de la tabla - RF-01)",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-23",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-28",
+          "fecha_creacion": "2026-12-23",
+          "asignado": "Jairo Jahir Chavarria Maldonado",
+          "horas": 2,
+          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12945"
         }
       ]
     },
@@ -20476,8 +20526,8 @@
           "id": 12837,
           "titulo": "V.4.0.8",
           "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-12-16",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-23",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-25",
           "fecha_creacion": "2026-12-16",
