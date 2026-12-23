@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:05:00.579Z",
+  "generated_at": "2026-12-23T15:13:55.288Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -1414,8 +1414,8 @@
         {
           "id": 12875,
           "titulo": "SCISA_03550",
-          "estado": "New",
-          "fecha_inicio": "2026-12-21",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-22",
           "fecha_objetivo": "2027-01-19",
           "asignado": "Claudia Loya",
           "revisado_por": "Rosa Lopez <rosa.lopez@scisa.com.mx>",
@@ -2191,7 +2191,7 @@
         {
           "id": 12255,
           "titulo": "SCISA_03496",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-01",
           "fecha_objetivo": "2026-12-10",
           "asignado": "Astrid Ovalle",
@@ -2353,9 +2353,9 @@
           "fecha_objetivo": "2026-12-18",
           "asignado": "José Celestino",
           "revisado_por": "Misael Sebastián Sarmiento <misael.sarmiento@scisa.com.mx>",
-          "total_hijos": 4,
+          "total_hijos": 5,
           "hijos_cerrados": 2,
-          "pct_progreso": 50,
+          "pct_progreso": 40,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12820"
         },
         {
@@ -2410,7 +2410,7 @@
           "fecha_objetivo": "2026-12-30",
           "asignado": "Rosa Lopez",
           "revisado_por": "Rosa Lopez <rosa.lopez@scisa.com.mx>",
-          "total_hijos": 0,
+          "total_hijos": 9,
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/BANSI_GIT/_workitems/edit/12929"
@@ -4263,8 +4263,8 @@
           "asignado": "Michael Albertini González González",
           "revisado_por": "Raul Gonzalez <raul.gonzalez@scisa.com.mx>",
           "total_hijos": 12,
-          "hijos_cerrados": 5,
-          "pct_progreso": 42,
+          "hijos_cerrados": 6,
+          "pct_progreso": 50,
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12632"
         },
         {
