@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:13:55.288Z",
+  "generated_at": "2026-12-23T18:05:11.570Z",
   "entregas": [
     {
       "proyecto_azure": "PLDNet Bancrea",
@@ -813,6 +813,17 @@
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Samuel Galindo",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "CodeReviewer",
+      "build_id": 6748,
+      "build_number": "20261223.1",
+      "fecha": "2026-12-23T15:55:17.1555138Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Diego Lara",
       "artifacts": []
     },
     {
@@ -1939,6 +1950,39 @@
     },
     {
       "proyecto_azure": "BancoBase_GIT",
+      "pipeline": "Scisa.FxEngine.App (195)",
+      "build_id": 6752,
+      "build_number": "20261223.1",
+      "fecha": "2026-12-23T16:21:54.7648147Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Gerardo Rendon",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BancoBase_GIT",
+      "pipeline": "Scisa.FxEngine.App",
+      "build_id": 6751,
+      "build_number": "20261223.2",
+      "fecha": "2026-12-23T16:18:49.432181Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Gerardo Rendon",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BancoBase_GIT",
+      "pipeline": "Scisa.FxEngine.App",
+      "build_id": 6750,
+      "build_number": "20261223.1",
+      "fecha": "2026-12-23T16:06:09.6217747Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Gerardo Rendon",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BancoBase_GIT",
       "pipeline": "Scisa.FxEngine",
       "build_id": 6401,
       "build_number": "20261215.1",
@@ -2874,7 +2918,7 @@
     }
   ],
   "resumen_global": {
-    "total_entregas": 261
+    "total_entregas": 265
   },
   "notas": [
     "Builds de los ultimos 90 dias (>= 2026-08-20). Generado por script."
