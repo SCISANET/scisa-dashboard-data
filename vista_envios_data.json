@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:00:24.881Z",
+  "generated_at": "2026-12-23T15:09:01.769Z",
   "envios": [
     {
       "cliente": "BANCREA",
@@ -4059,6 +4059,19 @@
     },
     {
       "cliente": "PLD SCISA",
+      "ambiente_cliente": "LTS",
+      "version": "04.07",
+      "fecha_envio": "2026-12-22",
+      "producto": "SigloPLD",
+      "ruta_artifact": null,
+      "backlog": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_workitems/edit/12510",
+      "pipe": "true",
+      "pestana": "PLD",
+      "justificacion": "❌ Error detectado por Cliente",
+      "proyecto_azure": "SCISA SIGLO PLDNet"
+    },
+    {
+      "cliente": "PLD SCISA",
       "ambiente_cliente": "Desarrollo",
       "version": "3.21.28-202612172248",
       "fecha_envio": "2026-12-17",
@@ -4069,6 +4082,19 @@
       "pestana": "PLD",
       "justificacion": "❌ Error detectado por Cliente",
       "proyecto_azure": "SCISA SIGLO PLDNet"
+    },
+    {
+      "cliente": "PLD SCISA",
+      "ambiente_cliente": "Desarrollo",
+      "version": "4.0.7-202612230103",
+      "fecha_envio": "2026-12-23",
+      "producto": "PLD NET",
+      "ruta_artifact": "https://scisa.visualstudio.com/SCISA%20SIGLO%20PLDNet/_artifacts/feed/PLD_LTS/UPack/lts_4.0.z/overview/4.0.7-202612230103",
+      "backlog": null,
+      "pipe": "true",
+      "pestana": "PLD",
+      "justificacion": "",
+      "proyecto_azure": ""
     },
     {
       "cliente": "Bankaool",
