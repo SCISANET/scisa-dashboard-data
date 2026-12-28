@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:15:45",
+  "generated_at": "2026-12-28T17:22:12",
   "fuente": "https://scisa.visualstudio.com/SCISA_Common_IA/_git/SCISA_Metricas?path=/auditorias",
   "catalogo_errores": [
     {
@@ -119,24 +119,24 @@
     }
   ],
   "resumen": {
-    "total_hallazgos": 1098,
-    "total_prs_analizados": 199,
+    "total_hallazgos": 1109,
+    "total_prs_analizados": 200,
     "total_autores": 24,
-    "calificacion_promedio_global": 93.1,
+    "calificacion_promedio_global": 93,
     "autores_necesitan_atencion": 23,
     "resueltos_sin_corregir": 149,
     "wontfix": 347,
     "wontfix_sin_justificar": 109
   },
   "por_categoria": {
-    "sql": 45,
-    "bug_logico": 291,
+    "sql": 46,
+    "bug_logico": 296,
     "concurrencia": 2,
     "sin_categoria": 1,
     "magic_values": 15,
     "excepciones": 3,
     "estandar": 3,
-    "otro": 332,
+    "otro": 335,
     "async": 3,
     "no_changelog_summary": 37,
     "changelog_sin_ticket": 60,
@@ -158,9 +158,9 @@
     "codigo_muerto": 15,
     "catch_vacio": 5,
     "codigo_duplicado": 27,
-    "sin_paginacion": 3,
+    "sin_paginacion": 4,
     "catch_generico": 2,
-    "sin_prueba": 2,
+    "sin_prueba": 3,
     "solid": 4,
     "puntos_y_coma": 1
   },
@@ -172,7 +172,7 @@
     "PLDNET_Actinver": 2,
     "SIGLONET_Bankaool": 311,
     "FIX_Engine_BaseLine": 4,
-    "SCISA_SIGLO_PLDNet": 255,
+    "SCISA_SIGLO_PLDNet": 266,
     "SIA_FRONT": 45,
     "SIGLONET": 84,
     "SIGLO_BANK_WS": 4,
@@ -1378,6 +1378,121 @@
       "percentil_peor_equipo": 42
     },
     {
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "email": "gael.mendoza@scisa.com.mx",
+      "hallazgos": 49,
+      "bugs": 6,
+      "posibles_bugs": 23,
+      "estandar": 18,
+      "sugerencias": 2,
+      "prs_revisados": 9,
+      "promedio_hallazgos_por_pr": 5.4,
+      "promedio_iteraciones_por_pr": 2.4,
+      "resueltos_sin_corregir": 1,
+      "wontfix": 18,
+      "wontfix_sin_justificar": 6,
+      "ultima_fecha_pr": "2026-12-28",
+      "calificacion": 94,
+      "creditos_mes_actual": 87,
+      "propenso": true,
+      "categorias_propensas_mes_actual": [
+        "otro"
+      ],
+      "calificacion_bot_promedio": 92.9,
+      "complejidad_predominante": "Media",
+      "lineas_agregadas": 68023,
+      "lineas_eliminadas": 396,
+      "archivos_tocados": 188,
+      "categoria_mas_frecuente": "otro",
+      "categoria_racha_meses": 1,
+      "categorias": {
+        "otro": 23,
+        "null_sin_validar": 4,
+        "bug_logico": 12,
+        "magic_values": 1,
+        "sql": 2,
+        "no_changelog_summary": 2,
+        "dependencias": 1,
+        "magic_number": 1,
+        "sin_prueba": 2,
+        "sin_paginacion": 1
+      },
+      "repos": [
+        "SCISA_SIGLO_PLDNet"
+      ],
+      "atencion": "critico",
+      "tendencia": "estable",
+      "riesgo_score": 44,
+      "riesgo_nivel": "medio",
+      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
+      "serie_mensual": [
+        {
+          "mes": "2026-12",
+          "hallazgos": 49,
+          "prs": 9,
+          "calificacion_mes": 94,
+          "categoria_top": "otro",
+          "creditos_mes": 87,
+          "propenso_mes": true,
+          "categorias_propensas_mes": [
+            "otro"
+          ]
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-12-01",
+          "hallazgos": 0,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": null
+        },
+        {
+          "fecha": "2026-12-02",
+          "hallazgos": 3,
+          "prs": 1,
+          "calificacion_dia": 94,
+          "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-07",
+          "hallazgos": 4,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-10",
+          "hallazgos": 21,
+          "prs": 3,
+          "calificacion_dia": 93,
+          "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-15",
+          "hallazgos": 7,
+          "prs": 1,
+          "calificacion_dia": 97,
+          "categoria_top": "null_sin_validar"
+        },
+        {
+          "fecha": "2026-12-18",
+          "hallazgos": 3,
+          "prs": 1,
+          "calificacion_dia": 100,
+          "categoria_top": "otro"
+        },
+        {
+          "fecha": "2026-12-28",
+          "hallazgos": 11,
+          "prs": 1,
+          "calificacion_dia": 76,
+          "categoria_top": "bug_logico"
+        }
+      ],
+      "percentil_peor_equipo": 46
+    },
+    {
       "autor": "Andy Roberto Mesta Gonzalez",
       "email": "andy.mesta@scisa.com.mx",
       "hallazgos": 169,
@@ -1559,7 +1674,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 46
+      "percentil_peor_equipo": 50
     },
     {
       "autor": "Diego Lara",
@@ -1696,7 +1811,7 @@
           "categoria_top": "changelog_version"
         }
       ],
-      "percentil_peor_equipo": 50
+      "percentil_peor_equipo": 54
     },
     {
       "autor": "Michelle Ramirez",
@@ -1809,7 +1924,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 54
+      "percentil_peor_equipo": 58
     },
     {
       "autor": "Andrés Alejandro Parra",
@@ -1909,113 +2024,6 @@
           "prs": 1,
           "calificacion_dia": 100,
           "categoria_top": "no_changelog_summary"
-        }
-      ],
-      "percentil_peor_equipo": 58
-    },
-    {
-      "autor": "Jonathan Gael Mendoza Martinez",
-      "email": "gael.mendoza@scisa.com.mx",
-      "hallazgos": 38,
-      "bugs": 3,
-      "posibles_bugs": 18,
-      "estandar": 15,
-      "sugerencias": 2,
-      "prs_revisados": 8,
-      "promedio_hallazgos_por_pr": 4.8,
-      "promedio_iteraciones_por_pr": 2.5,
-      "resueltos_sin_corregir": 1,
-      "wontfix": 18,
-      "wontfix_sin_justificar": 6,
-      "ultima_fecha_pr": "2026-12-18",
-      "calificacion": 96,
-      "creditos_mes_actual": 91,
-      "propenso": true,
-      "categorias_propensas_mes_actual": [
-        "otro"
-      ],
-      "calificacion_bot_promedio": 95.9,
-      "complejidad_predominante": "Media",
-      "lineas_agregadas": 65480,
-      "lineas_eliminadas": 347,
-      "archivos_tocados": 144,
-      "categoria_mas_frecuente": "otro",
-      "categoria_racha_meses": 1,
-      "categorias": {
-        "otro": 20,
-        "null_sin_validar": 4,
-        "bug_logico": 7,
-        "magic_values": 1,
-        "sql": 1,
-        "no_changelog_summary": 2,
-        "dependencias": 1,
-        "magic_number": 1,
-        "sin_prueba": 1
-      },
-      "repos": [
-        "SCISA_SIGLO_PLDNet"
-      ],
-      "atencion": "critico",
-      "tendencia": "estable",
-      "riesgo_score": 45,
-      "riesgo_nivel": "medio",
-      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
-      "serie_mensual": [
-        {
-          "mes": "2026-12",
-          "hallazgos": 38,
-          "prs": 8,
-          "calificacion_mes": 96,
-          "categoria_top": "otro",
-          "creditos_mes": 91,
-          "propenso_mes": true,
-          "categorias_propensas_mes": [
-            "otro"
-          ]
-        }
-      ],
-      "serie_diaria": [
-        {
-          "fecha": "2026-12-01",
-          "hallazgos": 0,
-          "prs": 1,
-          "calificacion_dia": 100,
-          "categoria_top": null
-        },
-        {
-          "fecha": "2026-12-02",
-          "hallazgos": 3,
-          "prs": 1,
-          "calificacion_dia": 94,
-          "categoria_top": "otro"
-        },
-        {
-          "fecha": "2026-12-07",
-          "hallazgos": 4,
-          "prs": 1,
-          "calificacion_dia": 100,
-          "categoria_top": "otro"
-        },
-        {
-          "fecha": "2026-12-10",
-          "hallazgos": 21,
-          "prs": 3,
-          "calificacion_dia": 93,
-          "categoria_top": "otro"
-        },
-        {
-          "fecha": "2026-12-15",
-          "hallazgos": 7,
-          "prs": 1,
-          "calificacion_dia": 97,
-          "categoria_top": "null_sin_validar"
-        },
-        {
-          "fecha": "2026-12-18",
-          "hallazgos": 3,
-          "prs": 1,
-          "calificacion_dia": 100,
-          "categoria_top": "otro"
         }
       ],
       "percentil_peor_equipo": 63
@@ -7245,6 +7253,28 @@
       "epic_ok": "si",
       "concordancia": "Parcial",
       "concordancia_nota": "Se atienden los escenarios de país inválido, país intermediario sin ISO y omisión de etiquetas vacías, pero el diff no toca ValidateTIFLayoutHelper.cs ni agrega la advertencia por etiqueta faltante con folio y nombre de etiqueta que el ticket pide (escenarios 4 y 5).",
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8405",
+      "mes": "2026-12",
+      "fecha": "2026-12-28 09:30",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "autor_email": "gael.mendoza@scisa.com.mx",
+      "iteracion": 2,
+      "calificacion_bot": 69,
+      "complejidad": "Alta",
+      "bugs": 0,
+      "posibles_bugs": 1,
+      "estandares": 0,
+      "archivos": 44,
+      "lineas_agregadas": 2543,
+      "lineas_eliminadas": 49,
+      "tickets": null,
+      "epic_ok": null,
+      "concordancia": "N/A",
+      "concordancia_nota": null,
       "modelo": "claude-haiku-5-5"
     }
   ],
@@ -30305,6 +30335,237 @@
       "resuelto_sin_corregir": null,
       "wontfix": null,
       "wontfix_sin_justificar": null,
+      "wontfix_justificacion": null
+    },
+    {
+      "fecha": "2026-12-28 09:16",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8405",
+      "iteracion": "1",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "tipo": "bug",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Front/Scisa.Siglo.PLDNET.MVC/Scisa.Siglo.PLDNET.MVC/Views/UMAValue/Edit.cshtml",
+      "linea": "161",
+      "mensaje": "Insertas el historial con Html.Raw(Json.Encode(...)) dentro de un <script>, y el historial incluye el Motivo, que captura un usuario y no se escapa. Un motivo con '</script>' cierra el bloque y ejecuta lo que siga. Corrección: No insertes texto de usuario crudo en el script. Serializa con escape de '<', '>' y '&' (por ejemplo \\u003c) o pasa el historial por un endpoint JSON o un atributo data- y léelo con JavaScript.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false,
+      "wontfix": false,
+      "wontfix_sin_justificar": false,
+      "wontfix_justificacion": null
+    },
+    {
+      "fecha": "2026-12-28 09:16",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8405",
+      "iteracion": "1",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "tipo": "bug",
+      "categoria": "bug_logico",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "WS/PLDNET/Business/Scisa.Siglo.PLDNET.Business.Components/ActividadesVulnerables/UMAValueComponent.cs",
+      "linea": "62",
+      "mensaje": "Guardas la fecha de vigencia que captura el usuario, pero el valor se aplica a los umbrales de inmediato (UpdateActiveUMAByEntity) y GetCurrent no filtra por EffectiveDate. Una fecha futura no se respeta. Corrección: Define el comportamiento: si la fecha es futura, no actualizar umbrales hasta esa fecha (job o cálculo por fecha) o rechazar fechas futuras con un mensaje. Y que GetCurrent filtre EffectiveDate <= hoy. Documenta la regla en la pantalla y el PR.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false,
+      "wontfix": false,
+      "wontfix_sin_justificar": false,
+      "wontfix_justificacion": null
+    },
+    {
+      "fecha": "2026-12-28 09:16",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8405",
+      "iteracion": "1",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "tipo": "estandar",
+      "categoria": "sql",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "WS/PLDNET/Data/Scisa.Siglo.PLDNET.Data/ActividadesVulnerables/VulnerableAmountRepository.cs",
+      "linea": "58",
+      "mensaje": "La subconsulta compara CAST(u.EntityID AS VARCHAR(10)) con va.EntityID. El CAST sobre la columna impide usar el índice y hace una conversión implícita sobre va.EntityID, cuando la comparación entera directa es la correcta. Corrección: Compara los enteros directamente: AND NOT EXISTS (SELECT 1 FROM CatPLDUMAValue u WHERE u.EntityID = va.EntityID).",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false,
+      "wontfix": false,
+      "wontfix_sin_justificar": false,
+      "wontfix_justificacion": null
+    },
+    {
+      "fecha": "2026-12-28 09:16",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8405",
+      "iteracion": "1",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Queues/Scisa.Siglo.PLDNET.AMQ/Consumer/RabbitMqConsumers/PersonConsumer.cs",
+      "linea": "142",
+      "mensaje": "Cambias la fuente de Position de person.PositionPEP a person.Ocupacion. Ese cambio no aparece en la descripción del PR ni en el CHANGELOG y no tiene relación con UMA. Corrección: Revierte la línea a person.PositionPEP, o si el cambio es necesario, sepáralo en su propio PR con ticket y justificación.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false,
+      "wontfix": false,
+      "wontfix_sin_justificar": false,
+      "wontfix_justificacion": null
+    },
+    {
+      "fecha": "2026-12-28 09:16",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8405",
+      "iteracion": "1",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Services/Scisa.Siglo.PLDNET.Services.Contracts/IUMAValueRepositoryService.cs",
+      "linea": "29",
+      "mensaje": "La pantalla exige PLDPermissionWeb.UPDATED_ENTITY, pero el servicio ChangeEntityValue exige PLDPermission.CREATE_ENTITY. Un usuario que puede abrir y enviar el formulario puede recibir un rechazo del servicio. Corrección: Alinea los permisos: usa el mismo permiso de edición (UPDATED_ENTITY) en la pantalla y en el contrato del servicio, o documenta por qué no son equivalentes.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false,
+      "wontfix": false,
+      "wontfix_sin_justificar": false,
+      "wontfix_justificacion": null
+    },
+    {
+      "fecha": "2026-12-28 09:30",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8405",
+      "iteracion": "2",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "WS/PLDNET/Data/Scisa.Siglo.PLDNET.Data/ActividadesVulnerables/UMAValueRepository.cs",
+      "linea": "29",
+      "mensaje": "Tú tomas el valor vigente solo por prioridad (propio antes que global) y por UMAValueID, sin filtrar ni ordenar por EffectiveDate, aunque la pantalla muestra 'Vigente desde' y permite fechas anteriores a hoy. Corrección: Decide la regla y hazla explícita: o rechaza fechas anteriores al día de guardado, o aplica la fecha de vigencia en la consulta del valor (EffectiveDate <= hoy) y en el cálculo. Mientras tanto, la pantalla no debe mostrar 'vigente desde' como si fuera la fecha de aplicación.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false,
+      "wontfix": false,
+      "wontfix_sin_justificar": false,
+      "wontfix_justificacion": null
+    },
+    {
+      "fecha": "2026-12-28 09:30",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8405",
+      "iteracion": "2",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "tipo": "bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Services/Scisa.Siglo.PLDNET.Services.Contracts/IUMAValueRepositoryService.cs",
+      "linea": "29",
+      "mensaje": "Tú autorizas ChangeEntityUMAValue con CREATE_ENTITY, pero la pantalla (UMAValueController.Edit) exige PLDPermissionWeb.UPDATED_ENTITY y la descripción del PR dice que el cambio requiere el permiso para editar la entidad. Corrección: Usa el mismo permiso que la pantalla en la operación del contrato. Verifica que la constante exista en PLDPermission y que la misma regla quede en GetUpdatePermissionTag si aplica. Confirma con una prueba de WCF con un usuario que tenga CREATE_ENTITY y no UPDATED_ENTITY.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false,
+      "wontfix": false,
+      "wontfix_sin_justificar": false,
+      "wontfix_justificacion": null
+    },
+    {
+      "fecha": "2026-12-28 09:30",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8405",
+      "iteracion": "2",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "tipo": "posible_bug",
+      "categoria": "otro",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Services/Scisa.Siglo.PLDNET.Services.Contracts/IUMAValueRepositoryService.cs",
+      "linea": "16",
+      "mensaje": "Tú heredas IRepositoryServiceContract<UMAValue, int>, lo que expone el CRUD genérico de UMAValue por WCF (Save, Update y Delete), y RepositoryServiceBase los respalda con permisos de creación y borrado de entidad. Corrección: Deja solo las operaciones específicas (GetSummary y ChangeEntityValue) y no heredes el contrato genérico, o bloquea explícitamente Save, Update y Delete para UMAValue. Verifica en RepositoryServiceBase qué operaciones quedan expuestas.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false,
+      "wontfix": false,
+      "wontfix_sin_justificar": false,
+      "wontfix_justificacion": null
+    },
+    {
+      "fecha": "2026-12-28 09:30",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8405",
+      "iteracion": "2",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "tipo": "posible_bug",
+      "categoria": "bug_logico",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Queues/Scisa.Siglo.PLDNET.AMQ/Consumer/RabbitMqConsumers/PersonConsumer.cs",
+      "linea": "142",
+      "mensaje": "Tú cambias el campo Position de person.PositionPEP a person.Ocupacion en el consumidor de personas, un cambio que no aparece en el título, la descripción ni los cambios de UMA del PR. Corrección: Revierte este cambio o sácalo a un PR aparte con su ticket y su justificación. Si el cambio es intencional, documenta por qué PositionPEP deja de ser la fuente correcta de Position.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false,
+      "wontfix": false,
+      "wontfix_sin_justificar": false,
+      "wontfix_justificacion": null
+    },
+    {
+      "fecha": "2026-12-28 09:30",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8405",
+      "iteracion": "2",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "tipo": "estandar",
+      "categoria": "sin_prueba",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Business/Scisa.Siglo.PLDNET.Business.Components/ActividadesVulnerables/UMAValueComponent.cs",
+      "linea": "48",
+      "mensaje": "Tú agregas ChangeEntityValue y ChangeGlobalValue, que escriben el historial y actualizan los umbrales activos, pero las pruebas automatizadas del PR solo cubren las reglas de validación (UMAValueChangeRulesTest). Corrección: Agrega pruebas de componente para: valor propio que cambia solo los umbrales activos de la entidad; cambio global que no toca entidades con valor propio; y que los inactivos conservan su UMA.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false,
+      "wontfix": false,
+      "wontfix_sin_justificar": false,
+      "wontfix_justificacion": null
+    },
+    {
+      "fecha": "2026-12-28 09:30",
+      "mes": "2026-12",
+      "repo": "SCISA_SIGLO_PLDNet",
+      "pr": "8405",
+      "iteracion": "2",
+      "autor": "Jonathan Gael Mendoza Martinez",
+      "tipo": "estandar",
+      "categoria": "sin_paginacion",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Data/Scisa.Siglo.PLDNET.Data/ActividadesVulnerables/UMAValueRepository.cs",
+      "linea": "59",
+      "mensaje": "Tú traes todo el historial de la entidad y los globales sin tope ni paginación en GetHistory, y lo renderizas completo en la página de edición. Corrección: Pagina o limita el historial en la consulta (por ejemplo los últimos N registros con TOP o un parámetro de página) y muestra el resto solo si se pide.",
+      "estado_comentario": "active",
+      "resuelto_sin_corregir": false,
+      "wontfix": false,
+      "wontfix_sin_justificar": false,
       "wontfix_justificacion": null
     }
   ]
