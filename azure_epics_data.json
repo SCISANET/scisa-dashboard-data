@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:06:06.739Z",
+  "generated_at": "2026-12-29T22:05:39.797Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -1420,8 +1420,8 @@
           "asignado": "Mauricio Gonzalez",
           "revisado_por": "Eduar Hernandez <eduar.hernandez@scisa.com.mx>",
           "total_hijos": 3,
-          "hijos_cerrados": 1,
-          "pct_progreso": 33,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12748"
         },
         {
@@ -2026,7 +2026,7 @@
           "fecha_inicio": "2026-03-25",
           "fecha_objetivo": null,
           "asignado": "Astrid Ovalle",
-          "revisado_por": null,
+          "revisado_por": "Andy Roberto Mesta Gonzalez <andy.mesta@scisa.com.mx>",
           "total_hijos": 3,
           "hijos_cerrados": 3,
           "pct_progreso": 100,
@@ -2118,8 +2118,8 @@
           "fecha_objetivo": "2026-08-11",
           "asignado": "Astrid Ovalle",
           "revisado_por": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
-          "total_hijos": 8,
-          "hijos_cerrados": 8,
+          "total_hijos": 9,
+          "hijos_cerrados": 9,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/11530"
         },
@@ -2131,9 +2131,9 @@
           "fecha_objetivo": "2026-07-29",
           "asignado": "Astrid Ovalle",
           "revisado_por": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
-          "total_hijos": 1,
-          "hijos_cerrados": 1,
-          "pct_progreso": 100,
+          "total_hijos": 0,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/11538"
         },
         {
@@ -2314,8 +2314,8 @@
           "fecha_objetivo": "2026-12-04",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "revisado_por": "Misael Sebastián Sarmiento <misael.sarmiento@scisa.com.mx>",
-          "total_hijos": 4,
-          "hijos_cerrados": 4,
+          "total_hijos": 13,
+          "hijos_cerrados": 13,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12536"
         },
@@ -2367,8 +2367,8 @@
           "asignado": "José Celestino",
           "revisado_por": "Misael Sebastián Sarmiento <misael.sarmiento@scisa.com.mx>",
           "total_hijos": 6,
-          "hijos_cerrados": 2,
-          "pct_progreso": 33,
+          "hijos_cerrados": 3,
+          "pct_progreso": 50,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12820"
         },
         {
@@ -2379,8 +2379,8 @@
           "fecha_objetivo": "2026-12-26",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "revisado_por": "Andy Roberto Mesta Gonzalez <andy.mesta@scisa.com.mx>",
-          "total_hijos": 16,
-          "hijos_cerrados": 16,
+          "total_hijos": 15,
+          "hijos_cerrados": 15,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12920"
         },
@@ -2419,9 +2419,22 @@
           "asignado": "José Celestino",
           "revisado_por": "Misael Sebastián Sarmiento <misael.sarmiento@scisa.com.mx>",
           "total_hijos": 5,
-          "hijos_cerrados": 3,
-          "pct_progreso": 60,
+          "hijos_cerrados": 4,
+          "pct_progreso": 80,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12982"
+        },
+        {
+          "id": 12987,
+          "titulo": "V.1.1.8_HotFix_",
+          "estado": "Done",
+          "fecha_inicio": "2026-12-23",
+          "fecha_objetivo": "2026-12-23",
+          "asignado": "Andy Roberto Mesta Gonzalez",
+          "revisado_por": "Andy Roberto Mesta Gonzalez <andy.mesta@scisa.com.mx>",
+          "total_hijos": 1,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12987"
         }
       ]
     },
@@ -6443,7 +6456,7 @@
   ],
   "resumen_global": {
     "total_proyectos": 42,
-    "total_epics": 479
+    "total_epics": 480
   },
   "notas": [
     "Generado por script (REST API de Azure DevOps), sin LLM.",
