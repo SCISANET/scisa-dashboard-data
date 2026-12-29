@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:06:29.376Z",
+  "generated_at": "2026-12-29T22:06:05.860Z",
   "clickup_tasks": [
     {
       "id": "17tq1aefk7u",
@@ -316,7 +316,7 @@
       ],
       "due_date_ms": 1799992800000,
       "date_updated_ms": 1798610400000,
-      "dias_sin_actualizar": 4,
+      "dias_sin_actualizar": 5,
       "atrasada": false,
       "url": "https://app.clickup.com/t/17tq1aee9ee",
       "desarrollador_real": "Diego Emiliano Lara Guerra"
@@ -1041,7 +1041,7 @@
       ],
       "due_date_ms": 1798542000000,
       "date_updated_ms": 1798110000000,
-      "dias_sin_actualizar": 0,
+      "dias_sin_actualizar": 1,
       "atrasada": true,
       "url": "https://app.clickup.com/t/17tq1aee0yw",
       "desarrollador_real": null
@@ -2966,7 +2966,7 @@
       ],
       "due_date_ms": 1796983200000,
       "date_updated_ms": 1796032800000,
-      "dias_sin_actualizar": 0,
+      "dias_sin_actualizar": 1,
       "atrasada": true,
       "url": "https://app.clickup.com/t/17tq1ae88xw",
       "desarrollador_real": null
@@ -3038,7 +3038,7 @@
       ],
       "due_date_ms": 1796983200000,
       "date_updated_ms": 1796032800000,
-      "dias_sin_actualizar": 0,
+      "dias_sin_actualizar": 1,
       "atrasada": true,
       "url": "https://app.clickup.com/t/17tq1ae88xq",
       "desarrollador_real": null
@@ -6001,7 +6001,7 @@
       ],
       "due_date_ms": 1798192800000,
       "date_updated_ms": 1796637600000,
-      "dias_sin_actualizar": 0,
+      "dias_sin_actualizar": 1,
       "atrasada": true,
       "url": "https://app.clickup.com/t/86ake6ypq",
       "desarrollador_real": null
@@ -6202,7 +6202,7 @@
       ],
       "due_date_ms": 1798455600000,
       "date_updated_ms": 1798494977740,
-      "dias_sin_actualizar": 0,
+      "dias_sin_actualizar": 1,
       "atrasada": true,
       "url": "https://app.clickup.com/t/86ake6xfy",
       "desarrollador_real": "Michelle Ramírez"
@@ -6250,7 +6250,7 @@
       ],
       "due_date_ms": 1803636000000,
       "date_updated_ms": 1788775200000,
-      "dias_sin_actualizar": 0,
+      "dias_sin_actualizar": 1,
       "atrasada": false,
       "url": "https://app.clickup.com/t/86ake62px",
       "desarrollador_real": null
@@ -17632,7 +17632,7 @@
       ],
       "due_date_ms": null,
       "date_updated_ms": 1783332000000,
-      "dias_sin_actualizar": 102,
+      "dias_sin_actualizar": 103,
       "atrasada": false,
       "url": "https://app.clickup.com/t/86ajf471b",
       "desarrollador_real": null
@@ -17648,7 +17648,7 @@
       ],
       "due_date_ms": null,
       "date_updated_ms": 1789670204648,
-      "dias_sin_actualizar": 102,
+      "dias_sin_actualizar": 103,
       "atrasada": false,
       "url": "https://app.clickup.com/t/86aj8ww3q",
       "desarrollador_real": null
@@ -17664,7 +17664,7 @@
       ],
       "due_date_ms": null,
       "date_updated_ms": 1789670204648,
-      "dias_sin_actualizar": 102,
+      "dias_sin_actualizar": 103,
       "atrasada": false,
       "url": "https://app.clickup.com/t/86aj61jf2",
       "desarrollador_real": null
@@ -17680,7 +17680,7 @@
       ],
       "due_date_ms": null,
       "date_updated_ms": 1767348000000,
-      "dias_sin_actualizar": 102,
+      "dias_sin_actualizar": 103,
       "atrasada": false,
       "url": "https://app.clickup.com/t/86aeakrdq",
       "desarrollador_real": null
@@ -17696,7 +17696,7 @@
       ],
       "due_date_ms": 1798455600000,
       "date_updated_ms": 1796036400000,
-      "dias_sin_actualizar": 0,
+      "dias_sin_actualizar": 1,
       "atrasada": true,
       "url": "https://app.clickup.com/t/17tq1aegcy8",
       "desarrollador_real": null
@@ -17906,7 +17906,7 @@
       ],
       "due_date_ms": 1800612000000,
       "date_updated_ms": 1797847200000,
-      "dias_sin_actualizar": 7,
+      "dias_sin_actualizar": 8,
       "atrasada": false,
       "url": "https://app.clickup.com/t/17tq1af2k9e",
       "desarrollador_real": "Angel Daniel Doria"
@@ -17986,7 +17986,7 @@
       ],
       "due_date_ms": 1798106400000,
       "date_updated_ms": 1798020000000,
-      "dias_sin_actualizar": 5,
+      "dias_sin_actualizar": 6,
       "atrasada": true,
       "url": "https://app.clickup.com/t/17tq1af4z83",
       "desarrollador_real": null
@@ -18034,7 +18034,7 @@
       ],
       "due_date_ms": 1799402400000,
       "date_updated_ms": 1796637600000,
-      "dias_sin_actualizar": 7,
+      "dias_sin_actualizar": 8,
       "atrasada": false,
       "url": "https://app.clickup.com/t/17tq1af6055",
       "desarrollador_real": "Neidy Citlali Hernández"
@@ -32032,11 +32032,15 @@
     },
     {
       "empleado": "E16",
-      "total_horas": 1594,
-      "num_registros": 405,
+      "total_horas": 1607,
+      "num_registros": 408,
       "promedio_horas_registro": 3.94,
-      "pct_descripciones_unicas": 54.57,
+      "pct_descripciones_unicas": 54.17,
       "top_descripciones_repetidas": [
+        {
+          "desc": "P | SCISA_03300 | ADM | DevHub - Pendientes Desarrollo",
+          "count": 12
+        },
         {
           "desc": "Reunion AS | ADM | Pendientes DBA",
           "count": 11
@@ -32044,15 +32048,11 @@
         {
           "desc": "SOP | SCISA_03237 | Afirme | Versionamiento de BD",
           "count": 11
-        },
-        {
-          "desc": "P | SCISA_03300 | ADM | DevHub - Pendientes Desarrollo",
-          "count": 11
         }
       ],
       "por_mes": {
         "2026-11": 190,
-        "2026-12": 167,
+        "2026-12": 180,
         "2026-05": 189,
         "2026-06": 198,
         "2026-10": 192,
@@ -32217,10 +32217,10 @@
     },
     {
       "empleado": "E25",
-      "total_horas": 408.25,
-      "num_registros": 170,
+      "total_horas": 424.25,
+      "num_registros": 177,
       "promedio_horas_registro": 2.4,
-      "pct_descripciones_unicas": 50.59,
+      "pct_descripciones_unicas": 52.54,
       "top_descripciones_repetidas": [
         {
           "desc": "Daily meet",
@@ -32236,7 +32236,7 @@
         }
       ],
       "por_mes": {
-        "2026-12": 169,
+        "2026-12": 185,
         "2026-11": 190,
         "2027-01": 1,
         "2026-10": 48.25
@@ -33053,15 +33053,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2515",
-      "categoria": "ANL",
-      "horas": 21.08,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2856",
       "categoria": "ANL",
       "horas": 16.75,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2515",
+      "categoria": "ANL",
+      "horas": 21.08,
       "clickup_match": null
     },
     {
@@ -34613,15 +34613,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2766",
-      "categoria": "No aplica",
-      "horas": 0.75,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2731",
       "categoria": "OTR",
       "horas": 16.92,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2766",
+      "categoria": "No aplica",
+      "horas": 0.75,
       "clickup_match": null
     },
     {
@@ -34805,15 +34805,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3019",
-      "categoria": "ADM",
-      "horas": 8.25,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2760",
       "categoria": "DEV",
       "horas": 2,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3019",
+      "categoria": "ADM",
+      "horas": 8.25,
       "clickup_match": null
     },
     {
@@ -34937,15 +34937,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2654",
-      "categoria": "ANL",
-      "horas": 83.75,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3453",
       "categoria": "ANL",
       "horas": 26.75,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2654",
+      "categoria": "ANL",
+      "horas": 83.75,
       "clickup_match": null
     },
     {
@@ -35375,15 +35375,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2860",
-      "categoria": "TST",
-      "horas": 35.33,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3237",
       "categoria": "OTR",
       "horas": 273.92,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2860",
+      "categoria": "TST",
+      "horas": 35.33,
       "clickup_match": null
     },
     {
@@ -35435,15 +35435,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2729",
-      "categoria": "ANL",
-      "horas": 2,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2129",
       "categoria": "ADV",
       "horas": 5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2729",
+      "categoria": "ANL",
+      "horas": 2,
       "clickup_match": null
     },
     {
@@ -35545,7 +35545,7 @@
     {
       "id_proyecto": "3544",
       "categoria": "SOP",
-      "horas": 1,
+      "horas": 13,
       "clickup_match": null
     },
     {
@@ -35735,15 +35735,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2631",
-      "categoria": "IMP",
-      "horas": 2.25,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2854",
       "categoria": "SOP",
       "horas": 3,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2631",
+      "categoria": "IMP",
+      "horas": 2.25,
       "clickup_match": null
     },
     {
@@ -35993,15 +35993,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2488",
-      "categoria": "ANL",
-      "horas": 29.25,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2549",
       "categoria": "ADM",
       "horas": 6.35,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2488",
+      "categoria": "ANL",
+      "horas": 29.25,
       "clickup_match": null
     },
     {
@@ -36439,7 +36439,7 @@
     {
       "id_proyecto": "3332",
       "categoria": "No aplica",
-      "horas": 11.5,
+      "horas": 15.5,
       "clickup_match": null
     },
     {
@@ -36929,12 +36929,6 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2570",
-      "categoria": "SOP",
-      "horas": 13.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2527",
       "categoria": "IMP",
       "horas": 11,
@@ -36944,6 +36938,12 @@
       "id_proyecto": "2553",
       "categoria": "DOC",
       "horas": 1,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2570",
+      "categoria": "SOP",
+      "horas": 13.5,
       "clickup_match": null
     },
     {
@@ -37337,15 +37337,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2632",
-      "categoria": "ANL",
-      "horas": 29.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2483",
       "categoria": "DEV",
       "horas": 1,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2632",
+      "categoria": "ANL",
+      "horas": 29.5,
       "clickup_match": null
     },
     {
@@ -37547,15 +37547,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2799",
-      "categoria": "DEV",
-      "horas": 138.75,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2916",
       "categoria": "DEV",
       "horas": 22,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2799",
+      "categoria": "DEV",
+      "horas": 138.75,
       "clickup_match": null
     },
     {
@@ -38567,15 +38567,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2095",
-      "categoria": "ADM",
-      "horas": 1.72,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "1471",
       "categoria": "OTR",
       "horas": 27.75,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2095",
+      "categoria": "ADM",
+      "horas": 1.72,
       "clickup_match": null
     },
     {
@@ -38645,15 +38645,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2515",
-      "categoria": "IMP",
-      "horas": 27.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3359",
       "categoria": "PTC",
       "horas": 1,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2515",
+      "categoria": "IMP",
+      "horas": 27.5,
       "clickup_match": null
     },
     {
@@ -39449,15 +39449,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2441",
-      "categoria": "No aplica",
-      "horas": 2,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2734",
       "categoria": "ANL",
       "horas": 11.75,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2441",
+      "categoria": "No aplica",
+      "horas": 2,
       "clickup_match": null
     },
     {
@@ -40727,15 +40727,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2546",
-      "categoria": "TST",
-      "horas": 67.47,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2708",
       "categoria": "ADV",
       "horas": 1.5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2546",
+      "categoria": "TST",
+      "horas": 67.47,
       "clickup_match": null
     },
     {
@@ -41027,15 +41027,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3325",
-      "categoria": "CCI",
-      "horas": 0.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3016",
       "categoria": "DEV",
       "horas": 369.75,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3325",
+      "categoria": "CCI",
+      "horas": 0.5,
       "clickup_match": null
     },
     {
@@ -42205,7 +42205,7 @@
     {
       "id_proyecto": "3454",
       "categoria": "ANL",
-      "horas": 145.25,
+      "horas": 150,
       "clickup_match": null
     },
     {
@@ -42257,15 +42257,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2666",
-      "categoria": "ANL",
-      "horas": 38.42,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2921",
       "categoria": "No aplica",
       "horas": 0.5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2666",
+      "categoria": "ANL",
+      "horas": 38.42,
       "clickup_match": null
     },
     {
@@ -42569,15 +42569,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2824",
-      "categoria": "DOC",
-      "horas": 13.83,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2945",
       "categoria": "ANL",
       "horas": 6.5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2824",
+      "categoria": "DOC",
+      "horas": 13.83,
       "clickup_match": null
     },
     {
@@ -43777,7 +43777,7 @@
     {
       "id_proyecto": "3300",
       "categoria": "ADM",
-      "horas": 1229.57,
+      "horas": 1230.57,
       "clickup_match": null
     },
     {
@@ -45071,15 +45071,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "3209",
-      "categoria": "ANL",
-      "horas": 9.25,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2449",
       "categoria": "SOP",
       "horas": 0.5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "3209",
+      "categoria": "ANL",
+      "horas": 9.25,
       "clickup_match": null
     },
     {
@@ -45221,15 +45221,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2722",
-      "categoria": "ADM",
-      "horas": 2.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3094",
       "categoria": "DEV",
       "horas": 159.5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2722",
+      "categoria": "ADM",
+      "horas": 2.5,
       "clickup_match": null
     },
     {
@@ -47309,15 +47309,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2890",
-      "categoria": "IMP",
-      "horas": 2.25,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3554",
       "categoria": "DEV",
       "horas": 58.75,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2890",
+      "categoria": "IMP",
+      "horas": 2.25,
       "clickup_match": null
     },
     {
@@ -47603,15 +47603,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2658",
-      "categoria": "TST",
-      "horas": 50.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3326",
       "categoria": "SOP",
       "horas": 1,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2658",
+      "categoria": "TST",
+      "horas": 50.5,
       "clickup_match": null
     },
     {
@@ -48401,15 +48401,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2570",
-      "categoria": "OTR",
-      "horas": 19.75,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2389",
       "categoria": "No aplica",
       "horas": 4,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2570",
+      "categoria": "OTR",
+      "horas": 19.75,
       "clickup_match": null
     },
     {
@@ -48665,15 +48665,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2334",
-      "categoria": "TST",
-      "horas": 4.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3058",
       "categoria": "OTR",
       "horas": 1.83,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2334",
+      "categoria": "TST",
+      "horas": 4.5,
       "clickup_match": null
     },
     {
@@ -49451,15 +49451,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2485",
-      "categoria": "ADV",
-      "horas": 81.75,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3494",
       "categoria": "ANL",
       "horas": 1,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2485",
+      "categoria": "ADV",
+      "horas": 81.75,
       "clickup_match": null
     },
     {
@@ -51437,15 +51437,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2722",
-      "categoria": "No aplica",
-      "horas": 270,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3156",
       "categoria": "TST",
       "horas": 36.25,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2722",
+      "categoria": "No aplica",
+      "horas": 270,
       "clickup_match": null
     },
     {
@@ -52403,15 +52403,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2636",
-      "categoria": "DOC",
-      "horas": 1,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3121",
       "categoria": "ANL",
       "horas": 2.37,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2636",
+      "categoria": "DOC",
+      "horas": 1,
       "clickup_match": null
     },
     {
@@ -52901,15 +52901,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2708",
-      "categoria": "TST",
-      "horas": 11,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3040",
       "categoria": "DOC",
       "horas": 2.25,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2708",
+      "categoria": "TST",
+      "horas": 11,
       "clickup_match": null
     },
     {
@@ -53747,15 +53747,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2818",
-      "categoria": "No aplica",
-      "horas": 24,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3493",
       "categoria": "ADM",
       "horas": 1.25,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2818",
+      "categoria": "No aplica",
+      "horas": 24,
       "clickup_match": null
     },
     {
@@ -55463,15 +55463,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2566",
-      "categoria": "ANL",
-      "horas": 5.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2380",
       "categoria": "SOP",
       "horas": 0.5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2566",
+      "categoria": "ANL",
+      "horas": 5.5,
       "clickup_match": null
     },
     {
@@ -56731,7 +56731,7 @@
     {
       "id_proyecto": "3454",
       "categoria": "No aplica",
-      "horas": 60,
+      "horas": 67.25,
       "clickup_match": null
     },
     {
@@ -57635,15 +57635,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2658",
-      "categoria": "ADV",
-      "horas": 1.5,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3495",
       "categoria": "ANL",
       "horas": 5,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2658",
+      "categoria": "ADV",
+      "horas": 1.5,
       "clickup_match": null
     },
     {
@@ -57803,15 +57803,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2666",
-      "categoria": "IMP",
-      "horas": 194.65,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3063",
       "categoria": "ACO",
       "horas": 10,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2666",
+      "categoria": "IMP",
+      "horas": 194.65,
       "clickup_match": null
     },
     {
@@ -58649,15 +58649,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2570",
-      "categoria": "IMP",
-      "horas": 19.75,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "2488",
       "categoria": "TST",
       "horas": 11,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2570",
+      "categoria": "IMP",
+      "horas": 19.75,
       "clickup_match": null
     },
     {
@@ -59735,15 +59735,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2219",
-      "categoria": "DOC",
-      "horas": 1,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3344",
       "categoria": "ADM",
       "horas": 16.1,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2219",
+      "categoria": "DOC",
+      "horas": 1,
       "clickup_match": null
     },
     {
@@ -60257,15 +60257,15 @@
       "clickup_match": null
     },
     {
-      "id_proyecto": "2663",
-      "categoria": "OTR",
-      "horas": 12.25,
-      "clickup_match": null
-    },
-    {
       "id_proyecto": "3003",
       "categoria": "CCI",
       "horas": 1,
+      "clickup_match": null
+    },
+    {
+      "id_proyecto": "2663",
+      "categoria": "OTR",
+      "horas": 12.25,
       "clickup_match": null
     },
     {
@@ -61723,7 +61723,7 @@
     },
     {
       "cliente": "BANCO PAGATODO",
-      "total_horas": 547.58,
+      "total_horas": 559.58,
       "por_mes": {
         "2023-01": 17.75,
         "2023-02": 12.52,
@@ -61762,7 +61762,7 @@
         "2026-06": 37.23,
         "2026-07": 2.25,
         "2026-11": 1,
-        "2026-12": 19
+        "2026-12": 31
       }
     },
     {
@@ -64430,7 +64430,7 @@
     },
     {
       "cliente": "SCISA",
-      "total_horas": 117050.12,
+      "total_horas": 117067.12,
       "por_mes": {
         "2023-01": 1920.97,
         "2023-02": 1508.77,
@@ -64479,7 +64479,7 @@
         "2026-09": 2738.07,
         "2026-10": 2264.43,
         "2026-11": 3147.52,
-        "2026-12": 3408.95,
+        "2026-12": 3425.95,
         "2027-01": 66
       }
     },
@@ -70323,11 +70323,11 @@
     },
     {
       "fecha": "2026-12-22",
-      "horas": 367.25
+      "horas": 371.25
     },
     {
       "fecha": "2026-12-23",
-      "horas": 353.67
+      "horas": 361.67
     },
     {
       "fecha": "2026-12-24",
@@ -70339,11 +70339,11 @@
     },
     {
       "fecha": "2026-12-28",
-      "horas": 50
+      "horas": 59
     },
     {
       "fecha": "2026-12-29",
-      "horas": 21.5
+      "horas": 29.5
     },
     {
       "fecha": "2026-12-30",
@@ -71000,14 +71000,14 @@
       "horas": 25.5
     },
     {
-      "empleado": "99",
-      "semana": "2025-W52",
-      "horas": 9
-    },
-    {
       "empleado": "3",
       "semana": "2025-W09",
       "horas": 46.25
+    },
+    {
+      "empleado": "99",
+      "semana": "2025-W52",
+      "horas": 9
     },
     {
       "empleado": "67",
@@ -71060,14 +71060,14 @@
       "horas": 26.5
     },
     {
-      "empleado": "114",
-      "semana": "2023-W49",
-      "horas": 19.5
-    },
-    {
       "empleado": "120",
       "semana": "2026-W22",
       "horas": 45
+    },
+    {
+      "empleado": "114",
+      "semana": "2023-W49",
+      "horas": 19.5
     },
     {
       "empleado": "6",
@@ -71140,14 +71140,14 @@
       "horas": 19.25
     },
     {
-      "empleado": "P30",
-      "semana": "2025-W36",
-      "horas": 7.37
-    },
-    {
       "empleado": "132",
       "semana": "2026-W31",
       "horas": 49
+    },
+    {
+      "empleado": "P30",
+      "semana": "2025-W36",
+      "horas": 7.37
     },
     {
       "empleado": "E16",
@@ -71245,14 +71245,14 @@
       "horas": 56.75
     },
     {
-      "empleado": "114",
-      "semana": "2024-W20",
-      "horas": 32.5
-    },
-    {
       "empleado": "P31",
       "semana": "2026-W40",
       "horas": 26.92
+    },
+    {
+      "empleado": "114",
+      "semana": "2024-W20",
+      "horas": 32.5
     },
     {
       "empleado": "87",
@@ -71560,14 +71560,14 @@
       "horas": 45.33
     },
     {
-      "empleado": "112",
-      "semana": "2023-W39",
-      "horas": 33.92
-    },
-    {
       "empleado": "68",
       "semana": "2023-W39",
       "horas": 53
+    },
+    {
+      "empleado": "112",
+      "semana": "2023-W39",
+      "horas": 33.92
     },
     {
       "empleado": "33",
@@ -71630,14 +71630,14 @@
       "horas": 46.5
     },
     {
-      "empleado": "50",
-      "semana": "2025-W25",
-      "horas": 42.5
-    },
-    {
       "empleado": "69",
       "semana": "2023-W12",
       "horas": 45.5
+    },
+    {
+      "empleado": "50",
+      "semana": "2025-W25",
+      "horas": 42.5
     },
     {
       "empleado": "23",
@@ -72140,14 +72140,14 @@
       "horas": 49
     },
     {
-      "empleado": "112",
-      "semana": "2025-W52",
-      "horas": 9
-    },
-    {
       "empleado": "70",
       "semana": "2026-W07",
       "horas": 50
+    },
+    {
+      "empleado": "112",
+      "semana": "2025-W52",
+      "horas": 9
     },
     {
       "empleado": "116",
@@ -72245,14 +72245,14 @@
       "horas": 55
     },
     {
-      "empleado": "116",
-      "semana": "2025-W29",
-      "horas": 42.25
-    },
-    {
       "empleado": "54",
       "semana": "2023-W11",
       "horas": 62.5
+    },
+    {
+      "empleado": "116",
+      "semana": "2025-W29",
+      "horas": 42.25
     },
     {
       "empleado": "6",
@@ -72320,14 +72320,14 @@
       "horas": 46
     },
     {
-      "empleado": "E14",
-      "semana": "2026-W20",
-      "horas": 45
-    },
-    {
       "empleado": "121",
       "semana": "2025-W43",
       "horas": 37
+    },
+    {
+      "empleado": "E14",
+      "semana": "2026-W20",
+      "horas": 45
     },
     {
       "empleado": "80",
@@ -72520,14 +72520,14 @@
       "horas": 40
     },
     {
-      "empleado": "26",
-      "semana": "2025-W36",
-      "horas": 31.25
-    },
-    {
       "empleado": "117",
       "semana": "2025-W14",
       "horas": 45
+    },
+    {
+      "empleado": "26",
+      "semana": "2025-W36",
+      "horas": 31.25
     },
     {
       "empleado": "23",
@@ -72625,14 +72625,14 @@
       "horas": 45.5
     },
     {
-      "empleado": "47",
-      "semana": "2023-W47",
-      "horas": 44.25
-    },
-    {
       "empleado": "110",
       "semana": "2025-W48",
       "horas": 40.5
+    },
+    {
+      "empleado": "47",
+      "semana": "2023-W47",
+      "horas": 44.25
     },
     {
       "empleado": "19",
@@ -72695,14 +72695,14 @@
       "horas": 44
     },
     {
-      "empleado": "54",
-      "semana": "2023-W23",
-      "horas": 48.25
-    },
-    {
       "empleado": "129",
       "semana": "2026-W35",
       "horas": 43
+    },
+    {
+      "empleado": "54",
+      "semana": "2023-W23",
+      "horas": 48.25
     },
     {
       "empleado": "68",
@@ -73195,14 +73195,14 @@
       "horas": 45.5
     },
     {
-      "empleado": "117",
-      "semana": "2024-W37",
-      "horas": 50
-    },
-    {
       "empleado": "29",
       "semana": "2024-W35",
       "horas": 48.7
+    },
+    {
+      "empleado": "117",
+      "semana": "2024-W37",
+      "horas": 50
     },
     {
       "empleado": "120",
@@ -73285,14 +73285,14 @@
       "horas": 45
     },
     {
-      "empleado": "54",
-      "semana": "2025-W32",
-      "horas": 45.25
-    },
-    {
       "empleado": "33",
       "semana": "2024-W31",
       "horas": 48.25
+    },
+    {
+      "empleado": "54",
+      "semana": "2025-W32",
+      "horas": 45.25
     },
     {
       "empleado": "119",
@@ -73377,7 +73377,7 @@
     {
       "empleado": "E25",
       "semana": "2026-W53",
-      "horas": 13
+      "horas": 17
     },
     {
       "empleado": "20",
@@ -73415,13 +73415,13 @@
       "horas": 45.25
     },
     {
-      "empleado": "112",
-      "semana": "2025-W47",
+      "empleado": "119",
+      "semana": "2026-W38",
       "horas": 9
     },
     {
-      "empleado": "119",
-      "semana": "2026-W38",
+      "empleado": "112",
+      "semana": "2025-W47",
       "horas": 9
     },
     {
@@ -73430,14 +73430,14 @@
       "horas": 50
     },
     {
-      "empleado": "112",
-      "semana": "2024-W51",
-      "horas": 32.25
-    },
-    {
       "empleado": "P29",
       "semana": "2026-W07",
       "horas": 30
+    },
+    {
+      "empleado": "112",
+      "semana": "2024-W51",
+      "horas": 32.25
     },
     {
       "empleado": "124",
@@ -73500,14 +73500,14 @@
       "horas": 41.5
     },
     {
-      "empleado": "95",
-      "semana": "2025-W33",
-      "horas": 45
-    },
-    {
       "empleado": "33",
       "semana": "2025-W21",
       "horas": 63.75
+    },
+    {
+      "empleado": "95",
+      "semana": "2025-W33",
+      "horas": 45
     },
     {
       "empleado": "22",
@@ -73640,14 +73640,14 @@
       "horas": 18.5
     },
     {
-      "empleado": "122",
-      "semana": "2024-W44",
-      "horas": 10
-    },
-    {
       "empleado": "93",
       "semana": "2026-W17",
       "horas": 2.5
+    },
+    {
+      "empleado": "122",
+      "semana": "2024-W44",
+      "horas": 10
     },
     {
       "empleado": "94",
@@ -73745,14 +73745,14 @@
       "horas": 14.25
     },
     {
-      "empleado": "23",
-      "semana": "2026-W20",
-      "horas": 50.5
-    },
-    {
       "empleado": "129",
       "semana": "2026-W10",
       "horas": 44.25
+    },
+    {
+      "empleado": "23",
+      "semana": "2026-W20",
+      "horas": 50.5
     },
     {
       "empleado": "99",
@@ -74025,24 +74025,24 @@
       "horas": 47.25
     },
     {
-      "empleado": "125",
-      "semana": "2026-W02",
-      "horas": 16.75
-    },
-    {
       "empleado": "91",
       "semana": "2024-W39",
       "horas": 50.33
     },
     {
-      "empleado": "P28",
-      "semana": "2025-W47",
-      "horas": 9
+      "empleado": "125",
+      "semana": "2026-W02",
+      "horas": 16.75
     },
     {
       "empleado": "P31",
       "semana": "2026-W39",
       "horas": 21.33
+    },
+    {
+      "empleado": "P28",
+      "semana": "2025-W47",
+      "horas": 9
     },
     {
       "empleado": "128",
@@ -74085,14 +74085,14 @@
       "horas": 48
     },
     {
-      "empleado": "29",
-      "semana": "2024-W18",
-      "horas": 37.25
-    },
-    {
       "empleado": "67",
       "semana": "2023-W02",
       "horas": 43.75
+    },
+    {
+      "empleado": "29",
+      "semana": "2024-W18",
+      "horas": 37.25
     },
     {
       "empleado": "80",
@@ -74215,14 +74215,14 @@
       "horas": 31
     },
     {
-      "empleado": "114",
-      "semana": "2024-W46",
-      "horas": 36
-    },
-    {
       "empleado": "112",
       "semana": "2024-W39",
       "horas": 32
+    },
+    {
+      "empleado": "114",
+      "semana": "2024-W46",
+      "horas": 36
     },
     {
       "empleado": "114",
@@ -74705,14 +74705,14 @@
       "horas": 44
     },
     {
-      "empleado": "29",
-      "semana": "2025-W23",
-      "horas": 40.83
-    },
-    {
       "empleado": "111",
       "semana": "2024-W26",
       "horas": 38.25
+    },
+    {
+      "empleado": "29",
+      "semana": "2025-W23",
+      "horas": 40.83
     },
     {
       "empleado": "108",
@@ -75025,14 +75025,14 @@
       "horas": 45
     },
     {
-      "empleado": "22",
-      "semana": "2025-W51",
-      "horas": 36.5
-    },
-    {
       "empleado": "47",
       "semana": "2026-W25",
       "horas": 59.08
+    },
+    {
+      "empleado": "22",
+      "semana": "2025-W51",
+      "horas": 36.5
     },
     {
       "empleado": "127",
@@ -75180,14 +75180,14 @@
       "horas": 39.25
     },
     {
-      "empleado": "112",
-      "semana": "2024-W18",
-      "horas": 39.5
-    },
-    {
       "empleado": "100",
       "semana": "2026-W42",
       "horas": 77.5
+    },
+    {
+      "empleado": "112",
+      "semana": "2024-W18",
+      "horas": 39.5
     },
     {
       "empleado": "50",
@@ -75335,14 +75335,14 @@
       "horas": 47.75
     },
     {
-      "empleado": "117",
-      "semana": "2024-W50",
-      "horas": 45
-    },
-    {
       "empleado": "68",
       "semana": "2024-W46",
       "horas": 50
+    },
+    {
+      "empleado": "117",
+      "semana": "2024-W50",
+      "horas": 45
     },
     {
       "empleado": "19",
@@ -75910,14 +75910,14 @@
       "horas": 42.75
     },
     {
-      "empleado": "121",
-      "semana": "2026-W02",
-      "horas": 41.25
-    },
-    {
       "empleado": "19",
       "semana": "2023-W18",
       "horas": 1.5
+    },
+    {
+      "empleado": "121",
+      "semana": "2026-W02",
+      "horas": 41.25
     },
     {
       "empleado": "E16",
@@ -75945,14 +75945,14 @@
       "horas": 45
     },
     {
-      "empleado": "131",
-      "semana": "2025-W52",
-      "horas": 42.25
-    },
-    {
       "empleado": "P39",
       "semana": "2026-W21",
       "horas": 18.75
+    },
+    {
+      "empleado": "131",
+      "semana": "2025-W52",
+      "horas": 42.25
     },
     {
       "empleado": "20",
@@ -75995,11 +75995,6 @@
       "horas": 49
     },
     {
-      "empleado": "116",
-      "semana": "2025-W31",
-      "horas": 44.75
-    },
-    {
       "empleado": "122",
       "semana": "2025-W30",
       "horas": 50
@@ -76008,6 +76003,11 @@
       "empleado": "P41",
       "semana": "2026-W36",
       "horas": 24
+    },
+    {
+      "empleado": "116",
+      "semana": "2025-W31",
+      "horas": 44.75
     },
     {
       "empleado": "100",
@@ -76050,14 +76050,14 @@
       "horas": 9
     },
     {
-      "empleado": "22",
-      "semana": "2024-W08",
-      "horas": 39
-    },
-    {
       "empleado": "114",
       "semana": "2026-W28",
       "horas": 38.25
+    },
+    {
+      "empleado": "22",
+      "semana": "2024-W08",
+      "horas": 39
     },
     {
       "empleado": "111",
@@ -76440,14 +76440,14 @@
       "horas": 45
     },
     {
-      "empleado": "33",
-      "semana": "2025-W17",
-      "horas": 59
-    },
-    {
       "empleado": "22",
       "semana": "2026-W17",
       "horas": 41.75
+    },
+    {
+      "empleado": "33",
+      "semana": "2025-W17",
+      "horas": 59
     },
     {
       "empleado": "110",
@@ -76555,11 +76555,6 @@
       "horas": 31
     },
     {
-      "empleado": "26",
-      "semana": "2025-W33",
-      "horas": 36.25
-    },
-    {
       "empleado": "99",
       "semana": "2024-W44",
       "horas": 50
@@ -76568,6 +76563,11 @@
       "empleado": "111",
       "semana": "2025-W29",
       "horas": 38.75
+    },
+    {
+      "empleado": "26",
+      "semana": "2025-W33",
+      "horas": 36.25
     },
     {
       "empleado": "68",
@@ -76765,14 +76765,14 @@
       "horas": 47.25
     },
     {
-      "empleado": "112",
-      "semana": "2023-W48",
-      "horas": 16.75
-    },
-    {
       "empleado": "117",
       "semana": "2026-W51",
       "horas": 46
+    },
+    {
+      "empleado": "112",
+      "semana": "2023-W48",
+      "horas": 16.75
     },
     {
       "empleado": "91",
@@ -76900,14 +76900,14 @@
       "horas": 45.5
     },
     {
-      "empleado": "100",
-      "semana": "2023-W05",
-      "horas": 45
-    },
-    {
       "empleado": "103",
       "semana": "2023-W14",
       "horas": 27
+    },
+    {
+      "empleado": "100",
+      "semana": "2023-W05",
+      "horas": 45
     },
     {
       "empleado": "19",
@@ -76940,14 +76940,14 @@
       "horas": 24
     },
     {
-      "empleado": "108",
-      "semana": "2026-W19",
-      "horas": 38
-    },
-    {
       "empleado": "P14",
       "semana": "2024-W10",
       "horas": 19.25
+    },
+    {
+      "empleado": "108",
+      "semana": "2026-W19",
+      "horas": 38
     },
     {
       "empleado": "67",
@@ -77130,14 +77130,14 @@
       "horas": 47
     },
     {
-      "empleado": "80",
-      "semana": "2024-W04",
-      "horas": 46.5
-    },
-    {
       "empleado": "6",
       "semana": "2024-W32",
       "horas": 11.97
+    },
+    {
+      "empleado": "80",
+      "semana": "2024-W04",
+      "horas": 46.5
     },
     {
       "empleado": "128",
@@ -77245,14 +77245,14 @@
       "horas": 38.5
     },
     {
-      "empleado": "80",
-      "semana": "2024-W37",
-      "horas": 40
-    },
-    {
       "empleado": "68",
       "semana": "2026-W12",
       "horas": 46
+    },
+    {
+      "empleado": "80",
+      "semana": "2024-W37",
+      "horas": 40
     },
     {
       "empleado": "P30",
@@ -77265,14 +77265,14 @@
       "horas": 42.5
     },
     {
-      "empleado": "54",
-      "semana": "2023-W39",
-      "horas": 51.5
-    },
-    {
       "empleado": "99",
       "semana": "2023-W03",
       "horas": 1.75
+    },
+    {
+      "empleado": "54",
+      "semana": "2023-W39",
+      "horas": 51.5
     },
     {
       "empleado": "33",
@@ -77360,14 +77360,14 @@
       "horas": 48.08
     },
     {
-      "empleado": "111",
-      "semana": "2026-W02",
-      "horas": 39.5
-    },
-    {
       "empleado": "E13",
       "semana": "2026-W44",
       "horas": 45
+    },
+    {
+      "empleado": "111",
+      "semana": "2026-W02",
+      "horas": 39.5
     },
     {
       "empleado": "87",
@@ -77695,14 +77695,14 @@
       "horas": 30.75
     },
     {
-      "empleado": "69",
-      "semana": "2025-W25",
-      "horas": 48
-    },
-    {
       "empleado": "125",
       "semana": "2026-W20",
       "horas": 29.67
+    },
+    {
+      "empleado": "69",
+      "semana": "2025-W25",
+      "horas": 48
     },
     {
       "empleado": "70",
@@ -77795,14 +77795,14 @@
       "horas": 34.42
     },
     {
-      "empleado": "114",
-      "semana": "2024-W29",
-      "horas": 37.25
-    },
-    {
       "empleado": "136",
       "semana": "2026-W26",
       "horas": 43.25
+    },
+    {
+      "empleado": "114",
+      "semana": "2024-W29",
+      "horas": 37.25
     },
     {
       "empleado": "107",
@@ -77870,9 +77870,9 @@
       "horas": 45
     },
     {
-      "empleado": "33",
-      "semana": "2025-W33",
-      "horas": 46
+      "empleado": "P38",
+      "semana": "2026-W29",
+      "horas": 23.5
     },
     {
       "empleado": "22",
@@ -77880,9 +77880,9 @@
       "horas": 33
     },
     {
-      "empleado": "P38",
-      "semana": "2026-W29",
-      "horas": 23.5
+      "empleado": "33",
+      "semana": "2025-W33",
+      "horas": 46
     },
     {
       "empleado": "126",
@@ -77930,14 +77930,14 @@
       "horas": 44.5
     },
     {
-      "empleado": "114",
-      "semana": "2024-W24",
-      "horas": 36
-    },
-    {
       "empleado": "19",
       "semana": "2023-W02",
       "horas": 9.08
+    },
+    {
+      "empleado": "114",
+      "semana": "2024-W24",
+      "horas": 36
     },
     {
       "empleado": "P30",
@@ -78235,14 +78235,14 @@
       "horas": 45
     },
     {
-      "empleado": "54",
-      "semana": "2023-W38",
-      "horas": 43
-    },
-    {
       "empleado": "119",
       "semana": "2026-W52",
       "horas": 9
+    },
+    {
+      "empleado": "54",
+      "semana": "2023-W38",
+      "horas": 43
     },
     {
       "empleado": "91",
@@ -78315,11 +78315,6 @@
       "horas": 45.25
     },
     {
-      "empleado": "P37",
-      "semana": "2025-W52",
-      "horas": 9
-    },
-    {
       "empleado": "26",
       "semana": "2026-W46",
       "horas": 39.83
@@ -78328,6 +78323,11 @@
       "empleado": "47",
       "semana": "2026-W14",
       "horas": 36.5
+    },
+    {
+      "empleado": "P37",
+      "semana": "2025-W52",
+      "horas": 9
     },
     {
       "empleado": "123",
@@ -78450,14 +78450,14 @@
       "horas": 46.25
     },
     {
-      "empleado": "69",
-      "semana": "2026-W21",
-      "horas": 55.5
-    },
-    {
       "empleado": "91",
       "semana": "2023-W19",
       "horas": 48.95
+    },
+    {
+      "empleado": "69",
+      "semana": "2026-W21",
+      "horas": 55.5
     },
     {
       "empleado": "26",
@@ -78490,13 +78490,13 @@
       "horas": 44.5
     },
     {
-      "empleado": "124",
-      "semana": "2025-W36",
+      "empleado": "E13",
+      "semana": "2026-W51",
       "horas": 46
     },
     {
-      "empleado": "E13",
-      "semana": "2026-W51",
+      "empleado": "124",
+      "semana": "2025-W36",
       "horas": 46
     },
     {
@@ -78685,14 +78685,14 @@
       "horas": 35.17
     },
     {
-      "empleado": "80",
-      "semana": "2023-W43",
-      "horas": 24.75
-    },
-    {
       "empleado": "E13",
       "semana": "2026-W45",
       "horas": 45
+    },
+    {
+      "empleado": "80",
+      "semana": "2023-W43",
+      "horas": 24.75
     },
     {
       "empleado": "69",
@@ -79080,14 +79080,14 @@
       "horas": 45
     },
     {
-      "empleado": "112",
-      "semana": "2025-W10",
-      "horas": 40.5
-    },
-    {
       "empleado": "95",
       "semana": "2024-W11",
       "horas": 45
+    },
+    {
+      "empleado": "112",
+      "semana": "2025-W10",
+      "horas": 40.5
     },
     {
       "empleado": "57",
@@ -79145,14 +79145,14 @@
       "horas": 47.5
     },
     {
-      "empleado": "29",
-      "semana": "2025-W33",
-      "horas": 31
-    },
-    {
       "empleado": "47",
       "semana": "2023-W31",
       "horas": 50.5
+    },
+    {
+      "empleado": "29",
+      "semana": "2025-W33",
+      "horas": 31
     },
     {
       "empleado": "118",
@@ -79210,14 +79210,14 @@
       "horas": 43
     },
     {
-      "empleado": "30",
-      "semana": "2026-W10",
-      "horas": 30.5
-    },
-    {
       "empleado": "112",
       "semana": "2026-W43",
       "horas": 45
+    },
+    {
+      "empleado": "30",
+      "semana": "2026-W10",
+      "horas": 30.5
     },
     {
       "empleado": "117",
@@ -79405,14 +79405,14 @@
       "horas": 48.5
     },
     {
-      "empleado": "119",
-      "semana": "2025-W35",
-      "horas": 15.5
-    },
-    {
       "empleado": "80",
       "semana": "2024-W15",
       "horas": 23.25
+    },
+    {
+      "empleado": "119",
+      "semana": "2025-W35",
+      "horas": 15.5
     },
     {
       "empleado": "3",
@@ -79670,14 +79670,14 @@
       "horas": 50
     },
     {
-      "empleado": "54",
-      "semana": "2024-W12",
-      "horas": 34.5
-    },
-    {
       "empleado": "26",
       "semana": "2023-W02",
       "horas": 49.23
+    },
+    {
+      "empleado": "54",
+      "semana": "2024-W12",
+      "horas": 34.5
     },
     {
       "empleado": "19",
@@ -79735,19 +79735,14 @@
       "horas": 47.75
     },
     {
-      "empleado": "22",
-      "semana": "2024-W25",
-      "horas": 44
-    },
-    {
       "empleado": "108",
       "semana": "2024-W36",
       "horas": 42
     },
     {
-      "empleado": "95",
-      "semana": "2025-W18",
-      "horas": 37
+      "empleado": "22",
+      "semana": "2024-W25",
+      "horas": 44
     },
     {
       "empleado": "111",
@@ -79758,6 +79753,11 @@
       "empleado": "E14",
       "semana": "2026-W30",
       "horas": 45
+    },
+    {
+      "empleado": "95",
+      "semana": "2025-W18",
+      "horas": 37
     },
     {
       "empleado": "E26",
@@ -79860,14 +79860,14 @@
       "horas": 17.33
     },
     {
-      "empleado": "47",
-      "semana": "2023-W07",
-      "horas": 53.5
-    },
-    {
       "empleado": "19",
       "semana": "2025-W26",
       "horas": 47.82
+    },
+    {
+      "empleado": "47",
+      "semana": "2023-W07",
+      "horas": 53.5
     },
     {
       "empleado": "47",
@@ -79955,14 +79955,14 @@
       "horas": 5.5
     },
     {
-      "empleado": "67",
-      "semana": "2026-W03",
-      "horas": 39.25
-    },
-    {
       "empleado": "108",
       "semana": "2024-W51",
       "horas": 39.75
+    },
+    {
+      "empleado": "67",
+      "semana": "2026-W03",
+      "horas": 39.25
     },
     {
       "empleado": "69",
@@ -80050,14 +80050,14 @@
       "horas": 49.25
     },
     {
-      "empleado": "P37",
-      "semana": "2025-W38",
-      "horas": 9
-    },
-    {
       "empleado": "132",
       "semana": "2026-W41",
       "horas": 45
+    },
+    {
+      "empleado": "P37",
+      "semana": "2025-W38",
+      "horas": 9
     },
     {
       "empleado": "111",
@@ -80140,14 +80140,14 @@
       "horas": 48.17
     },
     {
-      "empleado": "22",
-      "semana": "2024-W06",
-      "horas": 41
-    },
-    {
       "empleado": "94",
       "semana": "2023-W51",
       "horas": 44.5
+    },
+    {
+      "empleado": "22",
+      "semana": "2024-W06",
+      "horas": 41
     },
     {
       "empleado": "E14",
@@ -80180,14 +80180,14 @@
       "horas": 27
     },
     {
-      "empleado": "26",
-      "semana": "2024-W22",
-      "horas": 42
-    },
-    {
       "empleado": "105",
       "semana": "2026-W04",
       "horas": 35.75
+    },
+    {
+      "empleado": "26",
+      "semana": "2024-W22",
+      "horas": 42
     },
     {
       "empleado": "54",
@@ -80235,14 +80235,14 @@
       "horas": 46
     },
     {
-      "empleado": "54",
-      "semana": "2023-W36",
-      "horas": 45
-    },
-    {
       "empleado": "P16",
       "semana": "2024-W23",
       "horas": 39.25
+    },
+    {
+      "empleado": "54",
+      "semana": "2023-W36",
+      "horas": 45
     },
     {
       "empleado": "91",
@@ -80300,14 +80300,14 @@
       "horas": 8
     },
     {
-      "empleado": "83",
-      "semana": "2025-W52",
-      "horas": 9
-    },
-    {
       "empleado": "87",
       "semana": "2023-W36",
       "horas": 47.5
+    },
+    {
+      "empleado": "83",
+      "semana": "2025-W52",
+      "horas": 9
     },
     {
       "empleado": "66",
@@ -80455,6 +80455,16 @@
       "horas": 12.5
     },
     {
+      "empleado": "121",
+      "semana": "2024-W49",
+      "horas": 34.75
+    },
+    {
+      "empleado": "54",
+      "semana": "2024-W08",
+      "horas": 43.75
+    },
+    {
       "empleado": "68",
       "semana": "2025-W33",
       "horas": 46.5
@@ -80465,24 +80475,14 @@
       "horas": 40
     },
     {
-      "empleado": "54",
-      "semana": "2024-W08",
-      "horas": 43.75
-    },
-    {
-      "empleado": "121",
-      "semana": "2024-W49",
-      "horas": 34.75
+      "empleado": "23",
+      "semana": "2025-W37",
+      "horas": 50.25
     },
     {
       "empleado": "15",
       "semana": "2025-W38",
       "horas": 9
-    },
-    {
-      "empleado": "23",
-      "semana": "2025-W37",
-      "horas": 50.25
     },
     {
       "empleado": "14",
@@ -80575,14 +80575,14 @@
       "horas": 42.5
     },
     {
-      "empleado": "20",
-      "semana": "2025-W31",
-      "horas": 40.5
-    },
-    {
       "empleado": "112",
       "semana": "2026-W24",
       "horas": 29.25
+    },
+    {
+      "empleado": "20",
+      "semana": "2025-W31",
+      "horas": 40.5
     },
     {
       "empleado": "119",
@@ -80605,14 +80605,14 @@
       "horas": 47
     },
     {
-      "empleado": "105",
-      "semana": "2024-W33",
-      "horas": 46
-    },
-    {
       "empleado": "111",
       "semana": "2026-W37",
       "horas": 42.5
+    },
+    {
+      "empleado": "105",
+      "semana": "2024-W33",
+      "horas": 46
     },
     {
       "empleado": "111",
@@ -80740,14 +80740,14 @@
       "horas": 50
     },
     {
-      "empleado": "29",
-      "semana": "2023-W36",
-      "horas": 12
-    },
-    {
       "empleado": "E13",
       "semana": "2026-W17",
       "horas": 45.25
+    },
+    {
+      "empleado": "29",
+      "semana": "2023-W36",
+      "horas": 12
     },
     {
       "empleado": "29",
@@ -80780,14 +80780,14 @@
       "horas": 30
     },
     {
-      "empleado": "117",
-      "semana": "2026-W21",
-      "horas": 48.5
-    },
-    {
       "empleado": "22",
       "semana": "2026-W49",
       "horas": 38.25
+    },
+    {
+      "empleado": "117",
+      "semana": "2026-W21",
+      "horas": 48.5
     },
     {
       "empleado": "130",
@@ -80850,14 +80850,14 @@
       "horas": 45
     },
     {
-      "empleado": "66",
-      "semana": "2026-W01",
-      "horas": 20
-    },
-    {
       "empleado": "26",
       "semana": "2024-W35",
       "horas": 44.5
+    },
+    {
+      "empleado": "66",
+      "semana": "2026-W01",
+      "horas": 20
     },
     {
       "empleado": "26",
@@ -80985,14 +80985,14 @@
       "horas": 48.5
     },
     {
-      "empleado": "70",
-      "semana": "2025-W32",
-      "horas": 54
-    },
-    {
       "empleado": "P38",
       "semana": "2026-W34",
       "horas": 20.75
+    },
+    {
+      "empleado": "70",
+      "semana": "2025-W32",
+      "horas": 54
     },
     {
       "empleado": "54",
@@ -81240,11 +81240,6 @@
       "horas": 35.5
     },
     {
-      "empleado": "116",
-      "semana": "2025-W32",
-      "horas": 43
-    },
-    {
       "empleado": "69",
       "semana": "2025-W30",
       "horas": 48
@@ -81253,6 +81248,11 @@
       "empleado": "3",
       "semana": "2023-W41",
       "horas": 45.75
+    },
+    {
+      "empleado": "116",
+      "semana": "2025-W32",
+      "horas": 43
     },
     {
       "empleado": "47",
@@ -81385,14 +81385,14 @@
       "horas": 3.5
     },
     {
-      "empleado": "110",
-      "semana": "2026-W20",
-      "horas": 40
-    },
-    {
       "empleado": "111",
       "semana": "2024-W18",
       "horas": 30.25
+    },
+    {
+      "empleado": "110",
+      "semana": "2026-W20",
+      "horas": 40
     },
     {
       "empleado": "66",
@@ -81505,14 +81505,14 @@
       "horas": 45
     },
     {
-      "empleado": "128",
-      "semana": "2025-W36",
-      "horas": 47
-    },
-    {
       "empleado": "127",
       "semana": "2025-W29",
       "horas": 45
+    },
+    {
+      "empleado": "128",
+      "semana": "2025-W36",
+      "horas": 47
     },
     {
       "empleado": "118",
@@ -81580,14 +81580,14 @@
       "horas": 45
     },
     {
-      "empleado": "125",
-      "semana": "2024-W25",
-      "horas": 7.92
-    },
-    {
       "empleado": "93",
       "semana": "2023-W18",
       "horas": 19.5
+    },
+    {
+      "empleado": "125",
+      "semana": "2024-W25",
+      "horas": 7.92
     },
     {
       "empleado": "95",
@@ -81735,14 +81735,14 @@
       "horas": 45
     },
     {
-      "empleado": "80",
-      "semana": "2023-W22",
-      "horas": 46.25
-    },
-    {
       "empleado": "130",
       "semana": "2025-W47",
       "horas": 48.5
+    },
+    {
+      "empleado": "80",
+      "semana": "2023-W22",
+      "horas": 46.25
     },
     {
       "empleado": "118",
@@ -81810,14 +81810,14 @@
       "horas": 45.75
     },
     {
-      "empleado": "87",
-      "semana": "2025-W18",
-      "horas": 46.5
-    },
-    {
       "empleado": "100",
       "semana": "2026-W44",
       "horas": 60
+    },
+    {
+      "empleado": "87",
+      "semana": "2025-W18",
+      "horas": 46.5
     },
     {
       "empleado": "26",
@@ -81895,11 +81895,6 @@
       "horas": 45.25
     },
     {
-      "empleado": "22",
-      "semana": "2024-W16",
-      "horas": 36.5
-    },
-    {
       "empleado": "30",
       "semana": "2026-W51",
       "horas": 27.33
@@ -81908,6 +81903,11 @@
       "empleado": "108",
       "semana": "2023-W50",
       "horas": 44.5
+    },
+    {
+      "empleado": "22",
+      "semana": "2024-W16",
+      "horas": 36.5
     },
     {
       "empleado": "23",
@@ -82040,14 +82040,14 @@
       "horas": 41.25
     },
     {
-      "empleado": "117",
-      "semana": "2024-W33",
-      "horas": 51
-    },
-    {
       "empleado": "114",
       "semana": "2023-W29",
       "horas": 14.75
+    },
+    {
+      "empleado": "117",
+      "semana": "2024-W33",
+      "horas": 51
     },
     {
       "empleado": "105",
@@ -82865,14 +82865,14 @@
       "horas": 45
     },
     {
-      "empleado": "26",
-      "semana": "2025-W32",
-      "horas": 50
-    },
-    {
       "empleado": "105",
       "semana": "2025-W24",
       "horas": 44.5
+    },
+    {
+      "empleado": "26",
+      "semana": "2025-W32",
+      "horas": 50
     },
     {
       "empleado": "69",
@@ -82890,14 +82890,14 @@
       "horas": 50.5
     },
     {
-      "empleado": "99",
-      "semana": "2025-W38",
-      "horas": 9
-    },
-    {
       "empleado": "66",
       "semana": "2024-W05",
       "horas": 42
+    },
+    {
+      "empleado": "99",
+      "semana": "2025-W38",
+      "horas": 9
     },
     {
       "empleado": "54",
@@ -82940,11 +82940,6 @@
       "horas": 39.75
     },
     {
-      "empleado": "26",
-      "semana": "2025-W31",
-      "horas": 37.25
-    },
-    {
       "empleado": "50",
       "semana": "2023-W08",
       "horas": 45.25
@@ -82953,6 +82948,11 @@
       "empleado": "27",
       "semana": "2026-W38",
       "horas": 9
+    },
+    {
+      "empleado": "26",
+      "semana": "2025-W31",
+      "horas": 37.25
     },
     {
       "empleado": "P27",
@@ -83065,14 +83065,14 @@
       "horas": 31.5
     },
     {
-      "empleado": "47",
-      "semana": "2023-W02",
-      "horas": 48.25
-    },
-    {
       "empleado": "33",
       "semana": "2026-W08",
       "horas": 53
+    },
+    {
+      "empleado": "47",
+      "semana": "2023-W02",
+      "horas": 48.25
     },
     {
       "empleado": "50",
@@ -83215,9 +83215,9 @@
       "horas": 50
     },
     {
-      "empleado": "47",
-      "semana": "2025-W17",
-      "horas": 46.75
+      "empleado": "70",
+      "semana": "2023-W24",
+      "horas": 21.58
     },
     {
       "empleado": "80",
@@ -83225,14 +83225,14 @@
       "horas": 40.25
     },
     {
-      "empleado": "70",
-      "semana": "2023-W24",
-      "horas": 21.58
-    },
-    {
       "empleado": "122",
       "semana": "2026-W05",
       "horas": 45
+    },
+    {
+      "empleado": "47",
+      "semana": "2025-W17",
+      "horas": 46.75
     },
     {
       "empleado": "112",
@@ -83525,24 +83525,24 @@
       "horas": 34.5
     },
     {
-      "empleado": "54",
-      "semana": "2023-W20",
-      "horas": 46.75
-    },
-    {
       "empleado": "E25",
       "semana": "2026-W46",
       "horas": 45
     },
     {
-      "empleado": "91",
-      "semana": "2025-W52",
-      "horas": 49
+      "empleado": "54",
+      "semana": "2023-W20",
+      "horas": 46.75
     },
     {
       "empleado": "131",
       "semana": "2026-W04",
       "horas": 38.25
+    },
+    {
+      "empleado": "91",
+      "semana": "2025-W52",
+      "horas": 49
     },
     {
       "empleado": "22",
@@ -83555,24 +83555,19 @@
       "horas": 44.5
     },
     {
-      "empleado": "80",
-      "semana": "2024-W03",
-      "horas": 36.5
-    },
-    {
       "empleado": "36",
       "semana": "2023-W50",
       "horas": 46
     },
     {
+      "empleado": "80",
+      "semana": "2024-W03",
+      "horas": 36.5
+    },
+    {
       "empleado": "91",
       "semana": "2024-W43",
       "horas": 58.83
-    },
-    {
-      "empleado": "119",
-      "semana": "2025-W38",
-      "horas": 31
     },
     {
       "empleado": "20",
@@ -83588,6 +83583,11 @@
       "empleado": "108",
       "semana": "2024-W52",
       "horas": 42.5
+    },
+    {
+      "empleado": "119",
+      "semana": "2025-W38",
+      "horas": 31
     },
     {
       "empleado": "47",
@@ -83665,14 +83665,14 @@
       "horas": 30.5
     },
     {
-      "empleado": "114",
-      "semana": "2024-W40",
-      "horas": 32.5
-    },
-    {
       "empleado": "P11",
       "semana": "2024-W15",
       "horas": 43
+    },
+    {
+      "empleado": "114",
+      "semana": "2024-W40",
+      "horas": 32.5
     },
     {
       "empleado": "30",
@@ -83745,14 +83745,14 @@
       "horas": 41.65
     },
     {
-      "empleado": "105",
-      "semana": "2025-W02",
-      "horas": 45
-    },
-    {
       "empleado": "P31",
       "semana": "2025-W50",
       "horas": 36.67
+    },
+    {
+      "empleado": "105",
+      "semana": "2025-W02",
+      "horas": 45
     },
     {
       "empleado": "47",
@@ -84110,14 +84110,14 @@
       "horas": 45
     },
     {
-      "empleado": "124",
-      "semana": "2026-W31",
-      "horas": 45
-    },
-    {
       "empleado": "19",
       "semana": "2024-W17",
       "horas": 31.68
+    },
+    {
+      "empleado": "124",
+      "semana": "2026-W31",
+      "horas": 45
     },
     {
       "empleado": "118",
@@ -84145,13 +84145,13 @@
       "horas": 47.5
     },
     {
-      "empleado": "126",
-      "semana": "2025-W32",
+      "empleado": "68",
+      "semana": "2024-W38",
       "horas": 50
     },
     {
-      "empleado": "68",
-      "semana": "2024-W38",
+      "empleado": "126",
+      "semana": "2025-W32",
       "horas": 50
     },
     {
@@ -84215,14 +84215,14 @@
       "horas": 40
     },
     {
-      "empleado": "105",
-      "semana": "2026-W20",
-      "horas": 40.75
-    },
-    {
       "empleado": "111",
       "semana": "2026-W07",
       "horas": 43
+    },
+    {
+      "empleado": "105",
+      "semana": "2026-W20",
+      "horas": 40.75
     },
     {
       "empleado": "80",
@@ -84345,9 +84345,9 @@
       "horas": 11.17
     },
     {
-      "empleado": "20",
-      "semana": "2025-W17",
-      "horas": 37.25
+      "empleado": "69",
+      "semana": "2023-W14",
+      "horas": 29
     },
     {
       "empleado": "29",
@@ -84355,9 +84355,9 @@
       "horas": 37.4
     },
     {
-      "empleado": "69",
-      "semana": "2023-W14",
-      "horas": 29
+      "empleado": "20",
+      "semana": "2025-W17",
+      "horas": 37.25
     },
     {
       "empleado": "50",
@@ -84495,14 +84495,14 @@
       "horas": 48.75
     },
     {
-      "empleado": "29",
-      "semana": "2023-W17",
-      "horas": 20
-    },
-    {
       "empleado": "105",
       "semana": "2026-W15",
       "horas": 41.5
+    },
+    {
+      "empleado": "29",
+      "semana": "2023-W17",
+      "horas": 20
     },
     {
       "empleado": "P38",
@@ -84805,14 +84805,14 @@
       "horas": 46
     },
     {
-      "empleado": "P30",
-      "semana": "2025-W31",
-      "horas": 14.67
-    },
-    {
       "empleado": "23",
       "semana": "2024-W24",
       "horas": 50
+    },
+    {
+      "empleado": "P30",
+      "semana": "2025-W31",
+      "horas": 14.67
     },
     {
       "empleado": "P38",
@@ -84915,14 +84915,14 @@
       "horas": 59
     },
     {
-      "empleado": "29",
-      "semana": "2023-W45",
-      "horas": 47.78
-    },
-    {
       "empleado": "110",
       "semana": "2026-W33",
       "horas": 40
+    },
+    {
+      "empleado": "29",
+      "semana": "2023-W45",
+      "horas": 47.78
     },
     {
       "empleado": "112",
@@ -85050,14 +85050,14 @@
       "horas": 45.5
     },
     {
-      "empleado": "56",
-      "semana": "2026-W21",
-      "horas": 43
-    },
-    {
       "empleado": "123",
       "semana": "2025-W46",
       "horas": 50
+    },
+    {
+      "empleado": "56",
+      "semana": "2026-W21",
+      "horas": 43
     },
     {
       "empleado": "110",
@@ -85380,14 +85380,14 @@
       "horas": 37.5
     },
     {
-      "empleado": "22",
-      "semana": "2024-W49",
-      "horas": 38.75
-    },
-    {
       "empleado": "108",
       "semana": "2024-W19",
       "horas": 30.75
+    },
+    {
+      "empleado": "22",
+      "semana": "2024-W49",
+      "horas": 38.75
     },
     {
       "empleado": "119",
@@ -85400,14 +85400,14 @@
       "horas": 47.5
     },
     {
-      "empleado": "114",
-      "semana": "2025-W51",
-      "horas": 45.25
-    },
-    {
       "empleado": "133",
       "semana": "2026-W46",
       "horas": 50
+    },
+    {
+      "empleado": "114",
+      "semana": "2025-W51",
+      "horas": 45.25
     },
     {
       "empleado": "112",
@@ -85440,12 +85440,12 @@
       "horas": 36.5
     },
     {
-      "empleado": "91",
+      "empleado": "27",
       "semana": "2026-W52",
       "horas": 9
     },
     {
-      "empleado": "27",
+      "empleado": "91",
       "semana": "2026-W52",
       "horas": 9
     },
@@ -85495,11 +85495,6 @@
       "horas": 29.22
     },
     {
-      "empleado": "127",
-      "semana": "2025-W35",
-      "horas": 45.25
-    },
-    {
       "empleado": "22",
       "semana": "2023-W05",
       "horas": 48.75
@@ -85508,6 +85503,11 @@
       "empleado": "127",
       "semana": "2026-W46",
       "horas": 48.5
+    },
+    {
+      "empleado": "127",
+      "semana": "2025-W35",
+      "horas": 45.25
     },
     {
       "empleado": "26",
@@ -85735,14 +85735,14 @@
       "horas": 49.5
     },
     {
-      "empleado": "122",
-      "semana": "2025-W27",
-      "horas": 50
-    },
-    {
       "empleado": "95",
       "semana": "2025-W50",
       "horas": 46
+    },
+    {
+      "empleado": "122",
+      "semana": "2025-W27",
+      "horas": 50
     },
     {
       "empleado": "122",
@@ -85945,14 +85945,14 @@
       "horas": 40.17
     },
     {
-      "empleado": "132",
-      "semana": "2025-W50",
-      "horas": 50.5
-    },
-    {
       "empleado": "67",
       "semana": "2026-W43",
       "horas": 40.25
+    },
+    {
+      "empleado": "132",
+      "semana": "2025-W50",
+      "horas": 50.5
     },
     {
       "empleado": "125",
@@ -86255,14 +86255,14 @@
       "horas": 42
     },
     {
-      "empleado": "29",
-      "semana": "2024-W51",
-      "horas": 35.83
-    },
-    {
       "empleado": "129",
       "semana": "2026-W14",
       "horas": 50.75
+    },
+    {
+      "empleado": "29",
+      "semana": "2024-W51",
+      "horas": 35.83
     },
     {
       "empleado": "93",
@@ -86535,14 +86535,14 @@
       "horas": 45
     },
     {
-      "empleado": "54",
-      "semana": "2024-W30",
-      "horas": 49.25
-    },
-    {
       "empleado": "14",
       "semana": "2024-W44",
       "horas": 11.58
+    },
+    {
+      "empleado": "54",
+      "semana": "2024-W30",
+      "horas": 49.25
     },
     {
       "empleado": "19",
@@ -87215,14 +87215,14 @@
       "horas": 51.25
     },
     {
-      "empleado": "36",
-      "semana": "2025-W28",
-      "horas": 45
-    },
-    {
       "empleado": "130",
       "semana": "2026-W18",
       "horas": 33.5
+    },
+    {
+      "empleado": "36",
+      "semana": "2025-W28",
+      "horas": 45
     },
     {
       "empleado": "119",
@@ -87340,14 +87340,14 @@
       "horas": 45
     },
     {
-      "empleado": "68",
-      "semana": "2026-W20",
-      "horas": 45.5
-    },
-    {
       "empleado": "122",
       "semana": "2025-W51",
       "horas": 45
+    },
+    {
+      "empleado": "68",
+      "semana": "2026-W20",
+      "horas": 45.5
     },
     {
       "empleado": "30",
@@ -87360,24 +87360,19 @@
       "horas": 50
     },
     {
-      "empleado": "20",
-      "semana": "2025-W36",
-      "horas": 39
-    },
-    {
       "empleado": "93",
       "semana": "2025-W23",
       "horas": 2
     },
     {
+      "empleado": "20",
+      "semana": "2025-W36",
+      "horas": 39
+    },
+    {
       "empleado": "54",
       "semana": "2025-W51",
       "horas": 41
-    },
-    {
-      "empleado": "91",
-      "semana": "2026-W01",
-      "horas": 35.92
     },
     {
       "empleado": "128",
@@ -87388,6 +87383,11 @@
       "empleado": "P31",
       "semana": "2026-W26",
       "horas": 27.33
+    },
+    {
+      "empleado": "91",
+      "semana": "2026-W01",
+      "horas": 35.92
     },
     {
       "empleado": "50",
@@ -87460,14 +87460,14 @@
       "horas": 41.25
     },
     {
-      "empleado": "127",
-      "semana": "2025-W51",
-      "horas": 45
-    },
-    {
       "empleado": "121",
       "semana": "2026-W28",
       "horas": 41.5
+    },
+    {
+      "empleado": "127",
+      "semana": "2025-W51",
+      "horas": 45
     },
     {
       "empleado": "87",
@@ -87500,14 +87500,14 @@
       "horas": 4.5
     },
     {
-      "empleado": "29",
-      "semana": "2024-W36",
-      "horas": 38.1
-    },
-    {
       "empleado": "14",
       "semana": "2025-W43",
       "horas": 18.25
+    },
+    {
+      "empleado": "29",
+      "semana": "2024-W36",
+      "horas": 38.1
     },
     {
       "empleado": "107",
@@ -87670,11 +87670,6 @@
       "horas": 45
     },
     {
-      "empleado": "111",
-      "semana": "2025-W36",
-      "horas": 39
-    },
-    {
       "empleado": "100",
       "semana": "2024-W51",
       "horas": 54
@@ -87683,6 +87678,11 @@
       "empleado": "19",
       "semana": "2023-W22",
       "horas": 12.02
+    },
+    {
+      "empleado": "111",
+      "semana": "2025-W36",
+      "horas": 39
     },
     {
       "empleado": "68",
@@ -87695,14 +87695,14 @@
       "horas": 43.45
     },
     {
-      "empleado": "80",
-      "semana": "2026-W14",
-      "horas": 42.5
-    },
-    {
       "empleado": "67",
       "semana": "2026-W27",
       "horas": 40.75
+    },
+    {
+      "empleado": "80",
+      "semana": "2026-W14",
+      "horas": 42.5
     },
     {
       "empleado": "105",
@@ -87855,14 +87855,14 @@
       "horas": 48.75
     },
     {
-      "empleado": "117",
-      "semana": "2025-W19",
-      "horas": 45
-    },
-    {
       "empleado": "122",
       "semana": "2025-W21",
       "horas": 50
+    },
+    {
+      "empleado": "117",
+      "semana": "2025-W19",
+      "horas": 45
     },
     {
       "empleado": "67",
@@ -88140,14 +88140,14 @@
       "horas": 44.5
     },
     {
-      "empleado": "22",
-      "semana": "2025-W52",
-      "horas": 44.75
-    },
-    {
       "empleado": "70",
       "semana": "2023-W15",
       "horas": 46.75
+    },
+    {
+      "empleado": "22",
+      "semana": "2025-W52",
+      "horas": 44.75
     },
     {
       "empleado": "127",
@@ -88240,14 +88240,14 @@
       "horas": 48.5
     },
     {
-      "empleado": "123",
-      "semana": "2025-W32",
-      "horas": 50
-    },
-    {
       "empleado": "110",
       "semana": "2026-W34",
       "horas": 37
+    },
+    {
+      "empleado": "123",
+      "semana": "2025-W32",
+      "horas": 50
     },
     {
       "empleado": "29",
@@ -88255,14 +88255,14 @@
       "horas": 45.03
     },
     {
-      "empleado": "112",
-      "semana": "2026-W17",
-      "horas": 38
-    },
-    {
       "empleado": "20",
       "semana": "2024-W40",
       "horas": 28.5
+    },
+    {
+      "empleado": "112",
+      "semana": "2026-W17",
+      "horas": 38
     },
     {
       "empleado": "33",
@@ -88585,14 +88585,14 @@
       "horas": 44.75
     },
     {
-      "empleado": "54",
-      "semana": "2023-W51",
-      "horas": 47.75
-    },
-    {
       "empleado": "30",
       "semana": "2026-W17",
       "horas": 29
+    },
+    {
+      "empleado": "54",
+      "semana": "2023-W51",
+      "horas": 47.75
     },
     {
       "empleado": "108",
@@ -88670,14 +88670,14 @@
       "horas": 50
     },
     {
-      "empleado": "131",
-      "semana": "2026-W21",
-      "horas": 42.75
-    },
-    {
       "empleado": "111",
       "semana": "2024-W16",
       "horas": 38.75
+    },
+    {
+      "empleado": "131",
+      "semana": "2026-W21",
+      "horas": 42.75
     },
     {
       "empleado": "100",
@@ -88785,14 +88785,14 @@
       "horas": 47.5
     },
     {
-      "empleado": "29",
-      "semana": "2025-W02",
-      "horas": 22.5
-    },
-    {
       "empleado": "99",
       "semana": "2024-W19",
       "horas": 47.5
+    },
+    {
+      "empleado": "29",
+      "semana": "2025-W02",
+      "horas": 22.5
     },
     {
       "empleado": "121",
@@ -88975,14 +88975,14 @@
       "horas": 48
     },
     {
-      "empleado": "91",
-      "semana": "2025-W17",
-      "horas": 57.82
-    },
-    {
       "empleado": "105",
       "semana": "2025-W38",
       "horas": 46
+    },
+    {
+      "empleado": "91",
+      "semana": "2025-W17",
+      "horas": 57.82
     },
     {
       "empleado": "54",
@@ -89310,14 +89310,14 @@
       "horas": 43
     },
     {
-      "empleado": "121",
-      "semana": "2026-W03",
-      "horas": 43.5
-    },
-    {
       "empleado": "23",
       "semana": "2026-W40",
       "horas": 49
+    },
+    {
+      "empleado": "121",
+      "semana": "2026-W03",
+      "horas": 43.5
     },
     {
       "empleado": "105",
@@ -89595,14 +89595,14 @@
       "horas": 43.25
     },
     {
-      "empleado": "29",
-      "semana": "2023-W20",
-      "horas": 2.5
-    },
-    {
       "empleado": "121",
       "semana": "2025-W39",
       "horas": 31.5
+    },
+    {
+      "empleado": "29",
+      "semana": "2023-W20",
+      "horas": 2.5
     },
     {
       "empleado": "19",
@@ -89625,14 +89625,14 @@
       "horas": 11.23
     },
     {
-      "empleado": "112",
-      "semana": "2025-W04",
-      "horas": 39.5
-    },
-    {
       "empleado": "68",
       "semana": "2023-W35",
       "horas": 52
+    },
+    {
+      "empleado": "112",
+      "semana": "2025-W04",
+      "horas": 39.5
     },
     {
       "empleado": "56",
@@ -89825,14 +89825,14 @@
       "horas": 24.5
     },
     {
-      "empleado": "91",
-      "semana": "2025-W38",
-      "horas": 48.17
-    },
-    {
       "empleado": "108",
       "semana": "2024-W12",
       "horas": 36
+    },
+    {
+      "empleado": "91",
+      "semana": "2025-W38",
+      "horas": 48.17
     },
     {
       "empleado": "95",
@@ -89995,14 +89995,14 @@
       "horas": 29
     },
     {
-      "empleado": "20",
-      "semana": "2025-W52",
-      "horas": 40
-    },
-    {
       "empleado": "127",
       "semana": "2026-W18",
       "horas": 54
+    },
+    {
+      "empleado": "20",
+      "semana": "2025-W52",
+      "horas": 40
     },
     {
       "empleado": "123",
@@ -90085,14 +90085,14 @@
       "horas": 7.08
     },
     {
-      "empleado": "20",
-      "semana": "2025-W32",
-      "horas": 44.5
-    },
-    {
       "empleado": "23",
       "semana": "2024-W52",
       "horas": 48.75
+    },
+    {
+      "empleado": "20",
+      "semana": "2025-W32",
+      "horas": 44.5
     },
     {
       "empleado": "68",
@@ -90135,14 +90135,14 @@
       "horas": 19.25
     },
     {
-      "empleado": "22",
-      "semana": "2024-W12",
-      "horas": 37.25
-    },
-    {
       "empleado": "20",
       "semana": "2023-W14",
       "horas": 26.25
+    },
+    {
+      "empleado": "22",
+      "semana": "2024-W12",
+      "horas": 37.25
     },
     {
       "empleado": "P35",
@@ -90185,14 +90185,14 @@
       "horas": 50
     },
     {
-      "empleado": "114",
-      "semana": "2024-W48",
-      "horas": 38.5
-    },
-    {
       "empleado": "14",
       "semana": "2023-W27",
       "horas": 14.75
+    },
+    {
+      "empleado": "114",
+      "semana": "2024-W48",
+      "horas": 38.5
     },
     {
       "empleado": "23",
@@ -90360,14 +90360,14 @@
       "horas": 35
     },
     {
-      "empleado": "127",
-      "semana": "2026-W21",
-      "horas": 46
-    },
-    {
       "empleado": "19",
       "semana": "2023-W08",
       "horas": 0.38
+    },
+    {
+      "empleado": "127",
+      "semana": "2026-W21",
+      "horas": 46
     },
     {
       "empleado": "33",
@@ -90485,14 +90485,14 @@
       "horas": 45.92
     },
     {
-      "empleado": "54",
-      "semana": "2024-W51",
-      "horas": 46
-    },
-    {
       "empleado": "91",
       "semana": "2023-W31",
       "horas": 48.47
+    },
+    {
+      "empleado": "54",
+      "semana": "2024-W51",
+      "horas": 46
     },
     {
       "empleado": "112",
@@ -91120,14 +91120,14 @@
       "horas": 39
     },
     {
-      "empleado": "128",
-      "semana": "2025-W50",
-      "horas": 47.25
-    },
-    {
       "empleado": "67",
       "semana": "2026-W07",
       "horas": 39.25
+    },
+    {
+      "empleado": "128",
+      "semana": "2025-W50",
+      "horas": 47.25
     },
     {
       "empleado": "119",
@@ -91265,14 +91265,14 @@
       "horas": 47.5
     },
     {
-      "empleado": "95",
-      "semana": "2025-W28",
-      "horas": 45
-    },
-    {
       "empleado": "14",
       "semana": "2023-W06",
       "horas": 11.93
+    },
+    {
+      "empleado": "95",
+      "semana": "2025-W28",
+      "horas": 45
     },
     {
       "empleado": "129",
@@ -91280,14 +91280,14 @@
       "horas": 44.25
     },
     {
-      "empleado": "67",
-      "semana": "2025-W32",
-      "horas": 41
-    },
-    {
       "empleado": "127",
       "semana": "2026-W32",
       "horas": 46
+    },
+    {
+      "empleado": "67",
+      "semana": "2025-W32",
+      "horas": 41
     },
     {
       "empleado": "110",
@@ -91365,19 +91365,19 @@
       "horas": 37.25
     },
     {
-      "empleado": "56",
-      "semana": "2026-W11",
-      "horas": 45
-    },
-    {
       "empleado": "23",
       "semana": "2025-W39",
       "horas": 49.75
     },
     {
-      "empleado": "105",
-      "semana": "2024-W20",
+      "empleado": "56",
+      "semana": "2026-W11",
       "horas": 45
+    },
+    {
+      "empleado": "128",
+      "semana": "2026-W50",
+      "horas": 46
     },
     {
       "empleado": "125",
@@ -91385,9 +91385,9 @@
       "horas": 32.5
     },
     {
-      "empleado": "128",
-      "semana": "2026-W50",
-      "horas": 46
+      "empleado": "105",
+      "semana": "2024-W20",
+      "horas": 45
     },
     {
       "empleado": "50",
@@ -91460,14 +91460,14 @@
       "horas": 45
     },
     {
-      "empleado": "22",
-      "semana": "2024-W52",
-      "horas": 46.5
-    },
-    {
       "empleado": "50",
       "semana": "2026-W04",
       "horas": 44.18
+    },
+    {
+      "empleado": "22",
+      "semana": "2024-W52",
+      "horas": 46.5
     },
     {
       "empleado": "95",
@@ -91550,14 +91550,14 @@
       "horas": 48.25
     },
     {
-      "empleado": "23",
-      "semana": "2025-W33",
-      "horas": 50.75
-    },
-    {
       "empleado": "67",
       "semana": "2023-W50",
       "horas": 43.75
+    },
+    {
+      "empleado": "23",
+      "semana": "2025-W33",
+      "horas": 50.75
     },
     {
       "empleado": "47",
@@ -91900,14 +91900,14 @@
       "horas": 45
     },
     {
-      "empleado": "119",
-      "semana": "2025-W34",
-      "horas": 13.75
-    },
-    {
       "empleado": "87",
       "semana": "2024-W41",
       "horas": 37.5
+    },
+    {
+      "empleado": "119",
+      "semana": "2025-W34",
+      "horas": 13.75
     },
     {
       "empleado": "26",
@@ -91975,14 +91975,14 @@
       "horas": 28
     },
     {
-      "empleado": "122",
-      "semana": "2025-W33",
-      "horas": 50
-    },
-    {
       "empleado": "129",
       "semana": "2026-W33",
       "horas": 48.5
+    },
+    {
+      "empleado": "122",
+      "semana": "2025-W33",
+      "horas": 50
     },
     {
       "empleado": "30",
@@ -91995,14 +91995,14 @@
       "horas": 44.75
     },
     {
-      "empleado": "99",
-      "semana": "2025-W16",
-      "horas": 27.5
-    },
-    {
       "empleado": "33",
       "semana": "2024-W46",
       "horas": 47
+    },
+    {
+      "empleado": "99",
+      "semana": "2025-W16",
+      "horas": 27.5
     },
     {
       "empleado": "119",
@@ -92065,14 +92065,14 @@
       "horas": 10.35
     },
     {
-      "empleado": "120",
-      "semana": "2025-W51",
-      "horas": 46
-    },
-    {
       "empleado": "80",
       "semana": "2026-W05",
       "horas": 50
+    },
+    {
+      "empleado": "120",
+      "semana": "2025-W51",
+      "horas": 46
     },
     {
       "empleado": "112",
@@ -92090,14 +92090,14 @@
       "horas": 45.07
     },
     {
-      "empleado": "91",
-      "semana": "2026-W03",
-      "horas": 48
-    },
-    {
       "empleado": "E13",
       "semana": "2026-W50",
       "horas": 45
+    },
+    {
+      "empleado": "91",
+      "semana": "2026-W03",
+      "horas": 48
     },
     {
       "empleado": "108",
@@ -92195,14 +92195,14 @@
       "horas": 37.75
     },
     {
-      "empleado": "47",
-      "semana": "2023-W29",
-      "horas": 51.5
-    },
-    {
       "empleado": "95",
       "semana": "2025-W39",
       "horas": 45
+    },
+    {
+      "empleado": "47",
+      "semana": "2023-W29",
+      "horas": 51.5
     },
     {
       "empleado": "E25",
@@ -92265,14 +92265,14 @@
       "horas": 51.25
     },
     {
-      "empleado": "1",
-      "semana": "2025-W47",
-      "horas": 9
-    },
-    {
       "empleado": "14",
       "semana": "2026-W29",
       "horas": 10.67
+    },
+    {
+      "empleado": "1",
+      "semana": "2025-W47",
+      "horas": 9
     },
     {
       "empleado": "124",
@@ -92581,13 +92581,13 @@
     },
     {
       "empleado": "122",
-      "semana": "2025-W31",
-      "horas": 50
+      "semana": "2026-W48",
+      "horas": 45
     },
     {
       "empleado": "122",
-      "semana": "2026-W48",
-      "horas": 45
+      "semana": "2025-W31",
+      "horas": 50
     },
     {
       "empleado": "111",
@@ -92750,14 +92750,14 @@
       "horas": 17
     },
     {
-      "empleado": "80",
-      "semana": "2025-W17",
-      "horas": 12
-    },
-    {
       "empleado": "93",
       "semana": "2023-W07",
       "horas": 45.25
+    },
+    {
+      "empleado": "80",
+      "semana": "2025-W17",
+      "horas": 12
     },
     {
       "empleado": "23",
@@ -92805,14 +92805,14 @@
       "horas": 44.5
     },
     {
-      "empleado": "P33",
-      "semana": "2026-W01",
-      "horas": 15
-    },
-    {
       "empleado": "91",
       "semana": "2024-W24",
       "horas": 47.9
+    },
+    {
+      "empleado": "P33",
+      "semana": "2026-W01",
+      "horas": 15
     },
     {
       "empleado": "33",
@@ -92945,14 +92945,14 @@
       "horas": 7
     },
     {
-      "empleado": "54",
-      "semana": "2024-W43",
-      "horas": 47.5
-    },
-    {
       "empleado": "70",
       "semana": "2024-W15",
       "horas": 46
+    },
+    {
+      "empleado": "54",
+      "semana": "2024-W43",
+      "horas": 47.5
     },
     {
       "empleado": "3",
@@ -93020,11 +93020,6 @@
       "horas": 48
     },
     {
-      "empleado": "29",
-      "semana": "2025-W17",
-      "horas": 33.18
-    },
-    {
       "empleado": "70",
       "semana": "2026-W46",
       "horas": 40.5
@@ -93033,6 +93028,11 @@
       "empleado": "26",
       "semana": "2026-W34",
       "horas": 44.5
+    },
+    {
+      "empleado": "29",
+      "semana": "2025-W17",
+      "horas": 33.18
     },
     {
       "empleado": "124",
@@ -93305,14 +93305,14 @@
       "horas": 42.5
     },
     {
-      "empleado": "50",
-      "semana": "2025-W51",
-      "horas": 40.17
-    },
-    {
       "empleado": "128",
       "semana": "2025-W39",
       "horas": 47
+    },
+    {
+      "empleado": "50",
+      "semana": "2025-W51",
+      "horas": 40.17
     },
     {
       "empleado": "116",
@@ -93605,14 +93605,14 @@
       "horas": 50
     },
     {
-      "empleado": "54",
-      "semana": "2024-W03",
-      "horas": 47.5
-    },
-    {
       "empleado": "69",
       "semana": "2023-W48",
       "horas": 45.25
+    },
+    {
+      "empleado": "54",
+      "semana": "2024-W03",
+      "horas": 47.5
     },
     {
       "empleado": "131",
@@ -93700,14 +93700,14 @@
       "horas": 64.5
     },
     {
-      "empleado": "112",
-      "semana": "2023-W49",
-      "horas": 30.25
-    },
-    {
       "empleado": "40",
       "semana": "2026-W47",
       "horas": 9
+    },
+    {
+      "empleado": "112",
+      "semana": "2023-W49",
+      "horas": 30.25
     },
     {
       "empleado": "30",
@@ -93960,24 +93960,24 @@
       "horas": 41
     },
     {
-      "empleado": "30",
-      "semana": "2025-W49",
-      "horas": 29.75
-    },
-    {
       "empleado": "114",
       "semana": "2026-W12",
       "horas": 36.5
     },
     {
-      "empleado": "54",
-      "semana": "2026-W15",
-      "horas": 44.25
+      "empleado": "30",
+      "semana": "2025-W49",
+      "horas": 29.75
     },
     {
       "empleado": "19",
       "semana": "2025-W43",
       "horas": 33.25
+    },
+    {
+      "empleado": "54",
+      "semana": "2026-W15",
+      "horas": 44.25
     },
     {
       "empleado": "133",
@@ -93995,14 +93995,14 @@
       "horas": 45
     },
     {
-      "empleado": "114",
-      "semana": "2024-W21",
-      "horas": 35.25
-    },
-    {
       "empleado": "30",
       "semana": "2023-W22",
       "horas": 22.75
+    },
+    {
+      "empleado": "114",
+      "semana": "2024-W21",
+      "horas": 35.25
     },
     {
       "empleado": "P14",
@@ -94035,14 +94035,14 @@
       "horas": 50
     },
     {
-      "empleado": "54",
-      "semana": "2024-W14",
-      "horas": 46
-    },
-    {
       "empleado": "122",
       "semana": "2025-W41",
       "horas": 45
+    },
+    {
+      "empleado": "54",
+      "semana": "2024-W14",
+      "horas": 46
     },
     {
       "empleado": "95",
@@ -94180,14 +94180,14 @@
       "horas": 27
     },
     {
-      "empleado": "29",
-      "semana": "2023-W08",
-      "horas": 5
-    },
-    {
       "empleado": "105",
       "semana": "2023-W41",
       "horas": 45
+    },
+    {
+      "empleado": "29",
+      "semana": "2023-W08",
+      "horas": 5
     },
     {
       "empleado": "111",
@@ -94455,14 +94455,14 @@
       "horas": 30
     },
     {
-      "empleado": "67",
-      "semana": "2025-W52",
-      "horas": 34.08
-    },
-    {
       "empleado": "69",
       "semana": "2024-W36",
       "horas": 65.33
+    },
+    {
+      "empleado": "67",
+      "semana": "2025-W52",
+      "horas": 34.08
     },
     {
       "empleado": "20",
@@ -94640,14 +94640,14 @@
       "horas": 39.25
     },
     {
-      "empleado": "22",
-      "semana": "2025-W31",
-      "horas": 34
-    },
-    {
       "empleado": "111",
       "semana": "2024-W44",
       "horas": 41.75
+    },
+    {
+      "empleado": "22",
+      "semana": "2025-W31",
+      "horas": 34
     },
     {
       "empleado": "110",
@@ -94800,24 +94800,24 @@
       "horas": 40
     },
     {
-      "empleado": "128",
-      "semana": "2025-W34",
-      "horas": 46.5
-    },
-    {
       "empleado": "30",
       "semana": "2024-W43",
       "horas": 34
     },
     {
-      "empleado": "108",
-      "semana": "2023-W39",
-      "horas": 40
+      "empleado": "128",
+      "semana": "2025-W34",
+      "horas": 46.5
     },
     {
       "empleado": "P40",
       "semana": "2026-W38",
       "horas": 9
+    },
+    {
+      "empleado": "108",
+      "semana": "2023-W39",
+      "horas": 40
     },
     {
       "empleado": "105",
@@ -94835,14 +94835,14 @@
       "horas": 45
     },
     {
-      "empleado": "54",
-      "semana": "2023-W40",
-      "horas": 49.5
-    },
-    {
       "empleado": "112",
       "semana": "2026-W25",
       "horas": 35
+    },
+    {
+      "empleado": "54",
+      "semana": "2023-W40",
+      "horas": 49.5
     },
     {
       "empleado": "129",
@@ -94945,14 +94945,14 @@
       "horas": 50
     },
     {
-      "empleado": "29",
-      "semana": "2023-W11",
-      "horas": 2.5
-    },
-    {
       "empleado": "123",
       "semana": "2026-W46",
       "horas": 50
+    },
+    {
+      "empleado": "29",
+      "semana": "2023-W11",
+      "horas": 2.5
     },
     {
       "empleado": "68",
@@ -95190,14 +95190,14 @@
       "horas": 41.45
     },
     {
-      "empleado": "80",
-      "semana": "2023-W37",
-      "horas": 46
-    },
-    {
       "empleado": "128",
       "semana": "2026-W44",
       "horas": 50.5
+    },
+    {
+      "empleado": "80",
+      "semana": "2023-W37",
+      "horas": 46
     },
     {
       "empleado": "100",
@@ -95240,14 +95240,14 @@
       "horas": 33.5
     },
     {
-      "empleado": "119",
-      "semana": "2025-W33",
-      "horas": 25
-    },
-    {
       "empleado": "30",
       "semana": "2025-W25",
       "horas": 23.75
+    },
+    {
+      "empleado": "119",
+      "semana": "2025-W33",
+      "horas": 25
     },
     {
       "empleado": "112",
@@ -95345,14 +95345,14 @@
       "horas": 50.17
     },
     {
-      "empleado": "47",
-      "semana": "2025-W34",
-      "horas": 53.75
-    },
-    {
       "empleado": "50",
       "semana": "2023-W11",
       "horas": 49
+    },
+    {
+      "empleado": "47",
+      "semana": "2025-W34",
+      "horas": 53.75
     },
     {
       "empleado": "3",
@@ -95435,14 +95435,14 @@
       "horas": 47
     },
     {
-      "empleado": "P31",
-      "semana": "2026-W15",
-      "horas": 17.22
-    },
-    {
       "empleado": "22",
       "semana": "2026-W47",
       "horas": 41.75
+    },
+    {
+      "empleado": "P31",
+      "semana": "2026-W15",
+      "horas": 17.22
     },
     {
       "empleado": "110",
@@ -95580,14 +95580,14 @@
       "horas": 9
     },
     {
-      "empleado": "129",
-      "semana": "2026-W04",
-      "horas": 47.5
-    },
-    {
       "empleado": "14",
       "semana": "2025-W44",
       "horas": 10.83
+    },
+    {
+      "empleado": "129",
+      "semana": "2026-W04",
+      "horas": 47.5
     },
     {
       "empleado": "36",
@@ -95600,14 +95600,14 @@
       "horas": 48
     },
     {
-      "empleado": "123",
-      "semana": "2026-W01",
-      "horas": 32
-    },
-    {
       "empleado": "108",
       "semana": "2024-W38",
       "horas": 43.5
+    },
+    {
+      "empleado": "123",
+      "semana": "2026-W01",
+      "horas": 32
     },
     {
       "empleado": "80",
@@ -95635,14 +95635,14 @@
       "horas": 16.33
     },
     {
-      "empleado": "47",
-      "semana": "2023-W34",
-      "horas": 56.75
-    },
-    {
       "empleado": "126",
       "semana": "2026-W26",
       "horas": 50
+    },
+    {
+      "empleado": "47",
+      "semana": "2023-W34",
+      "horas": 56.75
     },
     {
       "empleado": "66",
@@ -96090,14 +96090,14 @@
       "horas": 45
     },
     {
-      "empleado": "114",
-      "semana": "2024-W30",
-      "horas": 38
-    },
-    {
       "empleado": "6",
       "semana": "2023-W34",
       "horas": 24
+    },
+    {
+      "empleado": "114",
+      "semana": "2024-W30",
+      "horas": 38
     },
     {
       "empleado": "P32",
@@ -96325,14 +96325,14 @@
       "horas": 47
     },
     {
-      "empleado": "129",
-      "semana": "2026-W05",
-      "horas": 29.75
-    },
-    {
       "empleado": "99",
       "semana": "2024-W36",
       "horas": 50
+    },
+    {
+      "empleado": "129",
+      "semana": "2026-W05",
+      "horas": 29.75
     },
     {
       "empleado": "87",
@@ -96715,14 +96715,14 @@
       "horas": 48
     },
     {
-      "empleado": "108",
-      "semana": "2026-W10",
-      "horas": 37.25
-    },
-    {
       "empleado": "47",
       "semana": "2024-W14",
       "horas": 52.75
+    },
+    {
+      "empleado": "108",
+      "semana": "2026-W10",
+      "horas": 37.25
     },
     {
       "empleado": "20",
@@ -96925,14 +96925,14 @@
       "horas": 0.25
     },
     {
-      "empleado": "117",
-      "semana": "2024-W38",
-      "horas": 51
-    },
-    {
       "empleado": "68",
       "semana": "2024-W04",
       "horas": 50
+    },
+    {
+      "empleado": "117",
+      "semana": "2024-W38",
+      "horas": 51
     },
     {
       "empleado": "6",
@@ -97075,14 +97075,14 @@
       "horas": 45
     },
     {
-      "empleado": "54",
-      "semana": "2024-W38",
-      "horas": 36.5
-    },
-    {
       "empleado": "26",
       "semana": "2024-W23",
       "horas": 42.5
+    },
+    {
+      "empleado": "54",
+      "semana": "2024-W38",
+      "horas": 36.5
     },
     {
       "empleado": "122",
@@ -97150,14 +97150,14 @@
       "horas": 28.75
     },
     {
-      "empleado": "47",
-      "semana": "2023-W35",
-      "horas": 60
-    },
-    {
       "empleado": "P41",
       "semana": "2026-W39",
       "horas": 25
+    },
+    {
+      "empleado": "47",
+      "semana": "2023-W35",
+      "horas": 60
     },
     {
       "empleado": "70",
@@ -97205,14 +97205,14 @@
       "horas": 33
     },
     {
-      "empleado": "122",
-      "semana": "2025-W34",
-      "horas": 50
-    },
-    {
       "empleado": "30",
       "semana": "2025-W11",
       "horas": 25.5
+    },
+    {
+      "empleado": "122",
+      "semana": "2025-W34",
+      "horas": 50
     },
     {
       "empleado": "54",
@@ -97310,14 +97310,14 @@
       "horas": 42.5
     },
     {
-      "empleado": "47",
-      "semana": "2023-W10",
-      "horas": 53
-    },
-    {
       "empleado": "14",
       "semana": "2024-W17",
       "horas": 19.5
+    },
+    {
+      "empleado": "47",
+      "semana": "2023-W10",
+      "horas": 53
     },
     {
       "empleado": "93",
@@ -97355,24 +97355,24 @@
       "horas": 45
     },
     {
-      "empleado": "105",
-      "semana": "2024-W23",
-      "horas": 42
-    },
-    {
       "empleado": "120",
       "semana": "2026-W25",
       "horas": 45.25
     },
     {
-      "empleado": "112",
-      "semana": "2025-W09",
-      "horas": 40.5
+      "empleado": "105",
+      "semana": "2024-W23",
+      "horas": 42
     },
     {
       "empleado": "105",
       "semana": "2025-W21",
       "horas": 42.5
+    },
+    {
+      "empleado": "112",
+      "semana": "2025-W09",
+      "horas": 40.5
     },
     {
       "empleado": "P11",
@@ -97450,14 +97450,14 @@
       "horas": 35.68
     },
     {
-      "empleado": "91",
-      "semana": "2025-W51",
-      "horas": 50.42
-    },
-    {
       "empleado": "127",
       "semana": "2026-W08",
       "horas": 45.5
+    },
+    {
+      "empleado": "91",
+      "semana": "2025-W51",
+      "horas": 50.42
     },
     {
       "empleado": "27",
@@ -97510,14 +97510,14 @@
       "horas": 39
     },
     {
-      "empleado": "30",
-      "semana": "2025-W35",
-      "horas": 24.25
-    },
-    {
       "empleado": "56",
       "semana": "2025-W39",
       "horas": 45.5
+    },
+    {
+      "empleado": "30",
+      "semana": "2025-W35",
+      "horas": 24.25
     },
     {
       "empleado": "119",
@@ -97540,14 +97540,14 @@
       "horas": 37.75
     },
     {
-      "empleado": "110",
-      "semana": "2025-W34",
-      "horas": 37
-    },
-    {
       "empleado": "124",
       "semana": "2026-W30",
       "horas": 44.75
+    },
+    {
+      "empleado": "110",
+      "semana": "2025-W34",
+      "horas": 37
     },
     {
       "empleado": "87",
@@ -97990,14 +97990,14 @@
       "horas": 12.5
     },
     {
-      "empleado": "108",
-      "semana": "2025-W38",
-      "horas": 38.5
-    },
-    {
       "empleado": "47",
       "semana": "2026-W12",
       "horas": 43
+    },
+    {
+      "empleado": "108",
+      "semana": "2025-W38",
+      "horas": 38.5
     },
     {
       "empleado": "50",
@@ -98055,24 +98055,24 @@
       "horas": 61
     },
     {
-      "empleado": "112",
-      "semana": "2024-W22",
-      "horas": 40
-    },
-    {
       "empleado": "125",
       "semana": "2026-W31",
       "horas": 36.5
     },
     {
       "empleado": "112",
-      "semana": "2024-W45",
-      "horas": 42.5
+      "semana": "2024-W22",
+      "horas": 40
     },
     {
       "empleado": "36",
       "semana": "2023-W07",
       "horas": 45
+    },
+    {
+      "empleado": "112",
+      "semana": "2024-W45",
+      "horas": 42.5
     },
     {
       "empleado": "105",
@@ -98140,14 +98140,14 @@
       "horas": 44
     },
     {
-      "empleado": "29",
-      "semana": "2024-W17",
-      "horas": 39.78
-    },
-    {
       "empleado": "15",
       "semana": "2026-W38",
       "horas": 9
+    },
+    {
+      "empleado": "29",
+      "semana": "2024-W17",
+      "horas": 39.78
     },
     {
       "empleado": "124",
@@ -98155,14 +98155,14 @@
       "horas": 43.5
     },
     {
-      "empleado": "117",
-      "semana": "2024-W32",
-      "horas": 49.5
-    },
-    {
       "empleado": "133",
       "semana": "2026-W43",
       "horas": 50
+    },
+    {
+      "empleado": "117",
+      "semana": "2024-W32",
+      "horas": 49.5
     },
     {
       "empleado": "83",
@@ -98590,14 +98590,14 @@
       "horas": 40.75
     },
     {
-      "empleado": "30",
-      "semana": "2025-W52",
-      "horas": 32.25
-    },
-    {
       "empleado": "47",
       "semana": "2025-W15",
       "horas": 47
+    },
+    {
+      "empleado": "30",
+      "semana": "2025-W52",
+      "horas": 32.25
     },
     {
       "empleado": "69",
@@ -98955,14 +98955,14 @@
       "horas": 45
     },
     {
-      "empleado": "P30",
-      "semana": "2025-W34",
-      "horas": 5.92
-    },
-    {
       "empleado": "93",
       "semana": "2023-W28",
       "horas": 42.5
+    },
+    {
+      "empleado": "P30",
+      "semana": "2025-W34",
+      "horas": 5.92
     },
     {
       "empleado": "26",
@@ -99035,11 +99035,6 @@
       "horas": 9
     },
     {
-      "empleado": "105",
-      "semana": "2024-W26",
-      "horas": 44.5
-    },
-    {
       "empleado": "91",
       "semana": "2024-W28",
       "horas": 49.57
@@ -99048,6 +99043,11 @@
       "empleado": "129",
       "semana": "2026-W25",
       "horas": 40.75
+    },
+    {
+      "empleado": "105",
+      "semana": "2024-W26",
+      "horas": 44.5
     },
     {
       "empleado": "125",
@@ -99550,11 +99550,6 @@
       "horas": 0.5
     },
     {
-      "empleado": "91",
-      "semana": "2025-W16",
-      "horas": 29.08
-    },
-    {
       "empleado": "30",
       "semana": "2025-W09",
       "horas": 36
@@ -99568,6 +99563,11 @@
       "empleado": "19",
       "semana": "2024-W14",
       "horas": 34.25
+    },
+    {
+      "empleado": "91",
+      "semana": "2025-W16",
+      "horas": 29.08
     },
     {
       "empleado": "111",
@@ -99760,14 +99760,14 @@
       "horas": 32
     },
     {
-      "empleado": "33",
-      "semana": "2026-W01",
-      "horas": 43
-    },
-    {
       "empleado": "14",
       "semana": "2026-W47",
       "horas": 26.12
+    },
+    {
+      "empleado": "33",
+      "semana": "2026-W01",
+      "horas": 43
     },
     {
       "empleado": "68",
@@ -100055,14 +100055,14 @@
       "horas": 28.25
     },
     {
-      "empleado": "110",
-      "semana": "2025-W30",
-      "horas": 40.5
-    },
-    {
       "empleado": "67",
       "semana": "2023-W08",
       "horas": 42.25
+    },
+    {
+      "empleado": "110",
+      "semana": "2025-W30",
+      "horas": 40.5
     },
     {
       "empleado": "126",
@@ -100115,14 +100115,14 @@
       "horas": 50
     },
     {
-      "empleado": "117",
-      "semana": "2024-W31",
-      "horas": 49
-    },
-    {
       "empleado": "P36",
       "semana": "2026-W14",
       "horas": 36
+    },
+    {
+      "empleado": "117",
+      "semana": "2024-W31",
+      "horas": 49
     },
     {
       "empleado": "30",
@@ -100165,14 +100165,14 @@
       "horas": 43.75
     },
     {
-      "empleado": "129",
-      "semana": "2026-W11",
-      "horas": 43.25
-    },
-    {
       "empleado": "127",
       "semana": "2025-W47",
       "horas": 41
+    },
+    {
+      "empleado": "129",
+      "semana": "2026-W11",
+      "horas": 43.25
     },
     {
       "empleado": "6",
@@ -100600,14 +100600,14 @@
       "horas": 11.08
     },
     {
-      "empleado": "95",
-      "semana": "2025-W35",
-      "horas": 45
-    },
-    {
       "empleado": "125",
       "semana": "2026-W24",
       "horas": 27.33
+    },
+    {
+      "empleado": "95",
+      "semana": "2025-W35",
+      "horas": 45
     },
     {
       "empleado": "P39",
@@ -101015,11 +101015,6 @@
       "horas": 6.5
     },
     {
-      "empleado": "122",
-      "semana": "2025-W22",
-      "horas": 50
-    },
-    {
       "empleado": "69",
       "semana": "2025-W42",
       "horas": 50
@@ -101028,6 +101023,11 @@
       "empleado": "19",
       "semana": "2025-W44",
       "horas": 38.33
+    },
+    {
+      "empleado": "122",
+      "semana": "2025-W22",
+      "horas": 50
     },
     {
       "empleado": "6",
@@ -101055,14 +101055,14 @@
       "horas": 51.5
     },
     {
-      "empleado": "54",
-      "semana": "2024-W52",
-      "horas": 44.25
-    },
-    {
       "empleado": "26",
       "semana": "2023-W13",
       "horas": 45.08
+    },
+    {
+      "empleado": "54",
+      "semana": "2024-W52",
+      "horas": 44.25
     },
     {
       "empleado": "80",
@@ -101075,14 +101075,14 @@
       "horas": 36.33
     },
     {
-      "empleado": "26",
-      "semana": "2026-W12",
-      "horas": 38.75
-    },
-    {
       "empleado": "19",
       "semana": "2024-W16",
       "horas": 38.17
+    },
+    {
+      "empleado": "26",
+      "semana": "2026-W12",
+      "horas": 38.75
     },
     {
       "empleado": "47",
@@ -101425,14 +101425,14 @@
       "horas": 9
     },
     {
-      "empleado": "114",
-      "semana": "2026-W20",
-      "horas": 11
-    },
-    {
       "empleado": "30",
       "semana": "2023-W11",
       "horas": 35.5
+    },
+    {
+      "empleado": "114",
+      "semana": "2026-W20",
+      "horas": 11
     },
     {
       "empleado": "22",
@@ -101710,14 +101710,14 @@
       "horas": 45
     },
     {
-      "empleado": "54",
-      "semana": "2024-W49",
-      "horas": 43.5
-    },
-    {
       "empleado": "83",
       "semana": "2026-W46",
       "horas": 0.5
+    },
+    {
+      "empleado": "54",
+      "semana": "2024-W49",
+      "horas": 43.5
     },
     {
       "empleado": "50",
@@ -101800,14 +101800,14 @@
       "horas": 48.5
     },
     {
-      "empleado": "57",
-      "semana": "2026-W05",
-      "horas": 6.75
-    },
-    {
       "empleado": "3",
       "semana": "2024-W30",
       "horas": 45
+    },
+    {
+      "empleado": "57",
+      "semana": "2026-W05",
+      "horas": 6.75
     },
     {
       "empleado": "114",
@@ -102107,7 +102107,7 @@
     {
       "empleado": "E25",
       "semana": "2026-W52",
-      "horas": 33
+      "horas": 45
     },
     {
       "empleado": "22",
@@ -102115,14 +102115,14 @@
       "horas": 47.5
     },
     {
-      "empleado": "112",
-      "semana": "2024-W07",
-      "horas": 41.25
-    },
-    {
       "empleado": "20",
       "semana": "2023-W34",
       "horas": 38
+    },
+    {
+      "empleado": "112",
+      "semana": "2024-W07",
+      "horas": 41.25
     },
     {
       "empleado": "E15",
@@ -102155,14 +102155,14 @@
       "horas": 45.5
     },
     {
-      "empleado": "117",
-      "semana": "2025-W36",
-      "horas": 45
-    },
-    {
       "empleado": "23",
       "semana": "2026-W14",
       "horas": 50
+    },
+    {
+      "empleado": "117",
+      "semana": "2025-W36",
+      "horas": 45
     },
     {
       "empleado": "70",
@@ -102300,14 +102300,14 @@
       "horas": 48
     },
     {
-      "empleado": "123",
-      "semana": "2025-W18",
-      "horas": 50
-    },
-    {
       "empleado": "36",
       "semana": "2024-W28",
       "horas": 45
+    },
+    {
+      "empleado": "123",
+      "semana": "2025-W18",
+      "horas": 50
     },
     {
       "empleado": "26",
@@ -102465,14 +102465,14 @@
       "horas": 12.67
     },
     {
-      "empleado": "33",
-      "semana": "2025-W34",
-      "horas": 52.5
-    },
-    {
       "empleado": "26",
       "semana": "2026-W14",
       "horas": 38
+    },
+    {
+      "empleado": "33",
+      "semana": "2025-W34",
+      "horas": 52.5
     },
     {
       "empleado": "121",
@@ -102980,14 +102980,14 @@
       "horas": 46.5
     },
     {
-      "empleado": "108",
-      "semana": "2025-W35",
-      "horas": 35
-    },
-    {
       "empleado": "54",
       "semana": "2026-W22",
       "horas": 46
+    },
+    {
+      "empleado": "108",
+      "semana": "2025-W35",
+      "horas": 35
     },
     {
       "empleado": "93",
@@ -103255,14 +103255,14 @@
       "horas": 81.75
     },
     {
-      "empleado": "66",
-      "semana": "2026-W13",
-      "horas": 44.25
-    },
-    {
       "empleado": "117",
       "semana": "2026-W30",
       "horas": 45.5
+    },
+    {
+      "empleado": "66",
+      "semana": "2026-W13",
+      "horas": 44.25
     },
     {
       "empleado": "P38",
@@ -103390,14 +103390,14 @@
       "horas": 50.75
     },
     {
-      "empleado": "22",
-      "semana": "2024-W23",
-      "horas": 46.5
-    },
-    {
       "empleado": "E20",
       "semana": "2026-W47",
       "horas": 9
+    },
+    {
+      "empleado": "22",
+      "semana": "2024-W23",
+      "horas": 46.5
     },
     {
       "empleado": "100",
@@ -103460,14 +103460,14 @@
       "horas": 45
     },
     {
-      "empleado": "30",
-      "semana": "2025-W37",
-      "horas": 25.75
-    },
-    {
       "empleado": "19",
       "semana": "2023-W11",
       "horas": 0.25
+    },
+    {
+      "empleado": "30",
+      "semana": "2025-W37",
+      "horas": 25.75
     },
     {
       "empleado": "124",
@@ -103495,14 +103495,14 @@
       "horas": 49
     },
     {
-      "empleado": "105",
-      "semana": "2024-W10",
-      "horas": 45
-    },
-    {
       "empleado": "114",
       "semana": "2026-W37",
       "horas": 42.75
+    },
+    {
+      "empleado": "105",
+      "semana": "2024-W10",
+      "horas": 45
     },
     {
       "empleado": "122",
@@ -103560,14 +103560,14 @@
       "horas": 42
     },
     {
-      "empleado": "114",
-      "semana": "2024-W08",
-      "horas": 28.25
-    },
-    {
       "empleado": "33",
       "semana": "2026-W51",
       "horas": 46.08
+    },
+    {
+      "empleado": "114",
+      "semana": "2024-W08",
+      "horas": 28.25
     },
     {
       "empleado": "112",
@@ -103760,14 +103760,14 @@
       "horas": 37.5
     },
     {
-      "empleado": "83",
-      "semana": "2025-W47",
-      "horas": 9
-    },
-    {
       "empleado": "P29",
       "semana": "2025-W39",
       "horas": 30
+    },
+    {
+      "empleado": "83",
+      "semana": "2025-W47",
+      "horas": 9
     },
     {
       "empleado": "132",
@@ -103785,14 +103785,14 @@
       "horas": 50
     },
     {
-      "empleado": "33",
-      "semana": "2025-W36",
-      "horas": 48
-    },
-    {
       "empleado": "78",
       "semana": "2023-W08",
       "horas": 44.5
+    },
+    {
+      "empleado": "33",
+      "semana": "2025-W36",
+      "horas": 48
     },
     {
       "empleado": "20",
@@ -103875,14 +103875,14 @@
       "horas": 26
     },
     {
-      "empleado": "112",
-      "semana": "2024-W28",
-      "horas": 46
-    },
-    {
       "empleado": "50",
       "semana": "2023-W39",
       "horas": 44.72
+    },
+    {
+      "empleado": "112",
+      "semana": "2024-W28",
+      "horas": 46
     },
     {
       "empleado": "54",
@@ -104250,24 +104250,24 @@
       "horas": 41.25
     },
     {
-      "empleado": "33",
-      "semana": "2025-W31",
-      "horas": 44.5
-    },
-    {
       "empleado": "23",
       "semana": "2026-W16",
       "horas": 50.25
     },
     {
-      "empleado": "125",
-      "semana": "2024-W43",
-      "horas": 7.52
+      "empleado": "33",
+      "semana": "2025-W31",
+      "horas": 44.5
     },
     {
       "empleado": "54",
       "semana": "2026-W07",
       "horas": 44.5
+    },
+    {
+      "empleado": "125",
+      "semana": "2024-W43",
+      "horas": 7.52
     },
     {
       "empleado": "94",
@@ -104385,14 +104385,14 @@
       "horas": 47.5
     },
     {
-      "empleado": "124",
-      "semana": "2025-W31",
-      "horas": 45
-    },
-    {
       "empleado": "126",
       "semana": "2026-W25",
       "horas": 47.75
+    },
+    {
+      "empleado": "124",
+      "semana": "2025-W31",
+      "horas": 45
     },
     {
       "empleado": "68",
@@ -104420,14 +104420,14 @@
       "horas": 46.92
     },
     {
-      "empleado": "114",
-      "semana": "2026-W18",
-      "horas": 42.5
-    },
-    {
       "empleado": "111",
       "semana": "2026-W35",
       "horas": 40.25
+    },
+    {
+      "empleado": "114",
+      "semana": "2026-W18",
+      "horas": 42.5
     },
     {
       "empleado": "P31",
@@ -104475,14 +104475,14 @@
       "horas": 43.25
     },
     {
-      "empleado": "132",
-      "semana": "2026-W13",
-      "horas": 50
-    },
-    {
       "empleado": "108",
       "semana": "2024-W17",
       "horas": 43
+    },
+    {
+      "empleado": "132",
+      "semana": "2026-W13",
+      "horas": 50
     },
     {
       "empleado": "68",
@@ -104575,14 +104575,14 @@
       "horas": 50.75
     },
     {
-      "empleado": "29",
-      "semana": "2026-W11",
-      "horas": 41.92
-    },
-    {
       "empleado": "66",
       "semana": "2025-W08",
       "horas": 14.75
+    },
+    {
+      "empleado": "29",
+      "semana": "2026-W11",
+      "horas": 41.92
     },
     {
       "empleado": "93",
@@ -104740,14 +104740,14 @@
       "horas": 25.75
     },
     {
-      "empleado": "30",
-      "semana": "2026-W13",
-      "horas": 25.67
-    },
-    {
       "empleado": "91",
       "semana": "2026-W37",
       "horas": 45.25
+    },
+    {
+      "empleado": "30",
+      "semana": "2026-W13",
+      "horas": 25.67
     },
     {
       "empleado": "27",
@@ -104935,24 +104935,24 @@
       "horas": 45
     },
     {
-      "empleado": "27",
-      "semana": "2025-W38",
-      "horas": 9
-    },
-    {
       "empleado": "33",
       "semana": "2025-W01",
       "horas": 49
     },
     {
-      "empleado": "47",
-      "semana": "2026-W13",
-      "horas": 53
+      "empleado": "27",
+      "semana": "2025-W38",
+      "horas": 9
     },
     {
       "empleado": "114",
       "semana": "2026-W39",
       "horas": 46.25
+    },
+    {
+      "empleado": "47",
+      "semana": "2026-W13",
+      "horas": 53
     },
     {
       "empleado": "118",
@@ -104985,14 +104985,14 @@
       "horas": 50
     },
     {
-      "empleado": "47",
-      "semana": "2026-W22",
-      "horas": 50.75
-    },
-    {
       "empleado": "108",
       "semana": "2023-W40",
       "horas": 44
+    },
+    {
+      "empleado": "47",
+      "semana": "2026-W22",
+      "horas": 50.75
     },
     {
       "empleado": "33",
@@ -105000,14 +105000,14 @@
       "horas": 44.5
     },
     {
-      "empleado": "67",
-      "semana": "2025-W50",
-      "horas": 39.5
-    },
-    {
       "empleado": "23",
       "semana": "2026-W46",
       "horas": 49.25
+    },
+    {
+      "empleado": "67",
+      "semana": "2025-W50",
+      "horas": 39.5
     },
     {
       "empleado": "100",
@@ -105045,14 +105045,14 @@
       "horas": 9
     },
     {
-      "empleado": "80",
-      "semana": "2024-W36",
-      "horas": 41.25
-    },
-    {
       "empleado": "111",
       "semana": "2025-W19",
       "horas": 41.75
+    },
+    {
+      "empleado": "80",
+      "semana": "2024-W36",
+      "horas": 41.25
     },
     {
       "empleado": "68",
@@ -105506,13 +105506,13 @@
     },
     {
       "empleado": "111",
-      "semana": "2025-W52",
-      "horas": 40.67
+      "semana": "2023-W02",
+      "horas": 32.5
     },
     {
       "empleado": "111",
-      "semana": "2023-W02",
-      "horas": 32.5
+      "semana": "2025-W52",
+      "horas": 40.67
     },
     {
       "empleado": "95",
@@ -105525,14 +105525,14 @@
       "horas": 44
     },
     {
-      "empleado": "112",
-      "semana": "2026-W19",
-      "horas": 45
-    },
-    {
       "empleado": "123",
       "semana": "2026-W50",
       "horas": 50
+    },
+    {
+      "empleado": "112",
+      "semana": "2026-W19",
+      "horas": 45
     },
     {
       "empleado": "14",
@@ -105865,14 +105865,14 @@
       "horas": 50
     },
     {
-      "empleado": "P29",
-      "semana": "2025-W35",
-      "horas": 30
-    },
-    {
       "empleado": "29",
       "semana": "2026-W14",
       "horas": 48
+    },
+    {
+      "empleado": "P29",
+      "semana": "2025-W35",
+      "horas": 30
     },
     {
       "empleado": "54",
@@ -105900,14 +105900,14 @@
       "horas": 43.5
     },
     {
-      "empleado": "119",
-      "semana": "2025-W31",
-      "horas": 26.5
-    },
-    {
       "empleado": "68",
       "semana": "2023-W45",
       "horas": 50
+    },
+    {
+      "empleado": "119",
+      "semana": "2025-W31",
+      "horas": 26.5
     },
     {
       "empleado": "6",
@@ -105960,14 +105960,14 @@
       "horas": 51
     },
     {
-      "empleado": "110",
-      "semana": "2025-W31",
-      "horas": 41
-    },
-    {
       "empleado": "14",
       "semana": "2026-W07",
       "horas": 15.17
+    },
+    {
+      "empleado": "110",
+      "semana": "2025-W31",
+      "horas": 41
     },
     {
       "empleado": "110",
@@ -106000,14 +106000,14 @@
       "horas": 47.75
     },
     {
-      "empleado": "54",
-      "semana": "2025-W17",
-      "horas": 41
-    },
-    {
       "empleado": "103",
       "semana": "2024-W18",
       "horas": 36
+    },
+    {
+      "empleado": "54",
+      "semana": "2025-W17",
+      "horas": 41
     },
     {
       "empleado": "78",
@@ -106640,14 +106640,14 @@
       "horas": 2.5
     },
     {
-      "empleado": "54",
-      "semana": "2024-W20",
-      "horas": 46.5
-    },
-    {
       "empleado": "100",
       "semana": "2026-W48",
       "horas": 50
+    },
+    {
+      "empleado": "54",
+      "semana": "2024-W20",
+      "horas": 46.5
     },
     {
       "empleado": "36",
@@ -106655,14 +106655,14 @@
       "horas": 45
     },
     {
-      "empleado": "30",
-      "semana": "2024-W38",
-      "horas": 34.5
-    },
-    {
       "empleado": "95",
       "semana": "2025-W25",
       "horas": 46
+    },
+    {
+      "empleado": "30",
+      "semana": "2024-W38",
+      "horas": 34.5
     },
     {
       "empleado": "23",
@@ -106755,14 +106755,14 @@
       "horas": 1.75
     },
     {
-      "empleado": "119",
-      "semana": "2026-W01",
-      "horas": 25
-    },
-    {
       "empleado": "47",
       "semana": "2025-W43",
       "horas": 56.25
+    },
+    {
+      "empleado": "119",
+      "semana": "2026-W01",
+      "horas": 25
     },
     {
       "empleado": "117",
@@ -106880,14 +106880,14 @@
       "horas": 45
     },
     {
-      "empleado": "33",
-      "semana": "2025-W37",
-      "horas": 47
-    },
-    {
       "empleado": "93",
       "semana": "2025-W20",
       "horas": 22
+    },
+    {
+      "empleado": "33",
+      "semana": "2025-W37",
+      "horas": 47
     },
     {
       "empleado": "54",
@@ -107010,11 +107010,6 @@
       "horas": 5.53
     },
     {
-      "empleado": "105",
-      "semana": "2024-W09",
-      "horas": 45
-    },
-    {
       "empleado": "127",
       "semana": "2026-W22",
       "horas": 45.5
@@ -107023,6 +107018,11 @@
       "empleado": "80",
       "semana": "2023-W01",
       "horas": 45.75
+    },
+    {
+      "empleado": "105",
+      "semana": "2024-W09",
+      "horas": 45
     },
     {
       "empleado": "P11",
@@ -107140,14 +107140,14 @@
       "horas": 44.98
     },
     {
-      "empleado": "124",
-      "semana": "2025-W34",
-      "horas": 45
-    },
-    {
       "empleado": "30",
       "semana": "2025-W43",
       "horas": 27.5
+    },
+    {
+      "empleado": "124",
+      "semana": "2025-W34",
+      "horas": 45
     },
     {
       "empleado": "66",
@@ -107250,14 +107250,14 @@
       "horas": 35.25
     },
     {
-      "empleado": "66",
-      "semana": "2024-W50",
-      "horas": 15
-    },
-    {
       "empleado": "3",
       "semana": "2025-W21",
       "horas": 9.5
+    },
+    {
+      "empleado": "66",
+      "semana": "2024-W50",
+      "horas": 15
     },
     {
       "empleado": "116",
@@ -107630,14 +107630,14 @@
       "horas": 12.83
     },
     {
-      "empleado": "P33",
-      "semana": "2025-W52",
-      "horas": 29
-    },
-    {
       "empleado": "6",
       "semana": "2024-W02",
       "horas": 12.75
+    },
+    {
+      "empleado": "P33",
+      "semana": "2025-W52",
+      "horas": 29
     },
     {
       "empleado": "47",
@@ -107670,14 +107670,14 @@
       "horas": 26.5
     },
     {
-      "empleado": "68",
-      "semana": "2026-W01",
-      "horas": 50
-    },
-    {
       "empleado": "120",
       "semana": "2026-W46",
       "horas": 45
+    },
+    {
+      "empleado": "68",
+      "semana": "2026-W01",
+      "horas": 50
     },
     {
       "empleado": "122",
@@ -107965,14 +107965,14 @@
       "horas": 40
     },
     {
-      "empleado": "E13",
-      "semana": "2026-W27",
-      "horas": 42.5
-    },
-    {
       "empleado": "67",
       "semana": "2026-W24",
       "horas": 40
+    },
+    {
+      "empleado": "E13",
+      "semana": "2026-W27",
+      "horas": 42.5
     },
     {
       "empleado": "117",
@@ -108050,14 +108050,14 @@
       "horas": 45
     },
     {
-      "empleado": "54",
-      "semana": "2024-W42",
-      "horas": 46.25
-    },
-    {
       "empleado": "19",
       "semana": "2024-W23",
       "horas": 32.25
+    },
+    {
+      "empleado": "54",
+      "semana": "2024-W42",
+      "horas": 46.25
     },
     {
       "empleado": "124",
@@ -108450,6 +108450,11 @@
       "horas": 35.75
     },
     {
+      "empleado": "E16",
+      "semana": "2026-W53",
+      "horas": 13
+    },
+    {
       "empleado": "22",
       "semana": "2026-W34",
       "horas": 35.75
@@ -108500,14 +108505,14 @@
       "horas": 28.5
     },
     {
-      "empleado": "70",
-      "semana": "2026-W04",
-      "horas": 47.15
-    },
-    {
       "empleado": "19",
       "semana": "2025-W27",
       "horas": 44.5
+    },
+    {
+      "empleado": "70",
+      "semana": "2026-W04",
+      "horas": 47.15
     },
     {
       "empleado": "103",
@@ -108650,14 +108655,14 @@
       "horas": 20.5
     },
     {
-      "empleado": "47",
-      "semana": "2023-W43",
-      "horas": 55.75
-    },
-    {
       "empleado": "120",
       "semana": "2026-W09",
       "horas": 47.5
+    },
+    {
+      "empleado": "47",
+      "semana": "2023-W43",
+      "horas": 55.75
     },
     {
       "empleado": "22",
@@ -109070,14 +109075,14 @@
       "horas": 50
     },
     {
-      "empleado": "P30",
-      "semana": "2025-W35",
-      "horas": 8.25
-    },
-    {
       "empleado": "14",
       "semana": "2026-W21",
       "horas": 18.33
+    },
+    {
+      "empleado": "P30",
+      "semana": "2025-W35",
+      "horas": 8.25
     },
     {
       "empleado": "105",
@@ -109295,14 +109300,14 @@
       "horas": 49.1
     },
     {
-      "empleado": "80",
-      "semana": "2024-W27",
-      "horas": 19
-    },
-    {
       "empleado": "100",
       "semana": "2023-W19",
       "horas": 45
+    },
+    {
+      "empleado": "80",
+      "semana": "2024-W27",
+      "horas": 19
     },
     {
       "empleado": "111",
@@ -109325,24 +109330,24 @@
       "horas": 46.08
     },
     {
-      "empleado": "50",
-      "semana": "2023-W22",
-      "horas": 45
-    },
-    {
       "empleado": "20",
       "semana": "2024-W09",
       "horas": 41.5
     },
     {
-      "empleado": "54",
-      "semana": "2024-W31",
-      "horas": 46.25
+      "empleado": "50",
+      "semana": "2023-W22",
+      "horas": 45
     },
     {
       "empleado": "E25",
       "semana": "2026-W44",
       "horas": 48.25
+    },
+    {
+      "empleado": "54",
+      "semana": "2024-W31",
+      "horas": 46.25
     },
     {
       "empleado": "E21",
@@ -109575,14 +109580,14 @@
       "horas": 50
     },
     {
-      "empleado": "112",
-      "semana": "2025-W07",
-      "horas": 24.75
-    },
-    {
       "empleado": "27",
       "semana": "2023-W25",
       "horas": 29
+    },
+    {
+      "empleado": "112",
+      "semana": "2025-W07",
+      "horas": 24.75
     },
     {
       "empleado": "80",
@@ -110110,14 +110115,14 @@
       "horas": 9
     },
     {
-      "empleado": "54",
-      "semana": "2026-W03",
-      "horas": 40
-    },
-    {
       "empleado": "14",
       "semana": "2026-W39",
       "horas": 16.5
+    },
+    {
+      "empleado": "54",
+      "semana": "2026-W03",
+      "horas": 40
     },
     {
       "empleado": "22",
@@ -110150,14 +110155,14 @@
       "horas": 38.5
     },
     {
-      "empleado": "100",
-      "semana": "2025-W31",
-      "horas": 47.5
-    },
-    {
       "empleado": "127",
       "semana": "2025-W41",
       "horas": 45
+    },
+    {
+      "empleado": "100",
+      "semana": "2025-W31",
+      "horas": 47.5
     },
     {
       "empleado": "36",
@@ -110225,14 +110230,14 @@
       "horas": 45.5
     },
     {
-      "empleado": "54",
-      "semana": "2024-W25",
-      "horas": 45
-    },
-    {
       "empleado": "130",
       "semana": "2026-W51",
       "horas": 43.83
+    },
+    {
+      "empleado": "54",
+      "semana": "2024-W25",
+      "horas": 45
     },
     {
       "empleado": "50",
@@ -110275,14 +110280,14 @@
       "horas": 43.75
     },
     {
-      "empleado": "54",
-      "semana": "2025-W49",
-      "horas": 40.75
-    },
-    {
       "empleado": "19",
       "semana": "2025-W20",
       "horas": 44.5
+    },
+    {
+      "empleado": "54",
+      "semana": "2025-W49",
+      "horas": 40.75
     },
     {
       "empleado": "3",
@@ -110310,14 +110315,14 @@
       "horas": 50
     },
     {
-      "empleado": "105",
-      "semana": "2024-W49",
-      "horas": 45
-    },
-    {
       "empleado": "123",
       "semana": "2026-W10",
       "horas": 44.75
+    },
+    {
+      "empleado": "105",
+      "semana": "2024-W49",
+      "horas": 45
     },
     {
       "empleado": "33",
@@ -110465,14 +110470,14 @@
       "horas": 45
     },
     {
-      "empleado": "99",
-      "semana": "2025-W15",
-      "horas": 47
-    },
-    {
       "empleado": "20",
       "semana": "2026-W26",
       "horas": 45.25
+    },
+    {
+      "empleado": "99",
+      "semana": "2025-W15",
+      "horas": 47
     },
     {
       "empleado": "93",
@@ -110500,14 +110505,14 @@
       "horas": 21.5
     },
     {
-      "empleado": "114",
-      "semana": "2024-W15",
-      "horas": 39.25
-    },
-    {
       "empleado": "66",
       "semana": "2026-W06",
       "horas": 45
+    },
+    {
+      "empleado": "114",
+      "semana": "2024-W15",
+      "horas": 39.25
     },
     {
       "empleado": "66",
@@ -110600,14 +110605,14 @@
       "horas": 41.5
     },
     {
-      "empleado": "110",
-      "semana": "2026-W05",
-      "horas": 40
-    },
-    {
       "empleado": "33",
       "semana": "2026-W24",
       "horas": 51
+    },
+    {
+      "empleado": "110",
+      "semana": "2026-W05",
+      "horas": 40
     },
     {
       "empleado": "80",
@@ -110720,14 +110725,14 @@
       "horas": 46.5
     },
     {
-      "empleado": "30",
-      "semana": "2024-W46",
-      "horas": 32.5
-    },
-    {
       "empleado": "91",
       "semana": "2026-W28",
       "horas": 47.03
+    },
+    {
+      "empleado": "30",
+      "semana": "2024-W46",
+      "horas": 32.5
     },
     {
       "empleado": "36",
@@ -110825,14 +110830,14 @@
       "horas": 35
     },
     {
-      "empleado": "14",
-      "semana": "2025-W34",
-      "horas": 14.5
-    },
-    {
       "empleado": "19",
       "semana": "2026-W17",
       "horas": 37.82
+    },
+    {
+      "empleado": "14",
+      "semana": "2025-W34",
+      "horas": 14.5
     },
     {
       "empleado": "69",
@@ -111020,14 +111025,14 @@
       "horas": 45
     },
     {
-      "empleado": "122",
-      "semana": "2025-W36",
-      "horas": 50
-    },
-    {
       "empleado": "67",
       "semana": "2025-W26",
       "horas": 42.75
+    },
+    {
+      "empleado": "122",
+      "semana": "2025-W36",
+      "horas": 50
     },
     {
       "empleado": "95",
@@ -111515,11 +111520,6 @@
       "horas": 36
     },
     {
-      "empleado": "9",
-      "semana": "2025-W47",
-      "horas": 9
-    },
-    {
       "empleado": "P11",
       "semana": "2023-W48",
       "horas": 33
@@ -111533,6 +111533,11 @@
       "empleado": "54",
       "semana": "2026-W08",
       "horas": 42.75
+    },
+    {
+      "empleado": "9",
+      "semana": "2025-W47",
+      "horas": 9
     },
     {
       "empleado": "33",
@@ -111570,14 +111575,14 @@
       "horas": 35.5
     },
     {
-      "empleado": "125",
-      "semana": "2024-W32",
-      "horas": 1.42
-    },
-    {
       "empleado": "30",
       "semana": "2023-W29",
       "horas": 25.25
+    },
+    {
+      "empleado": "125",
+      "semana": "2024-W32",
+      "horas": 1.42
     },
     {
       "empleado": "6",
@@ -111985,14 +111990,14 @@
       "horas": 42.08
     },
     {
-      "empleado": "124",
-      "semana": "2025-W37",
-      "horas": 45
-    },
-    {
       "empleado": "80",
       "semana": "2023-W35",
       "horas": 43.5
+    },
+    {
+      "empleado": "124",
+      "semana": "2025-W37",
+      "horas": 45
     },
     {
       "empleado": "126",
@@ -112070,14 +112075,14 @@
       "horas": 20.5
     },
     {
-      "empleado": "54",
-      "semana": "2023-W27",
-      "horas": 46.25
-    },
-    {
       "empleado": "68",
       "semana": "2023-W09",
       "horas": 50
+    },
+    {
+      "empleado": "54",
+      "semana": "2023-W27",
+      "horas": 46.25
     },
     {
       "empleado": "94",
@@ -112330,14 +112335,14 @@
       "horas": 44.08
     },
     {
-      "empleado": "125",
-      "semana": "2024-W45",
-      "horas": 9.75
-    },
-    {
       "empleado": "105",
       "semana": "2026-W45",
       "horas": 45
+    },
+    {
+      "empleado": "125",
+      "semana": "2024-W45",
+      "horas": 9.75
     },
     {
       "empleado": "P35",
@@ -112395,14 +112400,14 @@
       "horas": 3
     },
     {
-      "empleado": "105",
-      "semana": "2023-W31",
-      "horas": 45
-    },
-    {
       "empleado": "117",
       "semana": "2026-W12",
       "horas": 46
+    },
+    {
+      "empleado": "105",
+      "semana": "2023-W31",
+      "horas": 45
     },
     {
       "empleado": "29",
@@ -112615,14 +112620,14 @@
       "horas": 45
     },
     {
-      "empleado": "30",
-      "semana": "2026-W14",
-      "horas": 45
-    },
-    {
       "empleado": "80",
       "semana": "2026-W36",
       "horas": 45.5
+    },
+    {
+      "empleado": "30",
+      "semana": "2026-W14",
+      "horas": 45
     },
     {
       "empleado": "33",
@@ -112655,14 +112660,14 @@
       "horas": 1.08
     },
     {
-      "empleado": "22",
-      "semana": "2024-W07",
-      "horas": 34.75
-    },
-    {
       "empleado": "47",
       "semana": "2026-W38",
       "horas": 46.5
+    },
+    {
+      "empleado": "22",
+      "semana": "2024-W07",
+      "horas": 34.75
     },
     {
       "empleado": "47",
@@ -113450,14 +113455,14 @@
       "horas": 44.75
     },
     {
-      "empleado": "23",
-      "semana": "2026-W01",
-      "horas": 47.5
-    },
-    {
       "empleado": "99",
       "semana": "2023-W12",
       "horas": 0.5
+    },
+    {
+      "empleado": "23",
+      "semana": "2026-W01",
+      "horas": 47.5
     },
     {
       "empleado": "14",
@@ -113470,14 +113475,14 @@
       "horas": 7
     },
     {
-      "empleado": "33",
-      "semana": "2025-W32",
-      "horas": 49.25
-    },
-    {
       "empleado": "116",
       "semana": "2025-W11",
       "horas": 45
+    },
+    {
+      "empleado": "33",
+      "semana": "2025-W32",
+      "horas": 49.25
     },
     {
       "empleado": "22",
@@ -113500,14 +113505,14 @@
       "horas": 46
     },
     {
-      "empleado": "110",
-      "semana": "2025-W18",
-      "horas": 35.25
-    },
-    {
       "empleado": "22",
       "semana": "2026-W05",
       "horas": 37.75
+    },
+    {
+      "empleado": "110",
+      "semana": "2025-W18",
+      "horas": 35.25
     },
     {
       "empleado": "54",
@@ -113765,14 +113770,14 @@
       "horas": 45.5
     },
     {
-      "empleado": "112",
-      "semana": "2025-W35",
-      "horas": 44.5
-    },
-    {
       "empleado": "P36",
       "semana": "2026-W13",
       "horas": 30
+    },
+    {
+      "empleado": "112",
+      "semana": "2025-W35",
+      "horas": 44.5
     },
     {
       "empleado": "26",
@@ -113880,11 +113885,6 @@
       "horas": 46
     },
     {
-      "empleado": "20",
-      "semana": "2025-W34",
-      "horas": 34
-    },
-    {
       "empleado": "125",
       "semana": "2025-W12",
       "horas": 12
@@ -113893,6 +113893,11 @@
       "empleado": "100",
       "semana": "2024-W42",
       "horas": 52
+    },
+    {
+      "empleado": "20",
+      "semana": "2025-W34",
+      "horas": 34
     },
     {
       "empleado": "91",
@@ -114000,14 +114005,14 @@
       "horas": 39.25
     },
     {
-      "empleado": "3",
-      "semana": "2025-W17",
-      "horas": 46.25
-    },
-    {
       "empleado": "E18",
       "semana": "2026-W52",
       "horas": 9
+    },
+    {
+      "empleado": "3",
+      "semana": "2025-W17",
+      "horas": 46.25
     },
     {
       "empleado": "14",
@@ -114195,6 +114200,11 @@
       "horas": 9.83
     },
     {
+      "empleado": "95",
+      "semana": "2023-W49",
+      "horas": 45
+    },
+    {
       "empleado": "129",
       "semana": "2025-W31",
       "horas": 9.75
@@ -114203,11 +114213,6 @@
       "empleado": "69",
       "semana": "2025-W36",
       "horas": 48.75
-    },
-    {
-      "empleado": "95",
-      "semana": "2023-W49",
-      "horas": 45
     },
     {
       "empleado": "14",
@@ -114245,11 +114250,6 @@
       "horas": 42.75
     },
     {
-      "empleado": "126",
-      "semana": "2025-W47",
-      "horas": 52
-    },
-    {
       "empleado": "100",
       "semana": "2026-W34",
       "horas": 54
@@ -114258,6 +114258,11 @@
       "empleado": "E13",
       "semana": "2026-W34",
       "horas": 45
+    },
+    {
+      "empleado": "126",
+      "semana": "2025-W47",
+      "horas": 52
     },
     {
       "empleado": "105",
@@ -114270,14 +114275,14 @@
       "horas": 40.25
     },
     {
-      "empleado": "68",
-      "semana": "2026-W14",
-      "horas": 47
-    },
-    {
       "empleado": "20",
       "semana": "2026-W08",
       "horas": 42.75
+    },
+    {
+      "empleado": "68",
+      "semana": "2026-W14",
+      "horas": 47
     },
     {
       "empleado": "80",
@@ -114505,14 +114510,14 @@
       "horas": 10.5
     },
     {
-      "empleado": "26",
-      "semana": "2025-W43",
-      "horas": 31.42
-    },
-    {
       "empleado": "103",
       "semana": "2024-W31",
       "horas": 45
+    },
+    {
+      "empleado": "26",
+      "semana": "2025-W43",
+      "horas": 31.42
     },
     {
       "empleado": "130",
@@ -114565,14 +114570,14 @@
       "horas": 38.5
     },
     {
-      "empleado": "69",
-      "semana": "2025-W52",
-      "horas": 44
-    },
-    {
       "empleado": "68",
       "semana": "2024-W44",
       "horas": 50
+    },
+    {
+      "empleado": "69",
+      "semana": "2025-W52",
+      "horas": 44
     },
     {
       "empleado": "29",
@@ -114845,14 +114850,14 @@
       "horas": 45.5
     },
     {
-      "empleado": "29",
-      "semana": "2024-W20",
-      "horas": 44.03
-    },
-    {
       "empleado": "3",
       "semana": "2023-W34",
       "horas": 45.25
+    },
+    {
+      "empleado": "29",
+      "semana": "2024-W20",
+      "horas": 44.03
     },
     {
       "empleado": "94",
@@ -137927,11 +137932,11 @@
       "nombre": "SCISA_03300_Operaciones - Sesiones Seguimiento - DevHub",
       "cliente": "SCISA",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 1372.57,
-      "desviacion": -1372.57,
+      "horas_trabajadas": 1373.57,
+      "desviacion": -1373.57,
       "pct_desviacion": null,
       "categorias_horas": {
-        "ADM": 1229.57,
+        "ADM": 1230.57,
         "CCI": 68.75,
         "OTR": 27.25,
         "ACO": 6.75,
@@ -137942,9 +137947,9 @@
         "OFI": 30.5
       },
       "categorias_pct": {
-        "ADM": 89.58,
+        "ADM": 89.59,
         "CCI": 5.01,
-        "OTR": 1.99,
+        "OTR": 1.98,
         "ACO": 0.49,
         "PTC": 0.05,
         "ANL": 0.31,
@@ -138685,28 +138690,28 @@
       "nombre": "SCISA_03332_Gestion de Innovacion",
       "cliente": "SCISA",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 878,
-      "desviacion": -878,
+      "horas_trabajadas": 882,
+      "desviacion": -882,
       "pct_desviacion": null,
       "categorias_horas": {
         "PTC": 11.5,
         "DOC": 16,
         "OTR": 2.5,
         "ADM": 750,
-        "No aplica": 11.5,
+        "No aplica": 15.5,
         "ANL": 58.5,
         "CCI": 21,
         "IMP": 6,
         "OFI": 1
       },
       "categorias_pct": {
-        "PTC": 1.31,
-        "DOC": 1.82,
+        "PTC": 1.3,
+        "DOC": 1.81,
         "OTR": 0.28,
-        "ADM": 85.42,
-        "No aplica": 1.31,
-        "ANL": 6.66,
-        "CCI": 2.39,
+        "ADM": 85.03,
+        "No aplica": 1.76,
+        "ANL": 6.63,
+        "CCI": 2.38,
         "IMP": 0.68,
         "OFI": 0.11
       },
@@ -140514,24 +140519,24 @@
       "nombre": "SCISA_03454_SCISA Tenant Hub Manager",
       "cliente": "SCISA",
       "horas_presupuestadas": 100,
-      "horas_trabajadas": 241.25,
-      "desviacion": -141.25,
-      "pct_desviacion": -141.25,
+      "horas_trabajadas": 253.25,
+      "desviacion": -153.25,
+      "pct_desviacion": -153.25,
       "categorias_horas": {
         "CCI": 0.25,
         "SOP": 8,
         "ADM": 1,
         "IMP": 26.75,
-        "No aplica": 60,
-        "ANL": 145.25
+        "No aplica": 67.25,
+        "ANL": 150
       },
       "categorias_pct": {
         "CCI": 0.1,
-        "SOP": 3.32,
-        "ADM": 0.41,
-        "IMP": 11.09,
-        "No aplica": 24.87,
-        "ANL": 60.21
+        "SOP": 3.16,
+        "ADM": 0.39,
+        "IMP": 10.56,
+        "No aplica": 26.55,
+        "ANL": 59.23
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -142318,20 +142323,20 @@
       "nombre": "SCISA_03544_Actualización versión PLD Net",
       "cliente": "BANCO PAGATODO",
       "horas_presupuestadas": 0,
-      "horas_trabajadas": 19,
-      "desviacion": -19,
+      "horas_trabajadas": 31,
+      "desviacion": -31,
       "pct_desviacion": null,
       "categorias_horas": {
         "ADV": 1.25,
         "ADM": 6.25,
         "ANL": 10.5,
-        "SOP": 1
+        "SOP": 13
       },
       "categorias_pct": {
-        "ADV": 6.58,
-        "ADM": 32.89,
-        "ANL": 55.26,
-        "SOP": 5.26
+        "ADV": 4.03,
+        "ADM": 20.16,
+        "ANL": 33.87,
+        "SOP": 41.94
       },
       "status_clickup": null,
       "due_date_ms": null,
@@ -146817,9 +146822,9 @@
     {
       "proj_code": "SCISA_03300",
       "nombre": "SCISA_03300_Operaciones - Sesiones Seguimiento - DevHub",
-      "horas_trabajadas": 1372.57,
+      "horas_trabajadas": 1373.57,
       "categorias_horas": {
-        "ADM": 1229.56,
+        "ADM": 1230.56,
         "OTR": 27.25,
         "No aplica": 4.5,
         "CCI": 68.75,
@@ -146830,8 +146835,8 @@
         "ACO": 6.75
       },
       "categorias_pct": {
-        "ADM": 89.58,
-        "OTR": 1.99,
+        "ADM": 89.59,
+        "OTR": 1.98,
         "No aplica": 0.33,
         "CCI": 5.01,
         "DOC": 0.02,
@@ -147111,13 +147116,13 @@
         },
         {
           "empleado": "Emilio José Graterol Hernández",
-          "horas": 23.5,
+          "horas": 24.5,
           "por_mes": {
             "2026-06": 0.5,
             "2026-10": 1.5,
             "2026-08": 6.5,
             "2026-11": 2.5,
-            "2026-12": 7.5,
+            "2026-12": 8.5,
             "2026-07": 2.5,
             "2026-09": 2.5
           }
