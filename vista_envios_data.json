@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:00:37.392Z",
+  "generated_at": "2026-12-29T22:00:28.461Z",
   "envios": [
     {
       "cliente": "BANCREA",
@@ -4275,7 +4275,7 @@
       "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12536/",
       "pipe": "false",
       "pestana": "Bankaool Siglo",
-      "justificacion": "❌ Error detectado por Cliente",
+      "justificacion": "🟢 Sin incidencia | ❌ Error detectado por Cliente | ✅ Error detectado en SCISA",
       "proyecto_azure": "BANKAOOL_GIT"
     },
     {
@@ -4285,11 +4285,11 @@
       "fecha_envio": "2026-12-21",
       "producto": "SIGLONET",
       "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_artifacts/feed/Bankaool_Siglonet_PROD/UPack/siglonet/overview/1.1.8-202612212356",
-      "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/assignedtome/",
+      "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12920",
       "pipe": null,
       "pestana": "Bankaool Siglo",
-      "justificacion": "",
-      "proyecto_azure": ""
+      "justificacion": "✅ Error detectado en SCISA | ❌ Error detectado por Cliente",
+      "proyecto_azure": "BANKAOOL_GIT"
     },
     {
       "cliente": "Bankaool",
@@ -4298,10 +4298,10 @@
       "fecha_envio": "2026-12-24",
       "producto": "SIGLONET",
       "ruta_artifact": "https://scisa.visualstudio.com/BANKAOOL_GIT/_artifacts/feed/Bankaool_Siglonet_PROD/UPack/siglonet/overview/1.1.8-202612240323",
-      "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12960/",
+      "backlog": "https://scisa.visualstudio.com/BANKAOOL_GIT/_workitems/edit/12987",
       "pipe": null,
       "pestana": "Bankaool Siglo",
-      "justificacion": "✅ Error detectado en SCISA",
+      "justificacion": "❌ Error detectado por Cliente | ✅ Error detectado en SCISA",
       "proyecto_azure": "BANKAOOL_GIT"
     },
     {
