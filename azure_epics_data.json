@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:27:27.569Z",
+  "generated_at": "2026-12-29T18:06:06.739Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -513,21 +513,21 @@
           "asignado": "José Celestino",
           "revisado_por": "Nayeli Hernandez <nayeli.hernandez@scisa.com.mx>",
           "total_hijos": 11,
-          "hijos_cerrados": 10,
-          "pct_progreso": 91,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/11958"
         },
         {
           "id": 11968,
           "titulo": "SCISA_03371",
-          "estado": "In Progress",
+          "estado": "Pending Review",
           "fecha_inicio": "2026-12-09",
           "fecha_objetivo": "2026-11-06",
-          "asignado": "Michelle Ramirez",
+          "asignado": "Monica Barajas",
           "revisado_por": "Nayeli Hernandez <nayeli.hernandez@scisa.com.mx>",
           "total_hijos": 18,
-          "hijos_cerrados": 16,
-          "pct_progreso": 89,
+          "hijos_cerrados": 1,
+          "pct_progreso": 6,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/11968"
         },
         {
@@ -546,14 +546,14 @@
         {
           "id": 12224,
           "titulo": "SCISA_03385 Captura Operaciones Sucursal consecutivo",
-          "estado": "Done",
+          "estado": "Pending Review",
           "fecha_inicio": "2026-11-11",
           "fecha_objetivo": "2026-12-04",
-          "asignado": "Michelle Ramirez",
+          "asignado": "Monica Barajas",
           "revisado_por": "Nayeli Hernandez <nayeli.hernandez@scisa.com.mx>",
           "total_hijos": 30,
-          "hijos_cerrados": 30,
-          "pct_progreso": 100,
+          "hijos_cerrados": 17,
+          "pct_progreso": 57,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/12224"
         },
         {
@@ -572,7 +572,7 @@
         {
           "id": 12548,
           "titulo": "SCISA_03390_RF-02 Interfaz WebService Dealtracker/Refinitiv",
-          "estado": "In Progress",
+          "estado": "On Hold",
           "fecha_inicio": "2026-11-30",
           "fecha_objetivo": "2026-12-11",
           "asignado": "Michelle Ramirez",
@@ -2419,8 +2419,8 @@
           "asignado": "José Celestino",
           "revisado_por": "Misael Sebastián Sarmiento <misael.sarmiento@scisa.com.mx>",
           "total_hijos": 5,
-          "hijos_cerrados": 2,
-          "pct_progreso": 40,
+          "hijos_cerrados": 3,
+          "pct_progreso": 60,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12982"
         }
       ]
