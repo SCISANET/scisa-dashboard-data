@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:06:06.739Z",
+  "generated_at": "2026-12-29T22:05:39.797Z",
   "entregas": [
     {
       "proyecto_azure": "PLDNet Bancrea",
@@ -252,6 +252,17 @@
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Ibrahim Esparza",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BANCREA_GIT",
+      "pipeline": "CodeReviewer",
+      "build_id": 6885,
+      "build_number": "20261229.1",
+      "fecha": "2026-12-29T22:01:31.8454059Z",
+      "estado": "canceled",
+      "ambiente": null,
+      "disparado_por": "Hervey Moreno",
       "artifacts": []
     },
     {
@@ -1965,17 +1976,6 @@
       "build_id": 6687,
       "build_number": "20261221.1",
       "fecha": "2026-12-22T02:47:46.0523815Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Isaid Arena",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "BANBAJIO_GIT",
-      "pipeline": "CodeReviewer",
-      "build_id": 6616,
-      "build_number": "20261218.4",
-      "fecha": "2026-12-18T21:54:07.759214Z",
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Isaid Arena",
