@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:10:43.998Z",
+  "generated_at": "2026-12-29T02:27:27.569Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -512,9 +512,9 @@
           "fecha_objetivo": "2026-11-24",
           "asignado": "José Celestino",
           "revisado_por": "Nayeli Hernandez <nayeli.hernandez@scisa.com.mx>",
-          "total_hijos": 10,
+          "total_hijos": 11,
           "hijos_cerrados": 10,
-          "pct_progreso": 100,
+          "pct_progreso": 91,
           "url": "https://dev.azure.com/scisa/AFIRME_GIT/_workitems/edit/11958"
         },
         {
@@ -928,7 +928,7 @@
         {
           "id": 12725,
           "titulo": "V.3.12.112 - Soporte Postproducción 2026 - SIGLONET",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-10",
           "fecha_objetivo": "2027-01-08",
           "asignado": "Isaid Arena",
@@ -940,14 +940,14 @@
         },
         {
           "id": 12849,
-          "titulo": "V.2.4.15 - Soporte Postproducción 2026 - BBFX|",
+          "titulo": "V.2.4.14 - Soporte Postproducción 2026 - BBFX|",
           "estado": "Done",
-          "fecha_inicio": "2026-12-18",
+          "fecha_inicio": "2026-12-23",
           "fecha_objetivo": "2026-12-22",
           "asignado": "Isaid Arena",
           "revisado_por": "Isaid Arena <isaid.arena@scisa.com.mx>",
-          "total_hijos": 1,
-          "hijos_cerrados": 1,
+          "total_hijos": 2,
+          "hijos_cerrados": 2,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANBAJIO_GIT/_workitems/edit/12849"
         }
@@ -1415,13 +1415,13 @@
           "id": 12748,
           "titulo": "SCISA_03546",
           "estado": "In Progress",
-          "fecha_inicio": "2026-12-21",
-          "fecha_objetivo": "2026-12-24",
+          "fecha_inicio": "2026-12-24",
+          "fecha_objetivo": "2027-01-08",
           "asignado": "Mauricio Gonzalez",
           "revisado_por": "Eduar Hernandez <eduar.hernandez@scisa.com.mx>",
-          "total_hijos": 2,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 3,
+          "hijos_cerrados": 1,
+          "pct_progreso": 33,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12748"
         },
         {
@@ -1433,8 +1433,8 @@
           "asignado": "Claudia Loya",
           "revisado_por": "Rosa Lopez <rosa.lopez@scisa.com.mx>",
           "total_hijos": 4,
-          "hijos_cerrados": 1,
-          "pct_progreso": 25,
+          "hijos_cerrados": 2,
+          "pct_progreso": 50,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12875"
         }
       ]
@@ -1945,8 +1945,8 @@
           "asignado": "Hervey Moreno",
           "revisado_por": "Hervey Moreno <hervey.moreno@scisa.com.mx>",
           "total_hijos": 3,
-          "hijos_cerrados": 2,
-          "pct_progreso": 67,
+          "hijos_cerrados": 3,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANCREA_GIT/_workitems/edit/12577"
         },
         {
@@ -2366,21 +2366,21 @@
           "fecha_objetivo": "2026-12-18",
           "asignado": "José Celestino",
           "revisado_por": "Misael Sebastián Sarmiento <misael.sarmiento@scisa.com.mx>",
-          "total_hijos": 5,
+          "total_hijos": 6,
           "hijos_cerrados": 2,
-          "pct_progreso": 40,
+          "pct_progreso": 33,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12820"
         },
         {
           "id": 12920,
           "titulo": "V.1.1.8_HotFix",
           "estado": "Done",
-          "fecha_inicio": "2026-12-22",
+          "fecha_inicio": "2026-12-24",
           "fecha_objetivo": "2026-12-26",
           "asignado": "Andy Roberto Mesta Gonzalez",
           "revisado_por": "Andy Roberto Mesta Gonzalez <andy.mesta@scisa.com.mx>",
-          "total_hijos": 15,
-          "hijos_cerrados": 15,
+          "total_hijos": 16,
+          "hijos_cerrados": 16,
           "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12920"
         },
@@ -2390,12 +2390,38 @@
           "estado": "New",
           "fecha_inicio": "2026-12-29",
           "fecha_objetivo": "2027-01-14",
-          "asignado": "José Celestino",
+          "asignado": "Diego Lara",
           "revisado_por": "Raul Ponce <raul.ponce@scisa.com.mx>",
-          "total_hijos": 0,
+          "total_hijos": 5,
           "hijos_cerrados": 0,
           "pct_progreso": 0,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12954"
+        },
+        {
+          "id": 12955,
+          "titulo": "SCISA_03534",
+          "estado": "New",
+          "fecha_inicio": "2026-12-29",
+          "fecha_objetivo": "2027-01-26",
+          "asignado": "José Celestino",
+          "revisado_por": "Raul Ponce <raul.ponce@scisa.com.mx>",
+          "total_hijos": 8,
+          "hijos_cerrados": 0,
+          "pct_progreso": 0,
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12955"
+        },
+        {
+          "id": 12982,
+          "titulo": "V.1.1.8_Fixes",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-28",
+          "fecha_objetivo": "2026-12-30",
+          "asignado": "José Celestino",
+          "revisado_por": "Misael Sebastián Sarmiento <misael.sarmiento@scisa.com.mx>",
+          "total_hijos": 5,
+          "hijos_cerrados": 2,
+          "pct_progreso": 40,
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12982"
         }
       ]
     },
@@ -4210,9 +4236,9 @@
           "fecha_objetivo": "2026-09-11",
           "asignado": "Angel Doria Moncada",
           "revisado_por": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
-          "total_hijos": 3,
+          "total_hijos": 5,
           "hijos_cerrados": 3,
-          "pct_progreso": 100,
+          "pct_progreso": 60,
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/11748"
         },
         {
@@ -6182,14 +6208,14 @@
         {
           "id": 12823,
           "titulo": "V.1.1.0",
-          "estado": "New",
+          "estado": "In Progress",
           "fecha_inicio": null,
           "fecha_objetivo": null,
           "asignado": "Enrique Chávez",
           "revisado_por": null,
           "total_hijos": 5,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "hijos_cerrados": 1,
+          "pct_progreso": 20,
           "url": "https://dev.azure.com/scisa/SCISA_Utilities/_workitems/edit/12823"
         }
       ]
@@ -6417,7 +6443,7 @@
   ],
   "resumen_global": {
     "total_proyectos": 42,
-    "total_epics": 477
+    "total_epics": 479
   },
   "notas": [
     "Generado por script (REST API de Azure DevOps), sin LLM.",
