@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:06:06.739Z",
+  "generated_at": "2026-12-29T22:05:39.797Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -922,8 +922,8 @@
     {
       "epic_id": 10338,
       "proyecto_azure": "BANKAOOL_GIT",
-      "lider_nombre": null,
-      "lider_email": null
+      "lider_nombre": "Andy Roberto Mesta Gonzalez",
+      "lider_email": "andy.mesta@scisa.com.mx"
     },
     {
       "epic_id": 10435,
@@ -1104,6 +1104,12 @@
       "proyecto_azure": "BANKAOOL_GIT",
       "lider_nombre": "Misael Sebastián Sarmiento",
       "lider_email": "misael.sarmiento@scisa.com.mx"
+    },
+    {
+      "epic_id": 12987,
+      "proyecto_azure": "BANKAOOL_GIT",
+      "lider_nombre": "Andy Roberto Mesta Gonzalez",
+      "lider_email": "andy.mesta@scisa.com.mx"
     },
     {
       "epic_id": 10902,
