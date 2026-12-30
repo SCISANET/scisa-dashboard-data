@@ -231,9 +231,6 @@ th[data-k="nombre"]{min-width:200px;}
   <div class="statusbar-right">
     <div class="statusbar-title">Indicadores de Proyectos · Operaciones <span id="dashVersion" style="opacity:.55; font-weight:400; font-size:.85em;"></span></div>
     <div class="statusbar-dots" id="statusbarDots"></div>
-    <div class="statusbar-links">
-      <a id="statusbarRefresh">↻ Actualizar ahora</a>
-    </div>
   </div>
 </div>
 <div class="wrap">
@@ -5049,18 +5046,6 @@ const RENDER_BY_VIEW = {
   op: ()=>render(), proy: renderEpics, entregas: renderSoporteEpics,
   analisis: renderAnalisis, carga: renderCarga, envios: renderEnvios, metricas: renderMetricas, impl: ()=>IMPL_DATA && renderImpl(),
 };
-document.getElementById('statusbarRefresh').addEventListener('click', async ()=>{
-  const el = document.getElementById('statusbarRefresh');
-  const prev = el.textContent;
-  el.textContent = 'Actualizando…';
-  try{
-    await Promise.all([ mergeLiveClickUp(), mergeLiveAzure() ]);
-    const activeBtn = document.querySelector('.tab-btn.active');
-    const view = activeBtn ? activeBtn.dataset.view : 'op';
-    const fn = RENDER_BY_VIEW[view];
-    if(fn) fn();
-  } finally{ el.textContent = prev; }
-});
 
 // Auto-refresco del front (lun-vie 8:15/10:15/12:15/2:15/4:15/6:15, hora local del navegador): recarga
 // la pagina sola para releer los JSON mas recientes que ya genero el pipeline a esas horas, sin que el
