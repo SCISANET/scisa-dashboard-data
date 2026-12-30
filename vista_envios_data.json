@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:01:33.120Z",
+  "generated_at": "2026-12-30T22:01:16.380Z",
   "envios": [
     {
       "cliente": "BANCREA",
@@ -185,7 +185,7 @@
     },
     {
       "cliente": "BASE",
-      "ambiente_cliente": "QA",
+      "ambiente_cliente": "Produccion",
       "version": "3.8.2-202612111745",
       "fecha_envio": "2026-12-11",
       "producto": "SigloServices",
