@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:04:41.000Z",
+  "generated_at": "2026-12-30T16:25:23.301Z",
   "proyectos": [
     {
       "proj_code": "SCISA_00000",
@@ -1628,10 +1628,11 @@
         "DEV": 2772,
         "TST": 0,
         "ACO": 35,
+        "ADV": 0,
         "ADM": 44
       },
       "total": 2949,
-      "nota": "las filas 'Documentación' y 'Deploy SCISA' de la hoja 'Estimación Final' muestran #REF! (referencia rota en el archivo fuente); se omitieron esas dos categorías del total en vez de inventar un valor. El resto de las horas bajó a la mitad desde la última corrida (ej. Desarrollo 5544->2772): revisado en la hoja en vivo, es un cambio real de la fuente, no error de lectura."
+      "nota": "Filas 'Documentación' y 'Deploy SCISA' y el Total muestran #REF! en 'Estimación Final'; se omitieron esas categorías y el total es la suma de las categorías legibles."
     },
     {
       "proj_code": "SCISA_02996",
@@ -1770,8 +1771,8 @@
         "DEV": 10,
         "TST": 15,
         "DOC": 4,
-        "ADV": 2,
-        "ACO": 14,
+        "ADV": 6,
+        "ACO": 10,
         "ADM": 7
       },
       "total": 64,
@@ -2023,7 +2024,7 @@
         "ADM": 1
       },
       "total": 64,
-      "nota": "doc_url anterior ya no existe en Drive (archivo eliminado/reemplazado); se localizó el PT vigente en la misma carpeta 'Plan de Trabajo'"
+      "nota": null
     },
     {
       "proj_code": "SCISA_03040",
@@ -2148,11 +2149,15 @@
       "doc_url": "https://docs.google.com/spreadsheets/d/1ivP0drS2psNHOHy_pFDAhwqbp_bPUeQhzlWPHVzJmFA/edit?usp=drivesdk",
       "categorias": {
         "ANL": 111,
-        "DEV": 94,
-        "TST": 6
+        "DEV": 100,
+        "TST": 8,
+        "DOC": 16,
+        "ACO": 16,
+        "ADV": 35,
+        "ADM": 7
       },
-      "total": 211,
-      "nota": "plantilla con filas no estándar (Envío, Acompañamiento a pruebas, Integración versión productiva, Acompañamiento liberación, Seguimiento PMO); solo se mapearon Análisis/Desarrollo/Pruebas y Documentación, el resto no mapea a categorías estándar. Análisis y Desarrollo bajaron a la mitad desde la última corrida (111 y 100 contra 222 y 200 antes); revisado en la hoja en vivo, es un cambio real de la fuente. 2026-12-09: Desarrollo 100->94 y 'Pruebas y Documentación' 8->6 en la hoja (columna 'Horas equipo')."
+      "total": 293,
+      "nota": "Plantilla no estándar: Pruebas y Documentación->TST, Envío->DOC, Acompañamiento pruebas TI/QA/UAT (12) + Acompañamiento liberación (4)->ACO, Integración versión productiva->ADV, Seguimiento PMO->ADM."
     },
     {
       "proj_code": "SCISA_03058",
@@ -2329,7 +2334,7 @@
         "ADM": 18
       },
       "total": 446,
-      "nota": "doc_url anterior quedó marcado como '_Obsoleto' en Drive; se actualizó al PT vigente ('SCISA_03082 - Cambio en Escenario de alertamiento_Plan_Actividades') en la misma carpeta"
+      "nota": null
     },
     {
       "proj_code": "SCISA_03083",
@@ -2637,13 +2642,13 @@
         "ANL": 20,
         "DEV": 160,
         "TST": 10,
-        "DOC": 0,
-        "ADV": 57,
+        "DOC": 16,
         "ACO": 56,
+        "ADV": 41,
         "ADM": 6
       },
       "total": 309,
-      "nota": "la hoja tiene errores #REF! en columnas intermedias pero la columna final \"Horas Ajustadas\" es legible"
+      "nota": "Hoja con #REF! en columnas intermedias; 'Horas Ajustadas' legible. Valores idénticos a SCISA_03258 (309): posible PT copiado."
     },
     {
       "proj_code": "SCISA_03128",
@@ -2740,15 +2745,15 @@
       "categorias": {
         "ANL": 10,
         "PTC": 12,
-        "DEV": 25,
+        "DEV": 28,
         "TST": 4,
         "DOC": 1,
-        "ADV": 2,
-        "ACO": 6,
+        "ADV": 6,
+        "ACO": 2,
         "ADM": 1
       },
-      "total": 61,
-      "nota": "Desarrollo bajó en Drive de 28 a 25 (2026-12-09, columna 'Horas equipo'; la hoja ya no tiene columna 'Horas Ajustadas')."
+      "total": 64,
+      "nota": "Usada columna F 'Horas Ajustadas' (Desarrollo 28; 'Horas equipo' dice 25)."
     },
     {
       "proj_code": "SCISA_03136",
@@ -2811,13 +2816,13 @@
         "ANL": 20,
         "DEV": 160,
         "TST": 10,
-        "DOC": 0,
-        "ADV": 57,
+        "DOC": 16,
         "ACO": 56,
+        "ADV": 41,
         "ADM": 6
       },
       "total": 309,
-      "nota": "la hoja tiene errores #REF! en columnas intermedias pero la columna final \"Horas Ajustadas\" es legible"
+      "nota": "Columnas intermedias con #REF!; se usó 'Horas Ajustadas'. ADV = Integración versión productiva 41; ACO = Acompañamiento pruebas TI/QA/UAT 40 + Acompañamiento liberación a producción 16."
     },
     {
       "proj_code": "SCISA_03148",
@@ -2930,8 +2935,8 @@
         "DEV": 39,
         "TST": 29,
         "DOC": 4,
-        "ADV": 1,
-        "ACO": 21,
+        "ADV": 9,
+        "ACO": 13,
         "ADM": 7
       },
       "total": 125,
@@ -3285,7 +3290,7 @@
       "doc_url": "https://docs.google.com/spreadsheets/d/1IzjAPlhmC2-FhLRGKQ2QC0ASK1t_FinImIaQrcaTAlk/edit?usp=drivesdk",
       "categorias": {},
       "total": 0,
-      "nota": "plantilla de implementación detallada (PlanDeActividades por actividad), requiere categorización manual - no mapeado"
+      "nota": "El PT no tiene pestaña 'Estimación Final' (solo PlanDeActividades por actividad); requiere categorización manual."
     },
     {
       "proj_code": "SCISA_03203",
@@ -3297,12 +3302,12 @@
         "DEV": 20,
         "TST": 18,
         "DOC": 4,
-        "ADV": 3,
-        "ACO": 37,
+        "ADV": 9,
+        "ACO": 31,
         "ADM": 9
       },
       "total": 163,
-      "nota": "PT (.xlsx) actualizado en Drive (2026-12-09): Análisis 27->56, Gestión 7->9; total 132->163."
+      "nota": "PT en .xlsx; leído vía Drive (pestaña Estimación Final)."
     },
     {
       "proj_code": "SCISA_03207",
@@ -3669,7 +3674,7 @@
         "ADM": 44
       },
       "total": 142,
-      "nota": "las filas 'Desarrollo', 'Pruebas', 'Documentación', 'Deploy SCISA' e 'Integración con Produccion' de la hoja 'Estimación Final' muestran #REF! (referencia rota en el archivo fuente); se omitieron esas categorías del total en vez de inventar un valor. Análisis/Planeación Técnica/Gestión bajaron a la mitad desde la última corrida; revisado en la hoja en vivo, es un cambio real de la fuente (mismo patrón visto en el proyecto maestro SCISA_02995 de esta misma bolsa de horas compartida)."
+      "nota": "Filas Desarrollo, Pruebas, Documentación, Deploy SCISA e Integración con Producción y el Total muestran #REF! en 'Estimación Final'; se omitieron y el total es la suma de las categorías legibles (1+97+0+44)."
     },
     {
       "proj_code": "SCISA_03238",
@@ -3825,16 +3830,19 @@
     {
       "proj_code": "SCISA_03250",
       "doc_encontrado": true,
-      "doc_url": "https://docs.google.com/spreadsheets/d/1zfhDBbsbQYfZDbzfq93MvUjN67W7OysfgrWKOei_MDM/edit?usp=drivesdk",
+      "doc_url": "https://docs.google.com/spreadsheets/d/1GCKq88zOGQgoBuL8MDALr6EE6DJKzuEIid0Cic0JolE/edit?usp=drivesdk",
       "categorias": {
+        "ANL": 107,
         "PTC": 15,
         "DEV": 94,
         "TST": 31,
-        "DOC": 2,
-        "ADV": 4
+        "DOC": 9,
+        "ADV": 16,
+        "ACO": 26,
+        "ADM": 11
       },
-      "total": 146,
-      "nota": "plantilla de cronograma (Hoja1 por actividad/avance), sin filas de Análisis/Acompañamiento/Gestión explícitas; se usaron solo las categorías presentes"
+      "total": 309,
+      "nota": "Se usó el PT nuevo 'SCISA_03250_Cambios en Layout reporte TIF (Cambio de alcance)_Plan_Actividades' con 'Estimación Final' (el doc anterior solo tenía Hoja1)."
     },
     {
       "proj_code": "SCISA_03251",
@@ -3907,7 +3915,7 @@
         "ADV": 4
       },
       "total": 518,
-      "nota": "plantilla de cronograma (Hoja1 por actividad/avance), sin filas de Análisis/Acompañamiento/Gestión explícitas; se usaron solo las categorías presentes"
+      "nota": "Sin pestaña 'Estimación Final'; cronograma Hoja1 (Duración hrs por actividad), solo categorías presentes."
     },
     {
       "proj_code": "SCISA_03258",
@@ -3917,13 +3925,13 @@
         "ANL": 20,
         "DEV": 160,
         "TST": 10,
-        "DOC": 0,
-        "ADV": 57,
+        "DOC": 16,
         "ACO": 56,
+        "ADV": 41,
         "ADM": 6
       },
       "total": 309,
-      "nota": "la hoja tiene errores #REF! en columnas intermedias pero la columna final \"Horas Ajustadas\" es legible"
+      "nota": "Hoja con #REF! en columnas intermedias; 'Horas Ajustadas' legible. Valores idénticos a SCISA_03127 (309): posible PT copiado."
     },
     {
       "proj_code": "SCISA_03259",
@@ -4027,8 +4035,8 @@
         "DEV": 55,
         "TST": 18,
         "DOC": 9,
-        "ADV": 2,
-        "ACO": 39,
+        "ADV": 28,
+        "ACO": 13,
         "ADM": 10
       },
       "total": 207,
@@ -4145,12 +4153,12 @@
         "DEV": 19,
         "TST": 9,
         "DOC": 4,
-        "ADV": 4,
-        "ACO": 6,
+        "ADV": 6,
+        "ACO": 4,
         "ADM": 4
       },
       "total": 56,
-      "nota": null
+      "nota": "PT en .xlsx; leído vía Drive (pestaña Estimación Final)."
     },
     {
       "proj_code": "SCISA_03293",
@@ -4213,8 +4221,8 @@
         "DEV": 14,
         "TST": 7,
         "DOC": 2,
-        "ADV": 2,
-        "ACO": 5,
+        "ADV": 3,
+        "ACO": 4,
         "ADM": 4
       },
       "total": 59,
@@ -4332,7 +4340,7 @@
       "doc_url": "https://docs.google.com/spreadsheets/d/1DZHQmn6Hx_jj4-zwWK2jZV2_lVRwLAM0tw2LHNhyXZ4/edit?usp=drivesdk",
       "categorias": {},
       "total": 0,
-      "nota": "plantilla de implementación detallada (PlanDeActividades/Cronograma por actividad, no 'Estimación Final'), requiere categorización manual - no mapeado"
+      "nota": "El PT no tiene pestaña 'Estimación Final' (solo PlanDeActividades por actividad); requiere categorización manual."
     },
     {
       "proj_code": "SCISA_03341",
@@ -4369,8 +4377,8 @@
         "DEV": 87,
         "TST": 15,
         "DOC": 4,
-        "ADV": 3,
-        "ACO": 23,
+        "ADV": 22,
+        "ACO": 4,
         "ADM": 3
       },
       "total": 184,
@@ -4386,12 +4394,12 @@
         "DEV": 20,
         "TST": 13,
         "DOC": 9,
-        "ADV": 4,
-        "ACO": 22,
+        "ADV": 16,
+        "ACO": 10,
         "ADM": 18
       },
       "total": 157,
-      "nota": "PT actualizado en Drive desde la última corrida (2026-12-09): Desarrollo 17->20, Documentación 2->9, Deploy 2->4, Soporte+Integración 11->22; total 134->157 (Estimación Final, Horas Ajustadas)."
+      "nota": null
     },
     {
       "proj_code": "SCISA_03345",
@@ -4445,8 +4453,8 @@
         "DEV": 256,
         "TST": 48,
         "DOC": 22,
-        "ADV": 2,
-        "ACO": 24,
+        "ADV": 15,
+        "ACO": 11,
         "ADM": 4
       },
       "total": 370,
@@ -4550,17 +4558,16 @@
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/spreadsheets/d/1PZZA-5DHxYmwvrO1k-l0xaiXrZ9dvivrsNg8A8WCxII/edit?usp=drivesdk",
       "categorias": {
-        "ANL": 92.303,
         "PTC": 5,
         "DEV": 26,
         "TST": 8,
         "DOC": 6,
-        "ADV": 2,
-        "ACO": 5,
+        "ADV": 3,
+        "ACO": 4,
         "ADM": 4
       },
-      "total": 148.303,
-      "nota": "La fila 'Analisis' (92.303) no cuadra con el Total que muestra la hoja (92.359) -- posible error de captura en la fuente; se usó la suma real de las categorías como total."
+      "total": 56,
+      "nota": "Fila 'Analisis' trae 92.303 (error de captura) y Total 92.359; se omitió ANL y total = suma de las demás categorías."
     },
     {
       "proj_code": "SCISA_03360",
@@ -4572,8 +4579,8 @@
         "DEV": 133,
         "TST": 26,
         "DOC": 9,
-        "ADV": 2,
-        "ACO": 17,
+        "ADV": 9,
+        "ACO": 10,
         "ADM": 9
       },
       "total": 221,
@@ -5356,8 +5363,8 @@
         "DEV": 1,
         "TST": 1,
         "DOC": 9,
-        "ADV": 1,
-        "ACO": 21,
+        "ADV": 9,
+        "ACO": 13,
         "ADM": 10
       },
       "total": 84,
@@ -5373,8 +5380,8 @@
         "DEV": 100,
         "TST": 53,
         "DOC": 4,
-        "ADV": 2,
-        "ACO": 11,
+        "ADV": 6,
+        "ACO": 7,
         "ADM": 9
       },
       "total": 222,
@@ -5390,8 +5397,8 @@
         "DEV": 111,
         "TST": 15,
         "DOC": 9,
-        "ADV": 2,
-        "ACO": 10,
+        "ADV": 8,
+        "ACO": 4,
         "ADM": 4
       },
       "total": 176,
@@ -5473,8 +5480,8 @@
         "DEV": 14,
         "TST": 2,
         "DOC": 6,
-        "ADV": 2,
-        "ACO": 8,
+        "ADV": 3,
+        "ACO": 7,
         "ADM": 7
       },
       "total": 60,
@@ -5572,8 +5579,8 @@
         "DEV": 61,
         "TST": 18,
         "DOC": 7,
-        "ADV": 2,
-        "ACO": 13,
+        "ADV": 8,
+        "ACO": 7,
         "ADM": 9
       },
       "total": 189,
@@ -5589,12 +5596,12 @@
         "DEV": 10,
         "TST": 62,
         "DOC": 4,
-        "ADV": 2,
-        "ACO": 14,
+        "ADV": 6,
+        "ACO": 10,
         "ADM": 9
       },
       "total": 174,
-      "nota": "Análisis se actualizó en Drive desde la última corrida (antes 22, ahora 60); revisado en la hoja en vivo, es un cambio real de la fuente."
+      "nota": null
     },
     {
       "proj_code": "SCISA_03485",
@@ -5631,12 +5638,12 @@
         "DEV": 1,
         "TST": 1,
         "DOC": 4,
-        "ADV": 1,
-        "ACO": 21,
+        "ADV": 9,
+        "ACO": 13,
         "ADM": 2
       },
       "total": 44,
-      "nota": null
+      "nota": "Valores con patrón de plantilla sin personalizar (Análisis 1, Planeación 13, Desarrollo 1, Pruebas 1); revisar si el PT ya se llenó."
     },
     {
       "proj_code": "SCISA_03491",
@@ -5653,7 +5660,7 @@
         "ADM": 2
       },
       "total": 44,
-      "nota": null
+      "nota": "Valores parecen plantilla sin personalizar (idénticos a 03497)."
     },
     {
       "proj_code": "SCISA_03493",
@@ -5687,7 +5694,7 @@
         "ADM": 9
       },
       "total": 164,
-      "nota": "PT actualizado en Drive el 2026-11-26 (antes tenía valores placeholder sin personalizar)"
+      "nota": null
     },
     {
       "proj_code": "SCISA_03497",
@@ -5699,12 +5706,12 @@
         "DEV": 1,
         "TST": 1,
         "DOC": 4,
-        "ADV": 1,
-        "ACO": 21,
+        "ADV": 9,
+        "ACO": 13,
         "ADM": 2
       },
       "total": 44,
-      "nota": "se localizó la carpeta 'Plan de Trabajo' y el PT con hoja 'Estimación Final' (no existían en la corrida anterior)"
+      "nota": "Valores parecen plantilla sin personalizar (placeholder)."
     },
     {
       "proj_code": "SCISA_03500",
@@ -5733,8 +5740,8 @@
         "DEV": 86,
         "TST": 52,
         "DOC": 4,
-        "ADV": 3,
-        "ACO": 21,
+        "ADV": 11,
+        "ACO": 13,
         "ADM": 4
       },
       "total": 204,
@@ -5767,12 +5774,12 @@
         "DEV": 28,
         "TST": 18,
         "DOC": 4,
-        "ADV": 4,
-        "ACO": 22,
+        "ADV": 13,
+        "ACO": 13,
         "ADM": 4
       },
       "total": 119,
-      "nota": "Análisis se actualizó en Drive desde la última corrida (antes 14, ahora 26); revisado en la hoja en vivo, es un cambio real de la fuente."
+      "nota": null
     },
     {
       "proj_code": "SCISA_03505",
@@ -5784,8 +5791,8 @@
         "DEV": 1,
         "TST": 1,
         "DOC": 4,
-        "ADV": 1,
-        "ACO": 21,
+        "ADV": 9,
+        "ACO": 13,
         "ADM": 1
       },
       "total": 43,
@@ -5806,23 +5813,23 @@
         "ADM": 1
       },
       "total": 43,
-      "nota": null
+      "nota": "Plantilla sin personalizar: valores placeholder idénticos a otros PT (1/13/1/1/4/1/13/8/1 = 43); verificar."
     },
     {
       "proj_code": "SCISA_03507",
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/spreadsheets/d/1yTQUichptOBW-zIvxlw1dIx2IT-JXWF4tp34E5e-KlI/edit?usp=drivesdk",
       "categorias": {
-        "ANL": 1,
-        "PTC": 13,
-        "DEV": 1,
-        "TST": 1,
+        "ANL": 14,
+        "PTC": 9,
+        "DEV": 92,
+        "TST": 18,
         "DOC": 4,
-        "ADV": 9,
-        "ACO": 13,
-        "ADM": 1
+        "ADV": 3,
+        "ACO": 7,
+        "ADM": 2
       },
-      "total": 43,
+      "total": 149,
       "nota": null
     },
     {
@@ -5835,8 +5842,8 @@
         "DEV": 1,
         "TST": 1,
         "DOC": 4,
-        "ADV": 1,
-        "ACO": 21,
+        "ADV": 9,
+        "ACO": 13,
         "ADM": 1
       },
       "total": 43,
@@ -5852,12 +5859,12 @@
         "DEV": 1,
         "TST": 1,
         "DOC": 4,
-        "ADV": 1,
-        "ACO": 21,
+        "ADV": 9,
+        "ACO": 13,
         "ADM": 1
       },
       "total": 43,
-      "nota": "plantilla sin personalizar (valores placeholder)"
+      "nota": "Plantilla sin personalizar: valores placeholder idénticos a otros PT (1/13/1/1/4/1/13/8/1 = 43); verificar."
     },
     {
       "proj_code": "SCISA_03510",
@@ -5869,29 +5876,29 @@
         "DEV": 1,
         "TST": 1,
         "DOC": 4,
-        "ADV": 1,
-        "ACO": 21,
+        "ADV": 9,
+        "ACO": 13,
         "ADM": 1
       },
       "total": 43,
-      "nota": "plantilla sin personalizar (valores placeholder)"
+      "nota": "Valores con patrón de plantilla sin personalizar (Análisis 1, Planeación 13, Desarrollo 1, Pruebas 1); revisar si el PT ya se llenó."
     },
     {
       "proj_code": "SCISA_03511",
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/spreadsheets/d/1fhBcmzQg8qIRhxCVwIyYJMaLzpfL7Y1VYxyfWoT3Fq4/edit?usp=drivesdk",
       "categorias": {
-        "ANL": 1,
+        "ANL": 18,
         "PTC": 13,
-        "DEV": 1,
-        "TST": 1,
-        "DOC": 4,
-        "ADV": 1,
-        "ACO": 21,
-        "ADM": 1
+        "DEV": 182,
+        "TST": 40,
+        "DOC": 53,
+        "ADV": 31,
+        "ACO": 13,
+        "ADM": 8
       },
-      "total": 43,
-      "nota": "plantilla sin personalizar (valores placeholder)"
+      "total": 358,
+      "nota": "Antes era plantilla placeholder; ahora tiene horas reales."
     },
     {
       "proj_code": "SCISA_03512",
@@ -5908,7 +5915,7 @@
         "ADM": 1
       },
       "total": 43,
-      "nota": null
+      "nota": "Plantilla sin personalizar: valores placeholder idénticos a otros PT (1/13/1/1/4/1/13/8/1 = 43); verificar."
     },
     {
       "proj_code": "SCISA_03513",
@@ -5925,7 +5932,7 @@
         "ADM": 1
       },
       "total": 43,
-      "nota": null
+      "nota": "Valores con patrón de plantilla sin personalizar (Análisis 1, Planeación 13, Desarrollo 1, Pruebas 1); revisar si el PT ya se llenó."
     },
     {
       "proj_code": "SCISA_03514",
@@ -5942,7 +5949,7 @@
         "ADM": 1
       },
       "total": 43,
-      "nota": null
+      "nota": "Valores parecen plantilla sin personalizar (placeholder)."
     },
     {
       "proj_code": "SCISA_03517",
@@ -6180,7 +6187,7 @@
         "ADM": 1
       },
       "total": 43,
-      "nota": null
+      "nota": "Plantilla sin personalizar: valores placeholder idénticos a otros PT (1/13/1/1/4/1/13/8/1 = 43); verificar."
     },
     {
       "proj_code": "SCISA_03534",
