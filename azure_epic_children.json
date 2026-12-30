@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:34:23.529Z",
+  "generated_at": "2026-12-30T18:06:26.143Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -2692,7 +2692,7 @@
           "hijos_creacion": [
             "2026-09-28"
           ],
-          "hijos_cerrados": 1
+          "hijos_cerrados": 0
         },
         {
           "id": 11969,
@@ -13586,9 +13586,9 @@
           "id": 12967,
           "titulo": "Error al seleccionar una cuenta de tipo cargo/abono en cuenta sin plaza configurada",
           "tipo": "Bug",
-          "estado": "On Hold",
-          "fecha_inicio": "2026-12-24",
-          "fecha_fin": null,
+          "estado": "Done",
+          "fecha_inicio": "2026-12-30",
+          "fecha_fin": "2026-12-30",
           "fecha_objetivo": "2026-12-28",
           "fecha_creacion": "2026-12-24",
           "asignado": "Mauricio Gonzalez",
@@ -19503,8 +19503,8 @@
           "id": 12928,
           "titulo": "Tarea FIX (job 105): procesar primero la divisa USD al importar tipos de cambio",
           "tipo": "Bug",
-          "estado": "New",
-          "fecha_inicio": "2026-12-22",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-30",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-31",
           "fecha_creacion": "2026-12-22",
@@ -19522,7 +19522,7 @@
           "id": 12945,
           "titulo": "CORPLD-13352 (Reporte TIF: el folio consecutivo del archivo FTI no coincide con el de la tabla - RF-01)",
           "tipo": "Bug",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-29",
           "fecha_fin": "2026-12-30",
           "fecha_objetivo": "2026-12-29",
@@ -21532,7 +21532,7 @@
           "id": 12642,
           "titulo": "[RE-03] - Actualización automática del catálogo sin detener el sistema",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-23",
           "fecha_fin": "2026-12-23",
           "fecha_objetivo": "2026-12-31",
@@ -21562,9 +21562,9 @@
           "id": 12644,
           "titulo": "[RE-05] - Seguimiento de mensajes pendientes de homologar",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-23",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-30",
           "fecha_objetivo": "2027-01-07",
           "fecha_creacion": "2026-12-04",
           "asignado": "Michael Albertini González González",
@@ -25896,9 +25896,9 @@
           "id": 12824,
           "titulo": "Perfil del Usuario",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "Done",
           "fecha_inicio": "2026-12-30",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-30",
           "fecha_objetivo": "2026-12-30",
           "fecha_creacion": "2026-12-16",
           "asignado": "Neidy Hernandez",
