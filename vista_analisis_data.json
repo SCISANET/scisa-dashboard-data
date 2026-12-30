@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:00:00.000Z",
+  "generated_at": "2026-12-30T18:30:00.000Z",
   "proyectos": [
     {
       "clickup_task_id": "17tq1af64n0",
@@ -41,7 +41,7 @@
       "nombre": "SCISA_03391 -S2- RF-04 Layout Operaciones Interbancarias Monex",
       "ticket_code": "SCISA_03391",
       "clickup_url": "https://app.clickup.com/t/17tq1aegcy8",
-      "fecha_limite": "2026-12-28T11:00:00.000Z",
+      "fecha_limite": "2027-01-06T11:00:00.000Z",
       "doc_encontrado": false,
       "doc_url": null,
       "doc_fecha_creacion": null,
@@ -489,7 +489,7 @@
       "nombre": "SCISA_03394 - S2- RF-30 Reportería -SigloWeb SP2 (03237)",
       "ticket_code": "SCISA_03394",
       "clickup_url": "https://app.clickup.com/t/86ake6yqd",
-      "fecha_limite": "2027-01-04T11:00:00.000Z",
+      "fecha_limite": null,
       "doc_encontrado": false,
       "doc_url": null,
       "doc_fecha_creacion": null,
@@ -524,7 +524,7 @@
       "nombre": "SCISA_03376 - S3 -RF-14_Operaciones con y sin TC especial SP1 (03237)",
       "ticket_code": "SCISA_03376",
       "clickup_url": "https://app.clickup.com/t/86ake6ywy",
-      "fecha_limite": "2026-12-29T11:00:00.000Z",
+      "fecha_limite": "2027-01-06T11:00:00.000Z",
       "doc_encontrado": false,
       "doc_url": null,
       "doc_fecha_creacion": null,
@@ -848,7 +848,7 @@
       "nombre": "SCISA_03397 - S3 -RF-10 Procesos Batch de Cierre de Día y Conciliación SP2 (03237)",
       "ticket_code": "SCISA_03397",
       "clickup_url": "https://app.clickup.com/t/86ake6ypd",
-      "fecha_limite": "2027-01-04T11:00:00.000Z",
+      "fecha_limite": "2027-01-06T11:00:00.000Z",
       "doc_encontrado": false,
       "doc_url": null,
       "doc_fecha_creacion": null,
@@ -1006,7 +1006,7 @@
       "nombre": "SCISA_03557_[41840] - SmartTrade - Liquidaciones Siglo Divisas",
       "ticket_code": "SCISA_03557",
       "clickup_url": "https://app.clickup.com/t/17tq1af2bqj",
-      "fecha_limite": "2026-12-29T10:00:00.000Z",
+      "fecha_limite": "2027-01-06T10:00:00.000Z",
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/document/d/1OnOgSNb1W_wuG5uJXocmlSvwyowBjb5X4PbZwx5oW_g/edit?usp=drivesdk",
       "doc_fecha_creacion": "2026-12-08T23:45:15.175Z",
@@ -1358,7 +1358,7 @@
       "nombre": "SCISA_03523_Perfil Default en alta de clientes de SiCajas - Implementación PLD Net",
       "ticket_code": "SCISA_03523",
       "clickup_url": "https://app.clickup.com/t/17tq1aee0yw",
-      "fecha_limite": "2026-12-29T11:00:00.000Z",
+      "fecha_limite": "2027-01-04T11:00:00.000Z",
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/document/d/1ZRJQffFnf4-L6Yq6_SV56BaB08BX7F9ToByd-9CDhno/edit?usp=drivesdk",
       "doc_fecha_creacion": "2026-11-13T00:15:34.316Z",
@@ -1442,31 +1442,31 @@
       "responsable": "Jesus Martinez"
     },
     {
-      "clickup_task_id": "86ak0n4xv",
-      "nombre": "SCISA_03351_Consulta de BDT - Riesgo Determinístico y Estadístico (Cambio de Alcance)",
-      "ticket_code": "SCISA_03351",
-      "clickup_url": "https://app.clickup.com/t/86ak0n4xv",
-      "fecha_limite": null,
-      "doc_encontrado": false,
-      "doc_url": null,
-      "doc_fecha_creacion": null,
-      "doc_fecha_modificacion": null,
-      "doc_autor_o_editor": null,
+      "clickup_task_id": "17tq1af6t1k",
+      "nombre": "SCISA_03572_Documentación Técnica de BD Procesos del sistema",
+      "ticket_code": "SCISA_03572",
+      "clickup_url": "https://app.clickup.com/t/17tq1af6t1k",
+      "fecha_limite": "2026-12-31T06:00:00.000Z",
+      "doc_encontrado": true,
+      "doc_url": "https://docs.google.com/document/d/1vlXg07oau0msirPwcxvXlIPV4JQapPl75u6NM71PzZg/edit?usp=drivesdk",
+      "doc_fecha_creacion": "2026-12-23T19:50:07.930Z",
+      "doc_fecha_modificacion": "2026-12-23T19:50:07.930Z",
+      "doc_autor_o_editor": "patricia.lopez@scisa.com.mx",
       "plan_trabajo": {
         "doc_encontrado": true,
-        "doc_url": "https://docs.google.com/spreadsheets/d/1lyzlsaVINh7kJ7PwNpSmmF5G0ra3V66507fnCb2Vkv8/edit?usp=drivesdk",
+        "doc_url": "https://docs.google.com/spreadsheets/d/1J4RL-nYe3mFeUIlGr81_Nv7ajY-J2FjbB6llFyXVaJY/edit?usp=drivesdk",
         "encontrado": true,
-        "url": "https://docs.google.com/spreadsheets/d/1lyzlsaVINh7kJ7PwNpSmmF5G0ra3V66507fnCb2Vkv8/edit?usp=drivesdk",
-        "total": 88,
+        "url": "https://docs.google.com/spreadsheets/d/1J4RL-nYe3mFeUIlGr81_Nv7ajY-J2FjbB6llFyXVaJY/edit?usp=drivesdk",
+        "total": 43,
         "categorias": {
-          "ANL": 10,
-          "PTC": 11,
-          "DEV": 49,
-          "TST": 8,
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 1,
           "DOC": 4,
-          "ADV": 0,
-          "ACO": 2,
-          "ADM": 4
+          "ADV": 12,
+          "ACO": 7,
+          "ADM": 1
         }
       },
       "aprobacion_scisa": {
@@ -1483,7 +1483,51 @@
         "SCISA",
         "Cliente"
       ],
-      "responsable": "Antonio Pequeño Martinez"
+      "responsable": "Orlando Ruben De la Rosa Garcia"
+    },
+    {
+      "clickup_task_id": "17tq1af56ku",
+      "nombre": "SCISA_03566_Límites Operativos",
+      "ticket_code": "SCISA_03566",
+      "clickup_url": "https://app.clickup.com/t/17tq1af56ku",
+      "fecha_limite": "2026-12-31T11:00:00.000Z",
+      "doc_encontrado": true,
+      "doc_url": "https://docs.google.com/document/d/1FRj3W7emj4wvZwVIbAfXWtc6BHXwIBOy72y-fc0kPLc/edit?usp=drivesdk",
+      "doc_fecha_creacion": "2026-12-17T18:44:33.148Z",
+      "doc_fecha_modificacion": "2026-12-17T18:44:33.148Z",
+      "doc_autor_o_editor": "patricia.lopez@scisa.com.mx",
+      "plan_trabajo": {
+        "doc_encontrado": true,
+        "doc_url": "https://docs.google.com/spreadsheets/d/1tlzzukfNH67MQ8AJy_jhXTIyxYnTWnGMH0id5Qa9T8w/edit?usp=drivesdk",
+        "encontrado": true,
+        "url": "https://docs.google.com/spreadsheets/d/1tlzzukfNH67MQ8AJy_jhXTIyxYnTWnGMH0id5Qa9T8w/edit?usp=drivesdk",
+        "total": 43,
+        "categorias": {
+          "ANL": 1,
+          "PTC": 13,
+          "DEV": 1,
+          "TST": 1,
+          "DOC": 4,
+          "ADV": 12,
+          "ACO": 7,
+          "ADM": 1
+        }
+      },
+      "aprobacion_scisa": {
+        "enviado": false,
+        "contenido": null
+      },
+      "aprobacion_cliente": {
+        "enviado": false,
+        "contenido": null
+      },
+      "total_aprobaciones_requeridas": 2,
+      "total_aprobaciones_recibidas": 0,
+      "quien_falta": [
+        "SCISA",
+        "Cliente"
+      ],
+      "responsable": "Raul Ponce"
     },
     {
       "clickup_task_id": "17tq1af5yy0",
@@ -1534,7 +1578,7 @@
       "nombre": "SCISA_03390 -S2 - RF-02 Interfaz WebService Dealtracker/Refinitiv - SIGLO SP2 (03237)",
       "ticket_code": "SCISA_03390",
       "clickup_url": "https://app.clickup.com/t/86ake6xfy",
-      "fecha_limite": "2026-12-28T11:00:00.000Z",
+      "fecha_limite": "2027-01-06T11:00:00.000Z",
       "doc_encontrado": false,
       "doc_url": null,
       "doc_fecha_creacion": null,
@@ -1569,7 +1613,7 @@
       "nombre": "SCISA_03507_Integración con proveedor de listas restringidas FACEKI",
       "ticket_code": "SCISA_03507",
       "clickup_url": "https://app.clickup.com/t/17tq1aea2n3",
-      "fecha_limite": "2027-01-25T10:00:00.000Z",
+      "fecha_limite": "2026-12-31T11:00:00.000Z",
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/document/d/1RHgatu9e0DrAHTYRLXBvPKS8jR7oQ-HrA1u3_jztfxA/edit?usp=drivesdk",
       "doc_fecha_creacion": "2026-11-02T17:09:45.879Z",
@@ -1610,10 +1654,10 @@
     }
   ],
   "resumen_global": {
-    "total_proyectos_pre_analisis": 39,
-    "total_con_doc_encontrado": 22,
+    "total_proyectos_pre_analisis": 40,
+    "total_con_doc_encontrado": 24,
     "total_con_ambas_aprobaciones": 0,
-    "total_sin_ninguna_aprobacion": 39
+    "total_sin_ninguna_aprobacion": 40
   },
   "notas": [
     "Generado por script via Apps Script. Doc por nombre \"DetalleAlcance\"+codigo o dentro de la carpeta/subcarpeta de Analisis del proyecto.",
