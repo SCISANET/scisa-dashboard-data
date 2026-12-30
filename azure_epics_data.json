@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:06:26.143Z",
+  "generated_at": "2026-12-30T22:05:50.555Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -2419,8 +2419,8 @@
           "asignado": "José Celestino",
           "revisado_por": "Misael Sebastián Sarmiento <misael.sarmiento@scisa.com.mx>",
           "total_hijos": 7,
-          "hijos_cerrados": 5,
-          "pct_progreso": 71,
+          "hijos_cerrados": 7,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12982"
         },
         {
@@ -4015,12 +4015,12 @@
           "titulo": "v2.14.1",
           "estado": "New",
           "fecha_inicio": "2026-12-23",
-          "fecha_objetivo": "2026-12-30",
+          "fecha_objetivo": "2027-01-06",
           "asignado": "Jairo Jahir Chavarria Maldonado",
           "revisado_por": "Orlando Ruben De la Rosa Garcia <orlando.garcia@scisa.com.mx>",
-          "total_hijos": 1,
+          "total_hijos": 3,
           "hijos_cerrados": 1,
-          "pct_progreso": 100,
+          "pct_progreso": 33,
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12944"
         }
       ]
