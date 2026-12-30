@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:50:05",
+  "generated_at": "2026-12-30T18:08:44",
   "fuente": "https://scisa.visualstudio.com/SCISA_Common_IA/_git/SCISA_Metricas?path=/auditorias",
   "catalogo_errores": [
     {
@@ -123,8 +123,8 @@
     "total_prs_analizados": 213,
     "total_autores": 25,
     "calificacion_promedio_global": 93.3,
-    "autores_necesitan_atencion": 23,
-    "resueltos_sin_corregir": 151,
+    "autores_necesitan_atencion": 24,
+    "resueltos_sin_corregir": 152,
     "wontfix": 372,
     "wontfix_sin_justificar": 109
   },
@@ -2336,7 +2336,7 @@
       "prs_revisados": 3,
       "promedio_hallazgos_por_pr": 3.3,
       "promedio_iteraciones_por_pr": 1.7,
-      "resueltos_sin_corregir": 0,
+      "resueltos_sin_corregir": 1,
       "wontfix": 7,
       "wontfix_sin_justificar": 0,
       "ultima_fecha_pr": "2026-12-28",
@@ -2364,10 +2364,10 @@
         "PowerBuilder",
         "CommonServices"
       ],
-      "atencion": "ok",
+      "atencion": "critico",
       "tendencia": "estable",
-      "riesgo_score": 13,
-      "riesgo_nivel": "bajo",
+      "riesgo_score": 33,
+      "riesgo_nivel": "medio",
       "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
       "serie_mensual": [
         {
@@ -31614,8 +31614,8 @@
       "archivo": "Produccion2025/Scisa.Common.Services.Data/DivisaDivisaRepository.cs",
       "linea": "39",
       "mensaje": "Esta consulta de SelectParDivisas referencia la columna escala_pip de divisa_divisa; si el ambiente todavía no tiene esa columna, la consulta falla en tiempo de ejecución. Corrección: Asegura que el script que agrega escala_pip a divisa_divisa se ejecute en cada ambiente antes de desplegar este cambio, y deja esa dependencia escrita en la descripción del PR.",
-      "estado_comentario": "active",
-      "resuelto_sin_corregir": false,
+      "estado_comentario": "closed",
+      "resuelto_sin_corregir": true,
       "wontfix": false,
       "wontfix_sin_justificar": false,
       "wontfix_justificacion": null
