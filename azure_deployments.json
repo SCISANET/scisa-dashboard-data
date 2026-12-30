@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:34:23.529Z",
+  "generated_at": "2026-12-30T18:06:26.143Z",
   "entregas": [
     {
       "proyecto_azure": "PLDNet Bancrea",
@@ -252,6 +252,28 @@
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Ibrahim Esparza",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BANCREA_GIT",
+      "pipeline": "REWORKRATE",
+      "build_id": 6901,
+      "build_number": "20261230.1",
+      "fecha": "2026-12-30T16:17:49.0185386Z",
+      "estado": "failed",
+      "ambiente": null,
+      "disparado_por": "Hervey Moreno",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "BANCREA_GIT",
+      "pipeline": "REWORKRATE",
+      "build_id": 6889,
+      "build_number": "20261229.1",
+      "fecha": "2026-12-30T16:09:38.3486795Z",
+      "estado": "failed",
+      "ambiente": null,
+      "disparado_por": "Antonio Pequeño",
       "artifacts": []
     },
     {
@@ -2269,6 +2291,17 @@
     },
     {
       "proyecto_azure": "PLDNET_Actinver",
+      "pipeline": "CodeReviewer",
+      "build_id": 6907,
+      "build_number": "20261230.1",
+      "fecha": "2026-12-30T17:47:17.2452934Z",
+      "estado": "failed",
+      "ambiente": null,
+      "disparado_por": "Jairo Jahir Chavarria Maldonado",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "PLDNET_Actinver",
       "pipeline": "PLD_Release",
       "build_id": 6051,
       "build_number": "20261207.2",
@@ -2445,7 +2478,7 @@
     }
   ],
   "resumen_global": {
-    "total_entregas": 222
+    "total_entregas": 225
   },
   "notas": [
     "Builds de los ultimos 90 dias (>= 2026-08-20). Generado por script."
