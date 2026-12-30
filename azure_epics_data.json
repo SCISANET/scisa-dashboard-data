@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:05:39.797Z",
+  "generated_at": "2026-12-30T15:34:23.529Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -1414,7 +1414,7 @@
         {
           "id": 12748,
           "titulo": "SCISA_03546",
-          "estado": "In Progress",
+          "estado": "On Hold",
           "fecha_inicio": "2026-12-24",
           "fecha_objetivo": "2027-01-08",
           "asignado": "Mauricio Gonzalez",
@@ -2418,9 +2418,9 @@
           "fecha_objetivo": "2026-12-30",
           "asignado": "José Celestino",
           "revisado_por": "Misael Sebastián Sarmiento <misael.sarmiento@scisa.com.mx>",
-          "total_hijos": 5,
-          "hijos_cerrados": 4,
-          "pct_progreso": 80,
+          "total_hijos": 7,
+          "hijos_cerrados": 5,
+          "pct_progreso": 71,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12982"
         },
         {
@@ -4019,8 +4019,8 @@
           "asignado": "Jairo Jahir Chavarria Maldonado",
           "revisado_por": "Orlando Ruben De la Rosa Garcia <orlando.garcia@scisa.com.mx>",
           "total_hijos": 1,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "hijos_cerrados": 1,
+          "pct_progreso": 100,
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12944"
         }
       ]
