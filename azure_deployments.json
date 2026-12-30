@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:06:26.143Z",
+  "generated_at": "2026-12-30T22:05:50.555Z",
   "entregas": [
     {
       "proyecto_azure": "PLDNet Bancrea",
@@ -219,6 +219,17 @@
       "estado": "failed",
       "ambiente": null,
       "disparado_por": "Mauricio Gonzalez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "AFIRME_GIT",
+      "pipeline": "Code Reviewer",
+      "build_id": 6910,
+      "build_number": "20261230.1",
+      "fecha": "2026-12-30T20:48:56.3116762Z",
+      "estado": "failed",
+      "ambiente": null,
+      "disparado_por": "Michelle Ramirez",
       "artifacts": []
     },
     {
@@ -593,6 +604,17 @@
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Samuel Galindo",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "SCISA_SIGLO_PLDNet.AVTSC_CodeReviewer",
+      "build_id": 6911,
+      "build_number": "20261230.1",
+      "fecha": "2026-12-30T21:18:17.3528438Z",
+      "estado": "failed",
+      "ambiente": null,
+      "disparado_por": "Jonathan Gael Mendoza Martinez",
       "artifacts": []
     },
     {
@@ -2279,17 +2301,6 @@
       "artifacts": []
     },
     {
-      "proyecto_azure": "MIFEL_GIT",
-      "pipeline": "Siglonet_Release",
-      "build_id": 4746,
-      "build_number": "20261001.2",
-      "fecha": "2026-10-01T21:48:16.4240316Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Brandon Ruiz",
-      "artifacts": []
-    },
-    {
       "proyecto_azure": "PLDNET_Actinver",
       "pipeline": "CodeReviewer",
       "build_id": 6907,
@@ -2478,7 +2489,7 @@
     }
   ],
   "resumen_global": {
-    "total_entregas": 225
+    "total_entregas": 226
   },
   "notas": [
     "Builds de los ultimos 90 dias (>= 2026-08-20). Generado por script."
