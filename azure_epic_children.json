@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:05:39.797Z",
+  "generated_at": "2026-12-30T15:34:23.529Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -9027,7 +9027,7 @@
           "id": 12749,
           "titulo": "Entity Framework Code First Migrations",
           "tipo": "Feature",
-          "estado": "In Progress",
+          "estado": "On Hold",
           "fecha_inicio": "2026-12-29",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-31",
@@ -9095,7 +9095,7 @@
           "id": 12885,
           "titulo": "[RF-02] - Escala del Pip por par de divisas en Archivo > CCY",
           "tipo": "Feature",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-22",
           "fecha_fin": "2026-12-22",
           "fecha_objetivo": "2026-12-30",
@@ -13519,7 +13519,7 @@
           "id": 12724,
           "titulo": "Evitar que los cambios en el destinatario de pago modifiquen operaciones ya completadas",
           "tipo": "Bug",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-28",
           "fecha_fin": "2026-12-29",
           "fecha_objetivo": "2026-12-24",
@@ -13586,7 +13586,7 @@
           "id": 12967,
           "titulo": "Error al seleccionar una cuenta de tipo cargo/abono en cuenta sin plaza configurada",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "On Hold",
           "fecha_inicio": "2026-12-24",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-28",
@@ -13815,8 +13815,8 @@
           "id": 12969,
           "titulo": "[RF-01] - Envío automático del comprobante al cliente",
           "tipo": "Feature",
-          "estado": "New",
-          "fecha_inicio": "2026-12-29",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-30",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-30",
           "fecha_creacion": "2026-12-28",
@@ -14019,6 +14019,19 @@
       "proyecto_azure": "BANKAOOL_GIT",
       "hijos": [
         {
+          "id": 11421,
+          "titulo": "Restringir el acceso a las pantallas Clabes para Guías Contables y Bancos de Formas de Liquidación  por medio de permisos",
+          "tipo": "Bug",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-30",
+          "fecha_fin": "2026-07-21",
+          "fecha_objetivo": "2026-07-14",
+          "fecha_creacion": "2026-07-07",
+          "asignado": "Diego Lara",
+          "horas": 3,
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/11421"
+        },
+        {
           "id": 12961,
           "titulo": "Evitar que la actualización de precios oculte los mensajes en Captura Rápida y Captura Interbancaria",
           "tipo": "Bug",
@@ -14035,7 +14048,7 @@
           "id": 12962,
           "titulo": "Validar la longitud del código de banco en la pantalla Bancos de Formas de Liquidación",
           "tipo": "Bug",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-24",
           "fecha_fin": "2026-12-29",
           "fecha_objetivo": "2026-12-28",
@@ -14061,7 +14074,7 @@
           "id": 12964,
           "titulo": "Eliminar hojas en blanco y campos vacíos en el PDF del Reporte de Operación",
           "tipo": "Bug",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-28",
           "fecha_fin": "2026-12-29",
           "fecha_objetivo": "2026-12-28",
@@ -14074,14 +14087,27 @@
           "id": 12968,
           "titulo": "Liquidación de Operaciones: los renglones ya liquidados siguen apareciendo en la búsqueda",
           "tipo": "Bug",
-          "estado": "New",
+          "estado": "Done",
           "fecha_inicio": "2026-12-24",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-29",
           "fecha_objetivo": "2026-12-24",
           "fecha_creacion": "2026-12-24",
           "asignado": "José Celestino",
           "horas": 1,
           "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12968"
+        },
+        {
+          "id": 12986,
+          "titulo": "Reporte ACLME: corregir montos, plazos y operaciones individuales en las secciones 2, 5 y VIII",
+          "tipo": "Bug",
+          "estado": "New",
+          "fecha_inicio": "2026-12-28",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-31",
+          "fecha_creacion": "2026-12-28",
+          "asignado": "José Celestino",
+          "horas": 1,
+          "url": "https://dev.azure.com/scisa/BANKAOOL_GIT/_workitems/edit/12986"
         }
       ]
     },
@@ -18903,13 +18929,18 @@
           "horas": null,
           "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/10997",
           "related": [
+            12945,
             11151
           ],
-          "total_hijos": 1,
-          "hijos_creacion": [
-            "2026-06-10"
+          "bugs_reincidencia": [
+            12945
           ],
-          "hijos_cerrados": 1
+          "total_hijos": 2,
+          "hijos_creacion": [
+            "2026-06-10",
+            "2026-12-23"
+          ],
+          "hijos_cerrados": 2
         },
         {
           "id": 11043,
@@ -19491,14 +19522,18 @@
           "id": 12945,
           "titulo": "CORPLD-13352 (Reporte TIF: el folio consecutivo del archivo FTI no coincide con el de la tabla - RF-01)",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Committed",
           "fecha_inicio": "2026-12-29",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-30",
           "fecha_objetivo": "2026-12-29",
           "fecha_creacion": "2026-12-23",
           "asignado": "Jairo Jahir Chavarria Maldonado",
           "horas": 2,
-          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12945"
+          "url": "https://dev.azure.com/scisa/PLDNET_Actinver/_workitems/edit/12945",
+          "related": [
+            7807,
+            10997
+          ]
         }
       ]
     },
@@ -25862,9 +25897,9 @@
           "titulo": "Perfil del Usuario",
           "tipo": "Feature",
           "estado": "In Progress",
-          "fecha_inicio": null,
+          "fecha_inicio": "2026-12-30",
           "fecha_fin": null,
-          "fecha_objetivo": null,
+          "fecha_objetivo": "2026-12-30",
           "fecha_creacion": "2026-12-16",
           "asignado": "Neidy Hernandez",
           "horas": null,
