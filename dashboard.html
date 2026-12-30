@@ -1039,7 +1039,7 @@ function initFilters(){
     const o=document.createElement('option'); o.value=e; o.textContent=e; selE.appendChild(o);
   });
   const selDevOp = document.getElementById('fDev');
-  [...new Set(Object.values(OP_PROYECTOS_MAP).map(op=>op.desarrollador).filter(Boolean))].sort().forEach(d=>{
+  [...new Set(Object.values(OP_PROYECTOS_MAP).flatMap(devsDeOp))].sort().forEach(d=>{
     const o=document.createElement('option'); o.value=d; o.textContent=d; selDevOp.appendChild(o);
   });
   const dlProy = document.getElementById('dlProyectos');
@@ -1281,10 +1281,12 @@ function filterProyectos(cliente, liderSel, devSel, proyectoQ, estatus, monthsSe
     // Desarrollador = columna "Desarrollador" (vista_operativa_proyectos), quien de verdad
     // está trabajando el proyecto. Viene como nombre corto (ej. "Diego Lara"); se compara
     // igual que en el resto del tablero, por canonicalAllowedName, no por igualdad exacta.
-    const devCanon = canonicalAllowedName(devSel);
+    // Si el nombre no está en ALLOWED, se compara normalizado (si no, null===null juntaría a todos los desconocidos).
+    const canonDev = d => canonicalAllowedName(d) || normalize(d);
+    const devCanon = canonDev(devSel);
     const idsPorDev = new Set(
       Object.values(OP_PROYECTOS_MAP)
-        .filter(op => op.desarrollador && canonicalAllowedName(op.desarrollador) === devCanon)
+        .filter(op => devsDeOp(op).some(d => canonDev(d) === devCanon))
         .map(op => String(op.id_proyecto))
     );
     rows = rows.filter(p => idsPorDev.has(String(p.id_proyecto)));
@@ -1339,7 +1341,7 @@ function fillProyTable(cliente, liderSel, devSel, proyectoQ, estatus, monthsSet,
       const op = OP_PROYECTOS_MAP[String(p.id_proyecto)];
       const fInicio = op && op.fecha_inicio_clickup ? op.fecha_inicio_clickup.slice(0,10) : null;
       const fFin = op && op.fecha_fin_clickup ? op.fecha_fin_clickup.slice(0,10) : null;
-      const dev = op && op.desarrollador ? op.desarrollador : null;
+      const dev = op && devsDeOp(op).length ? devsDeOp(op).join(', ') : null;
       const est = estatusEfectivo(p);
       const expanded = proyExpanded.has(p.id_proyecto);
       let detailRow = '';
@@ -1462,6 +1464,12 @@ let EPIC_REVIEWERS = null, EPIC_REVIEWERS_MAP = {};
 let ERROR_DETECTED = null, ERROR_DETECTED_MAP = {};
 let ENTREGAS_DATA = null;
 let OP_PROYECTOS = null, OP_PROYECTOS_MAP = {};
+// Desarrolladores de un proyecto: el del campo del proyecto + los de sus subtareas en ClickUp.
+function devsDeOp(op){
+  if(!op) return [];
+  if(Array.isArray(op.desarrolladores) && op.desarrolladores.length) return op.desarrolladores;
+  return op.desarrollador ? [op.desarrollador] : [];
+}
 let PPTO_MAP = {}, PPTO_OK = false; // PPTO por categoria (Plan de Trabajo en Drive), por codigo SCISA_#####
 let EPIC_ESTADO_BY_CODE = {}; // estado real del Epic en Azure, por codigo SCISA_#####
 const ESTADO_ORDEN = ['New','To Do','In Progress','On Hold','Committed','Done','Completed'];
@@ -3166,7 +3174,7 @@ function cargaItemsFuente(){
       let fechaInicio = t.date_updated_ms ? new Date(t.date_updated_ms).toISOString().slice(0,10) : (op && op.fecha_inicio_clickup ? op.fecha_inicio_clickup.slice(0,10) : fechaObjetivo);
       if (!fechaInicio || !fechaObjetivo) return;
       if (fechaInicio > fechaObjetivo) fechaInicio = fechaObjetivo;
-      const personas = new Set([...(t.assignees||[]), ...(op && op.desarrollador ? [op.desarrollador] : [])]);
+      const personas = new Set([...(t.assignees||[]), ...(op ? devsDeOp(op) : [])]);
       const etiqueta = tieneEpic ? 'en ClickUp, no capturado en el Epic de Azure' : 'sin Epic en Azure';
       personas.forEach(persona=>{
         if (yaCubiertos.has(canonicalAllowedName(persona))) return; // esta persona ya sale vía el Epic
