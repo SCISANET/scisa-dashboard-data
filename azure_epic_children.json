@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:06:01.787Z",
+  "generated_at": "2026-12-31T18:07:22.192Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -9051,6 +9051,7 @@
           "horas": null,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12878",
           "related": [
+            12993,
             12965
           ]
         },
@@ -9058,15 +9059,33 @@
           "id": 12965,
           "titulo": "Homologación de BD: identificar objetos sin diferencias y homologar progresivamente",
           "tipo": "Task",
-          "estado": "On Hold",
+          "estado": "Completed",
           "fecha_inicio": "2026-12-24",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-31",
           "fecha_objetivo": "2026-12-31",
           "fecha_creacion": "2026-12-24",
           "asignado": "Mauricio Gonzalez",
           "horas": null,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12965",
           "related": [
+            12878,
+            12993
+          ]
+        },
+        {
+          "id": 12993,
+          "titulo": "Homologación de BD: corregir diferencias por iteraciones y validar con schema compare",
+          "tipo": "Task",
+          "estado": "To Do",
+          "fecha_inicio": "2026-12-31",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-01-08",
+          "fecha_creacion": "2026-12-31",
+          "asignado": "Emilio Graterol",
+          "horas": null,
+          "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12993",
+          "related": [
+            12965,
             12878
           ]
         }
@@ -17348,6 +17367,64 @@
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12811",
           "total_hijos": 0,
           "hijos_cerrados": 0
+        },
+        {
+          "id": 12924,
+          "titulo": "Completar Operación guarda en 0 el monto en pesos cuando se borra el importe y se vuelve a capturar el mismo tipo de cambio",
+          "tipo": "Bug",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-31",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-30",
+          "fecha_creacion": "2026-12-22",
+          "asignado": "Andy Roberto Mesta Gonzalez",
+          "horas": 1,
+          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12924"
+        },
+        {
+          "id": 12942,
+          "titulo": "Inicio de día: transaccionalidad por proceso FX-PROD-087",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-28",
+          "fecha_fin": null,
+          "fecha_objetivo": "2026-12-29",
+          "fecha_creacion": "2026-12-23",
+          "asignado": "Antonio Pequeño",
+          "horas": 1,
+          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12942",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12946,
+          "titulo": "Corrección de leyenda al activar/desactivar Spread de Pánico  FX-PROD-033",
+          "tipo": "Feature",
+          "estado": "New",
+          "fecha_inicio": "2026-12-30",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-01-04",
+          "fecha_creacion": "2026-12-23",
+          "asignado": "Antonio Pequeño",
+          "horas": 1,
+          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12946",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
+        },
+        {
+          "id": 12966,
+          "titulo": "Permitir agrandar las pantallas de Consulta de Operaciones y TC Mesa FX-PROD-044",
+          "tipo": "Feature",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-31",
+          "fecha_fin": null,
+          "fecha_objetivo": "2027-01-05",
+          "fecha_creacion": "2026-12-24",
+          "asignado": "Mauricio Gonzalez",
+          "horas": 1,
+          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12966",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
         }
       ]
     },
@@ -20861,8 +20938,8 @@
           "id": 12985,
           "titulo": "[Reporte de Clientes Aseguradora] Frecuencia y monto no vigentes, domicilio vacío y persona relacionada sin apellidos",
           "tipo": "Bug",
-          "estado": "New",
-          "fecha_inicio": "2026-12-28",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-31",
           "fecha_fin": null,
           "fecha_objetivo": "2026-12-31",
           "fecha_creacion": "2026-12-28",
