@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:09:42",
+  "generated_at": "2026-12-31T22:09:03",
   "fuente": "https://scisa.visualstudio.com/SCISA_Common_IA/_git/SCISA_Metricas?path=/auditorias",
   "catalogo_errores": [
     {
@@ -119,24 +119,24 @@
     }
   ],
   "resumen": {
-    "total_hallazgos": 1173,
-    "total_prs_analizados": 214,
-    "total_autores": 25,
-    "calificacion_promedio_global": 93.3,
-    "autores_necesitan_atencion": 24,
-    "resueltos_sin_corregir": 152,
-    "wontfix": 372,
-    "wontfix_sin_justificar": 109
+    "total_hallazgos": 1175,
+    "total_prs_analizados": 215,
+    "total_autores": 26,
+    "calificacion_promedio_global": 93.4,
+    "autores_necesitan_atencion": 25,
+    "resueltos_sin_corregir": 154,
+    "wontfix": 373,
+    "wontfix_sin_justificar": 110
   },
   "por_categoria": {
-    "sql": 49,
+    "sql": 50,
     "bug_logico": 305,
     "concurrencia": 2,
     "sin_categoria": 1,
     "magic_values": 15,
     "excepciones": 3,
     "estandar": 3,
-    "otro": 365,
+    "otro": 366,
     "async": 3,
     "no_changelog_summary": 37,
     "changelog_sin_ticket": 66,
@@ -169,7 +169,7 @@
     "SIGLONET_Development": 10,
     "Scisa.Identity.Server": 35,
     "BANCREA_GIT": 89,
-    "PLDNET_Actinver": 2,
+    "PLDNET_Actinver": 4,
     "SIGLONET_Bankaool": 320,
     "FIX_Engine_BaseLine": 4,
     "SCISA_SIGLO_PLDNet": 266,
@@ -616,7 +616,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 16
+      "percentil_peor_equipo": 15
     },
     {
       "autor": "José Celestino",
@@ -783,7 +783,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 20
+      "percentil_peor_equipo": 19
     },
     {
       "autor": "Ibrahim Esparza",
@@ -897,7 +897,7 @@
           "categoria_top": "dependencias"
         }
       ],
-      "percentil_peor_equipo": 24
+      "percentil_peor_equipo": 23
     },
     {
       "autor": "Hervey Moreno",
@@ -1020,7 +1020,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 28
+      "percentil_peor_equipo": 27
     },
     {
       "autor": "Gael Flores",
@@ -1106,7 +1106,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 32
+      "percentil_peor_equipo": 31
     },
     {
       "autor": "Jonathan Gael Mendoza Martinez",
@@ -1226,7 +1226,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 36
+      "percentil_peor_equipo": 35
     },
     {
       "autor": "Axel Miguel Arcos Guerrero",
@@ -1357,7 +1357,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 40
+      "percentil_peor_equipo": 38
     },
     {
       "autor": "Ariadna Carreon",
@@ -1520,7 +1520,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 44
+      "percentil_peor_equipo": 42
     },
     {
       "autor": "Andy Roberto Mesta Gonzalez",
@@ -1720,7 +1720,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 48
+      "percentil_peor_equipo": 46
     },
     {
       "autor": "Michelle Ramirez",
@@ -1833,7 +1833,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 52
+      "percentil_peor_equipo": 50
     },
     {
       "autor": "Andrés Alejandro Parra",
@@ -1935,7 +1935,7 @@
           "categoria_top": "no_changelog_summary"
         }
       ],
-      "percentil_peor_equipo": 56
+      "percentil_peor_equipo": 54
     },
     {
       "autor": "Diego Lara",
@@ -2080,7 +2080,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 60
+      "percentil_peor_equipo": 58
     },
     {
       "autor": "Isaid Arena",
@@ -2210,7 +2210,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 64
+      "percentil_peor_equipo": 62
     },
     {
       "autor": "Michael Albertini González González",
@@ -2331,7 +2331,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 68
+      "percentil_peor_equipo": 65
     },
     {
       "autor": "Claudia Loya",
@@ -2400,7 +2400,7 @@
           "categoria_top": "otro"
         }
       ],
-      "percentil_peor_equipo": 72
+      "percentil_peor_equipo": 69
     },
     {
       "autor": "Samuel Galindo",
@@ -2491,7 +2491,7 @@
           "categoria_top": "bug_logico"
         }
       ],
-      "percentil_peor_equipo": 76
+      "percentil_peor_equipo": 73
     },
     {
       "autor": "Mauricio Gonzalez",
@@ -2621,7 +2621,7 @@
           "categoria_top": "dependencias"
         }
       ],
-      "percentil_peor_equipo": 80
+      "percentil_peor_equipo": 77
     },
     {
       "autor": "Gerardo Rendon",
@@ -2713,7 +2713,7 @@
           "categoria_top": "dependencias"
         }
       ],
-      "percentil_peor_equipo": 84
+      "percentil_peor_equipo": 81
     },
     {
       "autor": "Enrique Chávez",
@@ -2805,6 +2805,67 @@
           "prs": 2,
           "calificacion_dia": 100,
           "categoria_top": "changelog_sin_ticket"
+        }
+      ],
+      "percentil_peor_equipo": 85
+    },
+    {
+      "autor": "Jairo Jahir Chavarria Maldonado",
+      "email": "jairo.chavarria@scisa.com.mx",
+      "hallazgos": 2,
+      "bugs": 0,
+      "posibles_bugs": 1,
+      "estandar": 1,
+      "sugerencias": 0,
+      "prs_revisados": 1,
+      "promedio_hallazgos_por_pr": 2,
+      "promedio_iteraciones_por_pr": 1,
+      "resueltos_sin_corregir": 2,
+      "wontfix": 1,
+      "wontfix_sin_justificar": 1,
+      "ultima_fecha_pr": "2026-12-31",
+      "calificacion": 97,
+      "creditos_mes_actual": 99,
+      "propenso": false,
+      "categorias_propensas_mes_actual": [],
+      "calificacion_bot_promedio": 89,
+      "complejidad_predominante": "Media",
+      "lineas_agregadas": 12,
+      "lineas_eliminadas": 5,
+      "archivos_tocados": 3,
+      "categoria_mas_frecuente": "otro",
+      "categoria_racha_meses": 1,
+      "categorias": {
+        "otro": 1,
+        "sql": 1
+      },
+      "repos": [
+        "PLDNET_Actinver"
+      ],
+      "atencion": "critico",
+      "tendencia": "estable",
+      "riesgo_score": 42,
+      "riesgo_nivel": "medio",
+      "recomendacion": "Repasar los estándares de código y SQL parametrizado del equipo.",
+      "serie_mensual": [
+        {
+          "mes": "2026-12",
+          "hallazgos": 2,
+          "prs": 1,
+          "calificacion_mes": 97,
+          "categoria_top": "otro",
+          "creditos_mes": 99,
+          "propenso_mes": false,
+          "categorias_propensas_mes": []
+        }
+      ],
+      "serie_diaria": [
+        {
+          "fecha": "2026-12-31",
+          "hallazgos": 2,
+          "prs": 1,
+          "calificacion_dia": 97,
+          "categoria_top": "otro"
         }
       ],
       "percentil_peor_equipo": 88
@@ -7706,6 +7767,28 @@
       "epic_ok": "si",
       "concordancia": "Sí",
       "concordancia_nota": null,
+      "modelo": "claude-haiku-5-5"
+    },
+    {
+      "repo": "PLDNET_Actinver",
+      "pr": "8456",
+      "mes": "2026-12",
+      "fecha": "2026-12-31 14:07",
+      "autor": "Jairo Jahir Chavarria Maldonado",
+      "autor_email": "jairo.chavarria@scisa.com.mx",
+      "iteracion": 1,
+      "calificacion_bot": 89,
+      "complejidad": "Media",
+      "bugs": 0,
+      "posibles_bugs": 0,
+      "estandares": 1,
+      "archivos": 3,
+      "lineas_agregadas": 12,
+      "lineas_eliminadas": 5,
+      "tickets": "12991",
+      "epic_ok": "si",
+      "concordancia": "Parcial",
+      "concordancia_nota": "El diff atiende los criterios 1, 2 y 4, pero el criterio 3 choca con el 1 en meses como abril de 2025, donde hay 4 operaciones 'P' sin registro en TraPLDTransaction que ahora aparecerán sin países y cambiarán el FTI.",
       "modelo": "claude-haiku-5-5"
     }
   ],
@@ -32339,6 +32422,48 @@
       "mensaje": "Llamas al servicio de motivos cada vez que se construye el combo de una instrucción, aunque el catálogo es el mismo para todas las filas. Corrección: Carga la lista de motivos una sola vez por operación y filtra en memoria, por cada fila, los activos más el código guardado de esa fila.",
       "estado_comentario": "active",
       "resuelto_sin_corregir": false,
+      "wontfix": false,
+      "wontfix_sin_justificar": false,
+      "wontfix_justificacion": null
+    },
+    {
+      "fecha": "2026-12-31 14:07",
+      "mes": "2026-12",
+      "repo": "PLDNET_Actinver",
+      "pr": "8456",
+      "iteracion": "1",
+      "autor": "Jairo Jahir Chavarria Maldonado",
+      "tipo": "estandar",
+      "categoria": "otro",
+      "confianza": "alta",
+      "preexistente": "no",
+      "cuenta": "si",
+      "archivo": "Changelog.md",
+      "linea": "39",
+      "mensaje": "Al agregar la entrada RF02 quitaste la referencia 'CORPLD-13352:' de la entrada RF01, que no forma parte de este ticket. Esa referencia es la trazabilidad de la entrada anterior. Corrección: Restaura el texto original de la entrada RF01 con 'CORPLD-13352:' y deja solo la entrada nueva de RF02 como cambio de esta versión.",
+      "estado_comentario": "wontFix",
+      "resuelto_sin_corregir": true,
+      "wontfix": true,
+      "wontfix_sin_justificar": true,
+      "wontfix_justificacion": null
+    },
+    {
+      "fecha": "2026-12-31 14:07",
+      "mes": "2026-12",
+      "repo": "PLDNET_Actinver",
+      "pr": "8456",
+      "iteracion": "1",
+      "autor": "Jairo Jahir Chavarria Maldonado",
+      "tipo": "posible_bug",
+      "categoria": "sql",
+      "confianza": "media",
+      "preexistente": "no",
+      "cuenta": "no",
+      "archivo": "WS/PLDNET/Data/Scisa.Siglo.PLDNET.Data/OfficialReport/OfficialReportDataLoadRepository.cs",
+      "linea": "8742",
+      "mensaje": "Para TIF, el join al catálogo de clientes ahora usa repdetail.ClientID en lugar de tt.ClientID. Confirma que TraPLDTIFReportDetail guarda ClientID con un valor real para las operaciones de origen 'I' (SWIFT); si no lo guarda, el monitor seguirá mostrando cliente vacío o en 0 para esas filas. Corrección: Confirma con un SELECT (agrupado por TransactionOrigin, con conteo de ClientID nulo o 0) que TraPLDTIFReportDetail.ClientID está poblado para 'I' y 'P', y revisa en GenerateTifReportDetail (línea 4565) de dónde sale. Si no está poblado, obtén el cliente de otra fuente antes de dar el cambio por bueno.",
+      "estado_comentario": "fixed",
+      "resuelto_sin_corregir": true,
       "wontfix": false,
       "wontfix_sin_justificar": false,
       "wontfix_justificacion": null
