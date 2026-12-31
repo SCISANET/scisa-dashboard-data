@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:07:22.192Z",
+  "generated_at": "2026-12-31T22:06:41.419Z",
   "entregas": [
     {
       "proyecto_azure": "PLDNet Bancrea",
@@ -542,17 +542,6 @@
     },
     {
       "proyecto_azure": "BANCREA_GIT",
-      "pipeline": "REWORKRATE",
-      "build_id": 5779,
-      "build_number": "20261130.1",
-      "fecha": "2026-11-30T22:20:57.8493181Z",
-      "estado": "failed",
-      "ambiente": null,
-      "disparado_por": "Antonio Pequeño",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "BANCREA_GIT",
       "pipeline": "PUBLISH_",
       "build_id": 5043,
       "build_number": "20261022.2",
@@ -1070,39 +1059,6 @@
     },
     {
       "proyecto_azure": "SCISA SIGLO PLDNet",
-      "pipeline": "CodeReviewer",
-      "build_id": 6654,
-      "build_number": "20261221.4",
-      "fecha": "2026-12-21T18:08:13.8173259Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Enrique Chávez",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "SCISA SIGLO PLDNet",
-      "pipeline": "CodeReviewer",
-      "build_id": 6653,
-      "build_number": "20261221.3",
-      "fecha": "2026-12-21T18:07:23.4930818Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Enrique Chávez",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "SCISA SIGLO PLDNet",
-      "pipeline": "CodeReviewer",
-      "build_id": 6652,
-      "build_number": "20261221.2",
-      "fecha": "2026-12-21T17:59:48.8317512Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Enrique Chávez",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "SCISA SIGLO PLDNet",
       "pipeline": "PLD_PUI",
       "build_id": 6651,
       "build_number": "20261221.1",
@@ -1110,17 +1066,6 @@
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Samuel Galindo",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "SCISA SIGLO PLDNet",
-      "pipeline": "CodeReviewer",
-      "build_id": 6650,
-      "build_number": "20261221.1",
-      "fecha": "2026-12-21T17:50:44.3888498Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Michael Albertini González González",
       "artifacts": []
     },
     {
@@ -1895,33 +1840,11 @@
     },
     {
       "proyecto_azure": "BancoBase_GIT",
-      "pipeline": "SigloServices_Release",
-      "build_id": 5812,
-      "build_number": "20261201.2",
-      "fecha": "2026-12-01T16:53:17.6337869Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Mauricio Gonzalez",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "BancoBase_GIT",
       "pipeline": "CommonServices_Release",
       "build_id": 5810,
       "build_number": "20261201.1",
       "fecha": "2026-12-01T16:43:54.753368Z",
       "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Mauricio Gonzalez",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "BancoBase_GIT",
-      "pipeline": "SigloServices_Release",
-      "build_id": 5809,
-      "build_number": "20261201.1",
-      "fecha": "2026-12-01T16:28:17.4187712Z",
-      "estado": "failed",
       "ambiente": null,
       "disparado_por": "Mauricio Gonzalez",
       "artifacts": []
@@ -2325,17 +2248,6 @@
     {
       "proyecto_azure": "MIFEL_GIT",
       "pipeline": "Siglonet_Release",
-      "build_id": 5804,
-      "build_number": "20261201.1",
-      "fecha": "2026-12-01T14:58:55.589753Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Mauricio Gonzalez",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "MIFEL_GIT",
-      "pipeline": "Siglonet_Release",
       "build_id": 5743,
       "build_number": "20261127.2",
       "fecha": "2026-11-28T01:02:10.0405416Z",
@@ -2361,17 +2273,6 @@
       "build_id": 5740,
       "build_number": "20261127.3",
       "fecha": "2026-11-28T00:26:22.5066668Z",
-      "estado": "succeeded",
-      "ambiente": null,
-      "disparado_por": "Antonio Pequeño",
-      "artifacts": []
-    },
-    {
-      "proyecto_azure": "MIFEL_GIT",
-      "pipeline": "CodeReview",
-      "build_id": 5737,
-      "build_number": "20261127.2",
-      "fecha": "2026-11-27T23:46:59.7872037Z",
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Antonio Pequeño",
@@ -2408,6 +2309,17 @@
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Antonio Pequeño",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "PLDNET_Actinver",
+      "pipeline": "CodeReviewer",
+      "build_id": 6947,
+      "build_number": "20261231.1",
+      "fecha": "2026-12-31T20:05:48.586241Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Jairo Jahir Chavarria Maldonado",
       "artifacts": []
     },
     {
@@ -2599,7 +2511,7 @@
     }
   ],
   "resumen_global": {
-    "total_entregas": 236
+    "total_entregas": 228
   },
   "notas": [
     "Builds de los ultimos 90 dias (>= 2026-08-20). Generado por script."
