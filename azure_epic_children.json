@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:07:22.192Z",
+  "generated_at": "2026-12-31T22:06:41.419Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -19644,9 +19644,9 @@
           "id": 12991,
           "titulo": "Reporte TIF: operaciones SWIFT no aparecen en la tabla, el Excel ni el FTI - RF-02",
           "tipo": "Bug",
-          "estado": "In Progress",
+          "estado": "Committed",
           "fecha_inicio": "2026-12-30",
-          "fecha_fin": null,
+          "fecha_fin": "2026-12-31",
           "fecha_objetivo": "2027-01-05",
           "fecha_creacion": "2026-12-30",
           "asignado": "Jairo Jahir Chavarria Maldonado",
