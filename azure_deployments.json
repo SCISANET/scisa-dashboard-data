@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:06:01.787Z",
+  "generated_at": "2026-12-31T18:07:22.192Z",
   "entregas": [
     {
       "proyecto_azure": "PLDNet Bancrea",
@@ -615,6 +615,28 @@
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Samuel Galindo",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "SCISA_SIGLO_PLDNet.AVTSC_CodeReviewer",
+      "build_id": 6942,
+      "build_number": "20261231.2",
+      "fecha": "2026-12-31T16:10:42.1426318Z",
+      "estado": "failed",
+      "ambiente": null,
+      "disparado_por": "Jonathan Gael Mendoza Martinez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "SCISA_SIGLO_PLDNet.AVTSC_CodeReviewer",
+      "build_id": 6941,
+      "build_number": "20261231.1",
+      "fecha": "2026-12-31T16:10:01.7649597Z",
+      "estado": "failed",
+      "ambiente": null,
+      "disparado_por": "Jonathan Gael Mendoza Martinez",
       "artifacts": []
     },
     {
@@ -2182,6 +2204,50 @@
     {
       "proyecto_azure": "MIFEL_GIT",
       "pipeline": "CodeReview",
+      "build_id": 6945,
+      "build_number": "20261231.6",
+      "fecha": "2026-12-31T16:36:46.500231Z",
+      "estado": "succeeded",
+      "ambiente": null,
+      "disparado_por": "Andy Roberto Mesta Gonzalez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "MIFEL_GIT",
+      "pipeline": "CodeReview",
+      "build_id": 6934,
+      "build_number": "20261231.5",
+      "fecha": "2026-12-31T15:12:02.1399867Z",
+      "estado": "failed",
+      "ambiente": null,
+      "disparado_por": "Mauricio Gonzalez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "MIFEL_GIT",
+      "pipeline": "CodeReview",
+      "build_id": 6933,
+      "build_number": "20261231.4",
+      "fecha": "2026-12-31T15:10:13.3524193Z",
+      "estado": "failed",
+      "ambiente": null,
+      "disparado_por": "Mauricio Gonzalez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "MIFEL_GIT",
+      "pipeline": "CodeReview",
+      "build_id": 6932,
+      "build_number": "20261231.3",
+      "fecha": "2026-12-31T15:09:00.7300519Z",
+      "estado": "failed",
+      "ambiente": null,
+      "disparado_por": "Mauricio Gonzalez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "MIFEL_GIT",
+      "pipeline": "CodeReview",
       "build_id": 6929,
       "build_number": "20261231.2",
       "fecha": "2026-12-31T14:48:42.7456995Z",
@@ -2533,7 +2599,7 @@
     }
   ],
   "resumen_global": {
-    "total_entregas": 230
+    "total_entregas": 236
   },
   "notas": [
     "Builds de los ultimos 90 dias (>= 2026-08-20). Generado por script."
