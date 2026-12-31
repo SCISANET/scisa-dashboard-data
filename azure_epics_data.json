@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:06:01.787Z",
+  "generated_at": "2026-12-31T18:07:22.192Z",
   "organizacion_azure": "scisa",
   "proyectos": [
     {
@@ -1419,9 +1419,9 @@
           "fecha_objetivo": "2027-01-08",
           "asignado": "Mauricio Gonzalez",
           "revisado_por": "Eduar Hernandez <eduar.hernandez@scisa.com.mx>",
-          "total_hijos": 3,
-          "hijos_cerrados": 0,
-          "pct_progreso": 0,
+          "total_hijos": 4,
+          "hijos_cerrados": 1,
+          "pct_progreso": 25,
           "url": "https://dev.azure.com/scisa/BancoBase_GIT/_workitems/edit/12748"
         },
         {
@@ -3369,11 +3369,11 @@
           "estado": "New",
           "fecha_inicio": "2026-12-16",
           "fecha_objetivo": "2026-12-31",
-          "asignado": "Enrique Chávez",
+          "asignado": "Antonio Pequeño",
           "revisado_por": "Antonio Pequeño <antonio.pequeno@scisa.com.mx>",
-          "total_hijos": 2,
+          "total_hijos": 6,
           "hijos_cerrados": 1,
-          "pct_progreso": 50,
+          "pct_progreso": 17,
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12840"
         }
       ]
