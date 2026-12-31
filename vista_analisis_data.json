@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:30:00.000Z",
+  "generated_at": "2026-12-31T18:00:00.000Z",
   "proyectos": [
     {
       "clickup_task_id": "17tq1af64n0",
@@ -120,7 +120,7 @@
       "nombre": "SCISA_03567_Clasificación de contrapartes computables",
       "ticket_code": "SCISA_03567",
       "clickup_url": "https://app.clickup.com/t/17tq1af56n8",
-      "fecha_limite": "2026-12-30T11:00:00.000Z",
+      "fecha_limite": "2027-01-07T10:00:00.000Z",
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/document/d/1Z_ebVaszcAgCA0IWX1CcRij5vb030f3dj6BVLNipzqo/edit?usp=drivesdk",
       "doc_fecha_creacion": "2026-12-17T18:46:51.893Z",
@@ -1534,7 +1534,7 @@
       "nombre": "SCISA_03507_Integración con proveedor de listas restringidas FACEKI",
       "ticket_code": "SCISA_03507",
       "clickup_url": "https://app.clickup.com/t/17tq1af5yy0",
-      "fecha_limite": "2026-12-31T10:00:00.000Z",
+      "fecha_limite": "2027-01-06T10:00:00.000Z",
       "doc_encontrado": true,
       "doc_url": "https://docs.google.com/document/d/1RHgatu9e0DrAHTYRLXBvPKS8jR7oQ-HrA1u3_jztfxA/edit?usp=drivesdk",
       "doc_fecha_creacion": "2026-11-02T17:09:45.879Z",
@@ -1607,55 +1607,11 @@
         "Cliente"
       ],
       "responsable": "Nayeli Hernandez"
-    },
-    {
-      "clickup_task_id": "17tq1aea2n3",
-      "nombre": "SCISA_03507_Integración con proveedor de listas restringidas FACEKI",
-      "ticket_code": "SCISA_03507",
-      "clickup_url": "https://app.clickup.com/t/17tq1aea2n3",
-      "fecha_limite": "2026-12-31T11:00:00.000Z",
-      "doc_encontrado": true,
-      "doc_url": "https://docs.google.com/document/d/1RHgatu9e0DrAHTYRLXBvPKS8jR7oQ-HrA1u3_jztfxA/edit?usp=drivesdk",
-      "doc_fecha_creacion": "2026-11-02T17:09:45.879Z",
-      "doc_fecha_modificacion": "2026-12-17T19:24:38.078Z",
-      "doc_autor_o_editor": "patricia.lopez@scisa.com.mx",
-      "plan_trabajo": {
-        "doc_encontrado": true,
-        "doc_url": "https://docs.google.com/spreadsheets/d/1yTQUichptOBW-zIvxlw1dIx2IT-JXWF4tp34E5e-KlI/edit?usp=drivesdk",
-        "encontrado": true,
-        "url": "https://docs.google.com/spreadsheets/d/1yTQUichptOBW-zIvxlw1dIx2IT-JXWF4tp34E5e-KlI/edit?usp=drivesdk",
-        "total": 137,
-        "categorias": {
-          "ANL": 14,
-          "PTC": 9,
-          "DEV": 84,
-          "TST": 16,
-          "DOC": 4,
-          "ADV": 6,
-          "ACO": 2,
-          "ADM": 2
-        }
-      },
-      "aprobacion_scisa": {
-        "enviado": false,
-        "contenido": null
-      },
-      "aprobacion_cliente": {
-        "enviado": false,
-        "contenido": null
-      },
-      "total_aprobaciones_requeridas": 2,
-      "total_aprobaciones_recibidas": 0,
-      "quien_falta": [
-        "SCISA",
-        "Cliente"
-      ],
-      "responsable": "Orlando Ruben De la Rosa Garcia"
     }
   ],
   "resumen_global": {
-    "total_proyectos_pre_analisis": 40,
-    "total_con_doc_encontrado": 24,
+    "total_proyectos_pre_analisis": 39,
+    "total_con_doc_encontrado": 23,
     "total_con_ambas_aprobaciones": 0,
     "total_sin_ninguna_aprobacion": 40
   },
@@ -1674,6 +1630,7 @@
     "Corrida 2026-12-15: salieron de pre análisis/propuesta en ClickUp y se retiraron del grid SCISA_03548, 03425, 03420, 03409, 03407, 03391-SP2 (task 86ake6xcq), 03559, 03533 y 03553. Se agregaron SCISA_03557 (Detalle de Alcance en Google Doc; Plan de Trabajo con plantilla sin llenar, 39.5 h base; sin fecha límite en ClickUp) y SCISA_03458 (Detalle de Alcance solo en .docx, doc_encontrado=false; Plan de Trabajo 31.5 h). Cambiaron fechas límite de 03529, 03552, 03535 (ahora 18-dic), 03550 (16-dic) y 03551 (14-dic); responsables sin cambios. Aprobaciones SCISA/Cliente no verificadas: se dejan en false por precaución.",
     "Corrida 2026-12-17: salieron de pre análisis/propuesta y se retiraron del grid SCISA_03393 y SCISA_03392. Se agregaron SCISA_03558, 03563, 03524, 03525, 03526 y 03527; volvieron al grid SCISA_03553, 03425, 03420, 03409 y 03407 (siguen en pre análisis/propuesta en ClickUp), además de 03376 y 03390 (sub-items de 03237). 03558/03563/03553/03524-03527 tienen Detalle de Alcance en Google Doc y Plan de Trabajo (Plan_Actividades) sin editar desde su creación: se usan los valores base de la plantilla (39.5 h). 03390 y 03407 solo tienen Detalle de Alcance en .docx (doc_encontrado=false); 03425/03420/03409/03376 sin documentos en Drive. Cambiaron fechas límite de 03391, 03537, 03557, 03394, 03396, 03397 (ahora sin fecha), 03551, 03550 y 03458; responsables sin cambios. Aprobaciones SCISA/Cliente no verificadas: se dejan en false por precaución.",
     "Corrida 2026-12-21: salieron de pre análisis/propuesta y se retiraron del grid SCISA_03528, SCISA_03550, SCISA_03535, SCISA_03534, SCISA_03376. Se agregó SCISA_03507 (FACEKI, José Contreras): Detalle de Alcance en Google Doc y Plan de Trabajo (PlanActividades) estimado en 137 h por categorías. Se actualizaron fechas límite desde ClickUp (03558, 03556, 03557, 03537, 03526, 03525, 03524, 03458, 03394, 03396, 03397, 03361). Aprobaciones SCISA/Cliente no verificadas: se dejan en false por precaución.",
-    "Corrida 2026-12-29: salieron de pre análisis/propuesta y se retiraron del grid SCISA_03529, 03505, 03396, 03558, 03425, 03420, 03409 y 03407. Se agregaron SCISA_03567, 03539, 03523, 03522 y 03495 (Detalle de Alcance en Google Doc; Plan de Trabajo con valores de plantilla), SCISA_03351 (Detalle de Alcance solo .docx → doc_encontrado=false; Plan de Trabajo 88 h; sin fecha límite), SCISA_03376 (sin documentos en Drive) y una segunda tarea SCISA_03507 (17tq1af5yy0, mismos documentos que 17tq1aea2n3). fecha_limite/responsable tomados de due_date y primer asignado en ClickUp: cambiaron fechas de 03571, 03391, 03394, 03397, 03551, 03557, 03458, 03527, 03526, 03525, 03524, 03390 y 03507; responsables nuevos: 03551 → Orlando De la Rosa, 03557 → Alexandro Martinez, 03507 → Orlando De la Rosa. Aprobaciones SCISA/Cliente no verificadas: se dejan en false por precaución."
+    "Corrida 2026-12-29: salieron de pre análisis/propuesta y se retiraron del grid SCISA_03529, 03505, 03396, 03558, 03425, 03420, 03409 y 03407. Se agregaron SCISA_03567, 03539, 03523, 03522 y 03495 (Detalle de Alcance en Google Doc; Plan de Trabajo con valores de plantilla), SCISA_03351 (Detalle de Alcance solo .docx → doc_encontrado=false; Plan de Trabajo 88 h; sin fecha límite), SCISA_03376 (sin documentos en Drive) y una segunda tarea SCISA_03507 (17tq1af5yy0, mismos documentos que 17tq1aea2n3). fecha_limite/responsable tomados de due_date y primer asignado en ClickUp: cambiaron fechas de 03571, 03391, 03394, 03397, 03551, 03557, 03458, 03527, 03526, 03525, 03524, 03390 y 03507; responsables nuevos: 03551 → Orlando De la Rosa, 03557 → Alexandro Martinez, 03507 → Orlando De la Rosa. Aprobaciones SCISA/Cliente no verificadas: se dejan en false por precaución.",
+    "Corrida 2026-12-31: la tarea duplicada SCISA_03507 (17tq1aea2n3) ya no está en pre análisis/propuesta y se retiró del grid; sigue la 17tq1af5yy0. Sin proyectos nuevos. Cambiaron fechas límite de SCISA_03507 (06-ene-2027) y SCISA_03567 (07-ene-2027); responsables sin cambios. Documentos/PT/aprobaciones de los proyectos existentes se conservan de la corrida anterior (no se re-escanearon en Drive)."
   ]
 }
