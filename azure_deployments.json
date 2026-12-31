@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:05:50.555Z",
+  "generated_at": "2026-12-31T15:06:01.787Z",
   "entregas": [
     {
       "proyecto_azure": "PLDNet Bancrea",
@@ -219,6 +219,17 @@
       "estado": "failed",
       "ambiente": null,
       "disparado_por": "Mauricio Gonzalez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "AFIRME_GIT",
+      "pipeline": "Code Reviewer",
+      "build_id": 6920,
+      "build_number": "20261230.2",
+      "fecha": "2026-12-30T22:46:15.0158657Z",
+      "estado": "failed",
+      "ambiente": null,
+      "disparado_por": "Michelle Ramirez",
       "artifacts": []
     },
     {
@@ -604,6 +615,17 @@
       "estado": "succeeded",
       "ambiente": null,
       "disparado_por": "Samuel Galindo",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "SCISA SIGLO PLDNet",
+      "pipeline": "SCISA_SIGLO_PLDNet.AVTSC_CodeReviewer",
+      "build_id": 6922,
+      "build_number": "20261230.2",
+      "fecha": "2026-12-30T23:54:10.5763396Z",
+      "estado": "failed",
+      "ambiente": null,
+      "disparado_por": "Jonathan Gael Mendoza Martinez",
       "artifacts": []
     },
     {
@@ -2159,6 +2181,28 @@
     },
     {
       "proyecto_azure": "MIFEL_GIT",
+      "pipeline": "CodeReview",
+      "build_id": 6929,
+      "build_number": "20261231.2",
+      "fecha": "2026-12-31T14:48:42.7456995Z",
+      "estado": "failed",
+      "ambiente": null,
+      "disparado_por": "Andy Roberto Mesta Gonzalez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "MIFEL_GIT",
+      "pipeline": "CodeReview",
+      "build_id": 6928,
+      "build_number": "20261231.1",
+      "fecha": "2026-12-31T14:26:07.3652924Z",
+      "estado": "failed",
+      "ambiente": null,
+      "disparado_por": "Mauricio Gonzalez",
+      "artifacts": []
+    },
+    {
+      "proyecto_azure": "MIFEL_GIT",
       "pipeline": "Siglonet_Release",
       "build_id": 6214,
       "build_number": "20261210.4",
@@ -2489,7 +2533,7 @@
     }
   ],
   "resumen_global": {
-    "total_entregas": 226
+    "total_entregas": 230
   },
   "notas": [
     "Builds de los ultimos 90 dias (>= 2026-08-20). Generado por script."
