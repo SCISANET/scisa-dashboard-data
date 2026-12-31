@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:05:50.555Z",
+  "generated_at": "2026-12-31T15:06:01.787Z",
   "epics": [
     {
       "epic_id": 7247,
@@ -14022,7 +14022,7 @@
           "id": 11421,
           "titulo": "Restringir el acceso a las pantallas Clabes para Guías Contables y Bancos de Formas de Liquidación  por medio de permisos",
           "tipo": "Bug",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-30",
           "fecha_fin": "2026-12-30",
           "fecha_objetivo": "2026-07-14",
@@ -14100,7 +14100,7 @@
           "id": 12986,
           "titulo": "Reporte ACLME: corregir montos, plazos y operaciones individuales en las secciones 2, 5 y VIII",
           "tipo": "Bug",
-          "estado": "Committed",
+          "estado": "Done",
           "fecha_inicio": "2026-12-28",
           "fecha_fin": "2026-12-30",
           "fecha_objetivo": "2026-12-31",
@@ -17333,6 +17333,21 @@
           "asignado": "Enrique Chávez",
           "horas": 1,
           "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12111"
+        },
+        {
+          "id": 12811,
+          "titulo": "Catálogo de Motivos de Transferencia (CatTransferPurpose)",
+          "tipo": "Feature",
+          "estado": "Committed",
+          "fecha_inicio": "2026-12-28",
+          "fecha_fin": "2026-12-31",
+          "fecha_objetivo": "2026-12-30",
+          "fecha_creacion": "2026-12-15",
+          "asignado": "Andy Roberto Mesta Gonzalez",
+          "horas": 1,
+          "url": "https://dev.azure.com/scisa/MIFEL_GIT/_workitems/edit/12811",
+          "total_hijos": 0,
+          "hijos_cerrados": 0
         }
       ]
     },
@@ -19552,8 +19567,8 @@
           "id": 12991,
           "titulo": "Reporte TIF: operaciones SWIFT no aparecen en la tabla, el Excel ni el FTI - RF-02",
           "tipo": "Bug",
-          "estado": "New",
-          "fecha_inicio": "2027-01-05",
+          "estado": "In Progress",
+          "fecha_inicio": "2026-12-30",
           "fecha_fin": null,
           "fecha_objetivo": "2027-01-05",
           "fecha_creacion": "2026-12-30",
@@ -21696,7 +21711,7 @@
           "fecha_objetivo": "2026-12-29",
           "fecha_creacion": "2026-12-17",
           "asignado": "Carlos Arturo Saldivar Morales",
-          "horas": 1,
+          "horas": 2,
           "url": "https://dev.azure.com/scisa/SCISA%20SIGLO%20PLDNet/_workitems/edit/12854",
           "total_hijos": 0,
           "hijos_cerrados": 0
